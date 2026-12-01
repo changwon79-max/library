@@ -4,6 +4,8 @@ An offline-first library web app for Amen Christian School (KG–P7 learners), b
 
 **Version 1.0.0** · 6 original e-books and quizzes built in · App version, book count and student count are always visible in the header.
 
+**Live site:** https://changwon79-max.github.io/library/
+
 ## What is inside
 
 | File | Purpose |
