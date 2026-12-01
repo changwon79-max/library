@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.0.0** · 6 original e-books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.0.1** · 6 original e-books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -37,7 +37,7 @@ Data is stored in IndexedDB under the database name `amen-library-db` (stores: b
 ## Run it locally
 
 ```bash
-cd amen-library
+cd library
 python3 -m http.server 8080
 # open http://localhost:8080
 ```

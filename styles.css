@@ -331,7 +331,7 @@ td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* ---------------- modal ---------------- */
 .modal-backdrop {
-  position: fixed; inset: 0; z-index: 80; background: rgba(22, 34, 28, .5);
+  position: fixed; inset: 0; z-index: 110; background: rgba(22, 34, 28, .5); /* above the reader (90) and quiz (95) overlays so the student picker is never hidden behind them */
   display: grid; place-items: center; padding: 16px;
   animation: fade .15s ease;
 }

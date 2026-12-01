@@ -231,12 +231,30 @@
     return S.progress[student + "::" + bookId] || null;
   }
   function studentName(no) { const s = studentById(no); return s ? s.name : no; }
+  // "p3", "P.3", "P 3", "Primary 3", "P3A" (a stream letter) -> "P3"; "Nursery" / "KG2" -> "KG".
+  // Anything it cannot recognise is returned trimmed, so no information is lost.
+  function normalizeGrade(raw) {
+    const text = String(raw == null ? "" : raw).trim();
+    const g = text.toUpperCase().replace(/[\s.\-_]/g, "");
+    if (!g) return "";
+    if (/^(KG|KINDER|NURSERY)/.test(g) || /^K\d?$/.test(g)) return "KG";
+    const m = g.match(/^(?:P|PRIMARY|CLASS|GRADE)?([1-7])[A-Z]{0,2}$/);
+    if (m) return "P" + m[1];
+    return text;
+  }
   function categoryForGrade(grade) {
-    const g = String(grade || "").toUpperCase().replace(/\s/g, "");
-    if (/^KG/.test(g) || /^P1$/.test(g) || /^P2$/.test(g) || /^P1-|^P2-/.test(g)) return "KG–P2";
-    if (/^P3/.test(g) || /^P4/.test(g) || /^P5/.test(g)) return "P3–P5";
-    if (/^P6/.test(g) || /^P7/.test(g)) return "P6–P7";
+    const g = normalizeGrade(grade);
+    if (g === "KG" || g === "P1" || g === "P2") return "KG–P2";
+    if (g === "P3" || g === "P4" || g === "P5") return "P3–P5";
+    if (g === "P6" || g === "P7") return "P6–P7";
     return null;
+  }
+  // A challenge set for one grade only applies to students of that grade.
+  // With no student chosen (or a whole-school challenge) it applies to everyone.
+  function challengeAppliesTo(student, challenge) {
+    if (!challenge.grade || challenge.grade === "All") return true;
+    if (!student) return true;
+    return normalizeGrade(student.grade) === normalizeGrade(challenge.grade);
   }
   function challengeWindow(c) {
     return { start: c.start || "0000-01-01", end: c.end || "9999-12-31" };
@@ -318,6 +336,21 @@
     }
     await DB.put("meta", { key: "seeded", value: true, at: now });
     await DB.put("meta", { key: "appVersion", value: A.APP_VERSION, at: now });
+  }
+
+  // Makes sure every built-in e-book has a shelf record and a quiz. Runs on every start and after
+  // "Erase all data". It only adds what is missing, so teacher edits to a quiz are never overwritten,
+  // and e-books added in a later app version also reach devices that were set up earlier.
+  async function ensureBuiltins() {
+    const now = new Date().toISOString();
+    const haveBooks = new Set((await DB.all("books")).map(function (b) { return b.id; }));
+    await DB.bulkPut("books", A.EBOOKS.filter(function (e) { return !haveBooks.has(e.id); }).map(function (e) {
+      return { id: e.id, title: e.title, author: e.author, category: e.level, copies: 0, type: "ebook", addedAt: now };
+    }));
+    const haveQuizzes = new Set((await DB.all("quizzes")).map(function (q) { return q.bookId; }));
+    await DB.bulkPut("quizzes", A.EBOOKS.filter(function (e) { return !haveQuizzes.has(e.id); }).map(function (e) {
+      return { bookId: e.id, title: e.title, questions: e.quiz, source: "built-in", updatedAt: now };
+    }));
   }
 
   async function loadAll() {
@@ -573,7 +606,7 @@
     const overdue = myLoans.filter(isOverdue);
     const finished = booksFinishedBy(no, null, null).size;
     const today = isoToday();
-    const activeChallenges = S.challenges.filter(function (c) { return inRange(today, c.start, c.end); });
+    const activeChallenges = S.challenges.filter(function (c) { return inRange(today, c.start, c.end) && challengeAppliesTo(st, c); });
     const ch = activeChallenges[0];
     const chProg = ch ? Math.min(challengeProgress(no, ch), ch.goal) : 0;
     const chPct = ch ? Math.min(100, Math.round(chProg / ch.goal * 100)) : 0;
@@ -716,7 +749,7 @@
               return "<tr><td><div class=\"cell-title\">" + esc(b ? b.title : l.bookId) + '</div><div class="cell-sub">' + esc(l.bookId) + "</div></td>" +
                 "<td>" + fmtDate(l.borrowedAt) + "</td><td>" + fmtDate(l.dueAt) + "</td>" +
                 '<td><span class="chip ' + (late ? "bad" : "ok") + '">' + (late ? late + " day" + (late > 1 ? "s" : "") + " late" : "On time") + "</span></td>" +
-                '<td class="num"><button type="button" class="btn btn-sm btn-ghost" data-action="return-loan" data-loan="' + esc(l.id) + '">Return</button></td></tr>';
+                '<td class="num small muted">Give it back to the librarian</td></tr>';
             }).join("") + "</tbody></table></div>"
           : emptyState("🎒", "No books with you right now. Borrow one from the Library!")) +
       "</div>" +
@@ -758,8 +791,9 @@
   function viewKidsChallenges() {
     const st = currentStudent();
     const today = isoToday();
-    const active = S.challenges.filter(function (c) { return inRange(today, c.start, c.end); });
-    const past = S.challenges.filter(function (c) { return !inRange(today, c.start, c.end); });
+    const mine = S.challenges.filter(function (c) { return challengeAppliesTo(st, c); });
+    const active = mine.filter(function (c) { return inRange(today, c.start, c.end); });
+    const past = mine.filter(function (c) { return !inRange(today, c.start, c.end); });
 
     function card(c, isPast) {
       const prog = st ? challengeProgress(st.admission_no, c) : 0;
@@ -1326,8 +1360,8 @@
           A.CATEGORIES.map(function (c) { return '<option value="' + esc(c) + '"' + (b && b.category === c ? " selected" : "") + ">" + esc(c) + "</option>"; }).join("") +
         "</select></div>" +
         '<div><label for="bkCopies">Copies *</label><input type="number" id="bkCopies" name="copies" min="1" max="999" required value="' + (b ? b.copies : 1) + '"></div>' +
-        '<div><label for="bkId">Book ID</label><input type="text" id="bkId" name="id" maxlength="40" value="' + esc(b ? b.id : nextId) + '">' +
-          '<p class="field-hint">Leave the suggested ID, or use your own label.</p></div>' +
+        '<div><label for="bkId">Book ID</label><input type="text" id="bkId" name="id" maxlength="40" value="' + esc(b ? b.id : nextId) + '"' + (b ? " readonly" : "") + ">" +
+          '<p class="field-hint">' + (b ? "The Book ID cannot change after saving, so loans and quizzes stay linked." : "Leave the suggested ID, or use your own label.") + "</p></div>" +
       "</div>" +
       '<p class="field-hint mt">Copies = how many physical copies the library owns.</p>' +
       "</form>";
@@ -1409,9 +1443,17 @@
   }
 
   async function saveBook(data) {
+    // Editing keeps the original Book ID: loans, quizzes and logs are linked to it,
+    // and saving under a new ID would leave the old record behind as a duplicate.
+    if (data.originalId) data = Object.assign({}, data, { id: data.originalId });
     const existing = bookById(data.id);
     if (existing && existing.id !== data.originalId) {
       toast("Book ID " + data.id + " is already used.", "bad");
+      return false;
+    }
+    const copiesOut = existing ? activeLoans(existing.id).length : 0;
+    if (existing && (Number(data.copies) || 1) < copiesOut) {
+      toast(copiesOut + " copies are on loan, so Copies cannot be lower than " + copiesOut + ".", "bad");
       return false;
     }
     const record = {
@@ -1515,6 +1557,8 @@
   }
 
   async function returnLoan(loanId) {
+    // Only a teacher records a return, once the book is physically back on the shelf.
+    if (S.mode !== "teacher") { toast("Please give the book to your librarian to return it.", "warn"); return; }
     const loan = S.loans.find(function (l) { return l.id === loanId; });
     if (!loan) return;
     if (loan.returnedAt) { toast("This loan was already returned.", "warn"); return; }
@@ -1578,7 +1622,7 @@
           '<div><label for="stName">Full name *</label><input type="text" id="stName" name="name" required maxlength="80" value="' + esc(s ? s.name : "") + '" placeholder="Aisha Nakato"></div>' +
           '<div><label for="stGrade">Grade</label><select id="stGrade" name="grade">' +
             ["KG", "P1", "P2", "P3", "P4", "P5", "P6", "P7"].map(function (g) {
-              return '<option' + (s && s.grade === g ? " selected" : "") + ">" + g + "</option>";
+              return '<option' + (s && normalizeGrade(s.grade) === g ? " selected" : "") + ">" + g + "</option>";
             }).join("") + "</select></div>" +
         "</div></form>",
       footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
@@ -1645,16 +1689,26 @@
     return String(h || "").toLowerCase().replace(/[^a-z0-9]/g, "");
   }
 
+  // Column names (after headerKey) that a class-list export may use.
+  const ADMISSION_KEYS = ["admissionno", "admissionnumber", "admission", "studentid", "studentno", "studentnumber", "regno", "registrationno", "id"];
+  const NAME_KEYS = ["name", "studentname", "fullname", "pupilname"];
+  const GRADE_KEYS = ["grade", "class", "level", "section"];
+
+  function firstValue(map, keys) {
+    for (let i = 0; i < keys.length; i++) {
+      const v = map[keys[i]];
+      if (v != null && String(v).trim() !== "") return v;
+    }
+    return "";
+  }
+
   function normalizeStudentRecord(obj) {
     const map = {};
     Object.keys(obj || {}).forEach(function (k) { map[headerKey(k)] = obj[k]; });
-    const no = map.admissionno || map.admissionnumber || map.admission || map.studentid || map.studentno || map.id || "";
-    const name = map.name || map.studentname || map.fullname || map.pupilname || "";
-    const grade = map.grade || map.class || map.level || map.section || "";
     return {
-      admission_no: String(no || "").trim(),
-      name: String(name || "").trim(),
-      grade: String(grade || "").trim()
+      admission_no: String(firstValue(map, ADMISSION_KEYS)).trim(),
+      name: String(firstValue(map, NAME_KEYS)).trim(),
+      grade: normalizeGrade(firstValue(map, GRADE_KEYS))
     };
   }
 
@@ -1675,7 +1729,9 @@
       const rows = parseCSV(raw);
       if (rows.length < 1) return { rows: [], errors: ["The CSV is empty."] };
       const headers = rows[0].map(headerKey);
-      const hasHeader = headers.indexOf("admissionno") >= 0 || headers.indexOf("admissionnumber") >= 0 || headers.indexOf("studentid") >= 0;
+      const hasHeader = headers.some(function (h) {
+        return ADMISSION_KEYS.indexOf(h) >= 0 || NAME_KEYS.indexOf(h) >= 0;
+      });
       const headerRow = hasHeader ? rows[0] : ["admission_no", "name", "grade"];
       rows.slice(hasHeader ? 1 : 0).forEach(function (cells) {
         const obj = {};
@@ -1726,7 +1782,7 @@
   function viewTeacherChallenges() {
     const today = isoToday();
     const cards = S.challenges.slice().sort(function (a, b) { return String(b.start).localeCompare(String(a.start)); }).map(function (c) {
-      const audience = S.students.filter(function (s) { return c.grade === "All" || !c.grade || s.grade === c.grade; });
+      const audience = S.students.filter(function (s) { return challengeAppliesTo(s, c); });
       const achieved = audience.filter(function (s) { return challengeProgress(s.admission_no, c) >= c.goal; });
       const active = inRange(today, c.start, c.end);
       return '<div class="panel">' +
@@ -2297,7 +2353,7 @@
       const rows = [];
       S.challenges.forEach(function (c) {
         S.students.forEach(function (s) {
-          if (c.grade && c.grade !== "All" && s.grade !== c.grade) return;
+          if (!challengeAppliesTo(s, c)) return;
           const progress = challengeProgress(s.admission_no, c);
           rows.push([s.admission_no, s.name, c.title, fmtDate(c.start), fmtDate(c.end), c.goal, progress, progress >= c.goal ? "achieved" : "in progress", progress >= c.goal ? (c.badge || "") : ""]);
         });
@@ -2463,11 +2519,12 @@
       await DB.clear(store);
     }
     await DB.put("meta", { key: "seeded", value: true, at: new Date().toISOString() });
+    await ensureBuiltins(); // the built-in e-books and their quizzes are part of the app, not user data
     S.student = null;
     localStorage.removeItem("amen.student");
     closeModal();
     await refresh();
-    toast("All data erased. The device is empty.", "ok");
+    toast("All data erased. The built-in e-books were kept.", "ok");
   }
 
   /* ------------------------------------------------------------
@@ -2513,9 +2570,13 @@
           break;
         case "reader-mark-read": {
           if (!S.reader) break;
-          await saveProgress(S.reader.bookId, { read: true, readAt: isoToday(), lastPage: S.reader.page });
-          renderReader();
-          toast("Marked as read — it counts toward your challenge.", "ok");
+          const readBook = S.reader.bookId, readPage = S.reader.page;
+          // Progress is saved per student, so ask who is reading before claiming it was saved.
+          await requireStudent(async function () {
+            await saveProgress(readBook, { read: true, readAt: isoToday(), lastPage: readPage });
+            renderReader();
+            toast("Marked as read — it counts toward your challenge.", "ok");
+          });
           break;
         }
         case "take-quiz": await takeQuiz(ds.book); break;
@@ -2765,6 +2826,7 @@
     try {
       await DB.init();
       await ensureSeed();
+      await ensureBuiltins();
       await loadAll();
     } catch (err) {
       console.error("Could not open the library:", err);
