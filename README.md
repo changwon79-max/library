@@ -1,0 +1,76 @@
+# Amen Christian School Library
+
+An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files. No server, no account, no external AI service — the whole library lives on the device.
+
+**Version 1.0.0** · 6 original e-books and quizzes built in · App version, book count and student count are always visible in the header.
+
+## What is inside
+
+| File | Purpose |
+|---|---|
+| `index.html` | App shell and page structure |
+| `styles.css` | All styling (responsive, large touch targets for young readers) |
+| `data.js` | Built-in e-books, starter books/students and the app version |
+| `app.js` | All application logic (offline reading helper included) |
+| `sw.js` | Service worker: caches the app shell only, **never touches IndexedDB** |
+| `manifest.json`, `icon.svg` | Installable PWA metadata and icon |
+
+Data is stored in IndexedDB under the database name `amen-library-db` (stores: books, students, loans, reading, challenges, quizzes, scores, reports, progress, meta). The app works after the first load with no internet. Saved data is not cleared by a service-worker update.
+
+## Features
+
+1. **Books** — register title, author, category (KG–P2 / P3–P5 / P6–P7 / Reference), copies and book ID. Search the shelf. When a new title is ≥84% similar to an existing one (lower-case, punctuation-stripped, Levenshtein comparison), the teacher gets a duplicate warning before saving.
+2. **Borrow / Return** — find a student by name or admission number, lend a book with a 14-day due date, return it, see on-loan and overdue lists. The same student cannot borrow the same title twice, and no copy can be lent when all copies are out.
+3. **Reading Log** — record book, date, pages, minutes and “finished”. Students see their own history and finished books.
+4. **Reading Challenges** — the teacher sets a goal (for example 5 books this month), a date window, an audience and a badge. Students get a progress bar and the badge when they reach it. Only *different finished books* count.
+5. **Book Quizzes** — 3–5 multiple-choice questions per book, instantly marked with an explanation, score saved per student. E-book quizzes are built in and grounded in the story text; teachers can write quizzes for paper books.
+6. **E-Book Reader** — six original English stories (2 × KG–P2, 2 × P3–P5, 2 × P6–P7), 4–6 pages each, with page turning, S/M/L text size, saved page and a “Read” mark.
+7. **Offline Reading Helper** — no network calls:
+   - *Reading Guide*: easy summary, words to know and which page to read next.
+   - *Ask about this book*: retrieval over the book’s sentences (TF-IDF style scoring). It answers in one short sentence and shows the original quote with its page. If the answer is not in the book it replies exactly: `I don't know that yet — ask your teacher.`
+   - *Quiz Practice*: adaptive — correct answers move the learner 1 → 2 → 3; a wrong answer gives a hint and a similar question on the same concept.
+   - *My work*: per-student quiz scores, book reports and completion.
+8. **Student Sync** — import students from CSV/JSON keyed by `admission_no`; export loans, reading logs, challenge progress, quiz scores and book reports as CSV or a full JSON backup. Students can also be registered directly in the app.
+
+## Run it locally
+
+```bash
+cd amen-library
+python3 -m http.server 8080
+# open http://localhost:8080
+```
+
+A local server is needed for the service worker (opening `index.html` as a `file://` URL still runs the app, but without offline caching).
+
+## Put it on GitHub Pages
+
+1. Create a repository and upload the contents of this folder to the root of the `main` branch.
+2. In **Settings → Pages**, choose **Deploy from a branch → main → / (root)**.
+3. Open `https://<account>.github.io/<repository>/`.
+
+All paths are relative, so the same folder also works in a subdirectory of a school server (Apache, IIS, nginx) with no build step.
+
+## First use (teacher)
+
+1. Switch to **Teacher Desk** (button in the header).
+2. **Students** → add children one by one, or **Import CSV/JSON**. Example CSV:
+
+   ```csv
+   admission_no,name,grade
+   ACS-2026-001,Aisha Nakato,P3
+   ACS-2026-002,Daniel Okello,P6
+   ```
+
+3. **Books** → adjust the starter shelf (ten sample titles are pre-loaded on first install) or add your own.
+4. **Challenges** → create a challenge such as “Read 5 books this month”, with a badge.
+5. On a child’s device (or the same tablet), tap the student chip in the header and choose the child’s name.
+
+To start with an empty library, use **Teacher Desk → Settings → Erase all data** (type `DELETE`). Export a backup first.
+
+## Notes and limits
+
+- Data is per browser and per device. Use **Settings → Download full backup** before changing devices or clearing browser data.
+- The reading helper is rule-based and retrieves from the selected e-book only; it is deliberately allowed to say it does not know rather than invent an answer.
+- E-books are original stories written for this pilot, so there are no licence restrictions on them.
+- Paper-book quizzes have to be written by the teacher (the app has no copy of those books’ text).
+- The service worker caches the app shell; changing `app.js` requires bumping `CACHE` in `sw.js` (and `APP_VERSION` in `data.js`) to publish an update.

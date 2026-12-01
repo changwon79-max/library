@@ -1,0 +1,27 @@
+{
+  "name": "Amen Christian School Library",
+  "short_name": "Amen Library",
+  "description": "Offline-first school library for KG–P7: books, borrowing, reading logs, challenges, quizzes, e-books and an offline reading helper.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f4ea",
+  "theme_color": "#1f4d3a",
+  "lang": "en",
+  "categories": ["education", "books"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Amen Christian School Library</title>
+  <meta name="description" content="Offline-first school library: books, borrowing, reading logs, challenges, quizzes, e-books and a reading helper. Data stays on this device.">
+  <meta name="theme-color" content="#1f4d3a">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Amen Library">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">📚</div>
+      <div class="brand-text">
+        <h1>Amen Christian School <span>Library</span></h1>
+        <p class="version-line" id="versionLine" title="App version, books and students on this device">v1.0.0 · 0 books · 0 students</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button type="button" class="student-chip" id="studentChip" data-action="open-student-picker" title="Choose or change student">
+        <span class="student-chip-icon" aria-hidden="true">👤</span>
+        <span class="student-chip-text" id="studentChipText">Choose student</span>
+      </button>
+      <button type="button" class="mode-btn" id="modeBtn" data-action="toggle-mode">Teacher Desk</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Main sections"></nav>
+
+  <main id="main" tabindex="-1">
+    <div class="boot">
+      <div class="boot-book" aria-hidden="true">📖</div>
+      <p>Opening the library…</p>
+    </div>
+  </main>
+
+  <footer class="app-foot">
+    <span>Amen Christian School Library · works offline</span>
+    <span class="foot-dot" aria-hidden="true">·</span>
+    <span>Your data stays on this device until a teacher exports it.</span>
+  </footer>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">This library needs JavaScript turned on to store books and reading records on the device.</div>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

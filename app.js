@@ -1,0 +1,2812 @@
+/* ============================================================
+   Amen Christian School Library — application logic
+   Offline-first. All records live in IndexedDB (amen-library-db).
+   ============================================================ */
+(function () {
+  "use strict";
+
+  const A = window.AMEN;
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const $$ = (sel, root) => Array.prototype.slice.call((root || document).querySelectorAll(sel));
+
+  const DB_NAME = "amen-library-db";
+  const DB_VERSION = 1;
+  const STORE_KEYS = {
+    books: "id",
+    students: "admission_no",
+    loans: "id",
+    reading: "id",
+    challenges: "id",
+    quizzes: "bookId",
+    scores: "id",
+    reports: "id",
+    progress: "id",
+    meta: "key"
+  };
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  /* ------------------------------------------------------------
+     State
+     ------------------------------------------------------------ */
+  const S = {
+    mode: "kids",          // "kids" | "teacher"
+    tab: "home",
+    student: null,         // admission_no of the child using this device
+    size: "m",             // reader font size: s | m | l
+    books: [],
+    students: [],
+    loans: [],
+    reading: [],
+    challenges: [],
+    quizzes: {},           // bookId -> { bookId, title, questions: [] }
+    scores: [],
+    reports: [],
+    progress: {},          // id -> { id, student, bookId, lastPage, read, readAt }
+    meta: {},
+    filters: { libq: "", libcat: "All", bookq: "", sq: "", quizq: "", trackerBook: "" },
+    tutor: { bookId: null, tab: "guide", chat: [], practice: null },
+    reader: null,
+    loanStudent: null,
+    pendingStudentAction: null,
+    modalCleanup: null
+  };
+
+  /* ------------------------------------------------------------
+     Small utilities
+     ------------------------------------------------------------ */
+  function esc(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function uid(prefix) {
+    return (prefix || "id") + "-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 7);
+  }
+  function pad(n, len) { let s = String(n); while (s.length < (len || 2)) s = "0" + s; return s; }
+  function toISO(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+  function isoToday() { return toISO(new Date()); }
+  function addDays(iso, n) {
+    const p = String(iso).split("-").map(Number);
+    const d = new Date(p[0], p[1] - 1, p[2]);
+    d.setDate(d.getDate() + n);
+    return toISO(d);
+  }
+  function fmtDate(iso) {
+    if (!iso) return "—";
+    const p = String(iso).split("-").map(Number);
+    if (p.length !== 3 || !p[0]) return String(iso);
+    return p[2] + " " + MONTHS[p[1] - 1] + " " + p[0];
+  }
+  function fmtDateTime(iso) {
+    if (!iso) return "—";
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return fmtDate(iso);
+    return fmtDate(toISO(d)) + " " + pad(d.getHours()) + ":" + pad(d.getMinutes());
+  }
+  function daysLate(due) {
+    if (!due) return 0;
+    const today = isoToday();
+    if (due >= today) return 0;
+    const a = new Date(due + "T00:00:00"), b = new Date(today + "T00:00:00");
+    return Math.round((b - a) / 86400000);
+  }
+  function monthStart(iso) { return iso.slice(0, 8) + "01"; }
+  function monthEnd(iso) {
+    const p = iso.split("-").map(Number);
+    const d = new Date(p[0], p[1], 0);
+    return toISO(d);
+  }
+  function inRange(date, start, end) {
+    if (!date) return false;
+    if (start && date < start) return false;
+    if (end && date > end) return false;
+    return true;
+  }
+  function byTitle(a, b) { return String(a.title).localeCompare(String(b.title)); }
+
+  function toast(message, kind) {
+    const root = $("#toastRoot");
+    if (!root) return;
+    const el = document.createElement("div");
+    el.className = "toast " + (kind || "");
+    el.textContent = message;
+    root.appendChild(el);
+    setTimeout(function () { el.remove(); }, 3600);
+  }
+
+  /* ------------------------------------------------------------
+     IndexedDB (with an in-memory fallback for locked-down browsers)
+     ------------------------------------------------------------ */
+  let idb = null;
+  let memMode = false;
+  const mem = {};
+
+  function openDB() {
+    return new Promise(function (resolve, reject) {
+      const req = indexedDB.open(DB_NAME, DB_VERSION);
+      req.onupgradeneeded = function () {
+        const db = req.result;
+        Object.keys(STORE_KEYS).forEach(function (name) {
+          if (!db.objectStoreNames.contains(name)) {
+            db.createObjectStore(name, { keyPath: STORE_KEYS[name] });
+          }
+        });
+      };
+      req.onsuccess = function () { resolve(req.result); };
+      req.onerror = function () { reject(req.error || new Error("IndexedDB could not open")); };
+      req.onblocked = function () { reject(new Error("IndexedDB is blocked by another tab")); };
+    });
+  }
+
+  function tx(store, mode) {
+    return idb.transaction(store, mode).objectStore(store);
+  }
+
+  const DB = {
+    init: async function () {
+      if (!("indexedDB" in window)) { memMode = true; }
+      if (memMode) return;
+      try { idb = await openDB(); }
+      catch (err) {
+        console.warn("IndexedDB unavailable, using in-memory store:", err);
+        memMode = true;
+      }
+      if (memMode) {
+        Object.keys(STORE_KEYS).forEach(function (n) { mem[n] = new Map(); });
+      }
+    },
+    all: function (store) {
+      if (memMode) return Promise.resolve(Array.from(mem[store].values()));
+      return new Promise(function (resolve, reject) {
+        const req = tx(store, "readonly").getAll();
+        req.onsuccess = function () { resolve(req.result || []); };
+        req.onerror = function () { reject(req.error); };
+      });
+    },
+    get: function (store, key) {
+      if (memMode) return Promise.resolve(mem[store].get(key));
+      return new Promise(function (resolve, reject) {
+        const req = tx(store, "readonly").get(key);
+        req.onsuccess = function () { resolve(req.result); };
+        req.onerror = function () { reject(req.error); };
+      });
+    },
+    put: function (store, value) {
+      if (memMode) { mem[store].set(value[STORE_KEYS[store]], value); return Promise.resolve(value); }
+      return new Promise(function (resolve, reject) {
+        const req = tx(store, "readwrite").put(value);
+        req.onsuccess = function () { resolve(value); };
+        req.onerror = function () { reject(req.error); };
+      });
+    },
+    bulkPut: function (store, values) {
+      if (!values.length) return Promise.resolve();
+      if (memMode) { values.forEach(function (v) { mem[store].set(v[STORE_KEYS[store]], v); }); return Promise.resolve(); }
+      return new Promise(function (resolve, reject) {
+        const t = idb.transaction(store, "readwrite");
+        const os = t.objectStore(store);
+        values.forEach(function (v) { os.put(v); });
+        t.oncomplete = function () { resolve(); };
+        t.onerror = function () { reject(t.error); };
+      });
+    },
+    del: function (store, key) {
+      if (memMode) { mem[store].delete(key); return Promise.resolve(); }
+      return new Promise(function (resolve, reject) {
+        const req = tx(store, "readwrite").delete(key);
+        req.onsuccess = function () { resolve(); };
+        req.onerror = function () { reject(req.error); };
+      });
+    },
+    clear: function (store) {
+      if (memMode) { mem[store].clear(); return Promise.resolve(); }
+      return new Promise(function (resolve, reject) {
+        const req = tx(store, "readwrite").clear();
+        req.onsuccess = function () { resolve(); };
+        req.onerror = function () { reject(req.error); };
+      });
+    }
+  };
+
+  /* ------------------------------------------------------------
+     Lookups
+     ------------------------------------------------------------ */
+  function studentById(no) { return S.students.find(function (s) { return s.admission_no === no; }) || null; }
+  function currentStudent() { return S.student ? studentById(S.student) : null; }
+  function bookById(id) { return S.books.find(function (b) { return b.id === id; }) || null; }
+  function ebookById(id) {
+    return A.EBOOKS.find(function (e) { return e.id === id; }) || null;
+  }
+  function isEbook(book) { return !!book && book.type === "ebook"; }
+  function activeLoans(bookId) {
+    return S.loans.filter(function (l) { return !l.returnedAt && (!bookId || l.bookId === bookId); });
+  }
+  function copiesAvailable(book) {
+    if (!book || isEbook(book)) return 0;
+    return Math.max(0, (Number(book.copies) || 0) - activeLoans(book.id).length);
+  }
+  function isOverdue(loan) { return !loan.returnedAt && loan.dueAt < isoToday(); }
+  function quizFor(bookId) { return S.quizzes[bookId] || null; }
+  function progressFor(student, bookId) {
+    return S.progress[student + "::" + bookId] || null;
+  }
+  function studentName(no) { const s = studentById(no); return s ? s.name : no; }
+  function categoryForGrade(grade) {
+    const g = String(grade || "").toUpperCase().replace(/\s/g, "");
+    if (/^KG/.test(g) || /^P1$/.test(g) || /^P2$/.test(g) || /^P1-|^P2-/.test(g)) return "KG–P2";
+    if (/^P3/.test(g) || /^P4/.test(g) || /^P5/.test(g)) return "P3–P5";
+    if (/^P6/.test(g) || /^P7/.test(g)) return "P6–P7";
+    return null;
+  }
+  function challengeWindow(c) {
+    return { start: c.start || "0000-01-01", end: c.end || "9999-12-31" };
+  }
+  function booksFinishedBy(student, start, end) {
+    const set = new Set();
+    S.reading.forEach(function (r) {
+      if (r.student !== student) return;
+      if (r.finished === false) return;
+      if (inRange(r.date, start, end)) set.add(r.bookId);
+    });
+    Object.keys(S.progress).forEach(function (k) {
+      const p = S.progress[k];
+      if (p.student === student && p.read && inRange(p.readAt || "", start, end)) set.add(p.bookId);
+    });
+    return set;
+  }
+  function challengeProgress(student, challenge) {
+    const w = challengeWindow(challenge);
+    return booksFinishedBy(student, w.start, w.end).size;
+  }
+  function bookCopiesTotal() {
+    return S.books.reduce(function (n, b) { return n + (isEbook(b) ? 0 : (Number(b.copies) || 0)); }, 0);
+  }
+  function paperBooks() { return S.books.filter(function (b) { return !isEbook(b); }); }
+  function bestScore(student, bookId) {
+    const rows = S.scores.filter(function (s) { return s.student === student && s.bookId === bookId; });
+    if (!rows.length) return null;
+    return rows.reduce(function (a, b) { return (b.percent > a.percent) ? b : a; });
+  }
+  function reportFor(student, bookId) {
+    const rows = S.reports.filter(function (r) { return r.student === student && r.bookId === bookId; });
+    return rows.length ? rows[rows.length - 1] : null;
+  }
+
+  /* ------------------------------------------------------------
+     Seeding (first run only)
+     ------------------------------------------------------------ */
+  async function ensureSeed() {
+    const seeded = await DB.get("meta", "seeded");
+    if (seeded && seeded.value) return;
+    const now = new Date().toISOString();
+    const books = await DB.all("books");
+    if (!books.length) {
+      const starter = A.SEED_BOOKS.map(function (b) {
+        return { id: b.id, title: b.title, author: b.author, category: b.category, copies: b.copies, type: "paper", addedAt: now };
+      });
+      A.EBOOKS.forEach(function (e) {
+        starter.push({ id: e.id, title: e.title, author: e.author, category: e.level, copies: 0, type: "ebook", addedAt: now });
+      });
+      await DB.bulkPut("books", starter);
+    }
+    const students = await DB.all("students");
+    if (!students.length) {
+      await DB.bulkPut("students", A.SEED_STUDENTS.map(function (s) {
+        return { admission_no: s.admission_no, name: s.name, grade: s.grade, createdAt: now };
+      }));
+    }
+    const challenges = await DB.all("challenges");
+    if (!challenges.length) {
+      const today = isoToday();
+      await DB.put("challenges", {
+        id: uid("ch"),
+        title: A.SEED_CHALLENGE.title,
+        goal: A.SEED_CHALLENGE.goal,
+        badge: A.SEED_CHALLENGE.badge,
+        note: A.SEED_CHALLENGE.note,
+        start: monthStart(today),
+        end: monthEnd(today),
+        grade: "All",
+        createdAt: now
+      });
+    }
+    const quizzes = await DB.all("quizzes");
+    if (!quizzes.length) {
+      await DB.bulkPut("quizzes", A.EBOOKS.map(function (e) {
+        return { bookId: e.id, title: e.title, questions: e.quiz, source: "built-in", updatedAt: now };
+      }));
+    }
+    await DB.put("meta", { key: "seeded", value: true, at: now });
+    await DB.put("meta", { key: "appVersion", value: A.APP_VERSION, at: now });
+  }
+
+  async function loadAll() {
+    S.books = (await DB.all("books")).sort(byTitle);
+    S.students = (await DB.all("students")).sort(function (a, b) { return String(a.name).localeCompare(String(b.name)); });
+    S.loans = await DB.all("loans");
+    S.reading = await DB.all("reading");
+    S.challenges = await DB.all("challenges");
+    const quizRows = await DB.all("quizzes");
+    S.quizzes = {};
+    quizRows.forEach(function (q) { S.quizzes[q.bookId] = q; });
+    S.scores = await DB.all("scores");
+    S.reports = await DB.all("reports");
+    S.progress = {};
+    (await DB.all("progress")).forEach(function (p) { S.progress[p.id] = p; });
+    const metaRows = await DB.all("meta");
+    S.meta = {};
+    metaRows.forEach(function (m) { S.meta[m.key] = m.value; });
+  }
+
+  /* ------------------------------------------------------------
+     Header, tabs and router
+     ------------------------------------------------------------ */
+  const KIDS_NAV = [
+    ["home", "Home", "🏠"],
+    ["library", "Library", "📚"],
+    ["shelf", "My Shelf", "🎒"],
+    ["challenges", "Challenges", "🏅"],
+    ["ebooks", "E-Books", "📱"],
+    ["tutor", "Reading Helper", "🤖"]
+  ];
+  const TEACHER_NAV = [
+    ["dashboard", "Dashboard", "📊"],
+    ["books", "Books", "📚"],
+    ["loans", "Borrow & Return", "🔁"],
+    ["students", "Students", "🧑‍🎓"],
+    ["challenges", "Challenges", "🏅"],
+    ["quizzes", "Quizzes", "✅"],
+    ["progress", "Tracker", "📈"],
+    ["settings", "Settings", "⚙️"]
+  ];
+  function navFor(mode) { return mode === "teacher" ? TEACHER_NAV : KIDS_NAV; }
+
+  function renderHeader() {
+    const line = $("#versionLine");
+    if (line) {
+      line.textContent = "v" + A.APP_VERSION + " · " + S.books.length + " books · " + S.students.length + " students";
+      line.title = paperBooks().length + " paper books (" + bookCopiesTotal() + " copies) + " +
+        A.EBOOKS.length + " e-books · " + S.students.length + " students on this device";
+    }
+    const chip = $("#studentChip");
+    const chipText = $("#studentChipText");
+    const st = currentStudent();
+    if (chip && chipText) {
+      chipText.textContent = st ? st.name + " · " + (st.grade || "—") : "Choose student";
+      chip.classList.toggle("is-empty", !st);
+      chip.title = st ? "Reading as " + st.name + " (" + st.admission_no + ") — tap to switch" : "Choose which student is using this device";
+    }
+    const modeBtn = $("#modeBtn");
+    if (modeBtn) modeBtn.textContent = S.mode === "teacher" ? "Kids View" : "Teacher Desk";
+    document.body.classList.toggle("mode-teacher", S.mode === "teacher");
+  }
+
+  function renderTabs() {
+    const tabs = $("#tabs");
+    if (!tabs) return;
+    const nav = navFor(S.mode);
+    tabs.innerHTML = nav.map(function (item) {
+      const active = item[0] === S.tab ? " active" : "";
+      return '<button type="button" class="tab' + active + '" data-action="go" data-tab="' + item[0] +
+        '" aria-current="' + (active ? "page" : "false") + '"><span aria-hidden="true">' + item[2] + "</span>" + esc(item[1]) + "</button>";
+    }).join("");
+  }
+
+  function setMode(mode) {
+    S.mode = mode;
+    localStorage.setItem("amen.mode", mode);
+    const nav = navFor(mode);
+    if (!nav.some(function (n) { return n[0] === S.tab; })) S.tab = nav[0][0];
+    render({ resetScroll: true });
+  }
+
+  function go(tab) {
+    const nav = navFor(S.mode);
+    if (!nav.some(function (n) { return n[0] === tab; })) return;
+    S.tab = tab;
+    render({ resetScroll: true });
+  }
+
+  /* ------------------------------------------------------------
+     Render loop
+     ------------------------------------------------------------ */
+  function render(opts) {
+    opts = opts || {};
+    const active = document.activeElement;
+    const focusId = active && active.id ? active.id : null;
+    const caret = active && typeof active.selectionStart === "number" ? active.selectionStart : null;
+    const scroll = opts.resetScroll ? 0 : window.scrollY;
+
+    renderHeader();
+    renderTabs();
+    const main = $("#main");
+    if (main) main.innerHTML = viewFor();
+    if (S.reader) renderReader();
+    if (!opts.resetScroll) window.scrollTo(0, scroll);
+
+    if (focusId) {
+      const el = document.getElementById(focusId);
+      if (el && typeof el.focus === "function") {
+        el.focus();
+        if (caret != null && typeof el.setSelectionRange === "function") {
+          try { el.setSelectionRange(caret, caret); } catch (e) { /* not a text field */ }
+        }
+      }
+    }
+  }
+
+  function viewFor() {
+    if (S.mode === "teacher") {
+      switch (S.tab) {
+        case "dashboard": return viewTeacherDashboard();
+        case "books": return viewTeacherBooks();
+        case "loans": return viewTeacherLoans();
+        case "students": return viewTeacherStudents();
+        case "challenges": return viewTeacherChallenges();
+        case "quizzes": return viewTeacherQuizzes();
+        case "progress": return viewTeacherProgress();
+        case "settings": return viewTeacherSettings();
+        default: return viewTeacherDashboard();
+      }
+    }
+    switch (S.tab) {
+      case "home": return viewKidsHome();
+      case "library": return viewKidsLibrary();
+      case "shelf": return viewKidsShelf();
+      case "challenges": return viewKidsChallenges();
+      case "ebooks": return viewKidsEbooks();
+      case "tutor": return viewKidsTutor();
+      default: return viewKidsHome();
+    }
+  }
+  /* ------------------------------------------------------------
+     Student picker + shared bits
+     ------------------------------------------------------------ */
+  function welcomePanel() {
+    const list = S.students.slice(0, 12).map(function (s) {
+      return '<button type="button" class="btn btn-subtle" data-action="pick-student" data-student="' + esc(s.admission_no) + '">' +
+        esc(s.name) + ' <span class="small muted">· ' + esc(s.grade || "") + "</span></button>";
+    }).join("");
+    return '' +
+      '<section class="hero">' +
+        '<h2>Welcome to our library! 📚</h2>' +
+        '<p>Read paper books and e-books, borrow books, collect badges and ask the Reading Helper about any story.</p>' +
+        '<div class="hero-actions">' +
+          '<button type="button" class="btn btn-gold" data-action="open-student-picker">Choose your name</button>' +
+          '<button type="button" class="btn btn-ghost" data-action="toggle-mode">I am a teacher</button>' +
+        "</div>" +
+      "</section>" +
+      (S.students.length
+        ? '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🧑‍🎓</span>Who is reading today?</h3></div>' +
+          '<div class="row">' + list + "</div>" +
+          '<p class="field-hint mt">No name here? Ask your teacher to add you in the Teacher Desk.</p></div>'
+        : '<div class="empty"><span class="empty-icon">🧑‍🎓</span>No students yet. A teacher can add students in <b>Teacher Desk → Students</b>, or import a CSV file.</div>');
+  }
+
+  function studentPrompt(message) {
+    return '<div class="empty"><span class="empty-icon">👋</span>' + esc(message || "Choose your name first.") +
+      '<div class="mt"><button type="button" class="btn" data-action="open-student-picker">Choose student</button></div></div>';
+  }
+
+  function openStudentPicker(title) {
+    const body = '' +
+      '<div class="search-box"><input type="search" id="pickSearch" placeholder="Search name or admission no" autocomplete="off"></div>' +
+      '<div id="pickResults" class="row mt"></div>' +
+      '<p class="field-hint mt">Students are registered by a teacher. Admission number is the student key.</p>';
+    openModal({
+      title: title || "Who is using this device?",
+      sub: "Pick your name so your loans, reading and badges follow you.",
+      body: body,
+      wide: false
+    });
+    renderPickResults("");
+    const input = $("#pickSearch");
+    if (input) {
+      input.addEventListener("input", function () { renderPickResults(input.value); });
+      input.focus();
+    }
+  }
+
+  function renderPickResults(q) {
+    const box = $("#pickResults");
+    if (!box) return;
+    const needle = String(q || "").trim().toLowerCase();
+    const rows = S.students.filter(function (s) {
+      if (!needle) return true;
+      return String(s.name).toLowerCase().indexOf(needle) >= 0 ||
+        String(s.admission_no).toLowerCase().indexOf(needle) >= 0;
+    }).slice(0, 30);
+    if (!rows.length) {
+      box.innerHTML = '<p class="muted small">No student matches “' + esc(q) + '”.</p>';
+      return;
+    }
+    box.innerHTML = rows.map(function (s) {
+      return '<button type="button" class="btn ' + (S.student === s.admission_no ? "" : "btn-subtle") +
+        '" data-action="pick-student" data-student="' + esc(s.admission_no) + '">' +
+        esc(s.name) + ' <span class="small" style="opacity:.7">· ' + esc(s.grade || "—") + "</span></button>";
+    }).join("");
+  }
+
+  async function pickStudent(no) {
+    const st = studentById(no);
+    if (!st) return;
+    S.student = no;
+    localStorage.setItem("amen.student", no);
+    closeModal();
+    const action = S.pendingStudentAction;
+    S.pendingStudentAction = null;
+    render();
+    toast("Reading as " + st.name, "ok");
+    if (typeof action === "function") {
+      try { await action(no); } catch (err) { console.error(err); toast("Something went wrong.", "bad"); }
+    }
+  }
+
+  async function requireStudent(cb) {
+    if (S.student && studentById(S.student)) {
+      await cb(S.student);
+      return true;
+    }
+    S.pendingStudentAction = cb;
+    openStudentPicker("Choose your name to continue");
+    return false;
+  }
+
+  function categoryChip(cat) {
+    const cls = cat === "Reference" ? "blue" : (cat === "P6–P7" ? "warn" : "ok");
+    return '<span class="chip ' + cls + '">' + esc(cat) + "</span>";
+  }
+
+  function emptyState(icon, text, actionHtml) {
+    return '<div class="empty"><span class="empty-icon">' + icon + "</span>" + text +
+      (actionHtml ? '<div class="mt">' + actionHtml + "</div>" : "") + "</div>";
+  }
+
+  /* ------------------------------------------------------------
+     Kids — Home
+     ------------------------------------------------------------ */
+  function viewKidsHome() {
+    const st = currentStudent();
+    if (!st) return welcomePanel();
+    const no = st.admission_no;
+    const myLoans = activeLoans().filter(function (l) { return l.student === no; });
+    const overdue = myLoans.filter(isOverdue);
+    const finished = booksFinishedBy(no, null, null).size;
+    const today = isoToday();
+    const activeChallenges = S.challenges.filter(function (c) { return inRange(today, c.start, c.end); });
+    const ch = activeChallenges[0];
+    const chProg = ch ? Math.min(challengeProgress(no, ch), ch.goal) : 0;
+    const chPct = ch ? Math.min(100, Math.round(chProg / ch.goal * 100)) : 0;
+
+    let continueBook = null;
+    Object.keys(S.progress).forEach(function (k) {
+      const p = S.progress[k];
+      if (p.student === no && !p.read && p.lastPage > 0 && !continueBook) continueBook = p;
+    });
+    const ebook = continueBook ? ebookById(continueBook.bookId) : null;
+
+    const cat = categoryForGrade(st.grade);
+    let picks = S.books.filter(function (b) { return !cat || b.category === cat; });
+    if (picks.length < 3) picks = S.books.slice();
+    picks = picks.slice(0, 3);
+
+    return '' +
+      '<section class="hero">' +
+        "<h2>Hello, " + esc(st.name.split(" ")[0]) + "! 👋</h2>" +
+        "<p>" + (overdue.length
+          ? "You have " + overdue.length + " overdue book" + (overdue.length > 1 ? "s" : "") + ". Please bring it back to the library."
+          : "What would you like to read today? You can borrow a book, read an e-book, or ask the Reading Helper.") + "</p>" +
+        '<div class="hero-actions">' +
+          '<button type="button" class="btn btn-gold" data-action="go" data-tab="library">Find a book</button>' +
+          '<button type="button" class="btn btn-ghost" data-action="go" data-tab="ebooks">Read an e-book</button>' +
+        "</div>" +
+      "</section>" +
+      '<div class="stat-grid">' +
+        '<div class="stat"><div class="stat-label">Books finished</div><div class="stat-value">' + finished + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Books at home</div><div class="stat-value">' + myLoans.length + "</div></div>" +
+        '<div class="stat' + (overdue.length ? " warn" : "") + '"><div class="stat-label">Overdue</div><div class="stat-value">' + overdue.length + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Challenge</div><div class="stat-value">' + (ch ? chProg + "<small>/" + ch.goal + "</small>" : "—") + "</div></div>" +
+      "</div>" +
+      (continueBook && ebook
+        ? '<div class="panel"><div class="row-between"><div><div class="section-label" style="margin:0 0 4px">Continue reading</div>' +
+          '<div class="panel-title">' + ebook.emoji + " " + esc(ebook.title) + "</div>" +
+          '<p class="small muted" style="margin:4px 0 0">You stopped on page ' + continueBook.lastPage + " of " + ebook.pages.length + "</p></div>" +
+          '<button type="button" class="btn" data-action="open-reader" data-book="' + esc(ebook.id) + '">Keep reading</button></div></div>'
+        : "") +
+      (ch
+        ? '<div class="panel mt"><div class="row-between"><h1 class="panel-title"><span class="emoji">🏅</span>' + esc(ch.title) + "</h1>" +
+          '<span class="chip ' + (chProg >= ch.goal ? "warn" : "") + '">' + (chProg >= ch.goal ? esc(ch.badge || "Badge earned") : chProg + " / " + ch.goal + " books") + "</span></div>" +
+          '<div class="progress"><div class="progress-bar' + (chProg >= ch.goal ? " gold" : "") + '" style="width:' + chPct + '%"></div></div>' +
+          '<p class="field-hint mt">' + esc(ch.note || "") + " Ends " + fmtDate(ch.end) + ".</p></div>"
+        : "") +
+      '<div class="section-label">Books for you</div>' +
+      '<div class="grid grid-3">' + picks.map(kidBookCard).join("") + "</div>";
+  }
+
+  function kidBookCard(b) {
+    const e = isEbook(b) ? ebookById(b.id) : null;
+    const avail = copiesAvailable(b);
+    const quiz = quizFor(b.id);
+    const p = S.student ? progressFor(S.student, b.id) : null;
+    return '<article class="book-card">' +
+      '<div class="book-top">' +
+        '<div class="book-cover" style="' + (e ? "background:linear-gradient(150deg," + e.color + ",#1f2a24)" : "") + '">' + (e ? e.emoji : "📕") + "</div>" +
+        "<div><div class=\"book-title\">" + esc(b.title) + '</div><div class="book-author">' + esc(b.author || "—") + "</div>" +
+          '<div class="book-meta">' + categoryChip(b.category) +
+          (isEbook(b) ? '<span class="chip eb">E-book</span>' : '<span class="chip ' + (avail > 0 ? "ok" : "bad") + '">' + (avail > 0 ? "Available " + avail + "/" + b.copies : "All out") + "</span>") +
+          (p && p.read ? '<span class="chip warn">Read ✓</span>' : "") +
+          "</div></div></div>" +
+      '<div class="book-actions">' +
+        (isEbook(b) ? '<button type="button" class="btn btn-sm" data-action="open-reader" data-book="' + esc(b.id) + '">Read</button>' : "") +
+        (!isEbook(b) ? '<button type="button" class="btn btn-sm" data-action="borrow" data-book="' + esc(b.id) + '"' + (avail <= 0 ? " disabled" : "") + ">Borrow</button>" : "") +
+        (quiz ? '<button type="button" class="btn btn-sm btn-ghost" data-action="take-quiz" data-book="' + esc(b.id) + '">Quiz</button>' : "") +
+      "</div></article>";
+  }
+
+  /* ------------------------------------------------------------
+     Kids — Library
+     ------------------------------------------------------------ */
+  function viewKidsLibrary() {
+    const q = S.filters.libq.trim().toLowerCase();
+    const cat = S.filters.libcat;
+    const rows = S.books.filter(function (b) {
+      if (cat !== "All" && b.category !== cat) return false;
+      if (!q) return true;
+      return String(b.title).toLowerCase().indexOf(q) >= 0 ||
+        String(b.author || "").toLowerCase().indexOf(q) >= 0 ||
+        String(b.id).toLowerCase().indexOf(q) >= 0;
+    });
+    const cats = ["All"].concat(A.CATEGORIES);
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Library</h2>' +
+        '<p class="page-sub">' + S.books.length + " titles · " + paperBooks().length + " on the shelves · " + A.EBOOKS.length + " e-books</p></div>" +
+        '<div class="page-head-actions"><button type="button" class="btn btn-ghost" data-action="go" data-tab="ebooks">E-Books</button></div></div>' +
+      '<div class="toolbar">' +
+        '<div class="search-box"><input type="search" id="libq" value="' + esc(S.filters.libq) + '" placeholder="Search title, author or book ID" autocomplete="off"></div>' +
+        '<div class="filter-chips">' + cats.map(function (c) {
+          return '<button type="button" class="filter-chip' + (c === cat ? " active" : "") + '" data-action="lib-cat" data-cat="' + esc(c) + '">' + esc(c) + "</button>";
+        }).join("") + "</div>" +
+      "</div>" +
+      (rows.length
+        ? '<div class="grid grid-3">' + rows.map(kidBookCard).join("") + "</div>"
+        : emptyState("🔍", "No books match that search. Try another word or ask your teacher."));
+  }
+
+  /* ------------------------------------------------------------
+     Kids — My Shelf (loans + reading log)
+     ------------------------------------------------------------ */
+  function viewKidsShelf() {
+    const st = currentStudent();
+    if (!st) return studentPrompt("Choose your name to see your books and reading log.");
+    const no = st.admission_no;
+    const mine = S.loans.filter(function (l) { return l.student === no; });
+    const current = mine.filter(function (l) { return !l.returnedAt; })
+      .sort(function (a, b) { return a.dueAt.localeCompare(b.dueAt); });
+    const past = mine.filter(function (l) { return !!l.returnedAt; })
+      .sort(function (a, b) { return String(b.returnedAt).localeCompare(String(a.returnedAt)); }).slice(0, 8);
+    const myLogs = S.reading.filter(function (r) { return r.student === no; })
+      .sort(function (a, b) { return String(b.date).localeCompare(String(a.date)) || String(b.createdAt).localeCompare(String(a.createdAt)); });
+
+    const withMe = new Set(current.map(function (l) { return l.bookId; }));
+    const orderedBooks = S.books.slice().sort(function (a, b) {
+      const wa = withMe.has(a.id) ? 0 : 1, wb = withMe.has(b.id) ? 0 : 1;
+      if (wa !== wb) return wa - wb;
+      return String(a.title).localeCompare(String(b.title));
+    });
+    const options = orderedBooks.map(function (b) {
+      return '<option value="' + esc(b.id) + '">' + esc(b.title) + (isEbook(b) ? " (e-book)" : "") + (withMe.has(b.id) ? " — with me now" : "") + "</option>";
+    }).join("");
+
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">My Shelf</h2>' +
+        '<p class="page-sub">' + esc(st.name) + " · " + esc(st.admission_no) + " · " + esc(st.grade || "") + "</p></div>" +
+        '<div class="page-head-actions"><button type="button" class="btn" data-action="go" data-tab="library">Borrow another book</button></div></div>' +
+      '<div class="grid grid-4" style="margin-bottom:18px">' +
+        '<div class="stat"><div class="stat-label">On loan</div><div class="stat-value">' + current.length + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Finished books</div><div class="stat-value">' + booksFinishedBy(no, null, null).size + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Reading entries</div><div class="stat-value">' + myLogs.length + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Quizzes taken</div><div class="stat-value">' + S.scores.filter(function (s) { return s.student === no; }).length + "</div></div>" +
+      "</div>" +
+      '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🎒</span>Books with me now</h3></div>' +
+        (current.length
+          ? '<div class="table-wrap"><table><thead><tr><th>Book</th><th>Borrowed</th><th>Due back</th><th>Status</th><th></th></tr></thead><tbody>' +
+            current.map(function (l) {
+              const b = bookById(l.bookId);
+              const late = daysLate(l.dueAt);
+              return "<tr><td><div class=\"cell-title\">" + esc(b ? b.title : l.bookId) + '</div><div class="cell-sub">' + esc(l.bookId) + "</div></td>" +
+                "<td>" + fmtDate(l.borrowedAt) + "</td><td>" + fmtDate(l.dueAt) + "</td>" +
+                '<td><span class="chip ' + (late ? "bad" : "ok") + '">' + (late ? late + " day" + (late > 1 ? "s" : "") + " late" : "On time") + "</span></td>" +
+                '<td class="num"><button type="button" class="btn btn-sm btn-ghost" data-action="return-loan" data-loan="' + esc(l.id) + '">Return</button></td></tr>';
+            }).join("") + "</tbody></table></div>"
+          : emptyState("🎒", "No books with you right now. Borrow one from the Library!")) +
+      "</div>" +
+      '<div class="split mt">' +
+        '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">✍️</span>Add to my reading log</h3></div>' +
+          '<form data-form="reading-log">' +
+            '<div class="form-grid">' +
+              '<div class="full"><label for="logBook">Book</label><select id="logBook" name="bookId" required>' + options + "</select></div>" +
+              '<div><label for="logDate">Date</label><input type="date" id="logDate" name="date" value="' + isoToday() + '" required></div>' +
+              '<div><label for="logPages">Pages read</label><input type="number" id="logPages" name="pages" min="0" max="2000" placeholder="e.g. 12"></div>' +
+              '<div><label for="logMinutes">Minutes</label><input type="number" id="logMinutes" name="minutes" min="0" max="600" placeholder="e.g. 20"></div>' +
+              '<div class="full"><label class="checkline"><input type="checkbox" name="finished" checked> I finished this book</label>' +
+                '<p class="field-hint">Finished books count toward reading challenges and badges.</p></div>' +
+            "</div>" +
+            '<div class="mt"><button type="submit" class="btn">Save reading</button></div>' +
+          "</form></div>" +
+        '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">📖</span>Books I finished</h3></div>' +
+          '<div class="table-wrap"><table><thead><tr><th>Book</th><th>Date</th><th class="num">Pages</th><th class="num">Min</th></tr></thead><tbody>' +
+          (myLogs.length ? myLogs.slice(0, 10).map(function (r) {
+            const b = bookById(r.bookId);
+            return "<tr><td>" + esc(b ? b.title : r.bookId) + (r.finished === false ? ' <span class="chip">not finished</span>' : "") + "</td><td>" + fmtDate(r.date) + "</td>" +
+              '<td class="num">' + (r.pages || "—") + '</td><td class="num">' + (r.minutes || "—") + "</td></tr>";
+          }).join("") : '<tr><td colspan="4" class="muted">No reading entries yet.</td></tr>') +
+          "</tbody></table></div></div>" +
+      "</div>" +
+      (past.length
+        ? '<div class="panel mt"><div class="panel-head"><h3 class="panel-title"><span class="emoji">↩️</span>Books I returned</h3></div>' +
+          '<div class="table-wrap"><table><thead><tr><th>Book</th><th>Borrowed</th><th>Returned</th></tr></thead><tbody>' +
+          past.map(function (l) {
+            const b = bookById(l.bookId);
+            return "<tr><td>" + esc(b ? b.title : l.bookId) + "</td><td>" + fmtDate(l.borrowedAt) + "</td><td>" + fmtDate(l.returnedAt) + "</td></tr>";
+          }).join("") + "</tbody></table></div></div>"
+        : "");
+  }
+
+  /* ------------------------------------------------------------
+     Kids — Challenges
+     ------------------------------------------------------------ */
+  function viewKidsChallenges() {
+    const st = currentStudent();
+    const today = isoToday();
+    const active = S.challenges.filter(function (c) { return inRange(today, c.start, c.end); });
+    const past = S.challenges.filter(function (c) { return !inRange(today, c.start, c.end); });
+
+    function card(c, isPast) {
+      const prog = st ? challengeProgress(st.admission_no, c) : 0;
+      const pct = Math.min(100, Math.round(prog / Math.max(1, c.goal) * 100));
+      const earned = prog >= c.goal;
+      return '<article class="challenge-card' + (earned ? " earned" : "") + '">' +
+        '<div class="row-between"><div><div class="book-title" style="font-size:1.05rem">' + esc(c.title) + "</div>" +
+          '<p class="small muted" style="margin:4px 0 0">' + fmtDate(c.start) + " – " + fmtDate(c.end) +
+          (c.grade && c.grade !== "All" ? " · " + esc(c.grade) : " · whole school") + "</p></div>" +
+          '<div class="badge-big" aria-hidden="true">' + (earned ? "🏆" : "🎯") + "</div></div>" +
+        '<div class="progress-row mt"><span>' + (st ? prog + " of " + c.goal + " books" : c.goal + " books to read") + "</span><span>" + pct + "%</span></div>" +
+        '<div class="progress"><div class="progress-bar' + (earned ? " gold" : "") + '" style="width:' + pct + '%"></div></div>' +
+        (earned ? '<div class="mt"><span class="badge-earned">' + esc(c.badge || "Badge earned") + " — well done!</span></div>"
+          : '<p class="field-hint mt">' + esc(c.note || "") + "</p>") +
+        (isPast ? '<p class="field-hint mt">This challenge has ended.</p>' : "") +
+        "</article>";
+    }
+
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Reading Challenges</h2>' +
+        '<p class="page-sub">' + (st ? esc(st.name.split(" ")[0]) + ", finish books to fill your progress bar and earn a badge." : "Choose your name to see your own progress.") + "</p></div></div>" +
+      (active.length ? '<div class="grid grid-3">' + active.map(function (c) { return card(c, false); }).join("") + "</div>"
+        : emptyState("🎯", "No challenge is running right now. Your teacher can start one in Teacher Desk → Challenges.")) +
+      (past.length ? '<div class="section-label">Finished challenges</div><div class="grid grid-3">' + past.map(function (c) { return card(c, true); }).join("") + "</div>" : "");
+  }
+
+  /* ------------------------------------------------------------
+     Kids — E-books
+     ------------------------------------------------------------ */
+  function viewKidsEbooks() {
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">E-Books</h2>' +
+        '<p class="page-sub">' + A.EBOOKS.length + " original stories for KG–P7. They work without internet and remember your page.</p></div></div>" +
+      '<div class="grid grid-3">' + A.EBOOKS.map(function (e) {
+        const p = S.student ? progressFor(S.student, e.id) : null;
+        const pageNo = p && p.lastPage ? p.lastPage : 1;
+        const pct = p && p.read ? 100 : Math.round((pageNo - 1) / e.pages.length * 100);
+        const quiz = quizFor(e.id);
+        return '<article class="ebook-card" style="--eb-a:' + e.color + ';--eb-b:#1c2a22">' +
+          '<div class="ebook-art" aria-hidden="true">' + e.emoji + "</div>" +
+          '<div class="ebook-body">' +
+            '<div class="book-meta" style="margin:0">' + categoryChip(e.level) +
+              (p && p.read ? '<span class="chip warn">Read ✓</span>' : p && p.lastPage ? '<span class="chip blue">Page ' + pageNo + "</span>" : "") + "</div>" +
+            '<div class="book-title">' + esc(e.title) + "</div>" +
+            '<p class="small muted" style="margin:0">' + esc(e.blurb) + "</p>" +
+            '<div class="ebook-read-bar" title="Reading progress"><span style="width:' + pct + '%"></span></div>' +
+            '<div class="book-actions">' +
+              '<button type="button" class="btn btn-sm" data-action="open-reader" data-book="' + esc(e.id) + '">' + (p && p.lastPage ? "Continue" : "Read") + "</button>" +
+              (quiz ? '<button type="button" class="btn btn-sm btn-ghost" data-action="take-quiz" data-book="' + esc(e.id) + '">Quiz</button>' : "") +
+            "</div>" +
+            '<p class="tiny muted" style="margin:0">' + e.pages.length + " pages · " + e.quiz.length + " quiz questions</p>" +
+          "</div></article>";
+      }).join("") + "</div>";
+  }
+
+  /* ------------------------------------------------------------
+     E-book reader
+     ------------------------------------------------------------ */
+  function openReader(bookId) {
+    const e = ebookById(bookId);
+    if (!e) { toast("That e-book is not on this device.", "bad"); return; }
+    let page = 1;
+    if (S.student) {
+      const p = progressFor(S.student, bookId);
+      if (p && p.lastPage) page = Math.min(Math.max(1, p.lastPage), e.pages.length);
+    }
+    S.reader = { bookId: bookId, page: page, size: S.size || "m" };
+    document.body.style.overflow = "hidden";
+    renderReader();
+  }
+
+  function closeReader() {
+    S.reader = null;
+    document.body.style.overflow = "";
+    const el = $("#readerOverlay");
+    if (el) el.remove();
+  }
+
+  async function saveProgress(bookId, patch) {
+    if (!S.student || !studentById(S.student)) return;
+    const student = S.student;
+    const key = student + "::" + bookId;
+    const existing = S.progress[key] || { id: key, student: student, bookId: bookId, lastPage: 1, read: false, readAt: null };
+    const next = Object.assign({}, existing, patch, { updatedAt: new Date().toISOString() });
+    S.progress[key] = next;
+    await DB.put("progress", next);
+  }
+
+  function renderReader() {
+    const r = S.reader;
+    if (!r) return;
+    const e = ebookById(r.bookId);
+    if (!e) { closeReader(); return; }
+    const page = Math.min(Math.max(1, r.page), e.pages.length);
+    const p = e.pages[page - 1];
+    const pRecord = S.student ? progressFor(S.student, e.id) : null;
+    let old = $("#readerOverlay");
+    if (old) old.remove();
+    const wrap = document.createElement("div");
+    wrap.className = "reader-overlay";
+    wrap.id = "readerOverlay";
+    wrap.innerHTML = '' +
+      '<div class="reader-top">' +
+        '<div class="reader-title">' + e.emoji + " " + esc(e.title) +
+          "<small>" + esc(e.level) + " · page " + page + " of " + e.pages.length + (pRecord && pRecord.read ? " · finished ✓" : "") + "</small></div>" +
+        '<div class="reader-tools" role="group" aria-label="Text size">' +
+          '<button type="button" class="font-btn' + (r.size === "s" ? " active" : "") + '" data-action="reader-size" data-size="s" title="Small text">S</button>' +
+          '<button type="button" class="font-btn' + (r.size === "m" ? " active" : "") + '" data-action="reader-size" data-size="m" title="Medium text">M</button>' +
+          '<button type="button" class="font-btn' + (r.size === "l" ? " active" : "") + '" data-action="reader-size" data-size="l" title="Large text">L</button>' +
+        "</div>" +
+        '<button type="button" class="reader-close" data-action="reader-close" aria-label="Close reader">Close ✕</button>' +
+      "</div>" +
+      '<div class="reader-body"><div class="reader-page size-' + r.size + '">' +
+        '<div class="page-art" aria-hidden="true">' + p.art + "</div>" +
+        '<div class="page-num">Page ' + page + " of " + e.pages.length + " · " + esc(e.title) + "</div>" +
+        '<h2 class="page-heading">' + pageHeading(e, page) + "</h2>" +
+        '<div class="reader-text">' + p.text.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
+      "</div></div>" +
+      '<div class="reader-foot">' +
+        '<button type="button" class="btn btn-ghost" data-action="reader-prev"' + (page <= 1 ? " disabled" : "") + ">← Back</button>" +
+        '<div class="reader-dots" role="group" aria-label="Pages">' + e.pages.map(function (_, i) {
+          return '<button type="button" class="' + (i + 1 === page ? "active" : "") + '" data-action="reader-page" data-page="' + (i + 1) + '" aria-label="Page ' + (i + 1) + '"></button>';
+        }).join("") + "</div>" +
+        '<div class="row">' +
+          (page >= e.pages.length && !(pRecord && pRecord.read)
+            ? '<button type="button" class="btn btn-gold" data-action="reader-mark-read">Mark as read ✓</button>'
+            : "") +
+          (quizFor(e.id) ? '<button type="button" class="btn" data-action="take-quiz" data-book="' + esc(e.id) + '">Take quiz</button>' : "") +
+          '<button type="button" class="btn" data-action="reader-next"' + (page >= e.pages.length ? " disabled" : "") + ">Next →</button>" +
+        "</div>" +
+      "</div>";
+    document.body.appendChild(wrap);
+  }
+
+  function pageHeading(e, page) {
+    if (page === 1) return "The story begins";
+    if (page === e.pages.length) return "The end";
+    const lines = ["Read on", "Turn the page", "A little more", "Keep going"];
+    return lines[(page - 2) % lines.length];
+  }
+  /* ------------------------------------------------------------
+     Reading Helper — offline retrieval over each e-book's text
+     ------------------------------------------------------------ */
+  const FALLBACK = "I don't know that yet — ask your teacher.";
+
+  const STOPWORDS = new Set(("a an the and or but if so then than that this these those there here i you he she it we they me him her us them my your his its our their is are was were be been being am do does did doing have has had having will would can could should may might must not no yes of in on at to for from by with about into over under again more most some any what which who whom whose when where why how all every each some such only very just also too as up down out off").split(" "));
+
+  const IRREGULAR = {
+    leaves: "leaf", children: "child", men: "man", women: "woman", feet: "foot", teeth: "tooth",
+    mice: "mouse", geese: "goose", went: "go", gone: "go", came: "come", found: "find",
+    ate: "eat", eaten: "eat", ran: "run", said: "say", says: "say", told: "tell", took: "take",
+    gave: "give", made: "make", kept: "keep", grew: "grow", grown: "grow", knew: "know",
+    thought: "think", brought: "bring", bought: "buy", caught: "catch", taught: "teach",
+    heard: "hear", felt: "feel", left: "leave", lost: "lose", paid: "pay", met: "meet",
+    wrote: "write", written: "write", spoke: "speak", swam: "swim", sang: "sing", sat: "sit",
+    stood: "stand", understood: "understand", won: "win", wore: "wear", built: "build",
+    dug: "dig", began: "begin", begun: "begin", drank: "drink", fell: "fall", flew: "fly",
+    flown: "fly", hid: "hide", held: "hold", led: "lead", lent: "lend", sent: "send",
+    spent: "spend", swept: "sweep", woke: "wake", burns: "burn", burnt: "burn"
+  };
+
+  function stem(word) {
+    let w = word;
+    if (IRREGULAR[w]) return IRREGULAR[w];
+    if (w.length > 4 && /ies$/.test(w)) return w.slice(0, -3) + "y";
+    if (w.length > 4 && /(sses|shes|ches|xes)$/.test(w)) return w.slice(0, -2);
+    if (w.length > 3 && /s$/.test(w) && !/ss$/.test(w)) w = w.slice(0, -1);
+    if (w.length > 5 && /ing$/.test(w)) w = w.slice(0, -3);
+    else if (w.length > 4 && /ed$/.test(w)) w = w.slice(0, -2);
+    if (w.length > 4 && /(.)\1$/.test(w)) w = w.slice(0, -1);
+    return w;
+  }
+
+  function tokenize(text) {
+    const raw = String(text || "").toLowerCase().match(/[a-z']+/g) || [];
+    const out = [];
+    raw.forEach(function (t) {
+      t = t.replace(/^'+|'+$/g, "").replace(/'s$/, "");
+      if (t.length < 2 || STOPWORDS.has(t)) return;
+      out.push(stem(t));
+    });
+    return out;
+  }
+
+  const INDEX_CACHE = {};
+  function buildIndex(ebook) {
+    if (INDEX_CACHE[ebook.id]) return INDEX_CACHE[ebook.id];
+    const sentences = [];
+    ebook.pages.forEach(function (page, pi) {
+      page.text.forEach(function (paragraph) {
+        const parts = paragraph.match(/[^.!?]+[.!?]+[”"']?/g) || [paragraph];
+        parts.forEach(function (part) {
+          const text = part.trim();
+          if (text.length < 4) return;
+          const tokens = Array.from(new Set(tokenize(text)));
+          sentences.push({ page: pi + 1, text: text, tokens: tokens, i: sentences.length });
+        });
+      });
+    });
+    const df = {};
+    sentences.forEach(function (s) { s.tokens.forEach(function (t) { df[t] = (df[t] || 0) + 1; }); });
+    sentences.forEach(function (s, i) {
+      s.prev = (i > 0 && sentences[i - 1].page === s.page) ? sentences[i - 1] : null;
+    });
+    const index = { sentences: sentences, df: df, N: sentences.length };
+    INDEX_CACHE[ebook.id] = index;
+    return index;
+  }
+
+  function idf(index, token) {
+    const df = index.df[token] || 0;
+    return Math.log(1 + index.N / Math.max(1, df));
+  }
+
+  function trimWords(text, max) {
+    const words = String(text).trim().split(/\s+/);
+    if (words.length <= max) return words.join(" ");
+    return words.slice(0, max).join(" ") + "…";
+  }
+
+  function lowerFirstIfSafe(text) {
+    if (!text) return text;
+    const first = text.split(/\s+/)[0];
+    if (first.length > 1 && first[1] === first[1].toLowerCase() && first[0] === first[0].toUpperCase()) {
+      return first[0].toLowerCase() + text.slice(1);
+    }
+    return text;
+  }
+
+  function composeAnswer(question, sentence) {
+    const q = String(question).trim();
+    const text = sentence.text.replace(/^[“"']+/, "").replace(/[”"']+$/, "").trim();
+    const ql = q.toLowerCase();
+
+    if (/^why\b/.test(ql)) {
+      const because = text.match(/because\s+([^.;!?]+)/i);
+      if (because) return "Because " + because[1].trim() + ".";
+      if (sentence.prev) {
+        const prev = sentence.prev.text.replace(/[.!?]+$/, "");
+        return "Because " + lowerFirstIfSafe(prev) + ".";
+      }
+    }
+    if (/^where\b/.test(ql)) {
+      const place = text.match(/\b(in|at|on|under|near|behind|beside|inside|outside|beyond|above|below|around|through|across|by|from)\s+([^,.;!?]+)/i);
+      if (place) return "It is " + place[1] + " " + place[2].trim() + ".";
+    }
+    if (/^when\b/.test(ql)) {
+      const when = text.match(/\b(one|two|three|four|five|six|seven|eight|nine|ten|next|last|every|each|that|this|in the)\s+([a-z]+(?:\s+[a-z]+)?)/i);
+      if (when) return "It happens " + when[0] + ".";
+    }
+    return trimWords(text, 28);
+  }
+
+  function askBook(ebook, question) {
+    const index = buildIndex(ebook);
+    const q = String(question || "").trim();
+    if (!q) return { ok: false, answer: FALLBACK };
+    if (/^(who (wrote|is the author)|what is the title|how many pages|when was (it|this book) (written|published)|what page)/i.test(q)) {
+      return { ok: false, answer: FALLBACK };
+    }
+    const qTokens = Array.from(new Set(tokenize(q)));
+    if (!qTokens.length) return { ok: false, answer: FALLBACK };
+
+    let best = null;
+    index.sentences.forEach(function (s) {
+      let score = 0, hits = 0;
+      qTokens.forEach(function (t) {
+        if (s.tokens.indexOf(t) >= 0) { score += idf(index, t); hits += 1; }
+      });
+      if (!hits) return;
+      score += (hits - 1) * 0.8;
+      score = score * (1 + 0.2 / Math.sqrt(s.tokens.length + 1));
+      if (!best || score > best.score) best = { score: score, sentence: s, hits: hits };
+    });
+
+    if (!best || best.hits < 1 || best.score < 1.4) {
+      return { ok: false, answer: FALLBACK };
+    }
+    const answer = composeAnswer(q, best.sentence);
+    return {
+      ok: true,
+      answer: answer,
+      quote: best.sentence.text,
+      page: best.sentence.page,
+      score: Math.round(best.score * 100) / 100
+    };
+  }
+
+  /* ------------------------------------------------------------
+     Kids — Reading Helper view
+     ------------------------------------------------------------ */
+  function tutorBook() {
+    if (!S.tutor.bookId) {
+      const p = S.student ? Object.keys(S.progress).map(function (k) { return S.progress[k]; })
+        .filter(function (x) { return x.student === S.student; })
+        .sort(function (a, b) { return String(b.updatedAt).localeCompare(String(a.updatedAt)); })[0] : null;
+      S.tutor.bookId = (p && ebookById(p.bookId)) ? p.bookId : A.EBOOKS[0].id;
+    }
+    return ebookById(S.tutor.bookId) || A.EBOOKS[0];
+  }
+
+  function viewKidsTutor() {
+    const e = tutorBook();
+    const tabs = [
+      ["guide", "Reading Guide", "🧭"],
+      ["ask", "Ask about this book", "💬"],
+      ["practice", "Quiz Practice", "🎯"],
+      ["work", "My work", "📋"]
+    ];
+    const body = S.tutor.tab === "ask" ? tutorAskView(e)
+      : S.tutor.tab === "practice" ? tutorPracticeView(e)
+      : S.tutor.tab === "work" ? tutorWorkView(e)
+      : tutorGuideView(e);
+
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Reading Helper</h2>' +
+        '<p class="page-sub">Works fully offline. It answers only from the book’s own words — if the answer is not in the book, it says so.</p></div>' +
+        '<span class="chip blue">No internet needed</span></div>' +
+      '<div class="panel" style="margin-bottom:14px"><div class="row" style="gap:12px">' +
+        '<div style="flex:1 1 260px"><label for="tutorBook">Book</label>' +
+          '<select id="tutorBook" data-change="tutor-book">' + A.EBOOKS.map(function (b) {
+            return '<option value="' + esc(b.id) + '"' + (b.id === e.id ? " selected" : "") + ">" + b.emoji + " " + esc(b.title) + " · " + esc(b.level) + "</option>";
+          }).join("") + "</select></div>" +
+        '<div style="flex:0 0 auto"><label>&nbsp;</label><button type="button" class="btn btn-ghost" data-action="open-reader" data-book="' + esc(e.id) + '">Open book</button></div>' +
+      "</div></div>" +
+      '<div class="tutor-tabs" style="margin-bottom:14px">' + tabs.map(function (t) {
+        return '<button type="button" class="tutor-tab' + (S.tutor.tab === t[0] ? " active" : "") + '" data-action="tutor-tab" data-tab="' + t[0] + '">' + t[2] + " " + esc(t[1]) + "</button>";
+      }).join("") + "</div>" +
+      body;
+  }
+
+  function tutorGuideView(e) {
+    const p = S.student ? progressFor(S.student, e.id) : null;
+    const last = p && p.lastPage ? p.lastPage : 0;
+    const next = Math.min(e.pages.length, last + 1);
+    const nextPage = e.pages[next - 1];
+    const nextLine = (nextPage.text[0].match(/[^.!?]+[.!?]/) || [nextPage.text[0]])[0].trim();
+    return '<div class="split"><div class="panel">' +
+      '<div class="panel-head"><h3 class="panel-title"><span class="emoji">🧭</span>What this story is about</h3>' +
+        '<span class="chip">' + esc(e.level) + "</span></div>" +
+      e.summary.map(function (line, i) {
+        return '<div class="guide-line"><span class="g-num">' + (i + 1) + "</span><span>" + esc(line) + "</span></div>";
+      }).join("") +
+      '<div class="divider"></div>' +
+      '<div class="row-between"><div><div class="section-label" style="margin:0 0 4px">' + (p && p.read ? "You finished this book" : last ? "Continue from page " + next : "Start here") + "</div>" +
+        '<p class="small" style="margin:0">' + (p && p.read ? "Read it again, or practise the quiz to reach Level 3." : esc(nextLine)) + "</p></div>" +
+        '<button type="button" class="btn" data-action="open-reader" data-book="' + esc(e.id) + '">' + (last ? "Page " + next : "Read page 1") + "</button></div>" +
+      "</div>" +
+      '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🔤</span>Words to know</h3></div>' +
+        e.vocab.map(function (v) {
+          return '<div class="vocab-card" style="margin-bottom:8px"><b>' + esc(v.word) + "</b><br><span class=\"small muted\">" + esc(v.meaning) + "</span></div>";
+        }).join("") +
+        '<div class="divider"></div>' +
+        '<div class="section-label" style="margin-top:0">Ask the book</div>' +
+        '<p class="small muted">Try a question like these:</p>' +
+        '<div class="suggestions">' + e.askSuggestions.slice(0, 3).map(function (q) {
+          return '<button type="button" class="suggestion" data-action="tutor-ask-suggestion" data-q="' + esc(q) + '">' + esc(q) + "</button>";
+        }).join("") + "</div>" +
+      "</div></div>";
+  }
+
+  function tutorAskView(e) {
+    const messages = S.tutor.chat;
+    return '<div class="panel">' +
+      '<div class="panel-head"><h3 class="panel-title"><span class="emoji">💬</span>Ask about “' + esc(e.title) + '”</h3>' +
+        '<span class="chip ok">Answers from the book only</span></div>' +
+      '<div class="chat" id="tutorChat">' +
+        (messages.length ? messages.map(function (m) {
+          if (m.role === "user") return '<div class="msg user">' + esc(m.text) + "</div>";
+          return '<div class="msg bot"><div class="bot-answer">' + esc(m.answer) + "</div>" +
+            (m.quote ? '<div class="quote">“' + esc(m.quote) + '”<span class="quote-src">From page ' + m.page + "</span></div>" : "") +
+            "</div>";
+        }).join("") : '<div class="msg bot">' +
+          '<div class="bot-answer">Hello! I am your Reading Helper. Ask me something about “' + esc(e.title) + '”.</div>' +
+          '<div class="quote">I can only answer from the pages of this book. If I cannot find it, I will tell you to ask your teacher.<span class="quote-src">Offline helper</span></div></div>') +
+      "</div>" +
+      '<div class="suggestions">' + e.askSuggestions.map(function (q) {
+        return '<button type="button" class="suggestion" data-action="tutor-ask-suggestion" data-q="' + esc(q) + '">' + esc(q) + "</button>";
+      }).join("") + "</div>" +
+      '<form class="chat-input" data-form="tutor-ask"><input type="text" id="tutorQuestion" name="q" placeholder="Ask about this book…" autocomplete="off" maxlength="200" required>' +
+        '<button type="submit" class="btn">Ask</button></form>' +
+      '<p class="field-hint mt">Tip: use words from the story, like “goat”, “river” or “lantern”.</p>' +
+      "</div>";
+  }
+
+  function tutorPracticeView(e) {
+    const quiz = quizFor(e.id);
+    if (!quiz || !quiz.questions.length) {
+      return emptyState("🎯", "No practice questions for this book yet. Ask your teacher to add a quiz.");
+    }
+    const pr = S.tutor.practice && S.tutor.practice.bookId === e.id ? S.tutor.practice : null;
+    if (!pr) {
+      return '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🎯</span>Adaptive quiz practice</h3>' +
+        '<span class="level-pill">Start at Level 1</span></div>' +
+        '<p class="small muted">Answer correctly and the helper moves you up a level (1 → 2 → 3). If you miss one, it gives a hint and a similar question on the same idea so you can practise it again.</p>' +
+        '<div class="mt"><button type="button" class="btn" data-action="practice-start">Start practice</button></div></div>';
+    }
+    if (pr.done) {
+      return '<div class="panel"><div class="quiz-result"><div class="result-emoji">🌟</div>' +
+        '<div class="result-score">' + pr.correct + " / " + pr.total + "</div>" +
+        '<p class="muted">questions correct</p>' +
+        '<p><span class="level-pill">Reached Level ' + pr.level + "</span></p>" +
+        '<div class="row" style="justify-content:center;margin-top:14px">' +
+          '<button type="button" class="btn" data-action="practice-start">Practise again</button>' +
+          '<button type="button" class="btn btn-ghost" data-action="tutor-tab" data-tab="work">See my work</button>' +
+        "</div></div></div>";
+    }
+    const q = pr.current;
+    if (!q) return emptyState("🎯", "Loading question…");
+    const answered = !!pr.feedback;
+    return '<div class="panel">' +
+      '<div class="quiz-progress"><span class="level-pill">Level ' + pr.level + " / 3</span>" +
+        '<div class="progress"><div class="progress-bar" style="width:' + Math.min(100, Math.round(pr.total / 8 * 100)) + '%"></div></div>' +
+        '<span class="small muted">' + pr.correct + " correct</span></div>" +
+      '<div class="quiz-q">' + esc(q.q) + "</div>" +
+      '<div class="options">' + q.options.map(function (opt, i) {
+        let cls = "option";
+        if (answered) {
+          if (i === q.answer) cls += " correct";
+          else if (i === pr.feedback.chosen) cls += " wrong";
+        }
+        return '<button type="button" class="' + cls + '" data-action="practice-answer" data-i="' + i + '"' + (answered ? " disabled" : "") + ">" +
+          '<span class="opt-letter">' + "ABCD"[i] + "</span><span>" + esc(opt) + "</span></button>";
+      }).join("") + "</div>" +
+      (answered
+        ? '<div class="explain"><b>' + (pr.feedback.correct ? "Correct! 🎉" : "Not quite — try the hint. 💡") + "</b> " +
+          esc(pr.feedback.correct ? (q.explain || "") : (q.hint || q.explain || "")) +
+          (pr.feedback.correct ? "" : '<div class="mt small">' + (pr.retry ? "Next: a similar question on the same idea." : "We will try another question at this level.") + "</div>") +
+          "</div>" +
+          '<div class="mt"><button type="button" class="btn" data-action="practice-next">Next question →</button></div>'
+        : "") +
+      "</div>";
+  }
+
+  function tutorWorkView(e) {
+    const st = currentStudent();
+    if (!st) return studentPrompt("Choose your name to see your quiz scores and book reports.");
+    const rows = A.EBOOKS.map(function (b) {
+      const best = bestScore(st.admission_no, b.id);
+      const rep = reportFor(st.admission_no, b.id);
+      const prog = progressFor(st.admission_no, b.id);
+      return '<tr><td><div class="cell-title">' + b.emoji + " " + esc(b.title) + '</div><div class="cell-sub">' + esc(b.level) + "</div></td>" +
+        '<td><span class="chip ' + (prog && prog.read ? "ok" : "") + '">' + (prog && prog.read ? "Read ✓" : prog && prog.lastPage ? "Page " + prog.lastPage : "Not read") + "</span></td>" +
+        "<td>" + (best ? '<span class="chip ok">' + best.score + "/" + best.total + " · " + best.percent + "%</span>" : '<span class="chip">No quiz yet</span>') + "</td>" +
+        "<td>" + (rep ? '<span class="chip warn">Report ✓ ' + fmtDate(rep.date) + "</span>" : '<span class="chip">Not written</span>') + "</td>" +
+        '<td class="num"><button type="button" class="btn btn-sm btn-ghost" data-action="open-report" data-book="' + esc(b.id) + '">' + (rep ? "Edit report" : "Write report") + "</button></td></tr>";
+    }).join("");
+    return '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">📋</span>My quizzes and book reports</h3>' +
+      '<span class="chip">' + esc(st.name) + "</span></div>" +
+      '<div class="table-wrap"><table><thead><tr><th>Book</th><th>Reading</th><th>Best quiz</th><th>Book report</th><th></th></tr></thead><tbody>' + rows + "</tbody></table></div>" +
+      '<p class="field-hint mt">A book report is a few short English sentences about the book: what happened, and what you liked.</p></div>';
+  }
+  /* ------------------------------------------------------------
+     Teacher — Dashboard
+     ------------------------------------------------------------ */
+  function viewTeacherDashboard() {
+    const onLoan = activeLoans();
+    const overdue = onLoan.filter(isOverdue);
+    const recent = [];
+    S.loans.forEach(function (l) {
+      const b = bookById(l.bookId);
+      recent.push({ date: l.borrowedAt, text: studentName(l.student) + " borrowed “" + (b ? b.title : l.bookId) + "”" });
+    });
+    S.reading.forEach(function (r) {
+      const b = bookById(r.bookId);
+      recent.push({ date: r.date, text: studentName(r.student) + " read “" + (b ? b.title : r.bookId) + "”" });
+    });
+    S.scores.forEach(function (s) {
+      const b = bookById(s.bookId);
+      recent.push({ date: s.date, text: studentName(s.student) + " scored " + s.score + "/" + s.total + " on “" + (b ? b.title : s.bookId) + "”" });
+    });
+    recent.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+
+    const loanCounts = {};
+    S.loans.forEach(function (l) { loanCounts[l.bookId] = (loanCounts[l.bookId] || 0) + 1; });
+    const popular = Object.keys(loanCounts).map(function (id) {
+      const b = bookById(id);
+      return { id: id, title: b ? b.title : id, count: loanCounts[id] };
+    }).sort(function (a, b) { return b.count - a.count; }).slice(0, 5);
+
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Teacher Desk</h2>' +
+        '<p class="page-sub">Everything is stored on this device. Export from <b>Students</b> to move records into your student-management system.</p></div>' +
+        '<div class="page-head-actions"><button type="button" class="btn" data-action="add-book">+ Add book</button>' +
+        '<button type="button" class="btn btn-ghost" data-action="add-student">+ Add student</button></div></div>' +
+      '<div class="stat-grid">' +
+        '<div class="stat"><div class="stat-label">Titles</div><div class="stat-value">' + S.books.length + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Paper copies</div><div class="stat-value">' + bookCopiesTotal() + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Students</div><div class="stat-value">' + S.students.length + "</div></div>" +
+        '<div class="stat"><div class="stat-label">On loan</div><div class="stat-value">' + onLoan.length + "</div></div>" +
+        '<div class="stat' + (overdue.length ? " warn" : "") + '"><div class="stat-label">Overdue</div><div class="stat-value">' + overdue.length + "</div></div>" +
+        '<div class="stat"><div class="stat-label">Book reports</div><div class="stat-value">' + S.reports.length + "</div></div>" +
+      "</div>" +
+      '<div class="split">' +
+        '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">⏰</span>Overdue books</h3>' +
+          '<button type="button" class="btn btn-sm btn-ghost" data-action="go" data-tab="loans">All loans</button></div>' +
+          (overdue.length
+            ? '<div class="table-wrap"><table><thead><tr><th>Student</th><th>Book</th><th>Due</th><th class="num">Late</th><th></th></tr></thead><tbody>' +
+              overdue.sort(function (a, b) { return a.dueAt.localeCompare(b.dueAt); }).map(function (l) {
+                const b = bookById(l.bookId);
+                return "<tr><td>" + esc(studentName(l.student)) + "</td><td>" + esc(b ? b.title : l.bookId) +
+                  "</td><td>" + fmtDate(l.dueAt) + '</td><td class="num"><span class="chip bad">' + daysLate(l.dueAt) + "d</span></td>" +
+                  '<td class="num"><button type="button" class="btn btn-sm btn-ghost" data-action="return-loan" data-loan="' + esc(l.id) + '">Return</button></td></tr>';
+              }).join("") + "</tbody></table></div>"
+            : '<div class="notice ok">✅ No overdue books. Well done!</div>') +
+        "</div>" +
+        '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">📈</span>Most borrowed</h3></div>' +
+          (popular.length ? '<div class="stack" style="gap:8px">' + popular.map(function (p) {
+            return '<div class="row-between small"><span>' + esc(p.title) + '</span><span class="chip">' + p.count + (p.count === 1 ? " loan" : " loans") + "</span></div>";
+          }).join("") + "</div>" : '<p class="muted small">No loans yet.</p>') +
+          '<div class="divider"></div><div class="section-label" style="margin-top:0">Recent activity</div>' +
+          (recent.length ? '<div class="stack" style="gap:7px">' + recent.slice(0, 6).map(function (r) {
+            return '<div class="small"><span class="muted tiny">' + esc(fmtDate(String(r.date).slice(0, 10))) + "</span> · " + esc(r.text) + "</div>";
+          }).join("") + "</div>" : '<p class="muted small">Nothing yet.</p>') +
+        "</div>" +
+      "</div>";
+  }
+
+  /* ------------------------------------------------------------
+     Teacher — Books
+     ------------------------------------------------------------ */
+  function viewTeacherBooks() {
+    const q = S.filters.bookq.trim().toLowerCase();
+    const rows = S.books.filter(function (b) {
+      if (!q) return true;
+      return String(b.title).toLowerCase().indexOf(q) >= 0 ||
+        String(b.author || "").toLowerCase().indexOf(q) >= 0 ||
+        String(b.id).toLowerCase().indexOf(q) >= 0;
+    });
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Books</h2>' +
+        '<p class="page-sub">' + paperBooks().length + " paper titles (" + bookCopiesTotal() + " copies) + " + A.EBOOKS.length + " e-books. Duplicate titles are checked when you save.</p></div>" +
+        '<div class="page-head-actions"><button type="button" class="btn" data-action="add-book">+ Add book</button></div></div>' +
+      '<div class="toolbar"><div class="search-box"><input type="search" id="bookq" value="' + esc(S.filters.bookq) + '" placeholder="Search title, author or book ID"></div></div>' +
+      '<div class="table-wrap"><table><thead><tr><th>Book ID</th><th>Title</th><th>Category</th><th class="num">Copies</th><th class="num">Out</th><th class="num">Available</th><th>Type</th><th></th></tr></thead><tbody>' +
+      (rows.length ? rows.map(function (b) {
+        const out = activeLoans(b.id).length;
+        const avail = copiesAvailable(b);
+        return "<tr><td><span class=\"cell-sub agora\">" + esc(b.id) + '</span></td>' +
+          '<td><div class="cell-title">' + esc(b.title) + '</div><div class="cell-sub">' + esc(b.author || "—") + "</div></td>" +
+          "<td>" + categoryChip(b.category) + "</td>" +
+          '<td class="num">' + (isEbook(b) ? "—" : b.copies) + "</td>" +
+          '<td class="num">' + (isEbook(b) ? "—" : out) + "</td>" +
+          '<td class="num">' + (isEbook(b) ? '<span class="chip eb">unlimited</span>' : '<span class="chip ' + (avail > 0 ? "ok" : "bad") + '">' + avail + "</span>") + "</td>" +
+          "<td>" + (isEbook(b) ? '<span class="chip eb">E-book</span>' : '<span class="chip">Paper</span>') + "</td>" +
+          '<td class="num nowrap">' +
+            (isEbook(b) ? "" : '<button type="button" class="btn btn-sm btn-ghost" data-action="edit-book" data-book="' + esc(b.id) + '">Edit</button> ') +
+            '<button type="button" class="btn btn-sm btn-ghost" data-action="edit-quiz" data-book="' + esc(b.id) + '">Quiz</button> ' +
+            (isEbook(b) ? "" : '<button type="button" class="btn btn-sm btn-ghost" data-action="delete-book" data-book="' + esc(b.id) + '">Delete</button>') +
+          "</td></tr>";
+      }).join("") : '<tr><td colspan="8" class="muted">No books match that search.</td></tr>') +
+      "</tbody></table></div>";
+  }
+
+  function openBookModal(bookId) {
+    const b = bookId ? bookById(bookId) : null;
+    const nextId = suggestBookId();
+    const body = '<form id="bookForm" data-form="save-book">' +
+      '<input type="hidden" name="originalId" value="' + esc(b ? b.id : "") + '">' +
+      '<div class="form-grid">' +
+        '<div class="full"><label for="bkTitle">Title *</label><input type="text" id="bkTitle" name="title" required maxlength="160" value="' + esc(b ? b.title : "") + '" placeholder="e.g. Charlotte’s Web"></div>' +
+        '<div class="full"><label for="bkAuthor">Author</label><input type="text" id="bkAuthor" name="author" maxlength="120" value="' + esc(b ? b.author : "") + '" placeholder="e.g. E. B. White"></div>' +
+        '<div><label for="bkCategory">Category *</label><select id="bkCategory" name="category" required>' +
+          A.CATEGORIES.map(function (c) { return '<option value="' + esc(c) + '"' + (b && b.category === c ? " selected" : "") + ">" + esc(c) + "</option>"; }).join("") +
+        "</select></div>" +
+        '<div><label for="bkCopies">Copies *</label><input type="number" id="bkCopies" name="copies" min="1" max="999" required value="' + (b ? b.copies : 1) + '"></div>' +
+        '<div><label for="bkId">Book ID</label><input type="text" id="bkId" name="id" maxlength="40" value="' + esc(b ? b.id : nextId) + '">' +
+          '<p class="field-hint">Leave the suggested ID, or use your own label.</p></div>' +
+      "</div>" +
+      '<p class="field-hint mt">Copies = how many physical copies the library owns.</p>' +
+      "</form>";
+    openModal({
+      title: b ? "Edit book" : "Add a book",
+      sub: b ? esc(b.title) : "Register a paper book on the library shelf.",
+      body: body,
+      footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+        '<button type="submit" form="bookForm" class="btn">' + (b ? "Save changes" : "Add book") + "</button>"
+    });
+  }
+
+  function suggestBookId() {
+    let max = 0;
+    S.books.forEach(function (b) {
+      const m = String(b.id).match(/(\d+)\s*$/);
+      if (m) max = Math.max(max, Number(m[1]));
+    });
+    return "ACS-" + pad(max + 1, 4);
+  }
+
+  function normalizeTitle(t) {
+    return String(t || "").toLowerCase()
+      .normalize ? String(t || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").replace(/\s+/g, " ").trim()
+        : String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
+  }
+
+  function levenshtein(a, b) {
+    a = String(a); b = String(b);
+    if (a === b) return 0;
+    if (!a.length) return b.length;
+    if (!b.length) return a.length;
+    let prev = new Array(b.length + 1);
+    for (let j = 0; j <= b.length; j++) prev[j] = j;
+    for (let i = 1; i <= a.length; i++) {
+      const cur = [i];
+      for (let j = 1; j <= b.length; j++) {
+        const cost = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+      }
+      prev = cur;
+    }
+    return prev[b.length];
+  }
+
+  function titleSimilarity(a, b) {
+    const na = normalizeTitle(a), nb = normalizeTitle(b);
+    if (!na || !nb) return 0;
+    if (na === nb) return 1;
+    const dist = levenshtein(na, nb);
+    return 1 - dist / Math.max(na.length, nb.length);
+  }
+
+  function findSimilarBook(title, excludeId) {
+    let best = null;
+    S.books.forEach(function (b) {
+      if (b.id === excludeId) return;
+      const sim = titleSimilarity(title, b.title);
+      if (sim >= 0.84 && (!best || sim > best.sim)) best = { book: b, sim: sim };
+    });
+    return best;
+  }
+
+  function showDuplicateWarning(data, dup) {
+    S.pendingBookSave = data;
+    openModal({
+      title: "Possible duplicate book",
+      sub: "This looks like a book that is already on the shelf.",
+      body: '<div class="notice">📚 <div><b>“' + esc(data.title) + '”</b> looks ' +
+        Math.round(dup.sim * 100) + "% similar to <b>“" + esc(dup.book.title) + "”</b> (" +
+        esc(dup.book.id) + ").</div></div>" +
+        '<p class="small muted mt">If it is the same book, go back and add copies to the existing record instead. If it is a different book, you can save it anyway.</p>' +
+        '<div class="table-wrap mt"><table><thead><tr><th>Existing</th><th>New entry</th></tr></thead><tbody><tr>' +
+        "<td>" + esc(dup.book.title) + "<br><span class=\"cell-sub\">" + esc(dup.book.author || "") + " · " + esc(dup.book.id) + "</span></td>" +
+        "<td>" + esc(data.title) + "<br><span class=\"cell-sub\">" + esc(data.author || "") + " · " + esc(data.id) + "</span></td></tr></tbody></table></div>",
+      footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Go back and fix</button>' +
+        '<button type="button" class="btn btn-danger" data-action="save-book-anyway">Save anyway</button>'
+    });
+  }
+
+  async function saveBook(data) {
+    const existing = bookById(data.id);
+    if (existing && existing.id !== data.originalId) {
+      toast("Book ID " + data.id + " is already used.", "bad");
+      return false;
+    }
+    const record = {
+      id: data.id,
+      title: data.title,
+      author: data.author,
+      category: data.category,
+      copies: Number(data.copies) || 1,
+      type: "paper",
+      addedAt: existing ? existing.addedAt : new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    };
+    await DB.put("books", record);
+    closeModal();
+    await refresh();
+    toast(existing ? "Book updated." : "“" + record.title + "” added.", "ok");
+    return true;
+  }
+
+  /* ------------------------------------------------------------
+     Teacher — Borrow & Return
+     ------------------------------------------------------------ */
+  function viewTeacherLoans() {
+    const q = (S.filters.loanq || "").trim().toLowerCase();
+    const selected = S.loanStudent ? studentById(S.loanStudent) : null;
+    const matches = q ? S.students.filter(function (s) {
+      return String(s.name).toLowerCase().indexOf(q) >= 0 || String(s.admission_no).toLowerCase().indexOf(q) >= 0;
+    }).slice(0, 8) : [];
+
+    const books = S.books.filter(function (b) { return !isEbook(b); });
+    const loanRows = activeLoans().sort(function (a, b) { return a.dueAt.localeCompare(b.dueAt); });
+    const overdue = loanRows.filter(isOverdue);
+    const returned = S.loans.filter(function (l) { return !!l.returnedAt; })
+      .sort(function (a, b) { return String(b.returnedAt).localeCompare(String(a.returnedAt)); }).slice(0, 15);
+
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Borrow &amp; Return</h2>' +
+        '<p class="page-sub">Loans last ' + A.LOAN_DAYS + ' days. A student cannot borrow the same title twice, and a title cannot go out when no copy is free.</p></div></div>' +
+      '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">📤</span>Lend a book</h3></div>' +
+        '<div class="form-grid">' +
+          '<div><label for="loanStudentSearch">Student (name or admission no)</label>' +
+            '<input type="search" id="loanStudentSearch" value="' + esc(S.filters.loanq || "") + '" placeholder="Type a name or ACS-…" autocomplete="off">' +
+            (selected
+              ? '<div class="mt"><span class="chip ok">' + esc(selected.name) + " · " + esc(selected.admission_no) +
+                '</span> <button type="button" class="btn btn-sm btn-ghost" data-action="clear-loan-student">Change</button></div>'
+              : (matches.length
+                ? '<div class="row mt">' + matches.map(function (s) {
+                    return '<button type="button" class="btn btn-sm btn-subtle" data-action="loan-pick-student" data-student="' + esc(s.admission_no) + '">' + esc(s.name) + " · " + esc(s.admission_no) + "</button>";
+                  }).join("") + "</div>"
+                : '<p class="field-hint">' + (q ? "No student matches." : "Start typing to find a student.") + "</p>")) +
+          "</div>" +
+          '<div><label for="loanBook">Book</label><select id="loanBook">' + books.map(function (b) {
+            const avail = copiesAvailable(b);
+            return '<option value="' + esc(b.id) + '"' + (avail <= 0 ? " disabled" : "") + ">" + esc(b.title) + " — " + (avail > 0 ? avail + " free" : "all out") + "</option>";
+          }).join("") + "</select></div>" +
+          '<div><label>Due back</label><div class="btn btn-subtle btn-block" style="cursor:default;justify-content:flex-start">' + fmtDate(addDays(isoToday(), A.LOAN_DAYS)) + "</div></div>" +
+          '<div><label>&nbsp;</label><button type="button" class="btn btn-block" data-action="lend" ' + (books.length ? "" : "disabled") + ">Lend book</button></div>" +
+        "</div></div>" +
+      '<div class="panel mt"><div class="panel-head"><h3 class="panel-title"><span class="emoji">📚</span>On loan (' + loanRows.length + ")</h3>" +
+        (overdue.length ? '<span class="chip bad">' + overdue.length + " overdue</span>" : '<span class="chip ok">none overdue</span>') + "</div>" +
+        (loanRows.length ? '<div class="table-wrap"><table><thead><tr><th>Student</th><th>Book</th><th>Borrowed</th><th>Due</th><th>Status</th><th></th></tr></thead><tbody>' +
+          loanRows.map(function (l) {
+            const b = bookById(l.bookId);
+            const late = daysLate(l.dueAt);
+            return "<tr><td><div class=\"cell-title\">" + esc(studentName(l.student)) + '</div><div class="cell-sub">' + esc(l.student) + "</div></td>" +
+              "<td>" + esc(b ? b.title : l.bookId) + "</td><td>" + fmtDate(l.borrowedAt) + "</td><td>" + fmtDate(l.dueAt) + "</td>" +
+              '<td><span class="chip ' + (late ? "bad" : "ok") + '">' + (late ? late + " day" + (late > 1 ? "s" : "") + " late" : "On time") + "</span></td>" +
+              '<td class="num"><button type="button" class="btn btn-sm btn-ghost" data-action="return-loan" data-loan="' + esc(l.id) + '">Return</button></td></tr>';
+          }).join("") + "</tbody></table></div>"
+          : '<p class="muted small">No books are out.</p>') +
+      "</div>" +
+      '<div class="panel mt"><div class="panel-head"><h3 class="panel-title"><span class="emoji">↩️</span>Recently returned</h3></div>' +
+        (returned.length ? '<div class="table-wrap"><table><thead><tr><th>Student</th><th>Book</th><th>Returned</th></tr></thead><tbody>' +
+          returned.map(function (l) {
+            const b = bookById(l.bookId);
+            return "<tr><td>" + esc(studentName(l.student)) + "</td><td>" + esc(b ? b.title : l.bookId) + "</td><td>" + fmtDate(l.returnedAt) + "</td></tr>";
+          }).join("") + "</tbody></table></div>" : '<p class="muted small">Nothing returned yet.</p>') +
+      "</div>";
+  }
+
+  async function lendBook() {
+    const st = S.loanStudent ? studentById(S.loanStudent) : null;
+    const sel = $("#loanBook");
+    const bookId = sel ? sel.value : null;
+    const book = bookById(bookId);
+    if (!st) { toast("Choose a student first.", "warn"); return; }
+    if (!book) { toast("Choose a book first.", "warn"); return; }
+    const mine = activeLoans(bookId).find(function (l) { return l.student === st.admission_no; });
+    if (mine) { toast(st.name + " already has this book (due " + fmtDate(mine.dueAt) + ").", "warn"); return; }
+    if (copiesAvailable(book) <= 0) { toast("All copies of “" + book.title + "” are out.", "bad"); return; }
+    const loan = {
+      id: uid("loan"), bookId: bookId, student: st.admission_no,
+      borrowedAt: isoToday(), dueAt: addDays(isoToday(), A.LOAN_DAYS), returnedAt: null,
+      createdAt: new Date().toISOString()
+    };
+    await DB.put("loans", loan);
+    S.loanStudent = null;
+    S.filters.loanq = "";
+    await refresh();
+    toast("“" + book.title + "” lent to " + st.name + ". Due " + fmtDate(loan.dueAt) + ".", "ok");
+  }
+
+  async function returnLoan(loanId) {
+    const loan = S.loans.find(function (l) { return l.id === loanId; });
+    if (!loan) return;
+    if (loan.returnedAt) { toast("This loan was already returned.", "warn"); return; }
+    const b = bookById(loan.bookId);
+    loan.returnedAt = isoToday();
+    await DB.put("loans", loan);
+    await refresh();
+    toast("“" + (b ? b.title : loan.bookId) + "” returned by " + studentName(loan.student) + ".", "ok");
+  }
+
+  /* ------------------------------------------------------------
+     Teacher — Students (register, import, export)
+     ------------------------------------------------------------ */
+  function viewTeacherStudents() {
+    const q = (S.filters.sq || "").trim().toLowerCase();
+    const rows = S.students.filter(function (s) {
+      if (!q) return true;
+      return String(s.name).toLowerCase().indexOf(q) >= 0 || String(s.admission_no).toLowerCase().indexOf(q) >= 0 || String(s.grade || "").toLowerCase().indexOf(q) >= 0;
+    });
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Students</h2>' +
+        '<p class="page-sub">' + S.students.length + " students. <b>admission_no</b> is the key used when importing from and exporting to your student-management system.</p></div>" +
+        '<div class="page-head-actions"><button type="button" class="btn" data-action="add-student">+ Add student</button>' +
+        '<button type="button" class="btn btn-ghost" data-action="open-import">⬆ Import CSV/JSON</button></div></div>' +
+      '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">⬇</span>Export records</h3>' +
+        '<div class="row">' +
+          '<button type="button" class="btn btn-sm btn-subtle" data-action="export" data-kind="json">Everything (JSON)</button>' +
+          '<button type="button" class="btn btn-sm btn-subtle" data-action="export" data-kind="students">Students CSV</button>' +
+          '<button type="button" class="btn btn-sm btn-subtle" data-action="export" data-kind="loans">Loans CSV</button>' +
+          '<button type="button" class="btn btn-sm btn-subtle" data-action="export" data-kind="reading">Reading CSV</button>' +
+          '<button type="button" class="btn btn-sm btn-subtle" data-action="export" data-kind="challenges">Challenges CSV</button>' +
+          '<button type="button" class="btn btn-sm btn-subtle" data-action="export" data-kind="scores">Quiz scores CSV</button>' +
+          '<button type="button" class="btn btn-sm btn-subtle" data-action="export" data-kind="reports">Reports CSV</button>' +
+        "</div></div>" +
+        '<p class="small muted" style="margin:0">Exports are keyed by admission_no so they can be matched back in the student-management system. Nothing leaves this device until you press an export button.</p>' +
+      "</div>" +
+      '<div class="toolbar mt"><div class="search-box"><input type="search" id="sq" value="' + esc(S.filters.sq) + '" placeholder="Search students"></div></div>' +
+      '<div class="table-wrap"><table><thead><tr><th>Admission no</th><th>Name</th><th>Grade</th><th class="num">Books out</th><th class="num">Finished</th><th class="num">Quiz avg</th><th></th></tr></thead><tbody>' +
+      (rows.length ? rows.map(function (s) {
+        const out = activeLoans().filter(function (l) { return l.student === s.admission_no; }).length;
+        const finished = booksFinishedBy(s.admission_no, null, null).size;
+        const sc = S.scores.filter(function (x) { return x.student === s.admission_no; });
+        const avg = sc.length ? Math.round(sc.reduce(function (n, x) { return n + x.percent; }, 0) / sc.length) : null;
+        return "<tr><td><b>" + esc(s.admission_no) + "</b></td><td>" + esc(s.name) + "</td><td>" + esc(s.grade || "—") + "</td>" +
+          '<td class="num">' + out + '</td><td class="num">' + finished + '</td><td class="num">' + (avg == null ? "—" : avg + "%") + "</td>" +
+          '<td class="num nowrap"><button type="button" class="btn btn-sm btn-ghost" data-action="edit-student" data-student="' + esc(s.admission_no) + '">Edit</button> ' +
+          '<button type="button" class="btn btn-sm btn-ghost" data-action="delete-student" data-student="' + esc(s.admission_no) + '">Delete</button></td></tr>';
+      }).join("") : '<tr><td colspan="7" class="muted">No students yet. Add one or import a CSV file.</td></tr>') +
+      "</tbody></table></div>";
+  }
+
+  function openStudentModal(admissionNo) {
+    const s = admissionNo ? studentById(admissionNo) : null;
+    openModal({
+      title: s ? "Edit student" : "Add a student",
+      sub: s ? "Admission number stays the same so records stay linked." : "No student-management import needed — you can register children directly.",
+      body: '<form id="studentForm" data-form="save-student">' +
+        '<input type="hidden" name="editing" value="' + (s ? "1" : "") + '">' +
+        '<div class="form-grid">' +
+          '<div><label for="stNo">Admission no *</label><input type="text" id="stNo" name="admission_no" required maxlength="40" value="' + esc(s ? s.admission_no : "") + '"' + (s ? " readonly" : "") + ' placeholder="ACS-2026-007"></div>' +
+          '<div><label for="stName">Full name *</label><input type="text" id="stName" name="name" required maxlength="80" value="' + esc(s ? s.name : "") + '" placeholder="Aisha Nakato"></div>' +
+          '<div><label for="stGrade">Grade</label><select id="stGrade" name="grade">' +
+            ["KG", "P1", "P2", "P3", "P4", "P5", "P6", "P7"].map(function (g) {
+              return '<option' + (s && s.grade === g ? " selected" : "") + ">" + g + "</option>";
+            }).join("") + "</select></div>" +
+        "</div></form>",
+      footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+        '<button type="submit" form="studentForm" class="btn">' + (s ? "Save changes" : "Add student") + "</button>"
+    });
+  }
+
+  function openImportModal() {
+    openModal({
+      title: "Import students",
+      sub: "Bring a class list from your student-management system.",
+      wide: true,
+      body: '<div class="notice blue">📄 <div>Accepted: <b>CSV</b> or <b>JSON</b>. Each row needs <b>admission_no</b> and <b>name</b>; <b>grade</b> is optional. Rows with an existing admission_no update that student.</div></div>' +
+        '<div class="mt"><label for="importFile">Choose a file</label><input type="file" id="importFile" accept=".csv,.json,text/csv,application/json"></div>' +
+        '<div class="mt"><label for="importText">…or paste CSV / JSON here</label>' +
+          '<textarea id="importText" rows="7" placeholder="admission_no,name,grade&#10;ACS-2026-010,Esther Adongo,P2&#10;ACS-2026-011,Samuel Kigongo,P5"></textarea></div>' +
+        '<p class="field-hint mt">CSV example: <code>admission_no,name,grade</code>. JSON example: <code>[{"admission_no":"ACS-001","name":"Aisha","grade":"P3"}]</code></p>',
+      footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+        '<button type="button" class="btn" data-action="run-import">Import students</button>'
+    });
+    const file = $("#importFile");
+    if (file) {
+      file.addEventListener("change", function () {
+        const f = file.files && file.files[0];
+        if (!f) return;
+        const reader = new FileReader();
+        reader.onload = function () {
+          const ta = $("#importText");
+          if (ta) ta.value = String(reader.result || "");
+          toast("Loaded " + f.name + " — press Import students.", "ok");
+        };
+        reader.readAsText(f);
+      });
+    }
+  }
+
+  function parseCSV(text) {
+    const rows = [];
+    let row = [], field = "", inQuotes = false;
+    const src = String(text).replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+    for (let i = 0; i < src.length; i++) {
+      const ch = src.charAt(i);
+      if (inQuotes) {
+        if (ch === '"') {
+          if (src.charAt(i + 1) === '"') { field += '"'; i++; }
+          else inQuotes = false;
+        } else field += ch;
+      } else if (ch === '"') {
+        inQuotes = true;
+      } else if (ch === ",") {
+        row.push(field); field = "";
+      } else if (ch === "\n") {
+        row.push(field); field = "";
+        if (row.some(function (c) { return String(c).trim() !== ""; })) rows.push(row);
+        row = [];
+      } else field += ch;
+    }
+    row.push(field);
+    if (row.some(function (c) { return String(c).trim() !== ""; })) rows.push(row);
+    return rows;
+  }
+
+  function headerKey(h) {
+    return String(h || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  }
+
+  function normalizeStudentRecord(obj) {
+    const map = {};
+    Object.keys(obj || {}).forEach(function (k) { map[headerKey(k)] = obj[k]; });
+    const no = map.admissionno || map.admissionnumber || map.admission || map.studentid || map.studentno || map.id || "";
+    const name = map.name || map.studentname || map.fullname || map.pupilname || "";
+    const grade = map.grade || map.class || map.level || map.section || "";
+    return {
+      admission_no: String(no || "").trim(),
+      name: String(name || "").trim(),
+      grade: String(grade || "").trim()
+    };
+  }
+
+  function parseStudentImport(text) {
+    const raw = String(text || "").trim();
+    if (!raw) return { rows: [], errors: ["Nothing to import."] };
+    let objects = [];
+    const errors = [];
+    if (raw.charAt(0) === "[" || raw.charAt(0) === "{") {
+      try {
+        const data = JSON.parse(raw);
+        const arr = Array.isArray(data) ? data : (Array.isArray(data.students) ? data.students : []);
+        objects = arr;
+      } catch (e) {
+        return { rows: [], errors: ["That JSON could not be read: " + e.message] };
+      }
+    } else {
+      const rows = parseCSV(raw);
+      if (rows.length < 1) return { rows: [], errors: ["The CSV is empty."] };
+      const headers = rows[0].map(headerKey);
+      const hasHeader = headers.indexOf("admissionno") >= 0 || headers.indexOf("admissionnumber") >= 0 || headers.indexOf("studentid") >= 0;
+      const headerRow = hasHeader ? rows[0] : ["admission_no", "name", "grade"];
+      rows.slice(hasHeader ? 1 : 0).forEach(function (cells) {
+        const obj = {};
+        headerRow.forEach(function (h, i) { obj[h] = cells[i]; });
+        objects.push(obj);
+      });
+    }
+    const seen = {};
+    const cleaned = [];
+    objects.forEach(function (o, i) {
+      const rec = normalizeStudentRecord(o);
+      if (!rec.admission_no || !rec.name) {
+        if (errors.length < 4) errors.push("Row " + (i + 1) + " skipped: admission_no and name are required.");
+        return;
+      }
+      if (seen[rec.admission_no]) return;
+      seen[rec.admission_no] = true;
+      cleaned.push(rec);
+    });
+    return { rows: cleaned, errors: errors };
+  }
+
+  async function runStudentImport() {
+    const ta = $("#importText");
+    const parsed = parseStudentImport(ta ? ta.value : "");
+    closeModal();
+    if (!parsed.rows.length) {
+      toast(parsed.errors[0] || "No valid students found.", "bad");
+      return;
+    }
+    const existing = {};
+    S.students.forEach(function (s) { existing[s.admission_no] = s; });
+    let added = 0, updated = 0;
+    const records = parsed.rows.map(function (r) {
+      if (existing[r.admission_no]) { updated++; return Object.assign({}, existing[r.admission_no], { name: r.name, grade: r.grade || existing[r.admission_no].grade }); }
+      added++;
+      return { admission_no: r.admission_no, name: r.name, grade: r.grade, createdAt: new Date().toISOString() };
+    });
+    await DB.bulkPut("students", records);
+    await refresh();
+    toast("Imported: " + added + " new, " + updated + " updated.", "ok");
+    if (parsed.errors.length) toast(parsed.errors[0], "warn");
+  }
+
+  /* ------------------------------------------------------------
+     Teacher — Challenges
+     ------------------------------------------------------------ */
+  function viewTeacherChallenges() {
+    const today = isoToday();
+    const cards = S.challenges.slice().sort(function (a, b) { return String(b.start).localeCompare(String(a.start)); }).map(function (c) {
+      const audience = S.students.filter(function (s) { return c.grade === "All" || !c.grade || s.grade === c.grade; });
+      const achieved = audience.filter(function (s) { return challengeProgress(s.admission_no, c) >= c.goal; });
+      const active = inRange(today, c.start, c.end);
+      return '<div class="panel">' +
+        '<div class="row-between"><div><h3 class="panel-title">' + esc(c.title) + "</h3>" +
+          '<p class="small muted" style="margin:4px 0 0">' + fmtDate(c.start) + " – " + fmtDate(c.end) +
+          " · goal " + c.goal + " books · " + esc(c.grade || "All") + "</p></div>" +
+          '<span class="chip ' + (active ? "ok" : "") + '">' + (active ? "Running" : "Ended") + "</span></div>" +
+        '<div class="progress-row mt"><span>' + achieved.length + " of " + audience.length + " students reached the goal</span><span>" + (audience.length ? Math.round(achieved.length / audience.length * 100) : 0) + "%</span></div>" +
+        '<div class="progress"><div class="progress-bar gold" style="width:' + (audience.length ? Math.round(achieved.length / audience.length * 100) : 0) + '%"></div></div>' +
+        '<div class="row mt"><span class="badge-earned">' + esc(c.badge || "Badge") + "</span>" +
+          '<button type="button" class="btn btn-sm btn-ghost" data-action="edit-challenge" data-challenge="' + esc(c.id) + '">Edit</button>' +
+          '<button type="button" class="btn btn-sm btn-ghost" data-action="delete-challenge" data-challenge="' + esc(c.id) + '">Delete</button></div>' +
+        '<p class="field-hint mt">' + esc(c.note || "") + "</p>" +
+        (achieved.length ? '<div class="pill-list mt">' + achieved.slice(0, 10).map(function (s) { return '<span class="chip warn">' + esc(s.name) + "</span>"; }).join("") + "</div>" : "") +
+        "</div>";
+    }).join("");
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Challenges</h2>' +
+        '<p class="page-sub">A challenge counts <b>different finished books</b> (reading logs marked finished and e-books marked read) inside its dates.</p></div>' +
+        '<div class="page-head-actions"><button type="button" class="btn" data-action="new-challenge">+ New challenge</button></div></div>' +
+      (cards ? '<div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr))">' + cards + "</div>"
+        : emptyState("🏅", "No challenges yet. Create one, for example “Read 5 books this month”."));
+  }
+
+  function openChallengeModal(id) {
+    const c = id ? S.challenges.find(function (x) { return x.id === id; }) : null;
+    const today = isoToday();
+    openModal({
+      title: c ? "Edit challenge" : "New reading challenge",
+      sub: "Students see the progress bar and earn the badge automatically.",
+      body: '<form id="challengeForm" data-form="save-challenge">' +
+        '<input type="hidden" name="id" value="' + esc(c ? c.id : "") + '">' +
+        '<div class="form-grid">' +
+          '<div class="full"><label for="chTitle">Title *</label><input type="text" id="chTitle" name="title" required maxlength="100" value="' + esc(c ? c.title : "Read 5 books this month") + '"></div>' +
+          '<div><label for="chGoal">Books to finish *</label><input type="number" id="chGoal" name="goal" min="1" max="100" required value="' + (c ? c.goal : 5) + '"></div>' +
+          '<div><label for="chStart">Start</label><input type="date" id="chStart" name="start" value="' + (c ? c.start : monthStart(today)) + '"></div>' +
+          '<div><label for="chEnd">End</label><input type="date" id="chEnd" name="end" value="' + (c ? c.end : monthEnd(today)) + '"></div>' +
+          '<div><label for="chGrade">Who</label><select id="chGrade" name="grade">' +
+            ["All", "KG", "P1", "P2", "P3", "P4", "P5", "P6", "P7"].map(function (g) {
+              return '<option' + (c && c.grade === g ? " selected" : "") + ">" + g + "</option>";
+            }).join("") + "</select></div>" +
+          '<div><label for="chBadge">Badge name</label><input type="text" id="chBadge" name="badge" maxlength="60" value="' + esc(c ? c.badge : "⭐ Super Reader") + '"></div>' +
+          '<div class="full"><label for="chNote">Note for students</label><input type="text" id="chNote" name="note" maxlength="160" value="' + esc(c ? c.note : "Finish 5 different books before the month ends.") + '"></div>' +
+        "</div></form>",
+      footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+        '<button type="submit" form="challengeForm" class="btn">' + (c ? "Save challenge" : "Create challenge") + "</button>"
+    });
+  }
+
+  async function saveChallenge(data) {
+    const goal = Number(data.goal) || 1;
+    const start = data.start || monthStart(isoToday());
+    const end = data.end || monthEnd(isoToday());
+    if (end < start) { toast("The end date must be after the start date.", "bad"); return; }
+    const existing = data.id ? S.challenges.find(function (c) { return c.id === data.id; }) : null;
+    const record = {
+      id: existing ? existing.id : uid("ch"),
+      title: data.title,
+      goal: goal,
+      start: start,
+      end: end,
+      grade: data.grade || "All",
+      badge: data.badge || "⭐ Super Reader",
+      note: data.note || "",
+      createdAt: existing ? existing.createdAt : new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    };
+    await DB.put("challenges", record);
+    closeModal();
+    await refresh();
+    toast(existing ? "Challenge updated." : "Challenge created.", "ok");
+  }
+
+  /* ------------------------------------------------------------
+     Teacher — Quizzes
+     ------------------------------------------------------------ */
+  function viewTeacherQuizzes() {
+    const q = S.filters.quizq.trim().toLowerCase();
+    const rows = S.books.filter(function (b) {
+      if (!q) return true;
+      return String(b.title).toLowerCase().indexOf(q) >= 0 || String(b.id).toLowerCase().indexOf(q) >= 0;
+    });
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Quizzes</h2>' +
+        '<p class="page-sub">Each quiz has 3–5 multiple-choice questions and must be answerable from the book itself. E-book quizzes are built in; paper-book quizzes are written by the teacher.</p></div></div>' +
+      '<div class="toolbar"><div class="search-box"><input type="search" id="quizq" value="' + esc(S.filters.quizq) + '" placeholder="Search a book to edit its quiz"></div></div>' +
+      '<div class="table-wrap"><table><thead><tr><th>Book</th><th>Category</th><th>Type</th><th class="num">Questions</th><th></th></tr></thead><tbody>' +
+      (rows.length ? rows.map(function (b) {
+        const quiz = quizFor(b.id);
+        return "<tr><td><div class=\"cell-title\">" + esc(b.title) + '</div><div class="cell-sub">' + esc(b.id) + "</div></td>" +
+          "<td>" + categoryChip(b.category) + "</td>" +
+          "<td>" + (isEbook(b) ? '<span class="chip eb">E-book</span>' : '<span class="chip">Paper</span>') + "</td>" +
+          '<td class="num">' + (quiz ? '<span class="chip ok">' + quiz.questions.length + "</span>" : '<span class="chip">none</span>') + "</td>" +
+          '<td class="num"><button type="button" class="btn btn-sm btn-ghost" data-action="edit-quiz" data-book="' + esc(b.id) + '">' + (quiz ? "Edit quiz" : "Create quiz") + "</button></td></tr>";
+      }).join("") : '<tr><td colspan="5" class="muted">No books match.</td></tr>') +
+      "</tbody></table></div>";
+  }
+
+  let quizDraft = null;
+
+  function openQuizEditor(bookId) {
+    const b = bookById(bookId);
+    if (!b) return;
+    const existing = quizFor(bookId);
+    quizDraft = {
+      bookId: bookId,
+      questions: existing ? JSON.parse(JSON.stringify(existing.questions)) : []
+    };
+    if (!quizDraft.questions.length) quizDraft.questions.push(emptyQuestion());
+    renderQuizEditor();
+  }
+
+  function emptyQuestion() {
+    return { q: "", options: ["", "", "", ""], answer: 0, explain: "", level: 2, concept: "", hint: "" };
+  }
+
+  function renderQuizEditor() {
+    if (!quizDraft) return;
+    const b = bookById(quizDraft.bookId);
+    const body = '<div class="notice blue">📝 <div>Write questions using only what is inside “' + esc(b.title) + '”. Students see the explanation after every answer.</div></div>' +
+      '<div id="quizEditorBlocks" class="mt">' + quizDraft.questions.map(function (qq, i) {
+        return '<div class="panel" style="margin-bottom:12px;padding:14px" data-qblock="' + i + '">' +
+          '<div class="row-between"><b>Question ' + (i + 1) + "</b>" +
+            '<button type="button" class="btn btn-sm btn-ghost" data-action="quiz-del-q" data-i="' + i + '">Remove</button></div>' +
+          '<div class="mt"><label>Question text</label><input type="text" data-qfield="q" data-i="' + i + '" value="' + esc(qq.q) + '" placeholder="What does Nia put the seed in?"></div>' +
+          '<div class="form-grid mt">' + qq.options.map(function (opt, oi) {
+            return '<div><label>Option ' + "ABCD"[oi] + (qq.answer === oi ? " · correct" : "") + "</label>" +
+              '<input type="text" data-qfield="opt' + oi + '" data-i="' + i + '" value="' + esc(opt) + '" placeholder="Option ' + "ABCD"[oi] + '"></div>';
+          }).join("") + "</div>" +
+          '<div class="form-grid mt">' +
+            '<div><label>Correct answer</label><select data-qfield="answer" data-i="' + i + '">' +
+              [0, 1, 2, 3].map(function (n) { return '<option value="' + n + '"' + (qq.answer === n ? " selected" : "") + ">" + "ABCD"[n] + "</option>"; }).join("") +
+            "</select></div>" +
+            '<div><label>Level</label><select data-qfield="level" data-i="' + i + '">' +
+              [1, 2, 3].map(function (n) { return '<option value="' + n + '"' + (Number(qq.level) === n ? " selected" : "") + ">Level " + n + "</option>"; }).join("") +
+            "</select></div>" +
+            '<div><label>Concept tag</label><input type="text" data-qfield="concept" data-i="' + i + '" value="' + esc(qq.concept || "") + '" placeholder="e.g. setting"></div>' +
+          "</div>" +
+          '<div class="mt"><label>Hint (shown when the answer is wrong)</label><input type="text" data-qfield="hint" data-i="' + i + '" value="' + esc(qq.hint || "") + '" placeholder="Look at page 2."></div>' +
+          '<div class="mt"><label>Explanation (quotes or points to the page)</label><input type="text" data-qfield="explain" data-i="' + i + '" value="' + esc(qq.explain || "") + '" placeholder="Page 2 says, …"></div>' +
+          "</div>";
+      }).join("") + "</div>" +
+      '<button type="button" class="btn btn-ghost btn-sm" data-action="quiz-add-q">+ Add question</button>' +
+      '<p class="field-hint mt">Aim for 3–5 questions. Levels 1–3 feed the adaptive practice (1 = recall, 3 = thinking).</p>';
+    const modal = $("#modalRoot .modal");
+    const footer = '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+      '<button type="button" class="btn" data-action="save-quiz">Save quiz</button>';
+    if (modal) {
+      const scroll = modal.scrollTop;
+      modal.innerHTML = '<div class="modal-head"><div><h3>Quiz · ' + esc(b.title) + '</h3>' +
+        '<p class="modal-sub">Questions must come from the book’s own text.</p></div>' +
+        '<button type="button" class="modal-close" data-action="close-modal" aria-label="Close">✕</button></div>' +
+        body + '<div class="modal-actions">' + footer + "</div>";
+      modal.scrollTop = scroll;
+    } else {
+      openModal({ title: "Quiz · " + b.title, sub: "Questions must come from the book’s own text.", wide: true, body: body, footer: footer });
+    }
+  }
+
+  function collectQuizDraft() {
+    if (!quizDraft) return;
+    quizDraft.questions = quizDraft.questions.map(function (qq, i) {
+      const get = function (field) {
+        const el = document.querySelector('[data-qfield="' + field + '"][data-i="' + i + '"]');
+        return el ? el.value : "";
+      };
+      return {
+        q: get("q"),
+        options: [get("opt0"), get("opt1"), get("opt2"), get("opt3")],
+        answer: Number(get("answer")) || 0,
+        explain: get("explain"),
+        hint: get("hint"),
+        concept: get("concept"),
+        level: Number(get("level")) || 2
+      };
+    });
+  }
+
+  async function saveQuizDraft() {
+    collectQuizDraft();
+    if (!quizDraft) return;
+    const qs = quizDraft.questions.filter(function (q) { return q.q.trim(); });
+    if (!qs.length) { toast("Add at least one question.", "bad"); return; }
+    if (qs.length < 3) { toast("A quiz needs at least 3 questions.", "bad"); return; }
+    for (let i = 0; i < qs.length; i++) {
+      const q = qs[i];
+      if (q.options.some(function (o) { return !String(o).trim(); })) {
+        toast("Question " + (i + 1) + " needs all four options.", "bad");
+        return;
+      }
+      if (!q.explain.trim()) { toast("Question " + (i + 1) + " needs an explanation.", "bad"); return; }
+    }
+    if (qs.length > 5) toast("More than 5 questions — students will only see the first 5 in a quiz.", "warn");
+    const b = bookById(quizDraft.bookId);
+    await DB.put("quizzes", {
+      bookId: quizDraft.bookId,
+      title: b ? b.title : quizDraft.bookId,
+      questions: qs,
+      source: isEbook(b) ? "teacher-edited" : "teacher",
+      updatedAt: new Date().toISOString()
+    });
+    quizDraft = null;
+    closeModal();
+    await refresh();
+    toast("Quiz saved.", "ok");
+  }
+
+  /* ------------------------------------------------------------
+     Teacher — Progress tracker
+     ------------------------------------------------------------ */
+  function viewTeacherProgress() {
+    const bookId = S.filters.trackerBook || (quizFor(A.EBOOKS[0].id) ? A.EBOOKS[0].id : (S.books[0] && S.books[0].id));
+    const book = bookById(bookId);
+    const rows = S.students.map(function (s) {
+      const best = bestScore(s.admission_no, bookId);
+      const attempts = S.scores.filter(function (x) { return x.student === s.admission_no && x.bookId === bookId; }).length;
+      const rep = reportFor(s.admission_no, bookId);
+      return { s: s, best: best, attempts: attempts, report: rep };
+    });
+    const quizDone = rows.filter(function (r) { return r.best; }).length;
+    const reportDone = rows.filter(function (r) { return r.report; }).length;
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Quiz &amp; Report Tracker</h2>' +
+        '<p class="page-sub">See, book by book, who has taken the quiz and who has written a short book report.</p></div></div>' +
+      '<div class="toolbar"><div style="flex:1 1 300px"><label for="trackerBook">Book</label><select id="trackerBook" data-change="tracker-book">' +
+        S.books.map(function (b) {
+          return '<option value="' + esc(b.id) + '"' + (b.id === bookId ? " selected" : "") + ">" + esc(b.title) + (quizFor(b.id) ? " · quiz ✓" : "") + "</option>";
+        }).join("") + "</select></div>" +
+        '<button type="button" class="btn btn-ghost" data-action="export" data-kind="scores">Export quiz scores</button></div>' +
+      (book ? '<div class="stat-grid">' +
+        '<div class="stat"><div class="stat-label">Quiz completed</div><div class="stat-value">' + quizDone + "<small>/" + rows.length + "</small></div></div>" +
+        '<div class="stat"><div class="stat-label">Reports written</div><div class="stat-value">' + reportDone + "<small>/" + rows.length + "</small></div></div>" +
+        '<div class="stat"><div class="stat-label">Quiz questions</div><div class="stat-value">' + (quizFor(bookId) ? quizFor(bookId).questions.length : 0) + "</div></div>" +
+      "</div>"
+        : '<div class="notice">Add a book first.</div>') +
+      '<div class="table-wrap"><table><thead><tr><th>Student</th><th>Grade</th><th>Quiz</th><th>Best score</th><th>Attempts</th><th>Book report</th><th></th></tr></thead><tbody>' +
+      rows.map(function (r) {
+        return "<tr><td><div class=\"cell-title\">" + esc(r.s.name) + '</div><div class="cell-sub">' + esc(r.s.admission_no) + "</div></td>" +
+          "<td>" + esc(r.s.grade || "—") + "</td>" +
+          "<td>" + (r.best ? '<span class="chip ok">Done</span>' : '<span class="chip">Not yet</span>') + "</td>" +
+          "<td>" + (r.best ? r.best.score + "/" + r.best.total + " (" + r.best.percent + "%)" : "—") + "</td>" +
+          '<td class="num">' + r.attempts + "</td>" +
+          "<td>" + (r.report ? '<span class="chip warn">Written ' + fmtDate(r.report.date) + "</span>" : '<span class="chip">—</span>') + "</td>" +
+          '<td class="num">' + (r.report ? '<button type="button" class="btn btn-sm btn-ghost" data-action="view-report" data-student="' + esc(r.s.admission_no) + '" data-book="' + esc(bookId) + '">Read</button>' : "") + "</td></tr>";
+      }).join("") +
+      "</tbody></table></div>";
+  }
+
+  /* ------------------------------------------------------------
+     Teacher — Settings
+     ------------------------------------------------------------ */
+  function viewTeacherSettings() {
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Settings</h2>' +
+        '<p class="page-sub">App information, backup and data controls.</p></div></div>' +
+      '<div class="split"><div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">ℹ️</span>This app</h3></div>' +
+        '<div class="stack" style="gap:8px">' +
+          '<div class="row-between"><span class="muted">Version</span><b>v' + A.APP_VERSION + "</b></div>" +
+          '<div class="row-between"><span class="muted">Books</span><b>' + S.books.length + " titles · " + bookCopiesTotal() + " paper copies</b></div>" +
+          '<div class="row-between"><span class="muted">Students</span><b>' + S.students.length + "</b></div>" +
+          '<div class="row-between"><span class="muted">Loans / reading / scores / reports</span><b>' + S.loans.length + " / " + S.reading.length + " / " + S.scores.length + " / " + S.reports.length + "</b></div>" +
+          '<div class="row-between"><span class="muted">Storage</span><span class="chip ' + (memMode ? "bad" : "ok") + '">' + (memMode ? "Preview memory only" : "IndexedDB amen-library-db") + "</span></div>" +
+          '<div class="row-between"><span class="muted">Offline app shell</span><span class="chip ' + ("serviceWorker" in navigator ? "ok" : "") + '">' + ("serviceWorker" in navigator ? "Service worker ready" : "Not available") + "</span></div>" +
+        "</div>" +
+        '<div class="divider"></div>' +
+        '<h3 class="panel-title"><span class="emoji">💾</span>Full backup</h3>' +
+        '<p class="small muted mt">One JSON file with every book, student, loan, reading log, challenge, quiz, score and report. Use this before changing devices.</p>' +
+        '<button type="button" class="btn btn-subtle" data-action="export" data-kind="backup">Download full backup</button>' +
+      "</div>" +
+      '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🔐</span>Privacy</h3></div>' +
+        '<p class="small">Children’s records never leave this device on their own. There is no server, no account and no external AI call. A teacher decides when to export. Keep the device and its backups safe.</p>' +
+        '<div class="divider"></div>' +
+        '<h3 class="panel-title"><span class="emoji">🧹</span>Erase all data</h3>' +
+        '<p class="small muted mt">Deletes every book, student, loan, reading log, challenge, quiz, score and report on this device. Export a backup first — this cannot be undone.</p>' +
+        '<button type="button" class="btn btn-danger" data-action="erase-data">Erase all data…</button>' +
+      "</div></div>";
+  }
+  /* ------------------------------------------------------------
+     Quiz engine (student)
+     ------------------------------------------------------------ */
+  let QZ = null;
+
+  async function takeQuiz(bookId) {
+    const quiz = quizFor(bookId);
+    if (!quiz || !quiz.questions.length) {
+      toast("There is no quiz for this book yet.", "warn");
+      return;
+    }
+    await requireStudent(function () {
+      const questions = quiz.questions.slice(0, 5).map(function (q, i) { return Object.assign({}, q, { i: i }); });
+      QZ = { bookId: bookId, title: quiz.title, questions: questions, idx: 0, score: 0, answers: [], feedback: null };
+      renderQuiz();
+    });
+  }
+
+  function closeQuiz() {
+    QZ = null;
+    const el = $("#quizOverlay");
+    if (el) el.remove();
+    document.body.style.overflow = S.reader ? "hidden" : "";
+    refresh();
+  }
+
+  function renderQuiz() {
+    let old = $("#quizOverlay");
+    if (old) old.remove();
+    if (!QZ) return;
+    const wrap = document.createElement("div");
+    wrap.id = "quizOverlay";
+    wrap.className = "quiz-overlay";
+    const q = QZ.questions[QZ.idx];
+    let inner;
+    if (!q) {
+      const percent = Math.round(QZ.score / QZ.questions.length * 100);
+      const emoji = percent >= 80 ? "🏆" : percent >= 50 ? "🌟" : "📖";
+      inner = '<div class="quiz-card"><div class="quiz-result">' +
+        '<div class="result-emoji">' + emoji + "</div>" +
+        '<div class="result-score">' + QZ.score + " / " + QZ.questions.length + "</div>" +
+        "<p class=\"muted\">" + percent + "% correct · saved for " + esc(studentName(S.student)) + "</p>" +
+        '<p class="small muted">Every answer is explained in the book. Read the pages again and try to beat your score.</p>' +
+        '<div class="row" style="justify-content:center;margin-top:16px">' +
+          '<button type="button" class="btn" data-action="quiz-close">Done</button>' +
+          '<button type="button" class="btn btn-ghost" data-action="quiz-retry" data-book="' + esc(QZ.bookId) + '">Try again</button>' +
+        "</div></div></div>";
+    } else {
+      const answered = !!QZ.feedback;
+      inner = '<div class="quiz-card">' +
+        '<div class="quiz-progress"><span class="small muted nowrap">Question ' + (QZ.idx + 1) + " of " + QZ.questions.length + "</span>" +
+          '<div class="progress"><div class="progress-bar" style="width:' + Math.round(QZ.idx / QZ.questions.length * 100) + '%"></div></div>' +
+          '<span class="small muted nowrap">' + QZ.score + " correct</span></div>" +
+        '<p class="tiny muted" style="margin:0">' + esc(QZ.title) + "</p>" +
+        '<div class="quiz-q">' + esc(q.q) + "</div>" +
+        '<div class="options">' + q.options.map(function (opt, i) {
+          let cls = "option";
+          if (answered) {
+            if (i === q.answer) cls += " correct";
+            else if (i === QZ.feedback.chosen) cls += " wrong";
+          }
+          return '<button type="button" class="' + cls + '" data-action="quiz-answer" data-i="' + i + '"' + (answered ? " disabled" : "") + ">" +
+            '<span class="opt-letter">' + "ABCD"[i] + "</span><span>" + esc(opt) + "</span></button>";
+        }).join("") + "</div>" +
+        (answered
+          ? '<div class="explain"><b>' + (QZ.feedback.correct ? "Correct! 🎉" : "Not quite. 💡") + "</b> " + esc(q.explain || "") + "</div>" +
+            '<div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-action="quiz-next">' +
+            (QZ.idx + 1 >= QZ.questions.length ? "See my score" : "Next question") + " →</button></div>"
+          : "") +
+        '<p class="field-hint mt">Quiz questions come from this book only.</p>' +
+        "</div>";
+    }
+    wrap.innerHTML = inner;
+    document.body.appendChild(wrap);
+    document.body.style.overflow = "hidden";
+  }
+
+  async function quizAnswer(i) {
+    if (!QZ || QZ.feedback) return;
+    const q = QZ.questions[QZ.idx];
+    const correct = i === q.answer;
+    if (correct) QZ.score += 1;
+    QZ.feedback = { chosen: i, correct: correct };
+    renderQuiz();
+  }
+
+  async function quizNext() {
+    if (!QZ) return;
+    QZ.idx += 1;
+    QZ.feedback = null;
+    if (QZ.idx >= QZ.questions.length) {
+      renderQuiz();
+      const record = {
+        id: uid("score"),
+        student: S.student,
+        bookId: QZ.bookId,
+        score: QZ.score,
+        total: QZ.questions.length,
+        percent: Math.round(QZ.score / QZ.questions.length * 100),
+        date: isoToday(),
+        mode: "quiz",
+        createdAt: new Date().toISOString()
+      };
+      await DB.put("scores", record);
+      S.scores.push(record);
+    } else {
+      renderQuiz();
+    }
+  }
+
+  /* ------------------------------------------------------------
+     Adaptive practice
+     ------------------------------------------------------------ */
+  function startPractice() {
+    const e = tutorBook();
+    const quiz = quizFor(e.id);
+    if (!quiz || !quiz.questions.length) { toast("No questions for this book yet.", "warn"); return; }
+    const questions = quiz.questions.map(function (q, i) { return Object.assign({}, q, { i: i }); });
+    S.tutor.practice = {
+      bookId: e.id, questions: questions, level: 1, used: [], current: null,
+      feedback: null, retry: null, correct: 0, total: 0, done: false
+    };
+    S.tutor.practice.current = pickPracticeQuestion(1);
+    render();
+  }
+
+  function pickPracticeQuestion(preferLevel) {
+    const pr = S.tutor.practice;
+    if (!pr) return null;
+    const unused = pr.questions.filter(function (q) { return pr.used.indexOf(q.i) < 0; });
+    if (!unused.length) return null;
+    const exact = unused.filter(function (q) { return Number(q.level || 2) === preferLevel; });
+    const pool = exact.length ? exact : unused;
+    return pool[Math.floor(Math.random() * pool.length)];
+  }
+
+  function practiceAnswer(i) {
+    const pr = S.tutor.practice;
+    if (!pr || !pr.current || pr.feedback) return;
+    const q = pr.current;
+    const correct = i === q.answer;
+    pr.feedback = { chosen: i, correct: correct };
+    pr.used.push(q.i);
+    pr.total += 1;
+    if (correct) {
+      pr.correct += 1;
+      pr.level = Math.min(3, pr.level + 1);
+      pr.retry = null;
+    } else {
+      const similar = pr.questions.find(function (x) {
+        return pr.used.indexOf(x.i) < 0 && x.concept && q.concept && x.concept === q.concept;
+      });
+      pr.retry = similar ? similar.i : null;
+    }
+    render();
+  }
+
+  function practiceNext() {
+    const pr = S.tutor.practice;
+    if (!pr) return;
+    if (pr.total >= 8) { pr.done = true; render(); return; }
+    let next = null;
+    if (pr.retry != null) next = pr.questions.find(function (q) { return q.i === pr.retry; });
+    if (!next) next = pickPracticeQuestion(pr.level);
+    if (!next) { pr.done = true; render(); return; }
+    pr.current = next;
+    pr.feedback = null;
+    pr.retry = null;
+    render();
+  }
+
+  /* ------------------------------------------------------------
+     Reading Helper — ask + book reports
+     ------------------------------------------------------------ */
+  function askTutor(question) {
+    const e = tutorBook();
+    const text = String(question || "").trim();
+    if (!text) return;
+    S.tutor.chat.push({ role: "user", text: text });
+    const result = askBook(e, text);
+    S.tutor.chat.push({
+      role: "bot",
+      answer: result.answer,
+      quote: result.ok ? result.quote : null,
+      page: result.ok ? result.page : null
+    });
+    S.tutor.tab = "ask";
+    render();
+    const chat = $("#tutorChat");
+    if (chat) chat.scrollTop = chat.scrollHeight;
+  }
+
+  function openReportModal(bookId) {
+    requireStudent(async function (studentNo) {
+      const b = bookById(bookId);
+      const existing = reportFor(studentNo, bookId);
+      openModal({
+        title: "Book report · " + (b ? b.title : bookId),
+        sub: "Write a few short English sentences: what happened, and what you liked.",
+        wide: true,
+        body: '<form id="reportForm" data-form="save-report">' +
+          '<input type="hidden" name="bookId" value="' + esc(bookId) + '">' +
+          '<label for="reportText">My report</label>' +
+          '<textarea id="reportText" name="text" rows="7" maxlength="1200" required placeholder="This book is about…">' + esc(existing ? existing.text : "") + "</textarea>" +
+          '<p class="field-hint mt"><span id="reportWords">0</span> words. Aim for 20–80 words.</p>' +
+          "</form>",
+        footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+          '<button type="submit" form="reportForm" class="btn">Save report</button>'
+      });
+      const ta = $("#reportText");
+      const counter = $("#reportWords");
+      const update = function () {
+        if (!counter) return;
+        const n = String(ta.value).trim().split(/\s+/).filter(Boolean).length;
+        counter.textContent = n;
+      };
+      if (ta && counter) {
+        ta.addEventListener("input", update);
+        update();
+        ta.focus();
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------
+     Import / export helpers
+     ------------------------------------------------------------ */
+  function csvEscape(value) {
+    const s = String(value == null ? "" : value);
+    return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  }
+  function toCSV(headers, rows) {
+    return "\ufeff" + [headers.map(csvEscape).join(",")].concat(rows.map(function (r) {
+      return r.map(csvEscape).join(",");
+    })).join("\r\n");
+  }
+  function download(filename, text, mime) {
+    const blob = new Blob([text], { type: mime || "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 800);
+  }
+  function stamp() { return isoToday().replace(/-/g, ""); }
+
+  function buildExport(kind) {
+    const generated = new Date().toISOString();
+    if (kind === "backup" || kind === "json") {
+      const payload = {
+        app: "amen-library",
+        app_version: A.APP_VERSION,
+        generated_at: generated,
+        students: S.students,
+        books: S.books,
+        loans: S.loans,
+        reading_logs: S.reading,
+        challenges: S.challenges,
+        quizzes: Object.keys(S.quizzes).map(function (k) { return S.quizzes[k]; }),
+        quiz_scores: S.scores,
+        book_reports: S.reports,
+        ebook_progress: Object.keys(S.progress).map(function (k) { return S.progress[k]; })
+      };
+      if (kind === "backup") return { name: "amen-library-backup-" + stamp() + ".json", text: JSON.stringify(payload, null, 2), mime: "application/json" };
+      return { name: "amen-library-data-" + stamp() + ".json", text: JSON.stringify(payload, null, 2), mime: "application/json" };
+    }
+    if (kind === "students") {
+      const rows = S.students.map(function (s) {
+        return [s.admission_no, s.name, s.grade || ""];
+      });
+      return { name: "amen-library-students-" + stamp() + ".csv", text: toCSV(["admission_no", "name", "grade"], rows), mime: "text/csv;charset=utf-8" };
+    }
+    if (kind === "loans") {
+      const rows = S.loans.slice().sort(function (a, b) { return String(a.borrowedAt).localeCompare(String(b.borrowedAt)); }).map(function (l) {
+        const b = bookById(l.bookId);
+        return [l.student, studentName(l.student), l.bookId, b ? b.title : "", l.borrowedAt, l.dueAt, l.returnedAt || "",
+          l.returnedAt ? (l.returnedAt > l.dueAt ? "returned late" : "returned") : (l.dueAt < isoToday() ? "overdue" : "on loan")];
+      });
+      return { name: "amen-library-loans-" + stamp() + ".csv", text: toCSV(["admission_no", "name", "book_id", "title", "borrowed_at", "due_at", "returned_at", "status"], rows), mime: "text/csv;charset=utf-8" };
+    }
+    if (kind === "reading") {
+      const rows = S.reading.slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); }).map(function (r) {
+        const b = bookById(r.bookId);
+        return [r.student, studentName(r.student), r.bookId, b ? b.title : "", r.date, r.pages || 0, r.minutes || 0, r.finished === false ? "no" : "yes"];
+      });
+      return { name: "amen-library-reading-" + stamp() + ".csv", text: toCSV(["admission_no", "name", "book_id", "title", "date", "pages", "minutes", "finished"], rows), mime: "text/csv;charset=utf-8" };
+    }
+    if (kind === "challenges") {
+      const rows = [];
+      S.challenges.forEach(function (c) {
+        S.students.forEach(function (s) {
+          if (c.grade && c.grade !== "All" && s.grade !== c.grade) return;
+          const progress = challengeProgress(s.admission_no, c);
+          rows.push([s.admission_no, s.name, c.title, fmtDate(c.start), fmtDate(c.end), c.goal, progress, progress >= c.goal ? "achieved" : "in progress", progress >= c.goal ? (c.badge || "") : ""]);
+        });
+      });
+      return { name: "amen-library-challenges-" + stamp() + ".csv", text: toCSV(["admission_no", "name", "challenge", "start", "end", "goal_books", "progress_books", "status", "badge"], rows), mime: "text/csv;charset=utf-8" };
+    }
+    if (kind === "scores") {
+      const rows = S.scores.slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); }).map(function (s) {
+        const b = bookById(s.bookId);
+        return [s.student, studentName(s.student), s.bookId, b ? b.title : "", s.score, s.total, s.percent, s.date, s.mode || "quiz"];
+      });
+      return { name: "amen-library-quiz-scores-" + stamp() + ".csv", text: toCSV(["admission_no", "name", "book_id", "title", "score", "total", "percent", "date", "mode"], rows), mime: "text/csv;charset=utf-8" };
+    }
+    if (kind === "reports") {
+      const rows = S.reports.slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); }).map(function (r) {
+        const b = bookById(r.bookId);
+        return [r.student, studentName(r.student), r.bookId, b ? b.title : "", r.date, (r.text || "").trim().split(/\s+/).filter(Boolean).length, (r.text || "").replace(/\s+/g, " ").trim()];
+      });
+      return { name: "amen-library-book-reports-" + stamp() + ".csv", text: toCSV(["admission_no", "name", "book_id", "title", "date", "words", "report"], rows), mime: "text/csv;charset=utf-8" };
+    }
+    return null;
+  }
+
+  function runExport(kind) {
+    const out = buildExport(kind);
+    if (!out) { toast("Nothing to export.", "warn"); return; }
+    download(out.name, out.text, out.mime);
+    toast("Exported " + out.name, "ok");
+  }
+
+  /* ------------------------------------------------------------
+     Modal helpers
+     ------------------------------------------------------------ */
+  function openModal(opts) {
+    const root = $("#modalRoot");
+    if (!root) return;
+    root.innerHTML = '<div class="modal-backdrop" data-backdrop="1">' +
+      '<div class="modal' + (opts.wide ? " wide" : "") + '" role="dialog" aria-modal="true" aria-label="' + esc(opts.title) + '">' +
+        '<div class="modal-head"><div><h3>' + esc(opts.title) + "</h3>" +
+          (opts.sub ? '<p class="modal-sub">' + opts.sub + "</p>" : "") + "</div>" +
+          '<button type="button" class="modal-close" data-action="close-modal" aria-label="Close">✕</button></div>' +
+        '<div class="modal-body">' + opts.body + "</div>" +
+        (opts.footer ? '<div class="modal-actions">' + opts.footer + "</div>" : "") +
+      "</div></div>";
+    document.body.style.overflow = "hidden";
+    const focusTarget = root.querySelector("input:not([type=hidden]), select, textarea, button");
+    if (focusTarget) setTimeout(function () { try { focusTarget.focus(); } catch (e) {} }, 30);
+  }
+
+  function closeModal() {
+    const root = $("#modalRoot");
+    if (root) root.innerHTML = "";
+    if (!S.reader && !QZ) document.body.style.overflow = "";
+    else document.body.style.overflow = "hidden";
+  }
+
+  /* ------------------------------------------------------------
+     Data mutations + refresh
+     ------------------------------------------------------------ */
+  async function refresh() {
+    await loadAll();
+    render();
+  }
+
+  async function borrowBook(bookId) {
+    await requireStudent(async function (studentNo) {
+      const book = bookById(bookId);
+      const st = studentById(studentNo);
+      if (!book || isEbook(book)) { toast("E-books do not need borrowing — just open and read.", "warn"); return; }
+      const mine = activeLoans(bookId).find(function (l) { return l.student === studentNo; });
+      if (mine) { toast("You already have this book until " + fmtDate(mine.dueAt) + ".", "warn"); return; }
+      if (copiesAvailable(book) <= 0) { toast("All copies are out. Ask the teacher when one comes back.", "bad"); return; }
+      const loan = {
+        id: uid("loan"), bookId: bookId, student: studentNo,
+        borrowedAt: isoToday(), dueAt: addDays(isoToday(), A.LOAN_DAYS), returnedAt: null,
+        createdAt: new Date().toISOString()
+      };
+      await DB.put("loans", loan);
+      await refresh();
+      toast("Borrowed “" + book.title + "”. Due back " + fmtDate(loan.dueAt) + ".", "ok");
+    });
+  }
+
+  async function addStudent(data) {
+    const no = String(data.admission_no || "").trim();
+    if (!no || !data.name) { toast("Admission number and name are required.", "bad"); return; }
+    const existing = studentById(no);
+    if (existing && !data.editing) { toast("Admission no " + no + " already exists.", "bad"); return; }
+    const record = {
+      admission_no: no,
+      name: data.name,
+      grade: data.grade || "",
+      createdAt: existing ? existing.createdAt : new Date().toISOString(),
+      updatedAt: new Date().toISOString()
+    };
+    await DB.put("students", record);
+    closeModal();
+    await refresh();
+    toast(existing ? "Student updated." : "Student added.", "ok");
+  }
+
+  async function deleteStudent(no) {
+    const st = studentById(no);
+    if (!st) return;
+    const out = activeLoans().filter(function (l) { return l.student === no; });
+    if (out.length) { toast(st.name + " still has " + out.length + " book(s) out. Return them first.", "bad"); return; }
+    openModal({
+      title: "Delete student?",
+      sub: esc(st.name) + " · " + esc(no),
+      body: '<p class="small">This removes the student and their reading logs, quiz scores, book reports and e-book progress from this device. Loan history for the library stays.</p>',
+      footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+        '<button type="button" class="btn btn-danger" data-action="confirm-delete-student" data-student="' + esc(no) + '">Delete student</button>'
+    });
+  }
+
+  async function confirmDeleteStudent(no) {
+    await DB.del("students", no);
+    const r1 = S.reading.filter(function (r) { return r.student === no; });
+    const r2 = S.scores.filter(function (r) { return r.student === no; });
+    const r3 = S.reports.filter(function (r) { return r.student === no; });
+    const r4 = Object.keys(S.progress).map(function (k) { return S.progress[k]; }).filter(function (p) { return p.student === no; });
+    for (const r of r1) await DB.del("reading", r.id);
+    for (const r of r2) await DB.del("scores", r.id);
+    for (const r of r3) await DB.del("reports", r.id);
+    for (const r of r4) await DB.del("progress", r.id);
+    if (S.student === no) { S.student = null; localStorage.removeItem("amen.student"); }
+    closeModal();
+    await refresh();
+    toast("Student removed.", "ok");
+  }
+
+  async function deleteBook(id) {
+    const b = bookById(id);
+    if (!b) return;
+    if (isEbook(b)) { toast("E-books are built into the app and cannot be deleted.", "warn"); return; }
+    const out = activeLoans(id);
+    if (out.length) { toast("“" + b.title + "” still has " + out.length + " copy out on loan.", "bad"); return; }
+    openModal({
+      title: "Delete book?",
+      sub: esc(b.title) + " · " + esc(b.id),
+      body: '<p class="small">This removes the title from the shelf and its quiz. Past loan records stay for reporting.</p>',
+      footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+        '<button type="button" class="btn btn-danger" data-action="confirm-delete-book" data-book="' + esc(id) + '">Delete book</button>'
+    });
+  }
+
+  async function confirmDeleteBook(id) {
+    await DB.del("books", id);
+    if (S.quizzes[id]) await DB.del("quizzes", id);
+    closeModal();
+    await refresh();
+    toast("Book removed.", "ok");
+  }
+
+  async function eraseAll() {
+    const input = $("#eraseConfirm");
+    if (!input || input.value.trim().toUpperCase() !== "DELETE") {
+      toast("Type DELETE to confirm.", "bad");
+      return;
+    }
+    for (const store of Object.keys(STORE_KEYS)) {
+      if (store === "meta") continue;
+      await DB.clear(store);
+    }
+    await DB.put("meta", { key: "seeded", value: true, at: new Date().toISOString() });
+    S.student = null;
+    localStorage.removeItem("amen.student");
+    closeModal();
+    await refresh();
+    toast("All data erased. The device is empty.", "ok");
+  }
+
+  /* ------------------------------------------------------------
+     Global events
+     ------------------------------------------------------------ */
+  async function handleClick(event) {
+    const el = event.target.closest ? event.target.closest("[data-action]") : null;
+    if (!el) {
+      if (event.target.classList && event.target.classList.contains("modal-backdrop")) closeModal();
+      return;
+    }
+    const action = el.getAttribute("data-action");
+    const ds = el.dataset;
+    try {
+      switch (action) {
+        case "close-modal": closeModal(); break;
+        case "toggle-mode": setMode(S.mode === "kids" ? "teacher" : "kids"); break;
+        case "go": go(ds.tab); break;
+        case "open-student-picker": openStudentPicker(); break;
+        case "pick-student": await pickStudent(ds.student); break;
+        case "lib-cat": S.filters.libcat = ds.cat; render(); break;
+        case "borrow": await borrowBook(ds.book); break;
+        case "return-loan": await returnLoan(ds.loan); break;
+        case "open-reader": openReader(ds.book); break;
+        case "reader-close": closeReader(); render(); break;
+        case "reader-prev":
+          if (S.reader && S.reader.page > 1) { S.reader.page -= 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
+          break;
+        case "reader-next": {
+          if (!S.reader) break;
+          const e = ebookById(S.reader.bookId);
+          if (e && S.reader.page < e.pages.length) { S.reader.page += 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
+          break;
+        }
+        case "reader-page":
+          if (S.reader) { S.reader.page = Number(ds.page) || 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
+          break;
+        case "reader-size":
+          S.size = ["s", "m", "l"].indexOf(ds.size) >= 0 ? ds.size : "m";
+          localStorage.setItem("amen.fontsize", S.size);
+          if (S.reader) S.reader.size = S.size;
+          renderReader();
+          break;
+        case "reader-mark-read": {
+          if (!S.reader) break;
+          await saveProgress(S.reader.bookId, { read: true, readAt: isoToday(), lastPage: S.reader.page });
+          renderReader();
+          toast("Marked as read — it counts toward your challenge.", "ok");
+          break;
+        }
+        case "take-quiz": await takeQuiz(ds.book); break;
+        case "quiz-answer": await quizAnswer(Number(ds.i)); break;
+        case "quiz-next": await quizNext(); break;
+        case "quiz-close": closeQuiz(); break;
+        case "quiz-retry": {
+          const book = ds.book;
+          closeQuiz();
+          setTimeout(function () { takeQuiz(book); }, 200);
+          break;
+        }
+        case "tutor-tab": S.tutor.tab = ds.tab; render(); break;
+        case "tutor-ask-suggestion": askTutor(ds.q); break;
+        case "practice-start": startPractice(); break;
+        case "practice-answer": practiceAnswer(Number(ds.i)); break;
+        case "practice-next": practiceNext(); break;
+        case "open-report": openReportModal(ds.book); break;
+        case "add-book": openBookModal(null); break;
+        case "edit-book": openBookModal(ds.book); break;
+        case "delete-book": await deleteBook(ds.book); break;
+        case "save-book-anyway": {
+          const pending = S.pendingBookSave;
+          S.pendingBookSave = null;
+          if (pending) await saveBook(pending);
+          break;
+        }
+        case "add-student": openStudentModal(null); break;
+        case "edit-student": openStudentModal(ds.student); break;
+        case "delete-student": await deleteStudent(ds.student); break;
+        case "confirm-delete-student": await confirmDeleteStudent(ds.student); break;
+        case "confirm-delete-book": await confirmDeleteBook(ds.book); break;
+        case "open-import": openImportModal(); break;
+        case "run-import": await runStudentImport(); break;
+        case "loan-pick-student":
+          S.loanStudent = ds.student;
+          S.filters.loanq = "";
+          render();
+          break;
+        case "clear-loan-student": S.loanStudent = null; render(); break;
+        case "lend": await lendBook(); break;
+        case "new-challenge": openChallengeModal(null); break;
+        case "edit-challenge": openChallengeModal(ds.challenge); break;
+        case "delete-challenge": {
+          const c = S.challenges.find(function (x) { return x.id === ds.challenge; });
+          if (!c) break;
+          openModal({
+            title: "Delete challenge?",
+            sub: esc(c.title),
+            body: '<p class="small">Student progress is kept as reading records; only the challenge disappears.</p>',
+            footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+              '<button type="button" class="btn btn-danger" data-action="confirm-delete-challenge" data-challenge="' + esc(c.id) + '">Delete</button>'
+          });
+          break;
+        }
+        case "confirm-delete-challenge":
+          await DB.del("challenges", ds.challenge);
+          closeModal();
+          await refresh();
+          toast("Challenge deleted.", "ok");
+          break;
+        case "edit-quiz": openQuizEditor(ds.book); break;
+        case "quiz-add-q":
+          collectQuizDraft();
+          quizDraft.questions.push(emptyQuestion());
+          renderQuizEditor();
+          break;
+        case "quiz-del-q":
+          collectQuizDraft();
+          quizDraft.questions.splice(Number(ds.i), 1);
+          if (!quizDraft.questions.length) quizDraft.questions.push(emptyQuestion());
+          renderQuizEditor();
+          break;
+        case "save-quiz": await saveQuizDraft(); break;
+        case "export": runExport(ds.kind); break;
+        case "erase-data":
+          openModal({
+            title: "Erase all data?",
+            sub: "This cannot be undone.",
+            body: '<div class="notice bad">⚠️ <div>Every book, student, loan, reading log, challenge, quiz, score and report on this device will be deleted.</div></div>' +
+              '<p class="small mt">Type <b>DELETE</b> below to confirm. Export a backup first if you might need the records.</p>' +
+              '<input type="text" id="eraseConfirm" placeholder="DELETE" autocomplete="off">',
+            footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Cancel</button>' +
+              '<button type="button" class="btn btn-danger" data-action="confirm-erase">Erase everything</button>'
+          });
+          break;
+        case "confirm-erase": await eraseAll(); break;
+        case "view-report": {
+          const rep = reportFor(ds.student, ds.book);
+          const b = bookById(ds.book);
+          openModal({
+            title: "Book report",
+            sub: esc(studentName(ds.student)) + " · " + esc(b ? b.title : ds.book),
+            wide: true,
+            body: rep ? '<div class="quote" style="font-size:1rem">' + esc(rep.text) + '<span class="quote-src">' + fmtDate(rep.date) + "</span></div>"
+              : '<p class="muted">No report yet.</p>',
+            footer: '<button type="button" class="btn btn-ghost" data-action="close-modal">Close</button>'
+          });
+          break;
+        }
+        default: break;
+      }
+    } catch (err) {
+      console.error("Action failed:", action, err);
+      toast("Something went wrong. Please try again.", "bad");
+    }
+  }
+
+  async function handleSubmit(event) {
+    const form = event.target.closest("form[data-form]");
+    if (!form) return;
+    event.preventDefault();
+    const kind = form.getAttribute("data-form");
+    const fd = new FormData(form);
+    try {
+      if (kind === "reading-log") {
+        await requireStudent(async function (studentNo) {
+          const bookId = String(fd.get("bookId") || "");
+          const book = bookById(bookId);
+          if (!book) { toast("Choose a book.", "bad"); return; }
+          const record = {
+            id: uid("read"), student: studentNo, bookId: bookId,
+            date: String(fd.get("date") || isoToday()),
+            pages: Number(fd.get("pages")) || 0,
+            minutes: Number(fd.get("minutes")) || 0,
+            finished: fd.get("finished") === "on",
+            createdAt: new Date().toISOString()
+          };
+          await DB.put("reading", record);
+          S.reading.push(record);
+          await refresh();
+          toast("Reading saved" + (record.finished ? " — well done finishing the book!" : "."), "ok");
+        });
+      } else if (kind === "save-book") {
+        const data = {
+          originalId: String(fd.get("originalId") || ""),
+          title: String(fd.get("title") || "").trim(),
+          author: String(fd.get("author") || "").trim(),
+          category: String(fd.get("category") || A.CATEGORIES[0]),
+          copies: Number(fd.get("copies")) || 1,
+          id: String(fd.get("id") || "").trim() || suggestBookId()
+        };
+        if (!data.title) { toast("A title is required.", "bad"); return; }
+        const dup = findSimilarBook(data.title, data.originalId);
+        if (dup && dup.sim > 0 && (dup.sim >= 0.84 || normalizeTitle(dup.book.title) === normalizeTitle(data.title))) {
+          showDuplicateWarning(data, dup);
+        } else {
+          await saveBook(data);
+        }
+      } else if (kind === "save-student") {
+        const editing = fd.get("editing") === "1";
+        await addStudent({
+          admission_no: String(fd.get("admission_no") || "").trim(),
+          name: String(fd.get("name") || "").trim(),
+          grade: String(fd.get("grade") || ""),
+          editing: editing
+        });
+      } else if (kind === "save-challenge") {
+        await saveChallenge({
+          id: String(fd.get("id") || ""),
+          title: String(fd.get("title") || "").trim(),
+          goal: Number(fd.get("goal")) || 1,
+          start: String(fd.get("start") || ""),
+          end: String(fd.get("end") || ""),
+          grade: String(fd.get("grade") || "All"),
+          badge: String(fd.get("badge") || ""),
+          note: String(fd.get("note") || "")
+        });
+      } else if (kind === "tutor-ask") {
+        askTutor(fd.get("q"));
+      } else if (kind === "save-report") {
+        const bookId = String(fd.get("bookId") || "");
+        const text = String(fd.get("text") || "").trim();
+        const words = text.split(/\s+/).filter(Boolean).length;
+        if (words < 5) { toast("Write a little more — at least 5 words.", "bad"); return; }
+        await requireStudent(async function (studentNo) {
+          const existing = reportFor(studentNo, bookId);
+          if (existing) {
+            existing.text = text;
+            existing.date = isoToday();
+            existing.updatedAt = new Date().toISOString();
+            await DB.put("reports", existing);
+          } else {
+            const record = {
+              id: uid("report"), student: studentNo, bookId: bookId, text: text,
+              date: isoToday(), createdAt: new Date().toISOString()
+            };
+            await DB.put("reports", record);
+            S.reports.push(record);
+          }
+          closeModal();
+          await refresh();
+          toast("Book report saved.", "ok");
+        });
+      }
+    } catch (err) {
+      console.error("Form failed:", kind, err);
+      toast("Something went wrong. Please try again.", "bad");
+    }
+  }
+
+  function studentRelative(no) {
+    return !!studentById(String(no || ""));
+  }
+
+  function handleInput(event) {
+    const id = event.target.id;
+    if (id === "libq") { S.filters.libq = event.target.value; render(); }
+    else if (id === "bookq") { S.filters.bookq = event.target.value; render(); }
+    else if (id === "sq") { S.filters.sq = event.target.value; render(); }
+    else if (id === "quizq") { S.filters.quizq = event.target.value; render(); }
+    else if (id === "loanStudentSearch") { S.filters.loanq = event.target.value; S.loanStudent = null; render(); }
+  }
+
+  function handleChange(event) {
+    const el = event.target;
+    if (el.getAttribute("data-change") === "tutor-book") {
+      const id = el.value;
+      if (ebookById(id)) {
+        S.tutor.bookId = id;
+        S.tutor.chat = [];
+        S.tutor.practice = null;
+        render();
+      }
+    } else if (el.getAttribute("data-change") === "tracker-book") {
+      S.filters.trackerBook = el.value;
+      render();
+    }
+  }
+
+  /* ------------------------------------------------------------
+     Boot
+     ------------------------------------------------------------ */
+  function registerServiceWorker() {
+    if (!("serviceWorker" in navigator)) return;
+    if (location.protocol !== "http:" && location.protocol !== "https:") return;
+    const start = function () {
+      navigator.serviceWorker.register("./sw.js").then(function (reg) {
+        if (reg && reg.update) reg.update().catch(function () {});
+      }).catch(function (err) { console.warn("Service worker not registered:", err); });
+    };
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start);
+  }
+
+  async function init() {
+    try {
+      await DB.init();
+      await ensureSeed();
+      await loadAll();
+    } catch (err) {
+      console.error("Could not open the library:", err);
+      $("#main").innerHTML = '<div class="notice bad">The library could not open its local database. Try reloading, or use a browser that allows IndexedDB.</div>';
+      return;
+    }
+    const savedStudent = localStorage.getItem("amen.student");
+    if (savedStudent && studentById(savedStudent)) S.student = savedStudent;
+    const savedMode = localStorage.getItem("amen.mode");
+    S.mode = savedMode === "teacher" ? "teacher" : "kids";
+    S.tab = S.mode === "teacher" ? "dashboard" : "home";
+    S.size = localStorage.getItem("amen.fontsize") || "m";
+    if (S.size !== "s" && S.size !== "m" && S.size !== "l") S.size = "m";
+    document.addEventListener("click", handleClick);
+    document.addEventListener("submit", handleSubmit);
+    document.addEventListener("input", handleInput);
+    document.addEventListener("change", handleChange);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        if ($("#modalRoot") && $("#modalRoot").innerHTML) { closeModal(); return; }
+        if (QZ) { closeQuiz(); return; }
+        if (S.reader) { closeReader(); render(); }
+      }
+    });
+    if (navigator.storage && navigator.storage.persist) {
+      try { navigator.storage.persist(); } catch (e) { /* optional */ }
+    }
+    render();
+    registerServiceWorker();
+    if (memMode) {
+      toast("Preview mode: this browser blocked storage, so data will not be kept after reload.", "warn");
+    }
+  }
+
+  /* Debug/testing handle (read-only helpers) */
+  window.AmenLibrary = {
+    get state() { return S; },
+    get storeNames() { return Object.keys(STORE_KEYS); },
+    version: A.APP_VERSION,
+    exportData: buildExport,
+    askBook: askBook
+  };
+
+  init();
+})();
