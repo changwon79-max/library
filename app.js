@@ -865,6 +865,61 @@
     renderReader();
   }
 
+  /* Turning a page — shared by the buttons, the arrow keys and touch swipes.
+     delta +1 is the next page, -1 the previous one. At the first or last page
+     the turn is ignored and the page only gives a short nudge. */
+  const SWIPE_MIN_DX = 48;      // px of horizontal travel that counts as a swipe
+  const SWIPE_AXIS_RATIO = 1.3; // horizontal must beat vertical by this much, so scrolling still works
+
+  async function readerTurn(delta) {
+    if (!S.reader || !delta) return;
+    const e = ebookById(S.reader.bookId);
+    if (!e) return;
+    const from = Math.min(Math.max(1, S.reader.page), e.pages.length);
+    const to = Math.min(Math.max(1, from + delta), e.pages.length);
+    if (to === from) { nudgeReader(delta); return; }
+    S.reader.page = to;
+    await saveProgress(S.reader.bookId, { lastPage: to });
+    renderReader(delta);
+  }
+
+  function nudgeReader(delta) {
+    const pageEl = $("#readerOverlay .reader-page");
+    if (!pageEl) return;
+    const cls = delta > 0 ? "nudge-left" : "nudge-right";
+    pageEl.classList.remove("nudge-left", "nudge-right");
+    void pageEl.offsetWidth; // restart the animation when it is already running
+    pageEl.classList.add(cls);
+    window.setTimeout(function () { pageEl.classList.remove(cls); }, 340);
+  }
+
+  /* Touch swipe on the reader: swipe left for the next page, right for the
+     previous one. A vertical drag is left alone so the story still scrolls. */
+  function attachSwipe(el) {
+    let startX = 0, startY = 0, startAt = 0, tracking = false;
+
+    el.addEventListener("touchstart", function (ev) {
+      if (ev.touches.length !== 1) { tracking = false; return; }
+      const t = ev.touches[0];
+      startX = t.clientX; startY = t.clientY; startAt = Date.now();
+      tracking = true;
+    }, { passive: true });
+
+    el.addEventListener("touchend", function (ev) {
+      if (!tracking) return;
+      tracking = false;
+      const t = ev.changedTouches && ev.changedTouches[0];
+      if (!t || Date.now() - startAt > 800) return;              // a long press is not a swipe
+      const dx = t.clientX - startX;
+      const dy = t.clientY - startY;
+      if (Math.abs(dx) < SWIPE_MIN_DX) return;                    // too short to turn a page
+      if (Math.abs(dx) < Math.abs(dy) * SWIPE_AXIS_RATIO) return; // mostly vertical: a scroll, not a swipe
+      readerTurn(dx < 0 ? 1 : -1);
+    }, { passive: true });
+
+    el.addEventListener("touchcancel", function () { tracking = false; }, { passive: true });
+  }
+
   function closeReader() {
     S.reader = null;
     document.body.style.overflow = "";
@@ -882,7 +937,7 @@
     await DB.put("progress", next);
   }
 
-  function renderReader() {
+  function renderReader(turn) {
     const r = S.reader;
     if (!r) return;
     const e = ebookById(r.bookId);
@@ -906,12 +961,14 @@
         "</div>" +
         '<button type="button" class="reader-close" data-action="reader-close" aria-label="Close reader">Close ✕</button>' +
       "</div>" +
-      '<div class="reader-body"><div class="reader-page size-' + r.size + '">' +
+      '<div class="reader-body"><div class="reader-page size-' + r.size +
+        (turn > 0 ? " turn-left" : turn < 0 ? " turn-right" : "") + '">' +
         '<div class="page-art" aria-hidden="true">' + p.art + "</div>" +
         '<div class="page-num">Page ' + page + " of " + e.pages.length + " · " + esc(e.title) + "</div>" +
         '<h2 class="page-heading">' + pageHeading(e, page) + "</h2>" +
         '<div class="reader-text">' + p.text.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
       "</div></div>" +
+      '<div class="reader-hint" aria-hidden="true">Swipe left or right — or tap Next — to turn the page</div>' +
       '<div class="reader-foot">' +
         '<button type="button" class="btn btn-ghost" data-action="reader-prev"' + (page <= 1 ? " disabled" : "") + ">← Back</button>" +
         '<div class="reader-dots" role="group" aria-label="Pages">' + e.pages.map(function (_, i) {
@@ -926,6 +983,7 @@
         "</div>" +
       "</div>";
     document.body.appendChild(wrap);
+    attachSwipe(wrap);
   }
 
   function pageHeading(e, page) {
@@ -2550,18 +2608,17 @@
         case "return-loan": await returnLoan(ds.loan); break;
         case "open-reader": openReader(ds.book); break;
         case "reader-close": closeReader(); render(); break;
-        case "reader-prev":
-          if (S.reader && S.reader.page > 1) { S.reader.page -= 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
-          break;
-        case "reader-next": {
+        case "reader-prev": await readerTurn(-1); break;
+        case "reader-next": await readerTurn(1); break;
+        case "reader-page": {
           if (!S.reader) break;
-          const e = ebookById(S.reader.bookId);
-          if (e && S.reader.page < e.pages.length) { S.reader.page += 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
+          const target = Number(ds.page) || 1;
+          const step = target - S.reader.page;
+          S.reader.page = target;
+          await saveProgress(S.reader.bookId, { lastPage: target });
+          renderReader(step === 0 ? 0 : step > 0 ? 1 : -1);
           break;
         }
-        case "reader-page":
-          if (S.reader) { S.reader.page = Number(ds.page) || 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
-          break;
         case "reader-size":
           S.size = ["s", "m", "l"].indexOf(ds.size) >= 0 ? ds.size : "m";
           localStorage.setItem("amen.fontsize", S.size);
@@ -2848,8 +2905,15 @@
       if (e.key === "Escape") {
         if ($("#modalRoot") && $("#modalRoot").innerHTML) { closeModal(); return; }
         if (QZ) { closeQuiz(); return; }
-        if (S.reader) { closeReader(); render(); }
+        if (S.reader) { closeReader(); render(); return; }
       }
+      // Arrow keys turn the reader's pages while it is open.
+      if (!S.reader || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (QZ || ($("#modalRoot") && $("#modalRoot").innerHTML)) return; // a dialog above the reader keeps the keys
+      const tag = (e.target && e.target.tagName) || "";
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (e.target && e.target.isContentEditable)) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); readerTurn(1); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); readerTurn(-1); }
     });
     if (navigator.storage && navigator.storage.persist) {
       try { navigator.storage.persist(); } catch (e) { /* optional */ }
