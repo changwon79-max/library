@@ -1,7 +1,7 @@
 /* Amen Christian School Library — service worker
    Caches only the app shell. It never opens, clears or upgrades
    IndexedDB, so saved library data survives every update. */
-const CACHE = "amen-library-shell-v1.0.1";
+const CACHE = "amen-library-shell-v1.0.2";
 const ASSETS = [
   "./",
   "./index.html",
@@ -9,7 +9,11 @@ const ASSETS = [
   "./app.js",
   "./data.js",
   "./manifest.json",
-  "./icon.svg"
+  "./icon.svg",
+  "./fonts/fredoka-latin-500-normal.woff2",
+  "./fonts/fredoka-latin-700-normal.woff2",
+  "./fonts/andika-latin-400-normal.woff2",
+  "./fonts/andika-latin-700-normal.woff2"
 ];
 
 self.addEventListener("install", (event) => {

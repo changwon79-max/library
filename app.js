@@ -585,9 +585,16 @@
     return false;
   }
 
+  // Each reading level has its own colour (see [data-level] in styles.css).
+  function levelKey(cat) {
+    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref" })[cat] || "";
+  }
+  function levelAttr(cat) {
+    const k = levelKey(cat);
+    return k ? ' data-level="' + k + '"' : "";
+  }
   function categoryChip(cat) {
-    const cls = cat === "Reference" ? "blue" : (cat === "P6–P7" ? "warn" : "ok");
-    return '<span class="chip ' + cls + '">' + esc(cat) + "</span>";
+    return '<span class="chip lv"' + levelAttr(cat) + ">" + esc(cat) + "</span>";
   }
 
   function emptyState(icon, text, actionHtml) {
@@ -661,9 +668,9 @@
     const avail = copiesAvailable(b);
     const quiz = quizFor(b.id);
     const p = S.student ? progressFor(S.student, b.id) : null;
-    return '<article class="book-card">' +
+    return '<article class="book-card"' + levelAttr(b.category) + ">" +
       '<div class="book-top">' +
-        '<div class="book-cover" style="' + (e ? "background:linear-gradient(150deg," + e.color + ",#1f2a24)" : "") + '">' + (e ? e.emoji : "📕") + "</div>" +
+        '<div class="book-cover">' + (e ? e.emoji : "📕") + "</div>" +
         "<div><div class=\"book-title\">" + esc(b.title) + '</div><div class="book-author">' + esc(b.author || "—") + "</div>" +
           '<div class="book-meta">' + categoryChip(b.category) +
           (isEbook(b) ? '<span class="chip eb">E-book</span>' : '<span class="chip ' + (avail > 0 ? "ok" : "bad") + '">' + (avail > 0 ? "Available " + avail + "/" + b.copies : "All out") + "</span>") +
@@ -697,7 +704,7 @@
       '<div class="toolbar">' +
         '<div class="search-box"><input type="search" id="libq" value="' + esc(S.filters.libq) + '" placeholder="Search title, author or book ID" autocomplete="off"></div>' +
         '<div class="filter-chips">' + cats.map(function (c) {
-          return '<button type="button" class="filter-chip' + (c === cat ? " active" : "") + '" data-action="lib-cat" data-cat="' + esc(c) + '">' + esc(c) + "</button>";
+          return '<button type="button" class="filter-chip' + (c === cat ? " active" : "") + '"' + levelAttr(c) + ' data-action="lib-cat" data-cat="' + esc(c) + '">' + esc(c) + "</button>";
         }).join("") + "</div>" +
       "</div>" +
       (rows.length
@@ -832,7 +839,7 @@
         const pageNo = p && p.lastPage ? p.lastPage : 1;
         const pct = p && p.read ? 100 : Math.round((pageNo - 1) / e.pages.length * 100);
         const quiz = quizFor(e.id);
-        return '<article class="ebook-card" style="--eb-a:' + e.color + ';--eb-b:#1c2a22">' +
+        return '<article class="ebook-card"' + levelAttr(e.level) + ">" +
           '<div class="ebook-art" aria-hidden="true">' + e.emoji + "</div>" +
           '<div class="ebook-body">' +
             '<div class="book-meta" style="margin:0">' + categoryChip(e.level) +
@@ -1332,7 +1339,7 @@
       (rows.length ? rows.map(function (b) {
         const out = activeLoans(b.id).length;
         const avail = copiesAvailable(b);
-        return "<tr><td><span class=\"cell-sub agora\">" + esc(b.id) + '</span></td>' +
+        return "<tr><td><span class=\"cell-sub\">" + esc(b.id) + '</span></td>' +
           '<td><div class="cell-title">' + esc(b.title) + '</div><div class="cell-sub">' + esc(b.author || "—") + "</div></td>" +
           "<td>" + categoryChip(b.category) + "</td>" +
           '<td class="num">' + (isEbook(b) ? "—" : b.copies) + "</td>" +

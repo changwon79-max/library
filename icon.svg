@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Amen Christian School Library">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2f7355"/>
-      <stop offset="1" stop-color="#1f4d3a"/>
+      <stop offset="0" stop-color="#2f6bfe"/>
+      <stop offset="1" stop-color="#172554"/>
     </linearGradient>
     <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fffdf6"/>
@@ -15,5 +15,5 @@
   <path d="M256 168v190" stroke="#c9b98f" stroke-width="10" stroke-linecap="round"/>
   <path d="M170 196c26-4 54 0 70 10M170 236c26-4 54 0 70 10M170 276c26-4 54 0 70 10" stroke="#b9a878" stroke-width="9" stroke-linecap="round" fill="none"/>
   <path d="M342 196c-26-4-54 0-70 10M342 236c-26-4-54 0-70 10M342 276c-26-4-54 0-70 10" stroke="#b9a878" stroke-width="9" stroke-linecap="round" fill="none"/>
-  <path d="M256 358l-18 40 18-12 18 12-18-40z" fill="#c8871c"/>
+  <path d="M256 358l-18 40 18-12 18 12-18-40z" fill="#ff8db5"/>
 </svg>
