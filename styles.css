@@ -299,7 +299,7 @@ body.mode-teacher .book-card { border-color: var(--edge-soft); }
 /* ---------------- toolbar / search ---------------- */
 .toolbar { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 18px; }
 .search-box { position: relative; flex: 1 1 260px; }
-.search-box input { padding-left: 42px; }
+.search-box input[type="search"] { padding-left: 44px; } /* clears the magnifier; the type selector keeps it from losing to the general input padding */
 .search-box::before {
   content: "🔍"; position: absolute; left: 14px; top: 50%; transform: translateY(-50%);
   font-size: 1rem; pointer-events: none;
