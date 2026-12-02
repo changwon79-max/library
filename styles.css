@@ -709,3 +709,25 @@ body.mode-teacher .section-label { font-size: 1.05rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Trending strip (Books) + next-story pick ---------- */
+.trend { margin-bottom: 24px; }
+.trend-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.trend-title { font-size: 1.35rem; color: var(--title); margin: 0; }
+.trend-controls { display: flex; align-items: center; gap: 8px; }
+.trend-level { display: flex; align-items: center; gap: 6px; font-weight: 600; }
+.trend-level select { padding: 8px 10px; border: var(--bw) solid var(--edge); border-radius: 12px; background: #fff; font: inherit; }
+.trend-row { display: flex; gap: 18px; overflow-x: auto; padding: 4px 2px 14px; scroll-snap-type: x mandatory; }
+.trend-row::-webkit-scrollbar { height: 8px; }
+.trend-row::-webkit-scrollbar-thumb { background: var(--edge); border-radius: 999px; }
+.trend-card { position: relative; flex: 0 0 250px; scroll-snap-align: start; overflow: hidden; border: var(--bw) solid var(--edge); border-radius: var(--radius); background: var(--card); box-shadow: 0 var(--lift-y) 0 var(--edge); display: flex; flex-direction: column; }
+.trend-rank { font-size: 52px; font-weight: 800; line-height: 1; padding: 10px 16px 0; }
+.trend-cover { height: 118px; display: grid; place-items: center; font-size: 54px; border-bottom: var(--bw) solid var(--edge); }
+.trend-body { padding: 12px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.next-pick { text-align: center; }
+.next-cover { height: 150px; display: grid; place-items: center; font-size: 72px; border: var(--bw) solid var(--edge); border-radius: var(--radius); margin-bottom: 14px; }
+.next-title { font-size: 1.35rem; font-weight: 700; color: var(--title); margin-top: 8px; }
+@media (max-width: 560px) {
+  .trend-card { flex-basis: 210px; }
+  .trend-rank { font-size: 44px; }
+}

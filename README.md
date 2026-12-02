@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.0.6** · 6 original e-books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.0.7** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
