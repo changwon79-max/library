@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.0.2** · 6 original e-books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.0.5** · 6 original e-books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -26,7 +26,7 @@ Data is stored in IndexedDB under the database name `amen-library-db` (stores: b
 3. **Reading Log** — record book, date, pages, minutes and “finished”. Students see their own history and finished books.
 4. **Reading Challenges** — the teacher sets a goal (for example 5 books this month), a date window, an audience and a badge. Students get a progress bar and the badge when they reach it. Only *different finished books* count.
 5. **Book Quizzes** — 3–5 multiple-choice questions per book, instantly marked with an explanation, score saved per student. E-book quizzes are built in and grounded in the story text; teachers can write quizzes for paper books.
-6. **E-Book Reader** — six original English stories (2 × KG–P2, 2 × P3–P5, 2 × P6–P7), 4–6 pages each, with page turning, S/M/L text size, saved page and a “Read” mark.
+6. **E-Book Reader** — six original English stories (2 × KG–P2, 2 × P3–P5, 2 × P6–P7), 4–6 pages each, with page turning by button, keyboard arrow keys or a left/right touch swipe (a mostly-vertical drag still scrolls the page), S/M/L text size, saved page and a “Read” mark. Turning a page is a real paper turn in 3D: the page underneath is painted and fully opaque before the turn starts, and only a clone of the page being turned swings on the spine (`rotateY`, `transform-origin: left center`) with a fold shadow and a cast shadow that follow it, then is removed — so nothing flickers, nothing fades and the dark backdrop never shows through. During a swipe the sheet follows the finger and either completes the turn or settles back. With *reduce motion* on, pages change without the 3D turn. No library and no network: pure CSS 3D and vanilla JavaScript.
 7. **Offline Reading Helper** — no network calls:
    - *Reading Guide*: easy summary, words to know and which page to read next.
    - *Ask about this book*: retrieval over the book’s sentences (TF-IDF style scoring). It answers in one short sentence and shows the original quote with its page. If the answer is not in the book it replies exactly: `I don't know that yet — ask your teacher.`

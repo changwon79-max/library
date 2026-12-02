@@ -872,7 +872,305 @@
     renderReader();
   }
 
+  /* Turning a page — one sheet of paper lifting off the book.
+
+     The paper underneath is laid down first and then left alone: the page a
+     reader is turning to waits in its own opaque layer (.reader-under) and the
+     page below it is never faded, moved or rebuilt mid-turn. The turning sheet
+     is a clone (.reader-sheet) of the page being turned, hinged on the spine
+     (transform-origin: left center) and swung with rotateY(). The swing ends in
+     the same frame that the page below already shows the right page, so nothing
+     blanks out, no overlay is unmounted and the dark backdrop never shows
+     through the paper.
+     (v1.0.2 rebuilt the whole overlay on every turn, v1.0.3 slid the text in;
+     both were flat. This is a real 3D page turn with no library behind it —
+     plain CSS transforms driven by requestAnimationFrame.) */
+
+  const SWIPE_MIN_DX = 48;      // px of horizontal travel that counts as a swipe
+  const SWIPE_AXIS_RATIO = 1.3; // horizontal must beat vertical by this much, so scrolling still works
+  const SWIPE_FLICK_DX = 34;    // a quick flick this far also turns the page
+  const DRAG_MAX = 120;         // how far the page may be pulled at the first or last page
+  const EDGE_PULL = 0.22;       // ...and how much of the finger that pull follows
+  const FLIP_DEG = 105;         // how far the sheet swings past the spine
+  const FLIP_MS = 420;          // a whole turn, spine to rest
+  const FLIP_COMMIT = 0.3;      // drag progress that makes the turn instead of springing back
+  const FLIP_SPAN = 0.62;       // share of the page width that counts as a full turn by dragging
+
+  let flip = null;                                       // the sheet in the air
+  let flipRaf = 0;                                       // its animation frame
+  let readerShown = { bookId: null, page: 0, size: "" };  // what .reader-page holds right now
+
+  function prefersStill() {
+    return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }
+
+  /* Paint a page into the sheet that sits under the turning paper. It is the
+     only page element the reader keeps, and it is never animated. */
+  function paintBase(e, page, size) {
+    const base = $("#readerPage");
+    if (!base) return;
+    const cls = "reader-page size-" + size;
+    if (base.className !== cls) base.className = cls;
+    base.innerHTML = readerPageInner(e, page);
+    const body = $("#readerBody");
+    if (body) body.scrollTop = 0;      // a new page starts at its top
+    readerShown = { bookId: e.id, page: page, size: size };
+  }
+
+  function buildSheet(e, page, size) {
+    const el = document.createElement("div");
+    el.className = "reader-sheet";
+    el.setAttribute("aria-hidden", "true");
+    el.innerHTML =
+      '<div class="reader-page size-' + size + ' flip-front">' + readerPageInner(e, page) + "</div>" +
+      '<div class="reader-page size-' + size + ' flip-back"></div>';
+    return el;
+  }
+
+  /* Move the sheet and grade the paper with it: the fold darkens the spine side
+     as the page lifts, the far edge catches the light, and a shadow is thrown
+     on the page below for as long as the sheet is off the table. */
+  function setSheetAngle(angle) {
+    if (!flip || !flip.el) return;
+    flip.angle = angle;
+    const p = Math.min(1, Math.abs(angle) / FLIP_DEG);
+    const lift = Math.sin(Math.PI * p);                     // 0 flat → 1 upright → 0 turned away
+    flip.el.style.transform = "rotateY(" + angle.toFixed(2) + "deg)";
+    flip.el.style.setProperty("--fold", (0.92 * lift).toFixed(3));
+    flip.el.style.setProperty("--sheen", (0.5 * lift).toFixed(3));
+    if (flip.cast) flip.cast.style.opacity = (0.85 * lift).toFixed(3);
+  }
+
+  function removeFlip() {
+    if (flipRaf) { cancelAnimationFrame(flipRaf); flipRaf = 0; }
+    if (!flip) return;
+    const nodes = [flip.el, flip.cast, flip.under];
+    for (let i = 0; i < nodes.length; i++) {
+      if (nodes[i] && nodes[i].parentNode) nodes[i].parentNode.removeChild(nodes[i]);
+    }
+    const stage = $("#readerStage");
+    if (stage) stage.style.minHeight = "";
+    flip = null;
+  }
+
+  /* Hang a sheet over the page below. dir +1 is a turn forward: the page being
+     turned to is painted into a layer of its own over the page below, and the
+     sheet holding the old page lifts off it. dir -1 is a turn back: the page
+     being left stays underneath and the earlier page swings in from the spine
+     and lands on it.
+     The page below is never repainted while the sheet is up: replacing it would
+     take the element under a reader's finger out of the document mid-gesture,
+     and the browser would then stop sending touch events for that finger. */
+  function startFlip(e, dir, from, to) {
+    const stage = $("#readerStage");
+    const base = $("#readerPage");
+    if (!stage || !base) return false;
+    removeFlip();
+    const size = (S.reader && S.reader.size) || S.size || "m";
+    const body = $("#readerBody");
+    if (body) body.scrollTop = 0;
+
+    let under = null;
+    if (dir > 0) {
+      under = document.createElement("div");
+      under.className = "reader-page size-" + size + " reader-under";
+      under.setAttribute("aria-hidden", "true");
+      under.innerHTML = readerPageInner(e, to);
+      stage.appendChild(under);
+      const need = under.scrollHeight;               // the page does not move when the turn lands
+      if (need > stage.offsetHeight) stage.style.minHeight = need + "px";
+    }
+
+    const el = buildSheet(e, dir > 0 ? from : to, size);
+    const cast = document.createElement("div");
+    cast.className = "reader-cast";
+    cast.setAttribute("aria-hidden", "true");
+    stage.appendChild(cast);
+    stage.appendChild(el);
+    let h = base.offsetHeight;
+    el.style.height = h + "px";
+    const front = el.querySelector(".flip-front");
+    if (front && front.scrollHeight > h) { h = front.scrollHeight; el.style.height = h + "px"; }
+    flip = { e: e, size: size, dir: dir, from: from, to: to, el: el, cast: cast, under: under,
+             angle: 0, progress: 0, dragging: false };
+    setSheetAngle(dir > 0 ? 0 : -FLIP_DEG);
+    return true;
+  }
+
+  function tweenSheet(to, ms, done) {
+    if (!flip) return;
+    if (flipRaf) { cancelAnimationFrame(flipRaf); flipRaf = 0; }
+    const from = flip.angle;
+    const t0 = (window.performance && performance.now) ? performance.now() : Date.now();
+    function step(now) {
+      const t = ms > 0 ? Math.min(1, (now - t0) / ms) : 1;
+      setSheetAngle(from + (to - from) * (t * t * (3 - 2 * t)));   // slow lift, quick swing, slow settle
+      if (t < 1) { flipRaf = requestAnimationFrame(step); return; }
+      flipRaf = 0;
+      if (done) done();
+    }
+    flipRaf = requestAnimationFrame(step);
+  }
+
+  /* Land the sheet. commit = the turn stands; otherwise the paper settles back
+     to where it was. The page below already holds the right page when the sheet
+     goes, so the swap is never seen. */
+  function finishFlip(commit) {
+    const f = flip;
+    if (!f) return;
+    f.dragging = false;
+    const target = commit ? (f.dir > 0 ? -FLIP_DEG : 0) : (f.dir > 0 ? 0 : -FLIP_DEG);
+    const travel = Math.abs(target - f.angle) / FLIP_DEG;
+    tweenSheet(target, Math.round(FLIP_MS * (0.3 + 0.7 * travel)), function () {
+      if (!flip) return;
+      if (commit && (readerShown.bookId !== f.e.id || readerShown.page !== f.to)) {
+        paintBase(f.e, f.to, f.size);          // unseen: the sheet and the page layer cover it
+      }
+      removeFlip();
+    });
+  }
+
+  /* Land at once, for a second tap or a re-render while paper is still moving. */
+  function landFlip() {
+    if (!flip) return;
+    if (readerShown.bookId !== flip.e.id || readerShown.page !== flip.to) paintBase(flip.e, flip.to, flip.size);
+    removeFlip();
+  }
+
+  function readerTurn(delta) {
+    if (!S.reader || !delta) return;
+    const e = ebookById(S.reader.bookId);
+    if (!e) return;
+    landFlip();                                  // a second tap lands the turn already in the air
+    const from = Math.min(Math.max(1, S.reader.page), e.pages.length);
+    const to = Math.min(Math.max(1, from + delta), e.pages.length);
+    if (to === from) { nudgeReader(delta); return; }
+    S.reader.page = to;
+    saveProgress(S.reader.bookId, { lastPage: to }).catch(function () { /* the page still turns */ });
+    const dir = to > from ? 1 : -1;
+    if (!prefersStill() && startFlip(e, dir, from, to)) {
+      finishFlip(true);
+    } else {
+      paintBase(e, to, S.reader.size);
+    }
+    syncReaderChrome(e, to);
+  }
+
+  function nudgeReader(delta) {
+    const pageEl = $("#readerPage");
+    if (!pageEl) return;
+    const cls = delta > 0 ? "nudge-left" : "nudge-right";
+    pageEl.classList.remove("nudge-left", "nudge-right");
+    void pageEl.offsetWidth; // restart the animation when it is already running
+    pageEl.classList.add(cls);
+    window.setTimeout(function () { pageEl.classList.remove(cls); }, 340);
+  }
+
+  /* At the first or last page the paper only stretches a little and comes back. */
+  function settlePull(shift) {
+    const el = $("#readerPage");
+    if (!el) return;
+    el.style.transform = "";
+    if (!shift || prefersStill() || typeof el.animate !== "function") return;
+    el.animate(
+      [{ transform: "translate3d(" + shift + "px,0,0)" }, { transform: "translate3d(0,0,0)" }],
+      { duration: 240, easing: "cubic-bezier(.2,.8,.3,1)" }
+    );
+  }
+
+  /* Touch on the reader: while the finger is down the sheet follows it angle by
+     angle, like lifting real paper, and on release the turn either completes or
+     settles back. A mostly-vertical drag is left to the browser so the story
+     keeps scrolling (touch-action: pan-y). */
+  function attachSwipe(el) {
+    let startX = 0, startY = 0, startAt = 0, tracking = false, dragging = false;
+    let atEdge = false, useSheet = false, dir = 0, span = 1, pull = 0;
+
+    el.addEventListener("touchstart", function (ev) {
+      tracking = false;
+      dragging = false;
+      useSheet = false;
+      pull = 0;
+      if (ev.touches.length !== 1) return;
+      if (ev.target && ev.target.closest && ev.target.closest(".reader-top, .reader-foot")) return; // controls keep their taps
+      landFlip();                       // a new finger lands the turn already in the air
+      const t = ev.touches[0];
+      startX = t.clientX; startY = t.clientY; startAt = Date.now();
+      tracking = true;
+    }, { passive: true });
+
+    el.addEventListener("touchmove", function (ev) {
+      if (!tracking) return;
+      const t = ev.touches[0];
+      if (!t) return;
+      const dx = t.clientX - startX;
+      const dy = t.clientY - startY;
+      if (!dragging) {
+        if (Math.abs(dx) < 8) return;
+        if (Math.abs(dx) < Math.abs(dy) * SWIPE_AXIS_RATIO) { tracking = false; return; } // a scroll, not a swipe
+        dragging = true;
+        const e = S.reader ? ebookById(S.reader.bookId) : null;
+        const page = S.reader ? S.reader.page : 1;
+        dir = dx < 0 ? 1 : -1;
+        atEdge = !e || (dir < 0 && page <= 1) || (dir > 0 && page >= e.pages.length);
+        const stage = $("#readerStage");
+        span = Math.max(180, (stage ? stage.clientWidth : 320) * FLIP_SPAN);
+        if (!atEdge && !prefersStill() && e) useSheet = startFlip(e, dir, page, page + dir);
+      }
+      if (useSheet && flip) {
+        const p = Math.min(1, Math.abs(dx) / span);
+        flip.progress = p;
+        setSheetAngle(dir > 0 ? -FLIP_DEG * p : -FLIP_DEG + FLIP_DEG * p);
+        return;
+      }
+      if (!atEdge) return;              // reduced motion: no paper, the swipe just turns on release
+      const pageEl = $("#readerPage");
+      if (!pageEl) return;
+      pull = Math.max(-DRAG_MAX, Math.min(DRAG_MAX, dx * EDGE_PULL));
+      pageEl.style.transform = "translate3d(" + pull.toFixed(1) + "px,0,0)";
+    }, { passive: true });
+
+    el.addEventListener("touchend", function (ev) {
+      const wasDragging = dragging;
+      tracking = false;
+      dragging = false;
+      if (!wasDragging) return;
+      const t = ev.changedTouches && ev.changedTouches[0];
+      const dx = t ? t.clientX - startX : 0;
+      const dy = t ? t.clientY - startY : 0;
+      const elapsed = Date.now() - startAt;
+      const horizontal = Math.abs(dx) >= Math.abs(dy) * SWIPE_AXIS_RATIO;
+      const far = Math.abs(dx) >= SWIPE_MIN_DX;
+      const flick = elapsed <= 220 && Math.abs(dx) >= SWIPE_FLICK_DX;
+      const turn = horizontal && (far || flick);
+
+      if (useSheet && flip) {
+        const commit = turn && (flip.progress >= FLIP_COMMIT || flick);
+        if (commit) {
+          S.reader.page = flip.to;
+          saveProgress(S.reader.bookId, { lastPage: flip.to }).catch(function () { /* the page still turns */ });
+          syncReaderChrome(flip.e, flip.to);
+        }
+        finishFlip(commit);
+        return;
+      }
+      settlePull(pull);
+      if (turn && S.reader) readerTurn(dx < 0 ? 1 : -1);   // the turn itself nudges at the edge
+    }, { passive: true });
+
+    el.addEventListener("touchcancel", function () {
+      const wasDragging = dragging;
+      tracking = false;
+      dragging = false;
+      if (!wasDragging) return;
+      if (useSheet && flip) { finishFlip(false); return; }
+      settlePull(pull);
+    }, { passive: true });
+  }
+
   function closeReader() {
+    removeFlip();
+    readerShown = { bookId: null, page: 0, size: "" };
     S.reader = null;
     document.body.style.overflow = "";
     const el = $("#readerOverlay");
@@ -889,50 +1187,129 @@
     await DB.put("progress", next);
   }
 
-  function renderReader() {
+  /* ---- reader pieces: the shell is built once, the page is swapped inside it ---- */
+  function readerPageInner(e, page) {
+    const p = e.pages[page - 1] || e.pages[0];
+    return '' +
+      '<div class="page-art" aria-hidden="true">' + p.art + "</div>" +
+      '<div class="page-num">Page ' + page + " of " + e.pages.length + " · " + esc(e.title) + "</div>" +
+      '<h2 class="page-heading">' + pageHeading(e, page) + "</h2>" +
+      '<div class="reader-text">' + p.text.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>";
+  }
+
+  function readerSubText(e, page, pRecord) {
+    return e.level + " · page " + page + " of " + e.pages.length + (pRecord && pRecord.read ? " · finished ✓" : "");
+  }
+
+  function readerFootInner(e, page, pRecord) {
+    return '' +
+      '<button type="button" class="btn btn-ghost" data-action="reader-prev"' + (page <= 1 ? " disabled" : "") + ">← Back</button>" +
+      '<div class="reader-dots" role="group" aria-label="Pages">' + e.pages.map(function (_, i) {
+        return '<button type="button" class="' + (i + 1 === page ? "active" : "") + '" data-action="reader-page" data-page="' + (i + 1) + '" aria-label="Page ' + (i + 1) + '"></button>';
+      }).join("") + "</div>" +
+      '<div class="row">' +
+        (page >= e.pages.length && !(pRecord && pRecord.read)
+          ? '<button type="button" class="btn btn-gold" data-action="reader-mark-read">Mark as read ✓</button>'
+          : "") +
+        (quizFor(e.id) ? '<button type="button" class="btn" data-action="take-quiz" data-book="' + esc(e.id) + '">Take quiz</button>' : "") +
+        '<button type="button" class="btn" data-action="reader-next"' + (page >= e.pages.length ? " disabled" : "") + ">Next →</button>" +
+      "</div>";
+  }
+
+  /* Update the footer in place: no re-created buttons, so the pressed control
+     keeps focus and nothing repaints for a frame. */
+  function syncReaderFoot(e, page, pRecord) {
+    const foot = $("#readerFoot");
+    if (!foot) return;
+    const prev = foot.querySelector('[data-action="reader-prev"]');
+    if (prev) prev.disabled = page <= 1;
+    const next = foot.querySelector('[data-action="reader-next"]');
+    if (next) next.disabled = page >= e.pages.length;
+    const dots = foot.querySelectorAll(".reader-dots button");
+    for (let i = 0; i < dots.length; i++) dots[i].classList.toggle("active", i + 1 === page);
+    const row = foot.querySelector(".row");
+    const mark = foot.querySelector('[data-action="reader-mark-read"]');
+    const wantMark = page >= e.pages.length && !(pRecord && pRecord.read);
+    if (wantMark && !mark && row) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn btn-gold";
+      btn.setAttribute("data-action", "reader-mark-read");
+      btn.textContent = "Mark as read ✓";
+      row.insertBefore(btn, row.firstChild);
+    } else if (!wantMark && mark) {
+      mark.remove();
+    }
+  }
+
+  function syncReaderChrome(e, page) {
+    const overlay = $("#readerOverlay");
+    if (!overlay) return;
+    const pRecord = S.student ? progressFor(S.student, e.id) : null;
+    const sub = overlay.querySelector(".reader-title small");
+    if (sub) sub.textContent = readerSubText(e, page, pRecord);
+    syncReaderFoot(e, page, pRecord);
+  }
+
+  function renderReader(turn) {
     const r = S.reader;
     if (!r) return;
     const e = ebookById(r.bookId);
     if (!e) { closeReader(); return; }
     const page = Math.min(Math.max(1, r.page), e.pages.length);
-    const p = e.pages[page - 1];
-    const pRecord = S.student ? progressFor(S.student, e.id) : null;
-    let old = $("#readerOverlay");
-    if (old) old.remove();
-    const wrap = document.createElement("div");
-    wrap.className = "reader-overlay";
-    wrap.id = "readerOverlay";
-    wrap.innerHTML = '' +
-      '<div class="reader-top">' +
-        '<div class="reader-title">' + e.emoji + " " + esc(e.title) +
-          "<small>" + esc(e.level) + " · page " + page + " of " + e.pages.length + (pRecord && pRecord.read ? " · finished ✓" : "") + "</small></div>" +
-        '<div class="reader-tools" role="group" aria-label="Text size">' +
-          '<button type="button" class="font-btn' + (r.size === "s" ? " active" : "") + '" data-action="reader-size" data-size="s" title="Small text">S</button>' +
-          '<button type="button" class="font-btn' + (r.size === "m" ? " active" : "") + '" data-action="reader-size" data-size="m" title="Medium text">M</button>' +
-          '<button type="button" class="font-btn' + (r.size === "l" ? " active" : "") + '" data-action="reader-size" data-size="l" title="Large text">L</button>' +
+    r.page = page;
+    landFlip();                                   // a re-render lands any turn still in the air
+
+    let overlay = $("#readerOverlay");
+    if (overlay && readerShown.bookId && readerShown.bookId !== e.id) {   // a different book: start the shell again
+      overlay.remove();
+      overlay = null;
+    }
+
+    if (!overlay) {
+      const pRecord = S.student ? progressFor(S.student, e.id) : null;
+      overlay = document.createElement("div");
+      overlay.className = "reader-overlay";
+      overlay.id = "readerOverlay";
+      overlay.innerHTML = '' +
+        '<div class="reader-top">' +
+          '<div class="reader-title">' + e.emoji + " " + esc(e.title) +
+            "<small>" + esc(readerSubText(e, page, pRecord)) + "</small></div>" +
+          '<div class="reader-tools" role="group" aria-label="Text size">' +
+            '<button type="button" class="font-btn' + (r.size === "s" ? " active" : "") + '" data-action="reader-size" data-size="s" title="Small text">S</button>' +
+            '<button type="button" class="font-btn' + (r.size === "m" ? " active" : "") + '" data-action="reader-size" data-size="m" title="Medium text">M</button>' +
+            '<button type="button" class="font-btn' + (r.size === "l" ? " active" : "") + '" data-action="reader-size" data-size="l" title="Large text">L</button>' +
+          "</div>" +
+          '<button type="button" class="reader-close" data-action="reader-close" aria-label="Close reader">Close ✕</button>' +
         "</div>" +
-        '<button type="button" class="reader-close" data-action="reader-close" aria-label="Close reader">Close ✕</button>' +
-      "</div>" +
-      '<div class="reader-body"><div class="reader-page size-' + r.size + '">' +
-        '<div class="page-art" aria-hidden="true">' + p.art + "</div>" +
-        '<div class="page-num">Page ' + page + " of " + e.pages.length + " · " + esc(e.title) + "</div>" +
-        '<h2 class="page-heading">' + pageHeading(e, page) + "</h2>" +
-        '<div class="reader-text">' + p.text.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>" +
-      "</div></div>" +
-      '<div class="reader-foot">' +
-        '<button type="button" class="btn btn-ghost" data-action="reader-prev"' + (page <= 1 ? " disabled" : "") + ">← Back</button>" +
-        '<div class="reader-dots" role="group" aria-label="Pages">' + e.pages.map(function (_, i) {
-          return '<button type="button" class="' + (i + 1 === page ? "active" : "") + '" data-action="reader-page" data-page="' + (i + 1) + '" aria-label="Page ' + (i + 1) + '"></button>';
-        }).join("") + "</div>" +
-        '<div class="row">' +
-          (page >= e.pages.length && !(pRecord && pRecord.read)
-            ? '<button type="button" class="btn btn-gold" data-action="reader-mark-read">Mark as read ✓</button>'
-            : "") +
-          (quizFor(e.id) ? '<button type="button" class="btn" data-action="take-quiz" data-book="' + esc(e.id) + '">Take quiz</button>' : "") +
-          '<button type="button" class="btn" data-action="reader-next"' + (page >= e.pages.length ? " disabled" : "") + ">Next →</button>" +
+        '<div class="reader-body" id="readerBody">' +
+          '<div class="reader-stage" id="readerStage">' +
+            '<div class="reader-page size-' + r.size + '" id="readerPage">' +
+              readerPageInner(e, page) +
+            "</div>" +
+          "</div>" +
         "</div>" +
-      "</div>";
-    document.body.appendChild(wrap);
+        '<div class="reader-hint" aria-hidden="true">Swipe left or right — or tap Next — to turn the page</div>' +
+        '<div class="reader-foot" id="readerFoot">' + readerFootInner(e, page, pRecord) + "</div>";
+      document.body.appendChild(overlay);
+      attachSwipe(overlay);
+      readerShown = { bookId: e.id, page: page, size: r.size };
+      return;
+    }
+
+    if (readerShown.bookId !== e.id || readerShown.page !== page || readerShown.size !== r.size) {
+      const step = page - readerShown.page;
+      // One page at a time in the same book is a paper turn; a jump across pages
+      // or a new text size swaps the page at once.
+      if (turn && readerShown.bookId === e.id && Math.abs(step) === 1 && !prefersStill() &&
+          startFlip(e, step > 0 ? 1 : -1, readerShown.page, page)) {
+        finishFlip(true);
+      } else {
+        paintBase(e, page, r.size);
+      }
+    }
+
+    syncReaderChrome(e, page);
   }
 
   function pageHeading(e, page) {
@@ -2557,18 +2934,17 @@
         case "return-loan": await returnLoan(ds.loan); break;
         case "open-reader": openReader(ds.book); break;
         case "reader-close": closeReader(); render(); break;
-        case "reader-prev":
-          if (S.reader && S.reader.page > 1) { S.reader.page -= 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
-          break;
-        case "reader-next": {
+        case "reader-prev": await readerTurn(-1); break;
+        case "reader-next": await readerTurn(1); break;
+        case "reader-page": {
           if (!S.reader) break;
-          const e = ebookById(S.reader.bookId);
-          if (e && S.reader.page < e.pages.length) { S.reader.page += 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
+          const target = Number(ds.page) || 1;
+          const step = target - S.reader.page;
+          S.reader.page = target;
+          await saveProgress(S.reader.bookId, { lastPage: target });
+          renderReader(step === 0 ? 0 : step > 0 ? 1 : -1);
           break;
         }
-        case "reader-page":
-          if (S.reader) { S.reader.page = Number(ds.page) || 1; await saveProgress(S.reader.bookId, { lastPage: S.reader.page }); renderReader(); }
-          break;
         case "reader-size":
           S.size = ["s", "m", "l"].indexOf(ds.size) >= 0 ? ds.size : "m";
           localStorage.setItem("amen.fontsize", S.size);
@@ -2855,8 +3231,15 @@
       if (e.key === "Escape") {
         if ($("#modalRoot") && $("#modalRoot").innerHTML) { closeModal(); return; }
         if (QZ) { closeQuiz(); return; }
-        if (S.reader) { closeReader(); render(); }
+        if (S.reader) { closeReader(); render(); return; }
       }
+      // Arrow keys turn the reader's pages while it is open.
+      if (!S.reader || e.altKey || e.ctrlKey || e.metaKey) return;
+      if (QZ || ($("#modalRoot") && $("#modalRoot").innerHTML)) return; // a dialog above the reader keeps the keys
+      const tag = (e.target && e.target.tagName) || "";
+      if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (e.target && e.target.isContentEditable)) return;
+      if (e.key === "ArrowRight") { e.preventDefault(); readerTurn(1); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); readerTurn(-1); }
     });
     if (navigator.storage && navigator.storage.persist) {
       try { navigator.storage.persist(); } catch (e) { /* optional */ }
