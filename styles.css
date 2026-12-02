@@ -560,6 +560,44 @@ body.mode-teacher .modal h3 { font-size: 1.18rem; }
 .reader-foot .btn-ghost { background: transparent; color: #fff; border-color: #6d82c8; box-shadow: none; }
 .reader-foot .btn-ghost:hover { background: #1d2f6e; }
 
+/* ---- full-screen reading: only the book page stays on screen ---- */
+.reader-exit { display: none; }
+.reader-overlay.is-focus .reader-hint { display: none; }
+/* The two bars wait just off-screen and slide in over the page when the middle is tapped. */
+.reader-overlay.is-focus .reader-top,
+.reader-overlay.is-focus .reader-foot {
+  position: absolute; left: 0; right: 0; z-index: 3;
+  visibility: hidden;
+  transition: transform .2s ease, visibility 0s linear .2s;
+}
+.reader-overlay.is-focus .reader-top { top: 0; transform: translateY(-100%); padding-top: max(12px, env(safe-area-inset-top)); }
+.reader-overlay.is-focus .reader-foot { bottom: 0; transform: translateY(100%); padding-bottom: max(18px, env(safe-area-inset-bottom)); }
+.reader-overlay.is-focus.ui-on .reader-top,
+.reader-overlay.is-focus.ui-on .reader-foot {
+  transform: none; visibility: visible; transition: transform .2s ease, visibility 0s;
+  box-shadow: 0 0 28px rgba(0, 0, 0, .45);
+}
+/* A small way out stays in the corner while the buttons are hidden. */
+.reader-overlay.is-focus:not(.ui-on) .reader-exit {
+  display: grid; place-items: center; position: absolute; z-index: 4;
+  top: max(10px, env(safe-area-inset-top)); right: max(10px, env(safe-area-inset-right));
+  width: 46px; height: 46px; border-radius: 50%; cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, .55); background: rgba(15, 27, 69, .72); color: #fff;
+}
+.reader-overlay.is-focus:not(.ui-on) .reader-exit:hover { background: rgba(15, 27, 69, .92); }
+/* The page fills the screen and its story sits in the middle of it. */
+.reader-overlay.is-focus .reader-body {
+  padding: max(12px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(22px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+}
+.reader-overlay.is-focus .reader-stage { width: min(1000px, 100%); margin: 0; display: flex; flex-direction: column; }
+.reader-overlay.is-focus .reader-stage > .reader-page { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; }
+.reader-overlay.is-focus .reader-page .reader-text { font-size: 1.5rem; line-height: 1.9; }
+.reader-overlay.is-focus .reader-page.size-s .reader-text { font-size: 1.25rem; line-height: 1.85; }
+.reader-overlay.is-focus .reader-page.size-l .reader-text { font-size: 1.9rem; line-height: 1.95; }
+.reader-overlay.is-focus .reader-page .page-art { font-size: clamp(64px, 12vw, 110px); }
+.reader-full svg { display: block; margin: auto; }
+.reader-overlay:fullscreen { background: #172554; }
+
 /* ---------------- reading helper ---------------- */
 .tutor-shell { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .tutor-tabs { display: flex; gap: 8px; flex-wrap: wrap; }

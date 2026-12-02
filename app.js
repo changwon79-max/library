@@ -1170,11 +1170,97 @@
 
   function closeReader() {
     removeFlip();
+    leaveNativeFullscreen();
     readerShown = { bookId: null, page: 0, size: "" };
     S.reader = null;
     document.body.style.overflow = "";
     const el = $("#readerOverlay");
     if (el) el.remove();
+  }
+
+  /* Full-screen reading: only the book page stays on screen.
+
+     The buttons and the page counter bar slide away and the page grows to fill
+     the screen. Where the browser allows it the whole browser goes full screen
+     too (phones and tablets that cannot, such as an iPhone in Safari, still get
+     the page-only view). Tap the left or right edge to turn the page, tap the
+     middle to bring the buttons back, and use the corner button, the F key or
+     Esc to leave. The state lives on the overlay (.is-focus), so it survives
+     every page turn. */
+  const ICON_FULL = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:block;margin:auto;pointer-events:none"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+  const ICON_EXIT_FULL = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" style="display:block;margin:auto;pointer-events:none"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+  let lastFocusExit = 0;
+
+  function isReaderFocus() {
+    const o = $("#readerOverlay");
+    return !!(o && o.classList.contains("is-focus"));
+  }
+
+  function requestNativeFullscreen(el) {
+    const fn = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (!fn) return;
+    try {
+      const p = fn.call(el);
+      if (p && p.catch) p.catch(function () { /* the page-only view still works without it */ });
+    } catch (err) { /* the page-only view still works without it */ }
+  }
+
+  function leaveNativeFullscreen() {
+    if (!(document.fullscreenElement || document.webkitFullscreenElement)) return;
+    const fn = document.exitFullscreen || document.webkitExitFullscreen;
+    if (!fn) return;
+    try {
+      const p = fn.call(document);
+      if (p && p.catch) p.catch(function () { /* already out */ });
+    } catch (err) { /* already out */ }
+  }
+
+  function syncFocusButton() {
+    const b = $("#readerFocusBtn");
+    if (!b) return;
+    const on = isReaderFocus();
+    b.innerHTML = on ? ICON_EXIT_FULL : ICON_FULL;
+    b.title = on ? "Exit full screen" : "Full screen";
+    b.setAttribute("aria-label", b.title);
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+  }
+
+  function setReaderFocus(on) {
+    const o = $("#readerOverlay");
+    if (!o) return;
+    on = !!on;
+    if (on === o.classList.contains("is-focus")) return;
+    o.classList.toggle("is-focus", on);
+    o.classList.remove("ui-on");                  // the buttons start hidden, or are put back, with the mode
+    if (on) {
+      requestNativeFullscreen(o);
+      if (!S.focusHintShown) {
+        S.focusHintShown = true;
+        toast("Tap the sides to turn the page. Tap the middle to show the buttons.", "ok");
+      }
+    } else {
+      lastFocusExit = Date.now();
+      leaveNativeFullscreen();
+    }
+    syncFocusButton();
+  }
+
+  // In full screen a tap on the left or right edge turns the page and a tap in the middle shows or hides the buttons.
+  function readerTapZones(ev) {
+    const o = ev.currentTarget;
+    if (!o.classList.contains("is-focus")) return;
+    if (ev.target && ev.target.closest && ev.target.closest("button, a, input, select, textarea, .reader-top, .reader-foot")) return;
+    if (window.getSelection && String(window.getSelection())) return;   // someone is selecting text
+    const rect = o.getBoundingClientRect();
+    const x = (ev.clientX - rect.left) / Math.max(1, rect.width);
+    if (x < 0.28) readerTurn(-1);
+    else if (x > 0.72) readerTurn(1);
+    else o.classList.toggle("ui-on");
+  }
+
+  // The browser left full screen by itself (Esc, a swipe, the back button): leave the page-only view too.
+  function onFullscreenChange() {
+    if (!(document.fullscreenElement || document.webkitFullscreenElement) && isReaderFocus()) setReaderFocus(false);
   }
 
   async function saveProgress(bookId, patch) {
@@ -1280,6 +1366,7 @@
             '<button type="button" class="font-btn' + (r.size === "m" ? " active" : "") + '" data-action="reader-size" data-size="m" title="Medium text">M</button>' +
             '<button type="button" class="font-btn' + (r.size === "l" ? " active" : "") + '" data-action="reader-size" data-size="l" title="Large text">L</button>' +
           "</div>" +
+          '<button type="button" class="font-btn reader-full" id="readerFocusBtn" data-action="reader-focus" aria-pressed="false" title="Full screen" aria-label="Full screen">' + ICON_FULL + "</button>" +
           '<button type="button" class="reader-close" data-action="reader-close" aria-label="Close reader">Close ✕</button>' +
         "</div>" +
         '<div class="reader-body" id="readerBody">' +
@@ -1290,9 +1377,11 @@
           "</div>" +
         "</div>" +
         '<div class="reader-hint" aria-hidden="true">Swipe left or right — or tap Next — to turn the page</div>' +
-        '<div class="reader-foot" id="readerFoot">' + readerFootInner(e, page, pRecord) + "</div>";
+        '<div class="reader-foot" id="readerFoot">' + readerFootInner(e, page, pRecord) + "</div>" +
+        '<button type="button" class="reader-exit" data-action="reader-focus" title="Exit full screen" aria-label="Exit full screen">' + ICON_EXIT_FULL + "</button>";
       document.body.appendChild(overlay);
       attachSwipe(overlay);
+      overlay.addEventListener("click", readerTapZones);
       readerShown = { bookId: e.id, page: page, size: r.size };
       return;
     }
@@ -2934,6 +3023,7 @@
         case "return-loan": await returnLoan(ds.loan); break;
         case "open-reader": openReader(ds.book); break;
         case "reader-close": closeReader(); render(); break;
+        case "reader-focus": setReaderFocus(!isReaderFocus()); break;
         case "reader-prev": await readerTurn(-1); break;
         case "reader-next": await readerTurn(1); break;
         case "reader-page": {
@@ -3231,7 +3321,11 @@
       if (e.key === "Escape") {
         if ($("#modalRoot") && $("#modalRoot").innerHTML) { closeModal(); return; }
         if (QZ) { closeQuiz(); return; }
-        if (S.reader) { closeReader(); render(); return; }
+        if (S.reader) {
+          if (isReaderFocus()) { setReaderFocus(false); return; }        // the first Esc leaves full screen, the next closes the book
+          if (Date.now() - lastFocusExit < 500) return;                  // the browser already used this Esc to leave full screen
+          closeReader(); render(); return;
+        }
       }
       // Arrow keys turn the reader's pages while it is open.
       if (!S.reader || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -3240,7 +3334,10 @@
       if (/^(INPUT|TEXTAREA|SELECT)$/.test(tag) || (e.target && e.target.isContentEditable)) return;
       if (e.key === "ArrowRight") { e.preventDefault(); readerTurn(1); }
       else if (e.key === "ArrowLeft") { e.preventDefault(); readerTurn(-1); }
+      else if (e.key === "f" || e.key === "F") { e.preventDefault(); setReaderFocus(!isReaderFocus()); }
     });
+    document.addEventListener("fullscreenchange", onFullscreenChange);
+    document.addEventListener("webkitfullscreenchange", onFullscreenChange);
     if (navigator.storage && navigator.storage.persist) {
       try { navigator.storage.persist(); } catch (e) { /* optional */ }
     }
