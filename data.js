@@ -4,7 +4,7 @@
    ============================================================ */
 window.AMEN = window.AMEN || {};
 
-AMEN.APP_VERSION = "1.0.7";
+AMEN.APP_VERSION = "1.0.8";
 AMEN.SCHOOL = "Amen Christian School";
 AMEN.CATEGORIES = ["KG–P2", "P3–P5", "P6–P7", "Reference"];
 AMEN.LOAN_DAYS = 14;
@@ -184,7 +184,7 @@ AMEN.EBOOKS = [
     ],
     vocab: [
       { word: "harvest", meaning: "the time when crops are gathered" },
-      { word: "maize", meaning: "corn; a tall plant with yellow seeds" },
+      { word: "maize", meaning: "a tall plant with yellow seeds that people cook and grind into flour" },
       { word: "council", meaning: "a group of people who make decisions for a place" }
     ],
     askSuggestions: [
@@ -273,20 +273,20 @@ AMEN.EBOOKS = [
     askSuggestions: [
       "What does Sarah see in the reeds?",
       "Who does Sarah read the letter to?",
-      "What does Mr. Opio say a letter can be?",
+      "What does Mr Opio say a letter can be?",
       "What changes at the market?"
     ],
     pages: [
       { art: "🌊", text: ["Every year, the river carries plastic from the city to the lake. Sarah, who is twelve, sees bottles and bags caught in the reeds near her school. The fish market smells of old plastic."] },
       { art: "✉️", text: ["Sarah writes a letter to the river. “Dear River,” she writes, “I am sorry that we throw things into you. Please tell me what to do.” She reads it twice and puts down her pen."] },
-      { art: "🏫", text: ["She does not send the letter. Instead, she reads it to her class. Her teacher, Mr. Opio, says, “A letter can be a plan.” The class decides to clean one kilometre of the bank every Saturday."] },
+      { art: "🏫", text: ["She does not send the letter. Instead, she reads it to her class. Her teacher, Mr Opio, says, “A letter can be a plan.” The class decides to clean one kilometre of the bank every Saturday."] },
       { art: "🧤", text: ["At first only eight students come. They fill twelve sacks in one morning. A fisherman named Otim joins them and shows them where the current hides the bottles. By the end of the term, forty students come, and the market sells cloth bags instead of plastic ones."] },
       { art: "⛵", text: ["Sarah writes a second letter. “Dear River,” she writes, “we are still learning, but we are listening.” She folds the letter into a paper boat and lets it float downstream."] }
     ],
     quiz: [
       { q: "What does Sarah see in the reeds?", options: ["Fish and birds", "Plastic bottles and bags", "Paper boats", "Cloth bags"], answer: 1, level: 1, concept: "detail", hint: "Read the first page.", explain: "Page 1 says she “sees bottles and bags caught in the reeds near her school.”" },
       { q: "Who does Sarah read the letter to?", options: ["The river", "Her class", "The fish market", "The council"], answer: 1, level: 1, concept: "action", hint: "She is at school.", explain: "Page 3 says, “Instead, she reads it to her class.”" },
-      { q: "What does Mr. Opio say a letter can be?", options: ["A poem", "A plan", "A secret", "A story"], answer: 1, level: 2, concept: "lesson", hint: "It is one short sentence.", explain: "Page 3 says Mr. Opio tells the class, “A letter can be a plan.”" },
+      { q: "What does Mr Opio say a letter can be?", options: ["A poem", "A plan", "A secret", "A story"], answer: 1, level: 2, concept: "lesson", hint: "It is one short sentence.", explain: "Page 3 says Mr Opio tells the class, “A letter can be a plan.”" },
       { q: "How often do the students clean the river bank?", options: ["Every day", "Every Saturday", "Once a month", "Every term"], answer: 1, level: 2, concept: "detail", hint: "It is a day of the week.", explain: "Page 3 says the class decides to clean one kilometre of the bank “every Saturday.”" },
       { q: "What changes at the market?", options: ["It stops selling fish", "It sells cloth bags instead of plastic ones", "It moves to the school", "It closes early"], answer: 1, level: 3, concept: "ending", hint: "Look at the end of page 4.", explain: "Page 4 says “the market sells cloth bags instead of plastic ones.”" }
     ]

@@ -1,8 +1,8 @@
 # Amen Christian School Library
 
-An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files. No server, no account, no external AI service — the whole library lives on the device.
+An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files, written in British English to match the school’s curriculum. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.0.7** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.0.8** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -76,3 +76,4 @@ To start with an empty library, use **Teacher Desk → Settings → Erase all da
 - E-books are original stories written for this pilot, so there are no licence restrictions on them.
 - Paper-book quizzes have to be written by the teacher (the app has no copy of those books’ text).
 - The service worker caches the app shell; changing `app.js` requires bumping `CACHE` in `sw.js` (and `APP_VERSION` in `data.js`) to publish an update.
+- All user-facing text is British English, matching the KG–P7 British curriculum: British spellings (`grey`, `harbour`, `kilometre`, `practise` as a verb), `class` rather than `grade`, `Mr Opio` without a full stop, and dates such as `3 Dec 2026`. Code identifiers and data keys (`color`, `grade`, `center`) are deliberately unchanged, so saved data and imports still work.

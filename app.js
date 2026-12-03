@@ -450,7 +450,7 @@
     if (line) {
       line.textContent = "v" + A.APP_VERSION + " · " + S.books.length + " books · " + S.students.length + " students";
       line.title = paperBooks().length + " paper books (" + bookCopiesTotal() + " copies) + " +
-        A.EBOOKS.length + " Books · " + S.students.length + " students on this device";
+        A.EBOOKS.length + " e-books · " + S.students.length + " students on this device";
     }
     const chip = $("#studentChip");
     const chipText = $("#studentChipText");
@@ -750,7 +750,7 @@
     const cats = ["All"].concat(A.CATEGORIES);
     return '' +
       '<div class="page-head"><div><h2 class="page-title">Library</h2>' +
-        '<p class="page-sub">' + S.books.length + " titles · " + paperBooks().length + " on the shelves · " + A.EBOOKS.length + " Books</p></div>" +
+        '<p class="page-sub">' + S.books.length + " titles · " + paperBooks().length + " on the shelves · " + A.EBOOKS.length + " e-books</p></div>" +
         '<div class="page-head-actions"><button type="button" class="btn btn-ghost" data-action="go" data-tab="ebooks">Books</button></div></div>' +
       '<div class="toolbar">' +
         '<div class="search-box"><input type="search" id="libq" value="' + esc(S.filters.libq) + '" placeholder="Search title, author or book ID" autocomplete="off"></div>' +
@@ -820,7 +820,7 @@
               '<div><label for="logPages">Pages read</label><input type="number" id="logPages" name="pages" min="0" max="2000" placeholder="e.g. 12"></div>' +
               '<div><label for="logMinutes">Minutes</label><input type="number" id="logMinutes" name="minutes" min="0" max="600" placeholder="e.g. 20"></div>' +
               '<div class="full"><label class="checkline"><input type="checkbox" name="finished" checked> I finished this book</label>' +
-                '<p class="field-hint">Finished books count toward reading challenges and badges.</p></div>' +
+                '<p class="field-hint">Finished books count towards reading challenges and badges.</p></div>' +
             "</div>" +
             '<div class="mt"><button type="submit" class="btn">Save reading</button></div>' +
           "</form></div>" +
@@ -1850,7 +1850,7 @@
     });
     return '' +
       '<div class="page-head"><div><h2 class="page-title">Books</h2>' +
-        '<p class="page-sub">' + paperBooks().length + " paper titles (" + bookCopiesTotal() + " copies) + " + A.EBOOKS.length + " Books. Duplicate titles are checked when you save.</p></div>" +
+        '<p class="page-sub">' + paperBooks().length + " paper titles (" + bookCopiesTotal() + " copies) + " + A.EBOOKS.length + " e-books. Duplicate titles are checked when you save.</p></div>" +
         '<div class="page-head-actions"><button type="button" class="btn" data-action="add-book">+ Add book</button></div></div>' +
       '<div class="toolbar"><div class="search-box"><input type="search" id="bookq" value="' + esc(S.filters.bookq) + '" placeholder="Search title, author or book ID"></div></div>' +
       '<div class="table-wrap"><table><thead><tr><th>Book ID</th><th>Title</th><th>Category</th><th class="num">Copies</th><th class="num">Out</th><th class="num">Available</th><th>Type</th><th></th></tr></thead><tbody>' +
@@ -2121,7 +2121,7 @@
         '<p class="small muted" style="margin:0">Exports are keyed by admission_no so they can be matched back in the student-management system. Nothing leaves this device until you press an export button.</p>' +
       "</div>" +
       '<div class="toolbar mt"><div class="search-box"><input type="search" id="sq" value="' + esc(S.filters.sq) + '" placeholder="Search students"></div></div>' +
-      '<div class="table-wrap"><table><thead><tr><th>Admission no</th><th>Name</th><th>Grade</th><th class="num">Books out</th><th class="num">Finished</th><th class="num">Quiz avg</th><th></th></tr></thead><tbody>' +
+      '<div class="table-wrap"><table><thead><tr><th>Admission no</th><th>Name</th><th>Class</th><th class="num">Books out</th><th class="num">Finished</th><th class="num">Quiz avg</th><th></th></tr></thead><tbody>' +
       (rows.length ? rows.map(function (s) {
         const out = activeLoans().filter(function (l) { return l.student === s.admission_no; }).length;
         const finished = booksFinishedBy(s.admission_no, null, null).size;
@@ -2145,7 +2145,7 @@
         '<div class="form-grid">' +
           '<div><label for="stNo">Admission no *</label><input type="text" id="stNo" name="admission_no" required maxlength="40" value="' + esc(s ? s.admission_no : "") + '"' + (s ? " readonly" : "") + ' placeholder="ACS-2026-007"></div>' +
           '<div><label for="stName">Full name *</label><input type="text" id="stName" name="name" required maxlength="80" value="' + esc(s ? s.name : "") + '" placeholder="Aisha Nakato"></div>' +
-          '<div><label for="stGrade">Grade</label><select id="stGrade" name="grade">' +
+          '<div><label for="stGrade">Class</label><select id="stGrade" name="grade">' +
             ["KG", "P1", "P2", "P3", "P4", "P5", "P6", "P7"].map(function (g) {
               return '<option' + (s && normalizeGrade(s.grade) === g ? " selected" : "") + ">" + g + "</option>";
             }).join("") + "</select></div>" +
@@ -2543,7 +2543,7 @@
         '<div class="stat"><div class="stat-label">Quiz questions</div><div class="stat-value">' + (quizFor(bookId) ? quizFor(bookId).questions.length : 0) + "</div></div>" +
       "</div>"
         : '<div class="notice">Add a book first.</div>') +
-      '<div class="table-wrap"><table><thead><tr><th>Student</th><th>Grade</th><th>Quiz</th><th>Best score</th><th>Attempts</th><th>Book report</th><th></th></tr></thead><tbody>' +
+      '<div class="table-wrap"><table><thead><tr><th>Student</th><th>Class</th><th>Quiz</th><th>Best score</th><th>Attempts</th><th>Book report</th><th></th></tr></thead><tbody>' +
       rows.map(function (r) {
         return "<tr><td><div class=\"cell-title\">" + esc(r.s.name) + '</div><div class="cell-sub">' + esc(r.s.admission_no) + "</div></td>" +
           "<td>" + esc(r.s.grade || "—") + "</td>" +
@@ -3178,7 +3178,7 @@
           await requireStudent(async function () {
             await saveProgress(readBook, { read: true, readAt: isoToday(), lastPage: readPage });
             renderReader();
-            toast("Marked as read — it counts toward your challenge.", "ok");
+            toast("Marked as read — it counts towards your challenge.", "ok");
             showNextStory(readBook);
           });
           break;
