@@ -1,0 +1,187 @@
+{
+  "story": {
+    "id": "hares-and-frogs",
+    "title": "The Hares and the Frogs",
+    "moral": "There are always others worse off than you.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "hares",
+        "frogs",
+        "scared",
+        "pond"
+      ],
+      "easy": [
+        "hares",
+        "frogs",
+        "afraid",
+        "pond",
+        "brave"
+      ],
+      "middle1": [
+        "meadow",
+        "frightened",
+        "hid",
+        "jump",
+        "pond",
+        "leapt",
+        "splash",
+        "brave"
+      ],
+      "middle2": [
+        "meadow",
+        "trembled",
+        "hiding",
+        "gathered",
+        "fears",
+        "pond",
+        "leapt",
+        "splashes",
+        "frightened",
+        "brave"
+      ]
+    },
+    "actors": [
+      "hares",
+      "frogs"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A green meadow where nervous hares hide in the tall grass.",
+        "sentences": {
+          "starter": [
+            "The hares live in a green field.",
+            "They are scared of everything."
+          ],
+          "easy": [
+            "The hares live in a quiet green field.",
+            "They run from foxes, dogs and people every day."
+          ],
+          "middle1": [
+            "Long ago, a family of hares lived in a green meadow.",
+            "They were always frightened, so they hid in the tall grass."
+          ],
+          "middle2": [
+            "Long ago, a group of hares lived in a peaceful green meadow.",
+            "Although the meadow looked calm, the hares trembled at every little sound.",
+            "They spent their days hiding in the tall grass because they feared foxes, owls and falling leaves."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The hares gather under a big tree to talk about their fears.",
+        "sentences": {
+          "starter": [
+            "'Everyone runs after us,' says a hare."
+          ],
+          "easy": [
+            "'We hide, but the foxes find us,' said a hare.",
+            "'We are afraid because everyone is stronger.'"
+          ],
+          "middle1": [
+            "One day, the hares met under a big tree.",
+            "'We are scared of everything,' they said.",
+            "'Even the wind makes us jump!'"
+          ],
+          "middle2": [
+            "One grey morning, the hares gathered under the big old tree to talk about their fears.",
+            "'We cannot live like this,' sighed a young hare, 'since every shadow makes us run!'",
+            "The others agreed that their lives were full of worry and no fun at all."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "One sad hare points to a pond at the edge of the meadow.",
+        "sentences": {
+          "starter": [
+            "One hare says, 'Jump in the pond.'"
+          ],
+          "easy": [
+            "So the hares decided to jump into the pond.",
+            "'The water will end our fears,' they said."
+          ],
+          "middle1": [
+            "One sad hare pointed to the pond at the meadow's edge.",
+            "'Let us jump in and end our worries,' he said."
+          ],
+          "middle2": [
+            "Then an old hare pointed a trembling paw towards the pond at the edge of the meadow.",
+            "'Let us jump into the deep water and end our troubles once and for all,' he said sadly.",
+            "The hares looked at each other, and although they were nervous, they decided to go."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The hares run together towards the pond.",
+        "sentences": {
+          "starter": [
+            "The hares run to the pond."
+          ],
+          "easy": [
+            "The hares ran to the pond together.",
+            "They made a big noise as they ran."
+          ],
+          "middle1": [
+            "So all the hares ran towards the water.",
+            "Their ears flew behind them in the wind."
+          ],
+          "middle2": [
+            "Off they ran together, their long ears streaming behind them in the wind.",
+            "The ground shook as dozens of paws pounded towards the quiet, shining pond."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Frogs sitting at the water's edge leap into the pond in fright.",
+        "sentences": {
+          "starter": [
+            "The frogs jump in with a splash."
+          ],
+          "easy": [
+            "The frogs heard the hares coming and leapt into the water.",
+            "They were even more frightened than the hares."
+          ],
+          "middle1": [
+            "The frogs heard the noisy feet and leapt into the pond.",
+            "'Splash! Splash!' they went."
+          ],
+          "middle2": [
+            "The frogs, who had been sitting happily at the water's edge, heard the thunder of feet.",
+            "Frightened by the enormous noise, they leapt into the pond with a hundred splashes.",
+            "'Quick, quick, dive deep!' croaked the biggest frog as he vanished beneath the lily pads."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The hares stop at the water's edge and watch the frogs swim away.",
+        "sentences": {
+          "starter": [
+            "'The frogs are more scared!' says a hare.",
+            "There are always others worse off than you."
+          ],
+          "easy": [
+            "'The frogs are more scared than we are!' cried one hare.",
+            "So the hares hopped home, happy and brave.",
+            "There are always others worse off than you."
+          ],
+          "middle1": [
+            "The hares stopped and watched the frogs swim away.",
+            "'They are more frightened than us,' said the old hare.",
+            "From that day, the hares were brave and happy."
+          ],
+          "middle2": [
+            "The hares stopped suddenly at the water's edge and watched the frightened frogs swim away.",
+            "'Look,' said the old hare softly, 'those little frogs are even more frightened than we are.'",
+            "From that day, the hares faced their worries with brave hearts."
+          ]
+        }
+      }
+    ]
+  }
+}

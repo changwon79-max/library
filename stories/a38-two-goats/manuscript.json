@@ -1,0 +1,191 @@
+{
+  "story": {
+    "actors": [
+      "goats"
+    ],
+    "id": "two-goats",
+    "interactionLevel": 2,
+    "moral": "Pride and stubbornness lead to ruin.",
+    "scenes": [
+      {
+        "background": "Two goats approach a narrow bridge from opposite sides.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A white goat and a brown goat walk toward a narrow bridge.",
+            "They come from opposite sides of the river."
+          ],
+          "middle1": [
+            "Two goats walked toward a narrow bridge from opposite sides.",
+            "They felt proud and stubborn about crossing first.",
+            "The sun shone brightly above the river."
+          ],
+          "middle2": [
+            "Two proud goats approached a narrow bridge from opposite sides under a bright sky.",
+            "Each animal believed it deserved the right of way because of its strong horns.",
+            "A gentle breeze whispered through the reeds as they stepped onto the planks."
+          ],
+          "starter": [
+            "Two goats walk to a bridge.",
+            "The bridge is narrow."
+          ]
+        }
+      },
+      {
+        "background": "The goats meet in the middle of the bridge.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "The goats meet in the middle of the bridge.",
+            "Both goats stop and look at each other."
+          ],
+          "middle1": [
+            "The goats met in the middle of the bridge.",
+            "Each one stared at the other with angry eyes.",
+            "A gentle breeze whispered through the trees."
+          ],
+          "middle2": [
+            "The goats met in the middle of the bridge and locked eyes in a silent challenge.",
+            "One goat snorted 'I will not move' while the other replied 'Nor will I'.",
+            "The wooden boards trembled beneath their hooves as tension rose."
+          ],
+          "starter": [
+            "They meet on the bridge.",
+            "They stare at each other."
+          ]
+        }
+      },
+      {
+        "background": "Each goat refuses to give way.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "Each goat refuses to step back because it is proud.",
+            "Neither goat wants to be the first to move."
+          ],
+          "middle1": [
+            "Each goat refused to give way to the other.",
+            "They shouted 'Move' but neither listened.",
+            "Their hooves clicked on the wooden planks."
+          ],
+          "middle2": [
+            "Each goat refused to give way and stood firm like a stone statue.",
+            "Their stubborn hearts beat loudly while the river rushed below them.",
+            "A small bird watched from a nearby branch and chirped softly."
+          ],
+          "starter": [
+            "Each goat refuses to move.",
+            "No goat steps back."
+          ]
+        }
+      },
+      {
+        "background": "The goats push against each other.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "They push against each other so the bridge shakes.",
+            "The old wood creaks loudly under their weight."
+          ],
+          "middle1": [
+            "The goats pushed against each other with strong heads.",
+            "The bridge groaned under their weight.",
+            "Dust rose from the cracking boards."
+          ],
+          "middle2": [
+            "The goats pushed against each other with all their might and the bridge groaned.",
+            "Dust rose from the cracking planks as the structure strained under pressure.",
+            "A sudden crack echoed across the valley and the goats felt the wood give way."
+          ],
+          "starter": [
+            "They push each other hard.",
+            "The wood creaks loudly."
+          ]
+        }
+      },
+      {
+        "background": "The bridge breaks and the goats fall.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "Suddenly the bridge breaks and the goats fall.",
+            "Cold water splashes around them as they tumble."
+          ],
+          "middle1": [
+            "The bridge broke and the goats fell into the water.",
+            "Cold water splashed around their legs."
+          ],
+          "middle2": [
+            "The bridge broke and the goats fell into the cold water with a loud splash.",
+            "They struggled against the current but managed to keep their heads above the surface."
+          ],
+          "starter": [
+            "The bridge shakes and breaks.",
+            "Both goats fall into water."
+          ]
+        }
+      },
+      {
+        "background": "The goats swim to shore and learn a lesson.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The goats swim to the bank and feel ashamed.",
+            "They learn that pride and stubbornness lead to ruin."
+          ],
+          "middle1": [
+            "The goats swam to the shore and shook their coats.",
+            "They learned that pride and stubbornness lead to ruin."
+          ],
+          "middle2": [
+            "The goats swam to the shore and shook water from their shaggy coats.",
+            "They learned that pride and stubbornness lead to ruin and promised to share the path."
+          ],
+          "starter": [
+            "They are wet and sorry.",
+            "They swim to shore."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "goat",
+        "bridge",
+        "water",
+        "push",
+        "proud",
+        "learn"
+      ],
+      "middle1": [
+        "goats",
+        "bridge",
+        "proud",
+        "stubborn",
+        "water",
+        "shore",
+        "fell",
+        "learned"
+      ],
+      "middle2": [
+        "goats",
+        "bridge",
+        "proud",
+        "stubborn",
+        "pushed",
+        "fell",
+        "water",
+        "shore",
+        "learned",
+        "promised"
+      ],
+      "starter": [
+        "goat",
+        "bridge",
+        "water",
+        "push"
+      ]
+    },
+    "title": "The Two Goats"
+  }
+}

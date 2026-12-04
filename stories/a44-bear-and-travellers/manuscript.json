@@ -1,0 +1,194 @@
+{
+  "story": {
+    "actors": [
+      "bear",
+      "travellers"
+    ],
+    "id": "bear-and-travellers",
+    "interactionLevel": 2,
+    "moral": "A friend who leaves you in danger is no true friend.",
+    "scenes": [
+      {
+        "background": "Two friends walk through a forest.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "Two friends walked through the quiet forest.",
+            "They talked and laughed as they went."
+          ],
+          "middle1": [
+            "Two friends walked slowly through a green forest.",
+            "They talked happily and laughed together.",
+            "The forest felt calm and bright that day."
+          ],
+          "middle2": [
+            "Two travellers walked slowly through a dense forest, chatting about their journey.",
+            "The sunlight filtered through the canopy, painting the path with golden patterns.",
+            "They felt cheerful, unaware of the surprise that awaited them ahead."
+          ],
+          "starter": [
+            "Two friends walk in the forest.",
+            "They are good friends."
+          ]
+        }
+      },
+      {
+        "background": "A big bear steps onto the path in front of them.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "Suddenly a large bear stepped onto the path.",
+            "The bear looked hungry and fierce."
+          ],
+          "middle1": [
+            "A large bear appeared suddenly on the narrow path.",
+            "The friends stopped quickly and stared silently.",
+            "Fear rose sharply in their beating hearts."
+          ],
+          "middle2": [
+            "Suddenly a massive bear emerged onto the narrow path, blocking their way completely.",
+            "The friends froze, their hearts pounding like drums in the quiet woods.",
+            "'Oh no!' gasped one friend."
+          ],
+          "starter": [
+            "A big bear appears near them."
+          ]
+        }
+      },
+      {
+        "background": "One friend climbs a tall tree.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "One friend decided to climb a high tree.",
+            "He moved fast because the bear was close."
+          ],
+          "middle1": [
+            "One friend climbed quickly up a tall tree.",
+            "He hid carefully among the green leaves.",
+            "The tree swayed gently in the soft breeze."
+          ],
+          "middle2": [
+            "One quick-thinking friend scrambled up a sturdy oak tree, seeking safety above.",
+            "He perched among the thick branches, watching the bear with wide eyes.",
+            "He hid among the leaves and said nothing."
+          ],
+          "starter": [
+            "One friend climbs a tall tree."
+          ]
+        }
+      },
+      {
+        "background": "The other friend lies still on the ground.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The other friend chose to lie perfectly still.",
+            "He hoped the bear would ignore him."
+          ],
+          "middle1": [
+            "The other friend lay perfectly still on the cold ground.",
+            "He hoped the bear would leave soon.",
+            "He felt the danger close beside him."
+          ],
+          "middle2": [
+            "The other friend dropped to the cold ground, feigning death to avoid attack.",
+            "He remained perfectly still, feeling the danger hover close beside him.",
+            "He prayed silently, hoping the beast would lose interest and depart."
+          ],
+          "starter": [
+            "The other friend lies very still."
+          ]
+        }
+      },
+      {
+        "background": "The bear sniffs the still friend and wanders away.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The bear sniffed the air and turned away.",
+            "Soon the forest became quiet again."
+          ],
+          "middle1": [
+            "The bear sniffed the air and wandered away.",
+            "The forest became quiet again after the scare.",
+            "Peace returned slowly to the winding path."
+          ],
+          "middle2": [
+            "The bear gave a sniff and turned away without a sound.",
+            "The forest grew quiet again, the tension melting like morning mist.",
+            "Both travellers exhaled, grateful for the narrow escape they had survived."
+          ],
+          "starter": [
+            "The bear sniffs and leaves quietly."
+          ]
+        }
+      },
+      {
+        "background": "The friend in the tree climbs down and asks what the bear whispered.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The friend in the tree climbed down.",
+            "He asked, 'What did the bear whisper to you?'",
+            "'Never trust a friend who runs away,' said his friend."
+          ],
+          "middle1": [
+            "'What did the bear whisper to you?' asked the friend in the tree.",
+            "'Never trust a friend who leaves you in danger,' said the other friend.",
+            "The friend in the tree felt ashamed and looked down."
+          ],
+          "middle2": [
+            "The friend in the tree climbed down at last and asked, 'What did the bear whisper in your ear?'",
+            "'The bear whispered that I should never trust a friend who leaves me in danger,' said the other friend quietly.",
+            "The friend in the tree felt ashamed and looked down at the ground.",
+            "'You are right,' he admitted. 'A friend who leaves you in danger is no true friend.'"
+          ],
+          "starter": [
+            "'What did the bear say?' asks his friend.",
+            "'Never trust friends who run away,' he says."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "forest",
+        "climb",
+        "lie",
+        "sniff",
+        "whisper",
+        "trust"
+      ],
+      "middle1": [
+        "forest",
+        "bear",
+        "tree",
+        "ground",
+        "friend",
+        "danger",
+        "whisper",
+        "ashamed"
+      ],
+      "middle2": [
+        "forest",
+        "bear",
+        "tree",
+        "ground",
+        "sniff",
+        "friend",
+        "danger",
+        "true",
+        "quiet",
+        "whisper"
+      ],
+      "starter": [
+        "walk",
+        "bear",
+        "tree",
+        "friend"
+      ]
+    },
+    "title": "The Bear and the Travellers"
+  }
+}

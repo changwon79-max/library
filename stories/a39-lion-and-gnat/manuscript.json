@@ -1,0 +1,198 @@
+{
+  "story": {
+    "actors": [
+      "lion",
+      "gnat"
+    ],
+    "id": "lion-and-gnat",
+    "interactionLevel": 2,
+    "moral": "Even the smallest can defeat the greatest.",
+    "scenes": [
+      {
+        "background": "A big lion sleeps under an acacia tree on the savannah.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A big lion rests under a tall tree.",
+            "He feels strong and proud today."
+          ],
+          "middle1": [
+            "A big lion slept under a tall tree.",
+            "The sun warmed his golden fur.",
+            "He dreamed of hunting on the savannah."
+          ],
+          "middle2": [
+            "The mighty lion lay beneath an acacia tree, his golden mane glowing in the light.",
+            "He breathed slowly, dreaming of a distant herd of zebras grazing on the savannah.",
+            "'What a peaceful day,' he murmured to himself, his voice a low rumble."
+          ],
+          "starter": [
+            "A big lion sleeps.",
+            "He is strong and proud."
+          ]
+        }
+      },
+      {
+        "background": "A tiny gnat flies near the lion and says he is not afraid.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "'I am not afraid of you,' said Gnat.",
+            "The lion laughed, because Gnat was so small."
+          ],
+          "middle1": [
+            "'I am not afraid of you,' said the little gnat.",
+            "The lion woke up and gave a big laugh.",
+            "'You are so small,' he laughed, 'you cannot hurt me.'"
+          ],
+          "middle2": [
+            "'I am not afraid of you,' the gnat declared boldly.",
+            "'You cannot hurt me, king of the savannah,' he added.",
+            "The lion opened one eye and laughed at the small insect."
+          ],
+          "starter": [
+            "A tiny gnat flies near him.",
+            "'I am not afraid,' says Gnat."
+          ]
+        }
+      },
+      {
+        "background": "The gnat buzzes round the lion's ears and stings his nose.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "Gnat buzzed round the lion's ears.",
+            "Then he stung the lion's nose, and the lion roared."
+          ],
+          "middle1": [
+            "The gnat buzzed round the lion's ears.",
+            "Then he gave the lion's nose a sharp sting.",
+            "The lion roared and jumped up from his nap."
+          ],
+          "middle2": [
+            "The gnat began to buzz around the lion's ears like a small storm.",
+            "Then he darted down and stung the lion sharply on the nose.",
+            "The lion roared with pain and jumped up from his nap."
+          ],
+          "starter": [
+            "Gnat buzzes round his ears.",
+            "He stings the lion's nose."
+          ]
+        }
+      },
+      {
+        "background": "The lion roars and paws at his own face, but he cannot catch the gnat.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The lion roars loudly and swipes his paw.",
+            "But the gnat dodges quickly and flies up.",
+            "The lion paws at his own face, so he hurts himself."
+          ],
+          "middle1": [
+            "The lion roared loudly and swiped at the gnat.",
+            "His huge paw missed the tiny insect.",
+            "He pawed at his own face and hurt himself."
+          ],
+          "middle2": [
+            "Enraged, the lion roared thunderously across the plains and swung a colossal paw at the tiny foe.",
+            "The massive swipe missed, and the lion pawed wildly at his own face.",
+            "He hurt himself far more than the gnat ever could.",
+            "'You cannot catch me,' the gnat teased, hovering just beyond the lion's reach."
+          ],
+          "starter": [
+            "The lion roars and swipes.",
+            "The gnat flies up fast."
+          ]
+        }
+      },
+      {
+        "background": "The proud gnat flies away, boasting that he has beaten the great lion.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "'I beat the great lion!' cried Gnat.",
+            "He flew away with a loud buzz."
+          ],
+          "middle1": [
+            "The proud gnat flew away into the sunny sky.",
+            "'I beat the great lion!' he said to himself.",
+            "He felt like the strongest animal on the savannah."
+          ],
+          "middle2": [
+            "'I have beaten the king of the savannah!' the proud gnat cried.",
+            "He flew away, celebrating his wonderful win over the great lion.",
+            "He felt like the strongest animal on the savannah."
+          ],
+          "starter": [
+            "'I win!' cries Gnat.",
+            "He flies away, proud and loud."
+          ]
+        }
+      },
+      {
+        "background": "The proud gnat flies into a spider's web and is caught.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "But Gnat did not see a spider's web.",
+            "He flew into it and could not get out.",
+            "Even the smallest can defeat the greatest."
+          ],
+          "middle1": [
+            "But the happy gnat flew into a spider's web.",
+            "He pulled and pulled, but he could not get free.",
+            "The little spider came out, and the gnat was caught."
+          ],
+          "middle2": [
+            "But the happy gnat did not watch where he was going.",
+            "He flew straight into a spider's web and was caught at once.",
+            "As he struggled, he understood that pride can trap even a winner."
+          ],
+          "starter": [
+            "Gnat flies into a spider's web.",
+            "Even the smallest can defeat the greatest."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "lion",
+        "gnat",
+        "proud",
+        "web",
+        "roar",
+        "nose"
+      ],
+      "middle1": [
+        "lion",
+        "gnat",
+        "sting",
+        "proud",
+        "web",
+        "spider",
+        "laugh"
+      ],
+      "middle2": [
+        "lion",
+        "gnat",
+        "acacia",
+        "savannah",
+        "buzz",
+        "roar",
+        "colossal",
+        "proud",
+        "web",
+        "spider"
+      ],
+      "starter": [
+        "lion",
+        "gnat",
+        "nose",
+        "proud"
+      ]
+    },
+    "title": "The Lion and the Gnat"
+  }
+}

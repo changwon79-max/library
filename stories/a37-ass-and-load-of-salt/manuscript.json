@@ -1,0 +1,214 @@
+{
+  "story": {
+    "id": "ass-and-load-of-salt",
+    "title": "The Ass and the Load of Salt",
+    "moral": "The same trick does not work twice.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "salt",
+        "stream",
+        "light",
+        "heavy"
+      ],
+      "easy": [
+        "salt",
+        "stream",
+        "light",
+        "heavy",
+        "sponges",
+        "trick"
+      ],
+      "middle1": [
+        "merchant",
+        "salt",
+        "stream",
+        "slipped",
+        "sponges",
+        "heavy",
+        "trick",
+        "load"
+      ],
+      "middle2": [
+        "merchant",
+        "salt",
+        "stream",
+        "dissolved",
+        "purpose",
+        "sponges",
+        "heavy",
+        "trick",
+        "carefully",
+        "weight"
+      ]
+    },
+    "actors": [
+      "ass",
+      "merchant"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A merchant loads bags of salt onto his ass for the trip to market.",
+        "sentences": {
+          "starter": [
+            "The man puts salt on the ass."
+          ],
+          "easy": [
+            "A man loaded bags of salt on his ass.",
+            "They had to go to the market."
+          ],
+          "middle1": [
+            "A merchant had a patient ass.",
+            "One morning he filled the bags with salt.",
+            "'Hold still,' he said, lifting them onto the ass's back."
+          ],
+          "middle2": [
+            "Early one morning, a busy merchant heaved heavy bags of salt onto his patient ass.",
+            "'Mind how you go,' he said as they set off for the market.",
+            "The ass stood quietly, feeling the weight press down on his back."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The ass carries the salt along the road towards a shallow stream.",
+        "sentences": {
+          "starter": [
+            "They walk to the little stream."
+          ],
+          "easy": [
+            "On the way they came to a stream.",
+            "The water was cool and clear."
+          ],
+          "middle1": [
+            "The ass walked along the dusty road to market.",
+            "Soon they came to a shallow stream."
+          ],
+          "middle2": [
+            "They travelled along the dusty road, past green fields and tall trees.",
+            "Before long, they reached a shallow stream that glittered in the sun.",
+            "The ass stepped in carefully, but the slippery stones made walking hard."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The ass slips in the stream and the salt dissolves, making the load light.",
+        "sentences": {
+          "starter": [
+            "The ass slips in the water.",
+            "The salt melts away."
+          ],
+          "easy": [
+            "The ass slipped and fell into the water.",
+            "The salt melted, so the load was light.",
+            "The ass felt happy."
+          ],
+          "middle1": [
+            "The ass slipped and fell in the water.",
+            "The salt melted away and the load felt light.",
+            "'That was easy!' thought the ass."
+          ],
+          "middle2": [
+            "Suddenly the ass stumbled and fell right into the cool water.",
+            "As the salt dissolved, his load grew lighter and lighter until he could hardly feel it.",
+            "'What a wonderful trick!' the ass thought happily as he climbed out."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "On the next trip the ass slips on purpose and tricks the merchant again.",
+        "sentences": {
+          "starter": [
+            "Next day the ass slips again.",
+            "The load is light now."
+          ],
+          "easy": [
+            "The next day the man loaded salt again.",
+            "The ass fell in on purpose because he wanted a light load.",
+            "The man was cross."
+          ],
+          "middle1": [
+            "The next day the merchant loaded salt again.",
+            "The ass fell in the stream on purpose.",
+            "'My clever trick works!' he thought."
+          ],
+          "middle2": [
+            "The next morning the merchant loaded the salt again, and the ass smiled to himself.",
+            "When they reached the stream, he dropped down on purpose to wash the salt away.",
+            "'I am the cleverest ass in the world,' he thought proudly."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The merchant replaces the salt with sponges for the next journey.",
+        "sentences": {
+          "starter": [
+            "The man puts sponges on the ass."
+          ],
+          "easy": [
+            "So the man put sponges on the ass instead of salt."
+          ],
+          "middle1": [
+            "The merchant was cross.",
+            "He filled the bags with soft sponges instead."
+          ],
+          "middle2": [
+            "The merchant was not pleased, for he had lost two loads of good salt.",
+            "That evening he filled the bags with big, thirsty sponges instead."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The ass slips again but the wet sponges become heavy.",
+        "sentences": {
+          "starter": [
+            "The ass slips in the water.",
+            "The sponges get big and heavy."
+          ],
+          "easy": [
+            "The ass slipped into the stream again.",
+            "But the sponges soaked up the water and grew very heavy.",
+            "The poor ass could hardly walk."
+          ],
+          "middle1": [
+            "The ass slipped in the stream again.",
+            "But the wet sponges grew very heavy.",
+            "'Oh no!' groaned the poor ass."
+          ],
+          "middle2": [
+            "The next day the ass tumbled into the stream, feeling rather pleased with himself.",
+            "But the sponges drank up the water and grew as heavy as a sack of stones.",
+            "'Help!' groaned the poor ass, struggling under the enormous weight."
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "The ass walks carefully home, having learnt his lesson.",
+        "sentences": {
+          "starter": [
+            "The ass walks slowly home.",
+            "He does not slip again."
+          ],
+          "easy": [
+            "After that the ass walked slowly and carefully.",
+            "He never played the same trick twice."
+          ],
+          "middle1": [
+            "The ass walked home slowly and carefully.",
+            "He never played tricks in the water again."
+          ],
+          "middle2": [
+            "The merchant helped him up and gently explained that clever tricks soon catch the trickster.",
+            "The ass walked home slowly and carefully, and he never played that trick again."
+          ]
+        }
+      }
+    ]
+  }
+}

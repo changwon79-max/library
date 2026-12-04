@@ -1,0 +1,191 @@
+{
+  "story": {
+    "actors": [
+      "wild boar",
+      "fox"
+    ],
+    "id": "wild-boar-and-fox",
+    "interactionLevel": 2,
+    "moral": "Prepare for danger before it comes.",
+    "scenes": [
+      {
+        "background": "A wild boar sharpens his tusks in a forest clearing.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "The wild boar sharpens his tusks in the clearing.",
+            "He works steadily because danger may arrive."
+          ],
+          "middle1": [
+            "The wild boar sharpened his tusks in the forest clearing.",
+            "He worked quietly while the sun rose.",
+            "Birds sang softly above the trees."
+          ],
+          "middle2": [
+            "In a sunlit forest clearing the wild boar carefully sharpened his tusks against a rough stone.",
+            "He worked steadily while the morning light filtered through the canopy.",
+            "A gentle breeze carried the scent of pine across the glade."
+          ],
+          "starter": [
+            "A wild boar sharpens his tusks."
+          ]
+        }
+      },
+      {
+        "background": "A curious fox approaches the boar and asks why.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "A curious fox approaches and asks why.",
+            "The boar answers that he prepares early."
+          ],
+          "middle1": [
+            "A curious fox approached the boar and asked why.",
+            "The boar looked up and answered calmly.",
+            "The wind whispered through the leaves."
+          ],
+          "middle2": [
+            "A curious fox trotted up to the boar and asked why he laboured so early.",
+            "'Why do you sharpen your tusks now?' the fox inquired with a twitch of his tail.",
+            "The boar paused, glanced at the fox and answered with a calm voice."
+          ],
+          "starter": [
+            "A fox walks to the boar."
+          ]
+        }
+      },
+      {
+        "background": "The boar explains he prepares for possible danger.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "The boar says he prepares for danger.",
+            "He says it is wise to prepare early."
+          ],
+          "middle1": [
+            "The boar explained he prepared for possible danger.",
+            "He said preparation keeps him safe.",
+            "He felt ready for any trouble."
+          ],
+          "middle2": [
+            "The boar explained that he prepared for possible danger even when the woods seemed peaceful.",
+            "'A wise creature readies itself before trouble arrives,' he said, tapping his tusk.",
+            "He believed that foresight was the best shield against surprise."
+          ],
+          "starter": [
+            "The boar says he prepares."
+          ]
+        }
+      },
+      {
+        "background": "The fox laughs and says there is no danger now.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The fox shakes his head and laughs.",
+            "'There is no danger now,' says the fox."
+          ],
+          "middle1": [
+            "The fox laughed and said there was no danger now.",
+            "He teased the boar with a grin.",
+            "The boar ignored the mocking tone."
+          ],
+          "middle2": [
+            "The fox laughed loudly and declared that no threat existed in the bright daylight.",
+            "'There is no danger now,' he teased, flicking his ears in amusement.",
+            "The boar merely smiled and continued his steady work."
+          ],
+          "starter": [
+            "The fox laughs.",
+            "'No danger here!'"
+          ]
+        }
+      },
+      {
+        "background": "The boar replies that preparation is wise.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The boar says it is wise to prepare.",
+            "He feels ready for any trouble."
+          ],
+          "middle1": [
+            "The boar replied that preparation is wise.",
+            "He continued sharpening his strong tusks.",
+            "His tusks shone bright in sunlight."
+          ],
+          "middle2": [
+            "The boar replied that preparation is wise because trouble often comes without warning.",
+            "'I keep my tusks sharp so I am always ready,' he added, glancing at the horizon.",
+            "His tusks gleamed in the afternoon sun like polished ivory."
+          ],
+          "starter": [
+            "The boar replies it is wise."
+          ]
+        }
+      },
+      {
+        "background": "The fox leaves while the boar keeps sharpening.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The boar continues to sharpen his tusks.",
+            "He knows preparation keeps him safe."
+          ],
+          "middle1": [
+            "The fox left while the boar kept sharpening.",
+            "The forest stayed quiet and calm.",
+            "Evening fell and stars appeared."
+          ],
+          "middle2": [
+            "The fox eventually left, shaking his head at the boar's persistence.",
+            "The boar kept sharpening, confident that his readiness would protect him.",
+            "Evening settled over the forest and the clearing grew quiet once more."
+          ],
+          "starter": [
+            "The fox leaves and the boar continues."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "sharpens",
+        "approaches",
+        "prepares",
+        "danger",
+        "wise",
+        "continues"
+      ],
+      "middle1": [
+        "forest",
+        "tusks",
+        "sharpened",
+        "fox",
+        "danger",
+        "prepared",
+        "wise",
+        "quiet"
+      ],
+      "middle2": [
+        "forest",
+        "boar",
+        "fox",
+        "danger",
+        "prepared",
+        "wise",
+        "sharp",
+        "quiet",
+        "ready",
+        "trouble"
+      ],
+      "starter": [
+        "boar",
+        "fox",
+        "tusks",
+        "prepares"
+      ]
+    },
+    "title": "The Wild Boar and the Fox"
+  }
+}

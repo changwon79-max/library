@@ -1,0 +1,187 @@
+{
+  "story": {
+    "actors": [
+      "fox",
+      "goat"
+    ],
+    "id": "fox-and-goat",
+    "interactionLevel": 2,
+    "moral": "Look before you leap.",
+    "scenes": [
+      {
+        "background": "A thirsty fox finds a deep well in the woods.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A clever fox spots a deep well.",
+            "He looks inside and feels curious."
+          ],
+          "middle1": [
+            "A fox walked through the forest and found a deep well.",
+            "He felt thirsty and looked down into the dark water.",
+            "He peered over the rim and wondered how deep it was."
+          ],
+          "middle2": [
+            "A curious fox wandered through the ancient woods and discovered a deep well hidden among the ferns.",
+            "He felt a sudden thirst and leaned over the stone rim to see the dark water below.",
+            "The fox wondered how cold and sweet the dark water below might taste."
+          ],
+          "starter": [
+            "A thirsty fox sees a deep well."
+          ]
+        }
+      },
+      {
+        "background": "The fox slips and falls into the deep well.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "The fox slips and falls into the well.",
+            "He cannot climb out alone."
+          ],
+          "middle1": [
+            "The fox slipped on the edge and fell into the well.",
+            "He could not climb out and felt very sad."
+          ],
+          "middle2": [
+            "While peering too far the fox lost his balance and tumbled into the deep well with a splash.",
+            "The steep walls prevented any easy climb and the fox shivered in the chill.",
+            "He called for help but only his own echo answered from the darkness."
+          ],
+          "starter": [
+            "The fox falls into the deep well."
+          ]
+        }
+      },
+      {
+        "background": "A thirsty goat comes to the well and looks down.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "A thirsty goat walks by the well.",
+            "She hears the fox calling for help."
+          ],
+          "middle1": [
+            "A goat came near the well and heard a voice.",
+            "'Hello, Fox,' she said. 'What are you doing down there?'"
+          ],
+          "middle2": [
+            "A gentle goat strolled along the forest path and paused beside the well hearing a faint voice.",
+            "'Good morning, Fox,' she called.",
+            "'Is the water sweet down there?' she asked.",
+            "Curiosity tugged the goat closer to the edge."
+          ],
+          "starter": [
+            "A goat looks into the well."
+          ]
+        }
+      },
+      {
+        "background": "The fox calls to the goat and praises the sweet water.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The fox tells the goat the water is sweet.",
+            "So the goat decides to jump down."
+          ],
+          "middle1": [
+            "'The water is sweet and cool,' said the fox with a smile.",
+            "He used a trick to make the goat jump."
+          ],
+          "middle2": [
+            "The cunning fox shouted that the water was sweet and promised a quick rescue if the goat would leap down.",
+            "He used clever words to persuade the goat that friendship required a brave jump.",
+            "'Jump in, friend!' he called."
+          ],
+          "starter": [
+            "'The water is nice! Come in!' says Fox."
+          ]
+        }
+      },
+      {
+        "background": "The goat jumps in, and the fox climbs out on her back.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The goat jumps into the cool water.",
+            "The fox climbs onto the goat and escapes."
+          ],
+          "middle1": [
+            "The goat leapt into the well and landed beside the fox.",
+            "The fox climbed onto the goat's back to escape."
+          ],
+          "middle2": [
+            "The goat made a daring leap into the well and landed beside the shivering fox with a soft thud.",
+            "The fox sprang onto the goat's back and used her horns as steps to reach the top.",
+            "'Goodbye, Goat!' the fox chuckled as he trotted away."
+          ],
+          "starter": [
+            "The goat jumps down quickly now."
+          ]
+        }
+      },
+      {
+        "background": "The fox runs away and leaves the goat trapped in the well.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The fox runs away without looking back.",
+            "The goat stays trapped in the well."
+          ],
+          "middle1": [
+            "The fox ran away and left the goat alone.",
+            "The goat stayed in the well, feeling sad and full of regret."
+          ],
+          "middle2": [
+            "The fox hurried away to abandon the goat in the dark well without a backward glance.",
+            "The goat remained alone feeling deep regret and wondering if a wise lesson could be learned.",
+            "She had learned her lesson: look before you leap."
+          ],
+          "starter": [
+            "The fox climbs out on the goat.",
+            "The goat stays in the well."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "well",
+        "fox",
+        "goat",
+        "jump",
+        "climb",
+        "water"
+      ],
+      "middle1": [
+        "well",
+        "thirsty",
+        "climb",
+        "sad",
+        "trick",
+        "alone",
+        "regret",
+        "escape"
+      ],
+      "middle2": [
+        "deep",
+        "thirst",
+        "cunning",
+        "persuade",
+        "leap",
+        "rescue",
+        "abandon",
+        "regret",
+        "lesson",
+        "wise"
+      ],
+      "starter": [
+        "well",
+        "fox",
+        "goat",
+        "jumps"
+      ]
+    },
+    "title": "The Fox and the Goat"
+  }
+}
