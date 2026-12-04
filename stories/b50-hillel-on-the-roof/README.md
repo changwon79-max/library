@@ -1,6 +1,6 @@
 # b50-hillel-on-the-roof — Hillel on the Roof
 
-*목록 STORY_LIST.md · 교훈: Do not do to others what you would not want done to you.*
+*목록 STORY_LIST.md · 교훈: A love of learning never gives up.*
 
 ## 단계별 진행
 
