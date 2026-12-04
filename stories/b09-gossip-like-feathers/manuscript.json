@@ -1,0 +1,196 @@
+{
+  "story": {
+    "id": "gossip-like-feathers",
+    "title": "Gossip Like Feathers",
+    "moral": "Words, once spoken, cannot be taken back.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "feather",
+        "wind",
+        "rabbi",
+        "lesson"
+      ],
+      "easy": [
+        "rabbi",
+        "feather",
+        "wind",
+        "gossip",
+        "words"
+      ],
+      "middle1": [
+        "rabbi",
+        "pillow",
+        "feather",
+        "wind",
+        "gossip",
+        "sorry",
+        "speak",
+        "care"
+      ],
+      "middle2": [
+        "rabbi",
+        "pillow",
+        "feather",
+        "wind",
+        "gossip",
+        "sorry",
+        "lesson",
+        "speak",
+        "guard",
+        "troubled"
+      ]
+    },
+    "actors": [
+      "man",
+      "rabbi"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A man visits the wise rabbi because he has spread gossip in the village.",
+        "sentences": {
+          "starter": [
+            "A man visits a rabbi.",
+            "He feels sorry."
+          ],
+          "easy": [
+            "A man went to the rabbi because he had spread gossip.",
+            "He felt sorry and wanted help."
+          ],
+          "middle1": [
+            "A man visited the wise rabbi and asked for help.",
+            "He felt sorry because he had spread gossip in the village.",
+            "The rabbi listened and nodded."
+          ],
+          "middle2": [
+            "A man came to the wise rabbi, troubled by his own careless talk.",
+            "He admitted that he had spread gossip all through the village.",
+            "'I am sorry for the hurt my words have caused,' he said.",
+            "The rabbi listened quietly and decided to teach him a lesson."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The rabbi gives the man a feather pillow and tells him to open it outside.",
+        "sentences": {
+          "starter": [
+            "The rabbi gives him a feather pillow.",
+            "He opens it outside."
+          ],
+          "easy": [
+            "The rabbi gave him a feather pillow.",
+            "He told the man to open it outside."
+          ],
+          "middle1": [
+            "The rabbi gave him a soft pillow full of feathers.",
+            "'Take this pillow outside and open it,' said the rabbi.",
+            "The man took the pillow and walked into the garden."
+          ],
+          "middle2": [
+            "The rabbi gave him a soft pillow full of white feathers.",
+            "'Take this pillow outside and open it in the wind,' he said.",
+            "The man thanked him and carried the pillow into the garden."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The man opens the pillow in the garden and the feathers fly away on the wind.",
+        "sentences": {
+          "starter": [
+            "The feathers fly in the wind.",
+            "He watches them go."
+          ],
+          "easy": [
+            "The man opened the pillow, and the feathers flew into the wind.",
+            "He watched them fly far away."
+          ],
+          "middle1": [
+            "He opened the pillow, and the feathers flew into the wind.",
+            "A soft wind carried them high into the sky."
+          ],
+          "middle2": [
+            "He untied the pillow, and the feathers spilled out into the air.",
+            "A soft wind caught them and carried them high across the sky.",
+            "He watched them dance away over the fields and roofs."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The man comes back to the rabbi, who tells him to gather all the feathers.",
+        "sentences": {
+          "starter": [
+            "The man comes back.",
+            "'Gather the feathers,' says the rabbi."
+          ],
+          "easy": [
+            "The man came back to the rabbi.",
+            "'Now go and gather all the feathers,' said the rabbi."
+          ],
+          "middle1": [
+            "The man came back to the rabbi with a smile.",
+            "'Now go and gather every feather,' said the rabbi.",
+            "The man looked at him in surprise."
+          ],
+          "middle2": [
+            "The man came back to the rabbi and smiled with pride.",
+            "'I have done what you asked,' he said.",
+            "'Good,' said the rabbi. 'Now go and gather every feather.'",
+            "The man's smile faded, for he knew the task was hard."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The man tries to gather the feathers, but they are gone.",
+        "sentences": {
+          "starter": [
+            "He tries to catch them.",
+            "He cannot catch them all."
+          ],
+          "easy": [
+            "The man tried to catch the feathers, but they were gone.",
+            "He felt sad because he could not find them."
+          ],
+          "middle1": [
+            "He ran to catch the feathers, but they were gone.",
+            "They had flown far away over the fields and roofs."
+          ],
+          "middle2": [
+            "He ran through the village, but the feathers were gone.",
+            "Some had flown over the roofs, and some had blown far away.",
+            "No matter how hard he looked, he could not find them all."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The rabbi teaches the man that words, once spoken, cannot be taken back.",
+        "sentences": {
+          "starter": [
+            "'Words are like feathers,' says the rabbi.",
+            "He learns his lesson."
+          ],
+          "easy": [
+            "The rabbi said words once spoken cannot be taken back.",
+            "The man understood and promised to speak with care."
+          ],
+          "middle1": [
+            "'Words are like feathers,' said the rabbi.",
+            "'Once you speak them, you cannot take them back.'",
+            "The man promised to speak with care from that day."
+          ],
+          "middle2": [
+            "'Words are like feathers,' said the rabbi softly.",
+            "'Once they leave your mouth, you can never take them back.'",
+            "The man bowed his head and promised to guard his tongue.",
+            "From that day he tried to speak with care before he talked."
+          ]
+        }
+      }
+    ]
+  }
+}

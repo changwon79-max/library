@@ -1,0 +1,193 @@
+{
+  "story": {
+    "actors": [
+      "rabbi",
+      "traveller"
+    ],
+    "id": "blessing-in-a-greeting",
+    "interactionLevel": 2,
+    "moral": "A kind greeting is a blessing.",
+    "scenes": [
+      {
+        "background": "A small town where a kind rabbi greets everyone he meets",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A kind rabbi lived in a small town.",
+            "He greeted everyone with a warm smile."
+          ],
+          "middle1": [
+            "Long ago, a kind rabbi lived in a small town.",
+            "Every morning, he greeted everyone he met with a smile.",
+            "His warm words made the whole town feel happy."
+          ],
+          "middle2": [
+            "Long ago, in a small town surrounded by green hills, there lived a kind rabbi.",
+            "Every day he greeted everyone he met, because he believed that kind words were precious.",
+            "Wherever the rabbi walked, his warm greeting made people smile."
+          ],
+          "starter": [
+            "A kind rabbi greets everyone with a smile."
+          ]
+        }
+      },
+      {
+        "background": "A dusty road into town where a tired traveller arrives one morning",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "One morning, a tired traveller walked into the town.",
+            "He was far from home, and he felt sad."
+          ],
+          "middle1": [
+            "One morning, a tired traveller walked along the dusty road.",
+            "His feet ached and his bag felt heavy.",
+            "He longed for a friendly face in the strange town."
+          ],
+          "middle2": [
+            "One bright morning, a tired traveller came along the dusty road that led into the town.",
+            "He had walked many kilometres, and his shoulders ached under his heavy bag.",
+            "Although he was a stranger, he hoped someone might offer him a friendly word."
+          ],
+          "starter": [
+            "One morning, a tired traveller comes to town."
+          ]
+        }
+      },
+      {
+        "background": "The town gate where the rabbi warmly greets the traveller",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "The rabbi waved and said, 'Good morning, friend!'",
+            "May you have a happy day."
+          ],
+          "middle1": [
+            "At the town gate, the rabbi saw the traveller.",
+            "'Good morning, and may you have a wonderful day and a safe journey!'",
+            "The rabbi's eyes shone as he spoke."
+          ],
+          "middle2": [
+            "When the traveller reached the town gate, the rabbi was standing there in the sunshine.",
+            "'Good morning, friend!' the rabbi called warmly.",
+            "'May you have a wonderful day and a safe journey!'",
+            "The rabbi's eyes shone as if he had known the traveller all his life."
+          ],
+          "starter": [
+            "The rabbi says, 'Good morning, friend!'"
+          ]
+        }
+      },
+      {
+        "background": "The surprised traveller asks the rabbi why he greeted a stranger",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The traveller was surprised.",
+            "He asked, 'You do not know me, so why greet me?'"
+          ],
+          "middle1": [
+            "The traveller stopped in surprise.",
+            "'Why do you greet me when we are strangers?'",
+            "'You do not even know my name,' he added."
+          ],
+          "middle2": [
+            "The traveller stopped, surprised by such warmth.",
+            "'Why do you greet me so kindly?' he asked.",
+            "'We are strangers, and you do not even know my name.'",
+            "He scratched his head, puzzled by the rabbi's cheerful voice."
+          ],
+          "starter": [
+            "The traveller asks, 'Why do you greet me?'"
+          ]
+        }
+      },
+      {
+        "background": "The rabbi explains that his greeting is a blessing",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The rabbi smiled and said, 'My greeting is a blessing for you.'"
+          ],
+          "middle1": [
+            "The rabbi smiled kindly.",
+            "'Every greeting is a blessing,' he explained.",
+            "'My words wish you a good day, so they are a gift.'"
+          ],
+          "middle2": [
+            "The rabbi smiled gently and explained his simple wisdom.",
+            "'Every greeting is a blessing,' he said.",
+            "'When I wish you a good day, my words become a gift.'",
+            "'A kind greeting costs nothing, yet it can make someone's whole day brighter.'"
+          ],
+          "starter": [
+            "The rabbi says, 'My greeting is a blessing.'"
+          ]
+        }
+      },
+      {
+        "background": "The happy traveller walks on and greets everyone he meets",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The traveller felt warm and strong, so he smiled and walked on.",
+            "Now he greets everyone too, because a kind greeting is a blessing."
+          ],
+          "middle1": [
+            "The traveller walked on with a happy heart.",
+            "He greeted everyone he met, just like the rabbi.",
+            "Soon, kind greetings filled the whole town."
+          ],
+          "middle2": [
+            "The traveller walked on with a light heart, and the rabbi's words stayed with him.",
+            "From that day, he greeted everyone he met, just as the rabbi had greeted him.",
+            "Soon, warm greetings and blessings travelled from door to door, filling the whole town with happiness."
+          ],
+          "starter": [
+            "The traveller smiles.",
+            "He greets everyone too."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "greeting",
+        "blessing",
+        "kind",
+        "smile",
+        "happy",
+        "warm"
+      ],
+      "middle1": [
+        "greeting",
+        "blessing",
+        "rabbi",
+        "traveller",
+        "journey",
+        "tired",
+        "smile",
+        "kind"
+      ],
+      "middle2": [
+        "greeting",
+        "blessing",
+        "rabbi",
+        "traveller",
+        "friend",
+        "tired",
+        "stranger",
+        "warmly",
+        "journey",
+        "smile"
+      ],
+      "starter": [
+        "kind",
+        "smile",
+        "greeting",
+        "blessing"
+      ]
+    },
+    "title": "A Blessing in a Greeting"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "story": {
+    "id": "thankful-heart",
+    "title": "A Thankful Heart",
+    "moral": "Be thankful for what you have.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "house",
+        "small",
+        "goat",
+        "thankful"
+      ],
+      "easy": [
+        "house",
+        "small",
+        "goat",
+        "cow",
+        "rabbi",
+        "thankful"
+      ],
+      "middle1": [
+        "house",
+        "family",
+        "goat",
+        "cow",
+        "noisy",
+        "quiet",
+        "small",
+        "thankful"
+      ],
+      "middle2": [
+        "cramped",
+        "crowded",
+        "complained",
+        "strange",
+        "exhausted",
+        "miserable",
+        "quiet",
+        "roomy",
+        "comfortable",
+        "thankful"
+      ]
+    },
+    "actors": [
+      "man",
+      "rabbi"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A tiny village house where a poor man lives with his big, noisy family",
+        "sentences": {
+          "starter": [
+            "A man lives in a small house.",
+            "His family is big and noisy."
+          ],
+          "easy": [
+            "A poor man lives in a tiny house with his big family.",
+            "It is noisy all day, and he is not happy."
+          ],
+          "middle1": [
+            "Once a poor man lived in a tiny house with his big family.",
+            "The children were noisy and the house felt very small."
+          ],
+          "middle2": [
+            "Long ago, a poor man lived in a tiny village house with his wife and many children.",
+            "The little rooms were always full of noise because the children shouted, laughed and ran everywhere."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The man visits the rabbi to complain about his cramped home",
+        "sentences": {
+          "starter": [
+            "He goes to the rabbi.",
+            "'My house is too small!'"
+          ],
+          "easy": [
+            "One day he went to the rabbi because he was sad.",
+            "'My house is too small for us all,' he said."
+          ],
+          "middle1": [
+            "One day the man went to the rabbi.",
+            "'My house is too small,' he said sadly.",
+            "'We have no room at all,' he complained."
+          ],
+          "middle2": [
+            "One morning the man walked to the rabbi's house and complained about his cramped, crowded home.",
+            "'Rabbi, my family is too big for this house,' he sighed. 'We cannot even breathe!'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The rabbi tells the man to bring his goat into the house",
+        "sentences": {
+          "starter": [
+            "The rabbi says, 'Bring in your goat.'"
+          ],
+          "easy": [
+            "The rabbi said, 'Then bring your goat inside tonight.'",
+            "The man did it, but the house got worse."
+          ],
+          "middle1": [
+            "The rabbi thought for a moment.",
+            "'Take your goat into the house tonight,' he said."
+          ],
+          "middle2": [
+            "The wise rabbi listened carefully and then gave him a strange instruction.",
+            "'Go home and bring your goat inside the house,' he said calmly."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The messy, crowded house after the goat moves in, and the rabbi adds the cow",
+        "sentences": {
+          "starter": [
+            "The house is worse now.",
+            "'Bring in the cow too,' says the rabbi."
+          ],
+          "easy": [
+            "The goat jumped and ate everything, so the man was cross.",
+            "'Now bring in the cow too,' said the rabbi."
+          ],
+          "middle1": [
+            "The goat made a mess and ate everything.",
+            "The next day the rabbi said, 'Now bring in your cow too.'"
+          ],
+          "middle2": [
+            "The man obeyed, although the idea seemed very strange to him.",
+            "The goat chewed the mats, knocked over the milk and filled the house with a terrible smell.",
+            "When the exhausted man returned, the rabbi only said, 'Now bring in your cow as well.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The exhausted man returns to the rabbi, who tells him to take the animals out",
+        "sentences": {
+          "starter": [
+            "The man cannot sleep.",
+            "'Take them all out,' says the rabbi."
+          ],
+          "easy": [
+            "The man could not sleep, so he ran back.",
+            "The rabbi smiled and said, 'Take all the animals out.'"
+          ],
+          "middle1": [
+            "The tired man ran back to the rabbi.",
+            "'Please help us! We cannot live like this,' he cried.",
+            "'Good,' said the rabbi. 'Now take the animals out.'"
+          ],
+          "middle2": [
+            "The poor man could not sleep because the animals pushed and kicked all night long.",
+            "'Rabbi, I beg you,' he cried, 'we are more miserable than ever!'",
+            "The rabbi smiled gently and said, 'Good. Now go home and take both animals out.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The quiet, roomy house after the animals leave, and the man's grateful heart",
+        "sentences": {
+          "starter": [
+            "The animals go out.",
+            "The man is very thankful now."
+          ],
+          "easy": [
+            "The man took them out, and the house felt big again.",
+            "'Thank you,' he said, because now he had a thankful heart."
+          ],
+          "middle1": [
+            "That night the house was quiet and clean.",
+            "With just his family inside, it felt big and roomy.",
+            "The man smiled and thanked the rabbi with a happy, thankful heart."
+          ],
+          "middle2": [
+            "That evening the man took the goat and the cow outside, and a wonderful quiet filled the house.",
+            "With only his family inside, the rooms suddenly seemed wide and comfortable.",
+            "'How roomy my house is!' he laughed, and his heart was full of thanks.",
+            "From that day on, the man was thankful for everything that he had."
+          ]
+        }
+      }
+    ]
+  }
+}

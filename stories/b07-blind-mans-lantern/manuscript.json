@@ -1,0 +1,175 @@
+{
+  "story": {
+    "actors": [
+      "blind man",
+      "neighbour"
+    ],
+    "id": "blind-mans-lantern",
+    "interactionLevel": 2,
+    "moral": "Helping others helps yourself too.",
+    "scenes": [
+      {
+        "background": "A dark village road at night",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "One night, a blind man walks home along a dark road.",
+            "He cannot see, but he carries a bright lantern in his hand."
+          ],
+          "middle1": [
+            "One dark night, a blind man walked along the village road.",
+            "He carried a small lantern, and it shone brightly in the dark."
+          ],
+          "middle2": [
+            "One dark night, an old blind man walked along the village road towards his home.",
+            "In his hand he carried a bright lantern, and its small yellow light shone on the path.",
+            "The moon was hiding behind the clouds, so the night felt very black indeed."
+          ],
+          "starter": [
+            "The road is dark at night.",
+            "A blind man lights a lantern."
+          ]
+        }
+      },
+      {
+        "background": "The neighbour stops the blind man on the road",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "A neighbour sees him and stops.",
+            "'You are blind,' says the neighbour.",
+            "'Why do you carry a lantern you cannot see?'"
+          ],
+          "middle1": [
+            "A neighbour saw him and stopped on the road.",
+            "'Why do you carry a lantern?' he asked.",
+            "'You cannot see, so it is no use to you.'"
+          ],
+          "middle2": [
+            "Soon a neighbour came walking the other way and stopped when he saw the lantern.",
+            "'Good evening,' said the neighbour.",
+            "'You cannot see, so why do you carry a light?'",
+            "The blind man smiled and lifted the lantern higher."
+          ],
+          "starter": [
+            "A neighbour stops him.",
+            "'Why do you carry a light?'"
+          ]
+        }
+      },
+      {
+        "background": "The blind man explains about his lantern",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "'The lantern is not for me,' the blind man says.",
+            "'It is for you and everyone else on the road.'"
+          ],
+          "middle1": [
+            "'This lantern is not for me,' the blind man said.",
+            "'It is for people who can see.'",
+            "'In the dark, they might bump into me and fall down.'"
+          ],
+          "middle2": [
+            "'This little lantern is not for me,' the blind man explained gently.",
+            "'I cannot see the road, but the lantern can help other people to see me.'",
+            "'When it is dark, someone might bump into me and we could both fall down.'",
+            "'With this small light, everyone can walk safely past each other.'"
+          ],
+          "starter": [
+            "'I cannot see,' says the blind man.",
+            "'But the lantern is not for me.'"
+          ]
+        }
+      },
+      {
+        "background": "The blind man shows how the light keeps everyone safe",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "'Because people see my light, they do not bump into me.'",
+            "'So my little lantern keeps us both safe.'"
+          ],
+          "middle1": [
+            "'My light shows them where I am,' he said.",
+            "Just then a traveller hurried past, saw the lantern and stepped aside.",
+            "'You see? My lantern keeps us both safe,' said the blind man."
+          ],
+          "middle2": [
+            "Just then, another traveller hurried along the road, looking down at the ground.",
+            "He saw the lantern at once, stepped aside and called out a cheerful thank you.",
+            "'You see?' said the blind man.",
+            "'My lantern keeps both of us safe tonight.'"
+          ],
+          "starter": [
+            "'People see my light,' says the blind man.",
+            "So they do not bump into me."
+          ]
+        }
+      },
+      {
+        "background": "The neighbour walks on, wiser and smiling",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The neighbour smiled and nodded.",
+            "'When you help others, you help yourself too.'"
+          ],
+          "middle1": [
+            "'How clever you are!' said the neighbour.",
+            "He walked on, smiling in the lantern light.",
+            "Helping others helps yourself too."
+          ],
+          "middle2": [
+            "The neighbour thought about this clever answer for a long moment.",
+            "'I carry a lantern for myself,' he said, 'but you carry yours for everybody.'",
+            "He walked on towards the village with a smile, wiser than before."
+          ],
+          "starter": [
+            "The neighbour smiles.",
+            "'Help others, and you help yourself too!'"
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "lantern",
+        "light",
+        "dark",
+        "neighbour",
+        "blind",
+        "help"
+      ],
+      "middle1": [
+        "lantern",
+        "dark",
+        "light",
+        "safe",
+        "neighbour",
+        "blind",
+        "carry",
+        "night"
+      ],
+      "middle2": [
+        "lantern",
+        "night",
+        "dark",
+        "light",
+        "road",
+        "carry",
+        "help",
+        "safe",
+        "walk",
+        "smile"
+      ],
+      "starter": [
+        "lantern",
+        "light",
+        "dark",
+        "help"
+      ]
+    },
+    "title": "The Blind Man's Lantern"
+  }
+}

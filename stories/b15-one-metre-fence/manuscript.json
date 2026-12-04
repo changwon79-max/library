@@ -1,0 +1,197 @@
+{
+  "story": {
+    "actors": [
+      "man",
+      "neighbour"
+    ],
+    "id": "one-metre-fence",
+    "interactionLevel": 2,
+    "moral": "Respect the boundary between you and your neighbour.",
+    "scenes": [
+      {
+        "background": "A man and his neighbour live side by side with gardens.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A man has a small garden.",
+            "His neighbour has one next door."
+          ],
+          "middle1": [
+            "A man and his neighbour lived side by side.",
+            "Each morning they greeted each other across their gardens.",
+            "'What lovely roses you have!' said the neighbour."
+          ],
+          "middle2": [
+            "A man and his neighbour lived side by side, and each of them loved the garden behind his little house.",
+            "Every morning they greeted each other warmly while the birds sang above the flowers.",
+            "'What a lovely morning!' the neighbour would call, and the man would smile and wave."
+          ],
+          "starter": [
+            "A man has a little garden.",
+            "His neighbour lives next door."
+          ]
+        }
+      },
+      {
+        "background": "The man builds a very tall fence between the two gardens.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "One day the man builds a fence between the two gardens.",
+            "He makes it very tall so nobody can look in."
+          ],
+          "middle1": [
+            "One day the man built a very tall fence.",
+            "It stood between the two gardens like a grey wall.",
+            "'Now my garden is private,' he said."
+          ],
+          "middle2": [
+            "One day the man decided to build a fence between the two gardens.",
+            "He worked for days until it stood so tall that it hid the sky.",
+            "'Now nobody can look into my garden,' he said proudly."
+          ],
+          "starter": [
+            "He builds a very tall fence.",
+            "The fence is too tall!"
+          ]
+        }
+      },
+      {
+        "background": "The tall fence blocks the view between the two gardens.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "The fence is so high that the men cannot see each other.",
+            "They cannot wave or smile any more."
+          ],
+          "middle1": [
+            "The tall fence blocked the view between the two gardens.",
+            "The man could not see the flowers next door.",
+            "His garden felt dark and quiet."
+          ],
+          "middle2": [
+            "But the tall fence blocked everything, even the friendly view of the flowers next door.",
+            "When the man watered his roses, he could no longer see his neighbour's face."
+          ],
+          "starter": [
+            "Now the men cannot see each other."
+          ]
+        }
+      },
+      {
+        "background": "The two neighbours no longer greet each other and feel sad.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The neighbours stop saying hello because the fence is too tall.",
+            "Soon both men feel sad."
+          ],
+          "middle1": [
+            "The neighbours stopped greeting each other.",
+            "'He does not speak to me,' the man thought sadly.",
+            "Both of them felt sad and alone."
+          ],
+          "middle2": [
+            "Because they never saw each other, the two neighbours stopped greeting each other.",
+            "The mornings felt quiet and grey, and both of them felt sad.",
+            "'I miss his cheerful voice,' the man sighed."
+          ],
+          "starter": [
+            "They do not say hello.",
+            "The two men feel sad."
+          ]
+        }
+      },
+      {
+        "background": "The man decides the fence should be one metre high.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "Then the man has a clever idea.",
+            "'A fence must be one metre high,' he says.",
+            "'Then we cannot peek, but we can talk.'"
+          ],
+          "middle1": [
+            "One evening the man looked hard at the tall fence.",
+            "'A fence should mark my garden, not hide my neighbour,' he said.",
+            "The next day he made the fence one metre high."
+          ],
+          "middle2": [
+            "One evening the man thought carefully about the fence.",
+            "'A fence should mark a small boundary, not hide a friend,' he said.",
+            "'A low fence keeps peace between us,' he added, 'and shows respect.'",
+            "The next day he lowered it until it was only one metre high."
+          ],
+          "starter": [
+            "The man makes the fence low.",
+            "It is one metre high."
+          ]
+        }
+      },
+      {
+        "background": "The neighbours greet each other over the low fence and become friends.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "He builds the fence one metre high.",
+            "Now the neighbours say hello over it every day.",
+            "They become good friends again."
+          ],
+          "middle1": [
+            "Now the neighbours could see each other over the low fence.",
+            "'Good morning!' they called, waving happily.",
+            "Soon they shared flowers and stories and became good friends again."
+          ],
+          "middle2": [
+            "Over the low fence the two neighbours could see each other again.",
+            "'Good morning!' they greeted each other happily, and soon they began to share tea and stories.",
+            "The man had learned to respect the boundary between him and his neighbour."
+          ],
+          "starter": [
+            "The neighbours say hello again.",
+            "Now they are good friends."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "fence",
+        "neighbour",
+        "tall",
+        "metre",
+        "hello",
+        "sad"
+      ],
+      "middle1": [
+        "fence",
+        "neighbour",
+        "garden",
+        "tall",
+        "metre",
+        "morning",
+        "low",
+        "sad"
+      ],
+      "middle2": [
+        "garden",
+        "fence",
+        "tall",
+        "neighbour",
+        "morning",
+        "sad",
+        "low",
+        "friend",
+        "respect",
+        "metre"
+      ],
+      "starter": [
+        "fence",
+        "neighbour",
+        "tall",
+        "hello"
+      ]
+    },
+    "title": "The One-Metre Fence"
+  }
+}

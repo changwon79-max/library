@@ -1,0 +1,188 @@
+{
+  "story": {
+    "actors": [
+      "old man",
+      "young man"
+    ],
+    "id": "old-man-planting-a-tree",
+    "interactionLevel": 2,
+    "moral": "Plant today for those who come after you.",
+    "scenes": [
+      {
+        "background": "A sunny garden where an old man digs and plants a small fig tree.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "One sunny morning, an old man digs a hole in his garden.",
+            "He plants a small fig tree and waters it."
+          ],
+          "middle1": [
+            "One sunny morning, an old man dug a hole in his garden.",
+            "He planted a small fig tree and pressed the soft earth down."
+          ],
+          "middle2": [
+            "One sunny morning an old man knelt in his garden, digging a hole with a worn spade.",
+            "He lifted a small fig tree and set its roots gently into the earth.",
+            "He pressed the soft soil down and watered it slowly."
+          ],
+          "starter": [
+            "An old man plants a small tree."
+          ]
+        }
+      },
+      {
+        "background": "A dusty road beside the garden where a young man walks by.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "A young man walks by and stops to watch him."
+          ],
+          "middle1": [
+            "A dusty road ran beside the garden.",
+            "A young man came walking along it and stopped."
+          ],
+          "middle2": [
+            "A dusty road ran beside the garden, and a young man came walking along it.",
+            "When he saw the old man working, he stopped and watched with curious eyes."
+          ],
+          "starter": [
+            "A young man stops to watch."
+          ]
+        }
+      },
+      {
+        "background": "The young man stands at the edge of the garden and asks his question.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "'Why are you planting a tree?' he asks.",
+            "'You are old, but a tree needs many years to give fruit.'"
+          ],
+          "middle1": [
+            "'Why are you planting a fig tree, old man?' he asked.",
+            "'You are very old, and the tree will grow slowly.'",
+            "'You will never taste its sweet fruit.'"
+          ],
+          "middle2": [
+            "The young man stood at the edge of the garden and called out.",
+            "'Old man, why do you plant that tree?' he asked.",
+            "'That tree will take many years to give fruit, and you will not live to taste it.'"
+          ],
+          "starter": [
+            "'Why do you plant it?' he asks.",
+            "The fruit needs many years."
+          ]
+        }
+      },
+      {
+        "background": "The old man points to the big trees shading the road.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The old man smiles and points at the trees near the road.",
+            "'I ate sweet figs because other people planted trees for me.'"
+          ],
+          "middle1": [
+            "The old man pointed to the big trees by the road.",
+            "'Others planted those trees for me long ago.'",
+            "'I played in their shade and ate their fruit.'"
+          ],
+          "middle2": [
+            "The old man smiled and pointed to the big trees that shaded the dusty road.",
+            "'When I was young, others planted these trees for me,' he said.",
+            "'I have eaten their sweet fruit all my life under their cool shade.'"
+          ],
+          "starter": [
+            "The old man smiles at him.",
+            "'I eat fruit from other trees.'"
+          ]
+        }
+      },
+      {
+        "background": "The old man rests his hand on the new little tree.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "'So I plant this tree for the children who come after me.'",
+            "They will sit in its shade and eat its fruit."
+          ],
+          "middle1": [
+            "The old man rested his hand on the little tree.",
+            "'So now I plant for the children who come after me.'"
+          ],
+          "middle2": [
+            "Then he rested his rough hand on the new little tree.",
+            "'Now it is my turn to plant,' he said quietly.",
+            "'I plant for the children who will come after me, just as others once planted for me.'"
+          ],
+          "starter": [
+            "'Other people plant trees for me.'",
+            "'Now I plant for the children.'"
+          ]
+        }
+      },
+      {
+        "background": "The garden in the warm afternoon sun as the young man understands.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The young man nods and smiles, because now he understands.",
+            "The little tree stands in the warm sun."
+          ],
+          "middle1": [
+            "The warm afternoon sun shone over the quiet garden.",
+            "The young man understood and smiled at the old man.",
+            "'Then I will plant a tree too,' he said."
+          ],
+          "middle2": [
+            "The warm afternoon sun lay over the garden as the young man stood thinking.",
+            "He understood that the old man was giving a gift to people he would never meet.",
+            "He walked on down the road, and he promised himself that he would plant a tree one day too."
+          ],
+          "starter": [
+            "The young man smiles and nods.",
+            "The small tree grows in the sun."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "old",
+        "young",
+        "tree",
+        "plant",
+        "fruit"
+      ],
+      "middle1": [
+        "old",
+        "man",
+        "young",
+        "tree",
+        "plant",
+        "garden",
+        "road",
+        "fruit"
+      ],
+      "middle2": [
+        "tree",
+        "garden",
+        "road",
+        "fruit",
+        "shade",
+        "plant",
+        "young",
+        "old",
+        "years",
+        "sweet"
+      ],
+      "starter": [
+        "old",
+        "young",
+        "tree",
+        "plant"
+      ]
+    },
+    "title": "The Old Man Planting a Tree"
+  }
+}
