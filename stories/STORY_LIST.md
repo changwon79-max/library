@@ -130,7 +130,7 @@
 | B47 | 124 | 입이 하나인 이유 | Why We Have One Mouth | 듣기는 두 배, 말은 절반 |
 | B48 | 126 | 하잘것없는 것들의 쓸모 | The Use of Worthless Things | 쓸모없어 보이는 것도 쓸모가 있다 |
 | B49 | 129 | 유머는 강력한 무기 | Humour, a Powerful Weapon | 유머의 힘 |
-| B50 | 138 | 힐렐과 지붕 | Hillel on the Roof | 네가 싫어하는 것을 남에게 하지 말라 |
+| B50 | 138 | 힐렐과 지붕 | Hillel on the Roof | 배움을 사랑하는 마음은 포기하지 않는다 |
 
 ## 제외한 것 (기록용)
 
