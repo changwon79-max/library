@@ -1,0 +1,199 @@
+{
+  "story": {
+    "id": "fox-and-vineyard",
+    "title": "The Fox and the Vineyard",
+    "moral": "Greed and cunning only bring trouble.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "fox",
+        "grapes",
+        "hole",
+        "hungry"
+      ],
+      "easy": [
+        "fox",
+        "grapes",
+        "hole",
+        "hungry",
+        "fence",
+        "thin"
+      ],
+      "middle1": [
+        "hungry",
+        "grapes",
+        "fence",
+        "hole",
+        "thin",
+        "fat",
+        "sweet",
+        "trouble"
+      ],
+      "middle2": [
+        "hungry",
+        "vineyard",
+        "grapes",
+        "fence",
+        "hole",
+        "thin",
+        "fat",
+        "sweet",
+        "farmer",
+        "trouble"
+      ]
+    },
+    "actors": [
+      "fox",
+      "farmer"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A hungry fox finds a vineyard full of ripe grapes behind a fence.",
+        "sentences": {
+          "starter": [
+            "A hungry fox sees sweet grapes."
+          ],
+          "easy": [
+            "One day a fox is very hungry.",
+            "He sees a farmer's vineyard full of sweet grapes behind a fence."
+          ],
+          "middle1": [
+            "One hot day a hungry fox found a lovely vineyard.",
+            "Behind the fence, big purple grapes hung in the sun.",
+            "'Those grapes belong to a farmer,' said the fox, 'but they look sweet.'"
+          ],
+          "middle2": [
+            "One scorching afternoon a hungry fox smelled something wonderful on the warm breeze.",
+            "Ahead of him stood a vineyard where heavy bunches of ripe grapes hung shining behind a wooden fence.",
+            "'Those grapes must belong to a farmer,' the fox whispered, 'and every one looks sweeter than the last.'"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The fox finds a small hole in the fence but cannot fit through it.",
+        "sentences": {
+          "starter": [
+            "There is a hole in the fence.",
+            "The fox is too fat."
+          ],
+          "easy": [
+            "There is a small hole in the fence.",
+            "The fox tries to squeeze in, but he is too fat."
+          ],
+          "middle1": [
+            "The fox found a small hole in the fence.",
+            "He pushed his head in, but his fat body would not fit.",
+            "'I am too round,' he sighed."
+          ],
+          "middle2": [
+            "The fox trotted around the fence and discovered a small hole near the ground.",
+            "He pushed his head and front paws through, but his fat body simply would not pass.",
+            "'I am far too round,' he groaned, pulling himself back out."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The fox goes without food for three days to become thin.",
+        "sentences": {
+          "starter": [
+            "He stops eating for three days.",
+            "Now he is thin."
+          ],
+          "easy": [
+            "For three days the fox did not eat.",
+            "He wanted to be thin, so he drank only water."
+          ],
+          "middle1": [
+            "So the fox ate nothing for three whole days.",
+            "He grew thin and weak.",
+            "'Now I will fit,' he said."
+          ],
+          "middle2": [
+            "Then the fox had a cunning idea.",
+            "He hid in the shade and ate nothing at all for three whole days.",
+            "By the third morning he was so thin that he could hardly believe it."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The thin fox crawls into the vineyard and eats many grapes.",
+        "sentences": {
+          "starter": [
+            "He crawls through the hole.",
+            "He eats the farmer's grapes."
+          ],
+          "easy": [
+            "Now he is thin, and he crawls through the hole.",
+            "He eats lots of the farmer's sweet grapes and grows fat again."
+          ],
+          "middle1": [
+            "The thin fox crawled through the hole into the vineyard.",
+            "He ate grape after grape, all day long.",
+            "The sweet grapes were the best he had ever tasted."
+          ],
+          "middle2": [
+            "The skinny fox squeezed through the hole and tumbled into the vineyard.",
+            "He gobbled bunch after bunch of sweet grapes until his belly swelled like a drum.",
+            "'Delicious!' he murmured, licking his lips.",
+            "'I shall eat every grape the farmer has grown.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Now fat, the fox cannot get back out through the hole.",
+        "sentences": {
+          "starter": [
+            "The fox is fat again.",
+            "He cannot get out."
+          ],
+          "easy": [
+            "But the fat fox cannot fit through the small hole.",
+            "He is stuck inside the vineyard because he ate too much."
+          ],
+          "middle1": [
+            "Soon the fox was fat again.",
+            "He ran to the hole, but he could not get out.",
+            "'Oh no, I am stuck!' he cried."
+          ],
+          "middle2": [
+            "After three days of feasting the fox was fatter than ever.",
+            "When he tried to leave, the hole held him tight as a cork in a bottle.",
+            "'This is terrible!' he whimpered.",
+            "'If the farmer finds me, I shall be in real trouble.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The fox fasts again, slips out hungry, and learns the lesson.",
+        "sentences": {
+          "starter": [
+            "Thin and hungry, he slips out.",
+            "Greed and cunning only bring trouble."
+          ],
+          "easy": [
+            "So he waits until he is thin again.",
+            "He slips out and says, 'I am as hungry as before!'",
+            "Greed and cunning only bring trouble."
+          ],
+          "middle1": [
+            "So the fox ate nothing for three more days.",
+            "Thin and hungry again, he slipped out through the little hole.",
+            "'Greed and cunning only bring trouble,' the fox sighed."
+          ],
+          "middle2": [
+            "So the clever, greedy fox fasted for three more days until he was thin enough to escape.",
+            "He slipped out of the hole, thin and hungry once more.",
+            "'I went in hungry and came out hungry,' the fox sighed.",
+            "'Greed and cunning only bring trouble.'"
+          ]
+        }
+      }
+    ]
+  }
+}
