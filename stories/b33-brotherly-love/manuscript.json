@@ -1,0 +1,209 @@
+{
+  "story": {
+    "id": "brotherly-love",
+    "title": "Brotherly Love",
+    "moral": "Brothers should love one another.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "brother",
+        "night",
+        "grain",
+        "love"
+      ],
+      "easy": [
+        "brother",
+        "night",
+        "grain",
+        "love",
+        "family"
+      ],
+      "middle1": [
+        "brothers",
+        "night",
+        "grain",
+        "hill",
+        "morning",
+        "alone",
+        "love",
+        "happy"
+      ],
+      "middle2": [
+        "brothers",
+        "grain",
+        "night",
+        "hill",
+        "family",
+        "alone",
+        "morning",
+        "home",
+        "loved",
+        "dark"
+      ]
+    },
+    "actors": [
+      "brothers"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Two brothers live side by side on a hill with their grain barns.",
+        "sentences": {
+          "starter": [
+            "Two brothers live on a hill."
+          ],
+          "easy": [
+            "Long ago, two brothers lived on a hill.",
+            "Each had a barn full of grain."
+          ],
+          "middle1": [
+            "Two brothers lived on a hill with their barns of grain.",
+            "They were kind and worked hard every day."
+          ],
+          "middle2": [
+            "Long ago, two brothers lived side by side on a quiet green hill.",
+            "Each brother had a barn full of golden grain."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The older brother has a large family while the younger brother lives alone.",
+        "sentences": {
+          "starter": [
+            "The older brother has many children.",
+            "The younger brother lives alone."
+          ],
+          "easy": [
+            "The older brother had a wife and many children.",
+            "The younger brother lived alone."
+          ],
+          "middle1": [
+            "The older brother had many children in his house.",
+            "The younger brother lived all alone."
+          ],
+          "middle2": [
+            "The older brother had a large family with many hungry mouths to feed.",
+            "The younger brother lived alone, with plenty of grain and no one to share it."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "At night, the older brother secretly carries grain to his younger brother.",
+        "sentences": {
+          "starter": [
+            "At night, the older brother carries grain over."
+          ],
+          "easy": [
+            "One night, the older brother thought about him.",
+            "'My brother is alone, so he needs more grain.'",
+            "He quietly carried grain across the hill."
+          ],
+          "middle1": [
+            "One night the older brother thought, 'My brother is alone.'",
+            "'He needs more grain than me.'",
+            "So he carried grain to his brother's barn in the dark."
+          ],
+          "middle2": [
+            "One night, the older brother filled a sack and crept across the dark hill.",
+            "'My brother is alone,' he whispered. 'He deserves more grain than me.'",
+            "He quietly poured the grain onto his brother's pile and hurried home."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "That same night, the younger brother secretly carries grain to his older brother.",
+        "sentences": {
+          "starter": [
+            "At night, the younger brother carries grain back."
+          ],
+          "easy": [
+            "That same night, the younger brother thought too.",
+            "'My brother has a big family, so he needs more food.'",
+            "He carried grain to his brother's barn."
+          ],
+          "middle1": [
+            "That same night the younger brother thought, 'My brother has a big family.'",
+            "He secretly carried grain to his brother's barn too."
+          ],
+          "middle2": [
+            "That very hour, the younger brother was also travelling across the hill with grain.",
+            "'His family is so big,' he thought. 'They need it far more than I do.'",
+            "He tipped the grain onto his brother's pile and slipped home under the stars."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Each morning, both brothers find their grain piles unchanged.",
+        "sentences": {
+          "starter": [
+            "Every morning, the piles look the same."
+          ],
+          "easy": [
+            "Every morning, the piles were the same size.",
+            "The brothers felt happy but puzzled."
+          ],
+          "middle1": [
+            "Each morning both brothers saw their grain piles were the same.",
+            "'How strange!' they said."
+          ],
+          "middle2": [
+            "But each morning, both brothers were amazed, for their grain piles looked exactly the same.",
+            "'How strange!' said the older brother. 'My pile never grows smaller.'",
+            "'Mine is the same,' said the younger. 'Who can be taking our grain?'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The two brothers meet on the dark hill, each carrying grain, and embrace.",
+        "sentences": {
+          "starter": [
+            "One night, the brothers meet.",
+            "They hug with love."
+          ],
+          "easy": [
+            "One night, they met on the hill, each carrying grain.",
+            "They laughed and hugged with great love."
+          ],
+          "middle1": [
+            "One dark night the brothers met on the hill.",
+            "Each one was carrying grain.",
+            "They laughed and hugged each other with love."
+          ],
+          "middle2": [
+            "One dark night, the brothers met on the hill, each carrying a heavy sack.",
+            "They stared at each other, and then they understood everything.",
+            "'Brother!' they cried, dropping their sacks and embracing tightly."
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "God blesses the spot where the brothers embrace, and the Temple is later built there.",
+        "sentences": {
+          "starter": [
+            "God sees their love.",
+            "Later, a holy Temple stands there."
+          ],
+          "easy": [
+            "God saw their love and blessed that spot.",
+            "Years later, the holy Temple was built there."
+          ],
+          "middle1": [
+            "God saw their love and blessed that happy spot.",
+            "Many years later the holy Temple was built there."
+          ],
+          "middle2": [
+            "God blessed the very spot where the brothers had embraced.",
+            "Many years later, the holy Temple was built on that blessed ground.",
+            "People still tell the tale of the hill where two brothers loved each other."
+          ]
+        }
+      }
+    ]
+  }
+}

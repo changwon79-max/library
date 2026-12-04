@@ -1,0 +1,196 @@
+{
+  "story": {
+    "id": "weak-and-strong",
+    "title": "The Weak and the Strong",
+    "moral": "Never scorn those who are weaker than you.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "strong",
+        "weak",
+        "help",
+        "rope"
+      ],
+      "easy": [
+        "strong",
+        "weak",
+        "laugh",
+        "help",
+        "rope",
+        "sorry"
+      ],
+      "middle1": [
+        "strong",
+        "weak",
+        "laughed",
+        "help",
+        "rope",
+        "pit",
+        "climb",
+        "sorry"
+      ],
+      "middle2": [
+        "strong",
+        "weak",
+        "boast",
+        "laugh",
+        "narrow",
+        "rope",
+        "pit",
+        "climb",
+        "sorry",
+        "help"
+      ]
+    },
+    "actors": [
+      "weak one",
+      "strong one"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A strong man in a village boasts about his great strength.",
+        "sentences": {
+          "starter": [
+            "A very strong man lives in a village."
+          ],
+          "easy": [
+            "In a village lived a very strong man.",
+            "He could lift big stones."
+          ],
+          "middle1": [
+            "There was a strong man in a village.",
+            "'I am the strongest man here!' he boasted every day."
+          ],
+          "middle2": [
+            "In a small village there lived a very strong man, who loved to boast about his great strength.",
+            "'Look at these arms!' he shouted in the market.",
+            "'No one in the village is stronger than I am!'"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The strong man laughs at a small, weak man.",
+        "sentences": {
+          "starter": [
+            "He laughs at a weak man.",
+            "'So weak!' he says."
+          ],
+          "easy": [
+            "One day he saw a small, weak man.",
+            "He laughed at him because he was thin and small."
+          ],
+          "middle1": [
+            "One day he saw a small, weak man.",
+            "He laughed at him.",
+            "'You are so thin and weak!' he said."
+          ],
+          "middle2": [
+            "One morning he saw a small, thin man carrying water, and he began to laugh at him.",
+            "'You are so weak that the wind could blow you away!' he cried.",
+            "The little man said nothing at first."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The weak man warns that the strong man may need his help one day.",
+        "sentences": {
+          "starter": [
+            "The weak man says, 'You may need help.'"
+          ],
+          "easy": [
+            "'You are weak, so you are useless!' he said.",
+            "'Do not laugh at me,' said the weak man.",
+            "'One day you may need my help.'"
+          ],
+          "middle1": [
+            "The weak man looked at him calmly.",
+            "'One day you may need my help,' he said.",
+            "The strong man only laughed again."
+          ],
+          "middle2": [
+            "Then the weak man looked up bravely and spoke in a quiet voice.",
+            "'Please do not laugh at me,' he said, 'because even the strong may need the weak one day.'",
+            "The strong man only laughed louder and walked away."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Walking alone in the hills, the strong man falls into a deep pit.",
+        "sentences": {
+          "starter": [
+            "The strong man walks in the hills.",
+            "He falls into a pit."
+          ],
+          "easy": [
+            "The strong man laughed again and walked into the hills.",
+            "There he slipped and fell into a deep, narrow pit."
+          ],
+          "middle1": [
+            "The next day, the strong man walked alone in the hills.",
+            "Suddenly the ground broke, and he fell into a deep pit.",
+            "'Help!' he shouted."
+          ],
+          "middle2": [
+            "A few days later, the strong man was walking alone in the hills, where the path was stony and steep.",
+            "Suddenly the ground crumbled under his feet, and he tumbled into a deep, dark pit.",
+            "'Help!' he shouted, but only the birds could hear him."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The villagers bring a rope, and only the thin, weak man can climb down the narrow hole.",
+        "sentences": {
+          "starter": [
+            "The hole is small.",
+            "The weak man climbs down with a rope."
+          ],
+          "easy": [
+            "The villagers came with a long rope.",
+            "But the hole was too narrow for big men.",
+            "The thin, weak man climbed down and tied the rope round him."
+          ],
+          "middle1": [
+            "The villagers heard him and ran with a long rope.",
+            "But the hole was very narrow.",
+            "Only the thin, weak man could climb down."
+          ],
+          "middle2": [
+            "When the villagers heard his cries, they ran to the hills with a long rope.",
+            "But the mouth of the pit was so narrow that no strong arm could pass through it.",
+            "Only the thin, weak man was able to climb down into the hole."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The weak man rescues the strong man, who says sorry.",
+        "sentences": {
+          "starter": [
+            "He pulls the strong man out.",
+            "'I am sorry,' says the strong man."
+          ],
+          "easy": [
+            "They all pulled, and the strong man came out.",
+            "'Thank you,' he said.",
+            "'I am sorry I laughed at you, because you saved me.'"
+          ],
+          "middle1": [
+            "The weak man climbed down and pulled him up.",
+            "'I am sorry I laughed at you,' said the strong man.",
+            "From that day, he was kind to everyone."
+          ],
+          "middle2": [
+            "The weak man climbed down carefully, tied the rope around the strong man, and the villagers pulled them both up.",
+            "'I am sorry that I laughed at you,' said the strong man, whose face was red.",
+            "'You were small, but you had the greatest strength of all.'"
+          ]
+        }
+      }
+    ]
+  }
+}
