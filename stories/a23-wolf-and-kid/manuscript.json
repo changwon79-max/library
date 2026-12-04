@@ -1,0 +1,197 @@
+{
+  "story": {
+    "actors": [
+      "wolf",
+      "kid"
+    ],
+    "id": "wolf-and-kid",
+    "interactionLevel": 2,
+    "moral": "Do not listen to the advice of an enemy.",
+    "scenes": [
+      {
+        "background": "Mum Goat warns her kid and goes out to find food.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "One sunny morning, Mum Goat went out to find food.",
+            "'Lock the door and do not open it,' said Mum."
+          ],
+          "middle1": [
+            "One sunny morning, Mum Goat tidied the cosy cottage.",
+            "She was going out to find fresh grass for supper.",
+            "'Lock the door, little one,' Mum Goat said softly."
+          ],
+          "middle2": [
+            "One bright morning, Mum Goat put on her shawl because the cupboard was nearly empty.",
+            "Her little kid watched from the cosy corner, still sleepy.",
+            "'Never open the door to strangers,' she warned, 'for a wolf has a rough voice and a hungry heart.'"
+          ],
+          "starter": [
+            "Mum goes out to find food.",
+            "'Lock the door,' says Mum."
+          ]
+        }
+      },
+      {
+        "background": "The kid alone inside the locked cottage while a wolf watches from the trees.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "The kid locked the door and sat by the window.",
+            "But a big wolf was watching from the trees."
+          ],
+          "middle1": [
+            "The kid locked the door and played quietly inside.",
+            "But a hungry wolf watched from the dark trees.",
+            "He had heard every word Mum Goat said."
+          ],
+          "middle2": [
+            "Soon the cottage was quiet, and the kid played happily with a wooden spoon.",
+            "Behind the oak trees, a hungry wolf watched with greedy yellow eyes.",
+            "He had heard Mum Goat's warning, so he decided to try a clever trick."
+          ],
+          "starter": [
+            "A wolf watches from a bush.",
+            "He waits outside quietly."
+          ]
+        }
+      },
+      {
+        "background": "The wolf knocks at the cottage door and speaks in a sweet voice.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "Soon the wolf knocked softly at the door.",
+            "'I am a friend,' he said in a sweet voice."
+          ],
+          "middle1": [
+            "Soon the wolf knocked gently at the door.",
+            "'Little friend, it is I,' he sang in a sweet voice.",
+            "'Your mum sent me with a lovely treat for you.'"
+          ],
+          "middle2": [
+            "The wolf crept to the door and knocked gently, tap, tap, tap.",
+            "'Little one, it is your mum,' he called in a sweet, soft voice.",
+            "'I have brought you a favourite biscuit,' he added slyly."
+          ],
+          "starter": [
+            "The wolf knocks at the door.",
+            "'It is Mum,' he says."
+          ]
+        }
+      },
+      {
+        "background": "The kid sees the wolf's grey fur through a gap in the door.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The kid looked through a small gap in the door.",
+            "He saw grey fur and sharp eyes.",
+            "So he did not open the door."
+          ],
+          "middle1": [
+            "The kid looked through a small crack in the door.",
+            "He saw soft grey fur and a long thin tail.",
+            "'You are not my friend,' said the kid."
+          ],
+          "middle2": [
+            "The curious kid tiptoed to the door and peered through a narrow gap in the wood.",
+            "He immediately saw coarse grey fur and a long tail beside the step.",
+            "'You are not my friend,' the kid shouted, 'and I will not listen to an enemy!'"
+          ],
+          "starter": [
+            "The kid sees grey fur.",
+            "'You are not my mum.'"
+          ]
+        }
+      },
+      {
+        "background": "The wolf tries to force the door, but the door holds.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The wolf pushed and scratched, but the strong door stayed shut.",
+            "At last the wolf walked away into the wood."
+          ],
+          "middle1": [
+            "The wolf pushed hard against the door.",
+            "The door did not open.",
+            "The wolf growled and walked away."
+          ],
+          "middle2": [
+            "The cunning wolf stopped pretending and shoved his shoulder hard against the heavy door.",
+            "The sturdy wood held firmly, but the wolf scratched and pushed hard.",
+            "However, the door refused to budge, and the kid stayed safely hidden behind it."
+          ],
+          "starter": [
+            "The wolf pushes the door.",
+            "The door stays shut."
+          ]
+        }
+      },
+      {
+        "background": "Mum Goat comes home and finds her kid safe.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "Mum came home and found the kid safe.",
+            "'You did not listen to an enemy,' said Mum."
+          ],
+          "middle1": [
+            "Mum Goat came home with fresh green grass.",
+            "She saw the safe kid and smiled.",
+            "'You did not listen to an enemy,' she said."
+          ],
+          "middle2": [
+            "When Mum Goat returned with fresh clover, she found the house quiet and shut.",
+            "The kid ran to her side and described the wolf's grey fur and his false, friendly words.",
+            "She praised him warmly, for he had remembered that the advice of an enemy must never be followed."
+          ],
+          "starter": [
+            "Mum comes home soon.",
+            "'Listen to Mum,' she says."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "wolf",
+        "door",
+        "mum",
+        "voice",
+        "friend",
+        "safe"
+      ],
+      "middle1": [
+        "door",
+        "wolf",
+        "mum",
+        "voice",
+        "safe",
+        "grey",
+        "friend",
+        "knock"
+      ],
+      "middle2": [
+        "door",
+        "wolf",
+        "mum",
+        "voice",
+        "grey",
+        "friend",
+        "safe",
+        "cunning",
+        "advice",
+        "enemy"
+      ],
+      "starter": [
+        "mum",
+        "wolf",
+        "door",
+        "kid"
+      ]
+    },
+    "title": "The Wolf and the Kid"
+  }
+}

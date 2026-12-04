@@ -1,0 +1,197 @@
+{
+  "story": {
+    "actors": [
+      "dog",
+      "ox"
+    ],
+    "id": "dog-in-the-manger",
+    "interactionLevel": 2,
+    "moral": "Do not grudge others what you cannot use yourself.",
+    "scenes": [
+      {
+        "background": "A stable on a farm with a wooden manger full of hay.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A dog lives on a farm.",
+            "In the stable there is a manger full of hay."
+          ],
+          "middle1": [
+            "On a little farm there was a warm stable.",
+            "Inside stood a wooden manger full of soft hay.",
+            "It smelled sweet and fresh."
+          ],
+          "middle2": [
+            "At the edge of the farmyard stood a small stable with a wooden manger inside.",
+            "The manger was piled high with sweet hay that every animal loved to eat."
+          ],
+          "starter": [
+            "This is a farm.",
+            "Hay sits in the manger."
+          ]
+        }
+      },
+      {
+        "background": "A dog jumps into the manger and lies down on the hay.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "One day the dog jumped into the manger.",
+            "He did not eat hay, but he lay on it."
+          ],
+          "middle1": [
+            "A lazy dog jumped into the manger.",
+            "He lay down on the hay and went to sleep.",
+            "'This is my bed now,' he said."
+          ],
+          "middle2": [
+            "One afternoon a lazy dog wandered in, looking for somewhere soft to sleep.",
+            "He jumped straight into the manger and curled up on the hay.",
+            "'What a cosy bed,' he yawned, 'and it is all mine.'"
+          ],
+          "starter": [
+            "A dog jumps in.",
+            "He lies on the soft hay."
+          ]
+        }
+      },
+      {
+        "background": "A tired ox walks into the stable in the evening.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "In the evening an ox came in.",
+            "He was tired and very hungry."
+          ],
+          "middle1": [
+            "In the evening a tired ox walked into the stable.",
+            "He had worked hard in the field all day.",
+            "'I am hungry,' he said."
+          ],
+          "middle2": [
+            "When the evening came, a tired ox plodded slowly into the stable after a long day of pulling the plough.",
+            "His legs ached and his tummy rumbled with hunger.",
+            "'At last,' he sighed, 'some lovely hay for my supper.'"
+          ],
+          "starter": [
+            "An ox comes in.",
+            "He is big and hungry."
+          ]
+        }
+      },
+      {
+        "background": "The ox tries to eat, but the dog growls at him.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The ox went to eat the hay, but the dog growled.",
+            "'Go away!' he snapped."
+          ],
+          "middle1": [
+            "The ox tried to eat the hay.",
+            "The dog growled loudly at him.",
+            "'Go away, this hay is mine!' barked the dog."
+          ],
+          "middle2": [
+            "The ox bent his head towards the hay, but before he could bite, the dog growled.",
+            "'Keep away!' the dog snapped.",
+            "'I cannot eat this hay, but I will not share it with you either,' he snarled."
+          ],
+          "starter": [
+            "The dog growls.",
+            "'Go away!' he says."
+          ]
+        }
+      },
+      {
+        "background": "The hungry ox stands sadly because he cannot reach the hay.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The ox was sad because he could not eat.",
+            "The hay was no use to the dog at all."
+          ],
+          "middle1": [
+            "The hungry ox stood very sadly.",
+            "'You cannot eat hay,' he said to the dog.",
+            "But the dog would not move at all."
+          ],
+          "middle2": [
+            "The hungry ox stepped back and stood very still, because he could not reach the hay at all.",
+            "He was big and strong, yet he would not fight the little dog for his supper.",
+            "A sad tear rolled down his long grey face.",
+            "'You cannot eat hay,' said the ox gently."
+          ],
+          "starter": [
+            "The ox wants the hay.",
+            "He cannot eat it."
+          ]
+        }
+      },
+      {
+        "background": "The farmer scolds the dog, who leaves, and the ox eats.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The farmer saw the cross dog and told him off.",
+            "The dog jumped out, and the ox ate his supper."
+          ],
+          "middle1": [
+            "The farmer came in and saw the cross dog.",
+            "'You cannot eat the hay, but you will not share it!' he said.",
+            "The dog ran away and the ox ate his supper happily."
+          ],
+          "middle2": [
+            "Just then the farmer walked in and saw exactly what the selfish dog had done.",
+            "'You cannot eat that hay yourself, yet you grudge it to the ox who needs it!' he scolded.",
+            "The dog slunk away with his tail between his legs.",
+            "Then the hungry ox ate his supper in peace at last."
+          ],
+          "starter": [
+            "The dog jumps out.",
+            "The ox eats the hay."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "manger",
+        "hay",
+        "hungry",
+        "growled",
+        "farmer",
+        "cross"
+      ],
+      "middle1": [
+        "stable",
+        "hay",
+        "manger",
+        "growled",
+        "hungry",
+        "tired",
+        "farmer",
+        "cross"
+      ],
+      "middle2": [
+        "stable",
+        "manger",
+        "hay",
+        "growled",
+        "hungry",
+        "tired",
+        "farmer",
+        "share",
+        "grudge",
+        "supper"
+      ],
+      "starter": [
+        "dog",
+        "hay",
+        "ox",
+        "eat"
+      ]
+    },
+    "title": "The Dog in the Manger"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "story": {
+    "actors": [
+      "fox",
+      "stork"
+    ],
+    "id": "fox-and-stork",
+    "interactionLevel": 2,
+    "moral": "Treat others as you wish to be treated.",
+    "scenes": [
+      {
+        "background": "The fox invites the stork to dinner at his house.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "One day Fox invites Stork to his house for dinner.",
+            "'Please come tonight,' says Fox."
+          ],
+          "middle1": [
+            "Fox invited Stork to a friendly dinner.",
+            "Stork accepted the invitation with a smile.",
+            "They chatted about the bright sunny day."
+          ],
+          "middle2": [
+            "One bright morning the fox invited the stork to a generous dinner at his den.",
+            "The stork accepted gladly, promising to arrive before sunset.",
+            "They exchanged polite greetings as the sun rose higher."
+          ],
+          "starter": [
+            "Fox asks Stork to come to dinner."
+          ]
+        }
+      },
+      {
+        "background": "The fox serves soup on a wide flat plate.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "Fox makes soup and pours it on a big flat plate.",
+            "The soup smells lovely."
+          ],
+          "middle1": [
+            "The fox made a big pot of soup.",
+            "He poured it onto a wide flat plate.",
+            "Stork looked at the plate with curiosity."
+          ],
+          "middle2": [
+            "In the kitchen, the fox carefully poured his favourite soup onto a wide flat plate.",
+            "The shallow plate made eating easy for him, but the stork watched nervously.",
+            "A delicate aroma rose from the warm soup."
+          ],
+          "starter": [
+            "Fox makes soup on a flat plate.",
+            "The soup smells good."
+          ]
+        }
+      },
+      {
+        "background": "The stork cannot eat the soup with her long beak.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "Stork tries to eat, but her beak is too long.",
+            "She cannot pick up the soup, so she stays hungry.",
+            "Fox eats all his soup and licks the plate clean."
+          ],
+          "middle1": [
+            "Stork could not eat the soup with her beak.",
+            "Fox laughed loudly at the stork's trouble.",
+            "Stork felt sad and very hungry then."
+          ],
+          "middle2": [
+            "Try as she might, the stork's long thin beak could only touch the edge of the plate.",
+            "'Is something wrong?' the fox asked sweetly, while he slurped his share.",
+            "The hungry stork went home with an empty, rumbling tummy."
+          ],
+          "starter": [
+            "Stork cannot eat with her long beak.",
+            "Fox eats all the soup."
+          ]
+        }
+      },
+      {
+        "background": "The stork invites the fox to dinner at her house.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "Stork kindly invites Fox to dinner to teach him a lesson.",
+            "Fox agrees and arrives eagerly."
+          ],
+          "middle1": [
+            "Stork invited Fox to a return dinner.",
+            "Fox agreed and arrived soon after sunset.",
+            "They shared funny stories while they waited."
+          ],
+          "middle2": [
+            "Days later the stork invited the fox to a reciprocal dinner beside the river.",
+            "The fox agreed eagerly, curious about the stork's cooking skills.",
+            "They walked together, chatting about the previous meal and its lessons."
+          ],
+          "starter": [
+            "Stork kindly invites Fox for dinner."
+          ]
+        }
+      },
+      {
+        "background": "The stork serves dinner in a tall jar, and the fox cannot reach it.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "Stork serves food in a tall jar so Fox cannot eat.",
+            "Fox tries but cannot reach the food."
+          ],
+          "middle1": [
+            "Stork served tasty food in a tall jar.",
+            "Fox stared at the narrow opening helplessly.",
+            "The jar stood firmly on the wooden table."
+          ],
+          "middle2": [
+            "The fox pushed his nose deep into the jar, but the tasty fish sat far beyond his tongue.",
+            "'Aren't you eating?' the stork asked politely, dipping her long beak in with ease.",
+            "The poor fox could only watch, hungry and ashamed."
+          ],
+          "starter": [
+            "Stork puts dinner in a tall jar.",
+            "Fox cannot reach the food."
+          ]
+        }
+      },
+      {
+        "background": "The fox says sorry, and the two become good friends.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "'I am sorry. I was not kind to you,' says Fox.",
+            "'That is all right,' says Stork with a smile.",
+            "Now they are good friends."
+          ],
+          "middle1": [
+            "'I am sorry I played that trick,' said the fox sadly.",
+            "Stork smiled and said 'Treat others as you wish to be treated.'",
+            "'That is all right,' said the stork, and they became good friends."
+          ],
+          "middle2": [
+            "'You taught me a lesson tonight,' the fox admitted quietly, 'and I am truly sorry for my trick.'",
+            "The stork smiled kindly, and from that day the two friends always shared their meals fairly.",
+            "Both animals understood the fairness of the exchange and promised future kindness."
+          ],
+          "starter": [
+            "Fox says sorry to Stork.",
+            "Now they are good friends."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "dinner",
+        "plate",
+        "jar",
+        "hungry",
+        "kind",
+        "sorry"
+      ],
+      "middle1": [
+        "dinner",
+        "soup",
+        "plate",
+        "beak",
+        "jar",
+        "sorry",
+        "trick",
+        "friends"
+      ],
+      "middle2": [
+        "dinner",
+        "soup",
+        "plate",
+        "beak",
+        "jar",
+        "favourite",
+        "hungry",
+        "sorry",
+        "trick",
+        "friends"
+      ],
+      "starter": [
+        "dinner",
+        "plate",
+        "jar",
+        "sorry"
+      ]
+    },
+    "title": "The Fox and the Stork"
+  }
+}

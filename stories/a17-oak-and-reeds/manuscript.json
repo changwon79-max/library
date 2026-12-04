@@ -1,0 +1,194 @@
+{
+  "story": {
+    "actors": [
+      "oak",
+      "reeds"
+    ],
+    "id": "oak-and-reeds",
+    "interactionLevel": 2,
+    "moral": "Better to bend than to break.",
+    "scenes": [
+      {
+        "background": "A tall oak and soft reeds grow beside a river.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "The tall oak stood by the river.",
+            "It was very strong and proud.",
+            "Green reeds grew near the water."
+          ],
+          "middle1": [
+            "The tall oak stood proudly by the flowing river.",
+            "At its feet grew soft green reeds.",
+            "They lived together for many happy years."
+          ],
+          "middle2": [
+            "The towering oak stood beside the winding river, its bark rough and ancient.",
+            "At its feet, a crowd of soft reeds danced whenever a light wind passed.",
+            "Its roots held fast against the river bank."
+          ],
+          "starter": [
+            "The tall oak stands by the river.",
+            "Reeds grow near the water."
+          ]
+        }
+      },
+      {
+        "background": "The oak boasts proudly to the little reeds.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "'I am big and strong,' the oak says proudly.",
+            "'You are so small and weak,' he laughs."
+          ],
+          "middle1": [
+            "'I am big and strong,' said the oak proudly.",
+            "'You little reeds are so weak,' he laughed.",
+            "The reeds said nothing and moved gently in the breeze."
+          ],
+          "middle2": [
+            "One warm evening, the oak looked down at the reeds and spoke with great pride.",
+            "'I am the strongest tree by this river,' he said in a proud voice.",
+            "'You bend at every breath of wind, you poor weak things.'"
+          ],
+          "starter": [
+            "'I am so strong,' says the oak.",
+            "The reeds stay quiet."
+          ]
+        }
+      },
+      {
+        "background": "The reeds answer the oak gently.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "'The wind cannot break us because we bend,' they say softly.",
+            "'We bend and sway, so we stay safe.'"
+          ],
+          "middle1": [
+            "'Do not be so proud,' the reeds said in gentle voices.",
+            "'The wind can hurt a tree that will not bend.'"
+          ],
+          "middle2": [
+            "The reeds were not angry, and they answered in their soft, gentle way.",
+            "'We do not fight the wind, kind oak,' they said in a whisper.",
+            "'Trees that never bend are the ones that break when the great storms come.'"
+          ],
+          "starter": [
+            "'We bend in the wind,' say the reeds."
+          ]
+        }
+      },
+      {
+        "background": "Dark clouds gather and a storm begins at night.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "One night, dark clouds filled the sky.",
+            "A terrible storm came with heavy rain."
+          ],
+          "middle1": [
+            "That night, dark clouds covered the sky.",
+            "A storm came with heavy rain and loud wind.",
+            "Thunder rumbled over the hills."
+          ],
+          "middle2": [
+            "Late that night, heavy black clouds rolled across the sky and hid the stars.",
+            "Thunder growled far away, and then a wild storm rushed towards the river."
+          ],
+          "starter": [
+            "A big storm comes at night.",
+            "The wind blows hard."
+          ]
+        }
+      },
+      {
+        "background": "The fierce wind pushes the oak, and the oak breaks.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The wind pushed the oak very hard, but it would not bend.",
+            "The reeds bent low, so the wind could not hurt them."
+          ],
+          "middle1": [
+            "The wind pushed hard against the oak.",
+            "The oak would not bend, so it broke with a crack.",
+            "The little reeds bent low and let the wind pass."
+          ],
+          "middle2": [
+            "The fierce wind pushed against the oak with all its strength, but the tree stood stiff and proud.",
+            "Because the oak refused to bend, its great trunk cracked and it fell towards the water.",
+            "The brave little reeds bowed their heads low and let the angry wind rush over them."
+          ],
+          "starter": [
+            "The wind pushes the oak hard.",
+            "The oak will not bend."
+          ]
+        }
+      },
+      {
+        "background": "Morning comes, and the reeds stand up again.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "At last the oak broke and fell down.",
+            "When the storm passed, the reeds stood up again."
+          ],
+          "middle1": [
+            "In the morning, the storm had gone.",
+            "The reeds stood up again, but the oak lay broken.",
+            "'Better to bend than to break,' the reeds said softly."
+          ],
+          "middle2": [
+            "When morning came, the storm had passed and the sky was clean and blue.",
+            "The reeds stood up straight again, but the once-proud oak lay broken on the ground.",
+            "'Better to bend than to break,' the reeds whispered, and the river carried their gentle words away."
+          ],
+          "starter": [
+            "The oak falls with a crash.",
+            "The reeds stand up again."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "oak",
+        "reeds",
+        "wind",
+        "bend",
+        "storm",
+        "safe"
+      ],
+      "middle1": [
+        "river",
+        "reeds",
+        "proud",
+        "gentle",
+        "wind",
+        "bend",
+        "storm",
+        "break"
+      ],
+      "middle2": [
+        "river",
+        "proud",
+        "whisper",
+        "storm",
+        "thunder",
+        "wind",
+        "bend",
+        "break",
+        "gentle",
+        "brave"
+      ],
+      "starter": [
+        "oak",
+        "reeds",
+        "wind",
+        "bend"
+      ]
+    },
+    "title": "The Oak and the Reeds"
+  }
+}

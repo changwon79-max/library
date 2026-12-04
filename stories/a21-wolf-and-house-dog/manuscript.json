@@ -1,0 +1,196 @@
+{
+  "story": {
+    "actors": [
+      "wolf",
+      "dog"
+    ],
+    "id": "wolf-and-house-dog",
+    "interactionLevel": 2,
+    "moral": "Freedom is worth more than comfort.",
+    "scenes": [
+      {
+        "background": "A thin, hungry wolf searches the cold forest for food at night.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "One cold night, a hungry wolf walks through the dark forest.",
+            "He looks for food, but he finds nothing to eat."
+          ],
+          "middle1": [
+            "One cold night, a thin wolf walked through the dark forest.",
+            "He was very hungry and could not find any food.",
+            "'I must find something to eat,' he said."
+          ],
+          "middle2": [
+            "One freezing night, a thin wolf crept through the silent forest, searching for something to eat.",
+            "He had not eaten for two days, and his empty stomach rumbled like distant thunder.",
+            "'If I do not find food soon, I will grow too weak to hunt,' he whispered."
+          ],
+          "starter": [
+            "The wolf is very hungry.",
+            "He looks for food in the forest."
+          ]
+        }
+      },
+      {
+        "background": "The wolf meets a friendly house dog on the road.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "Then he meets a house dog on the road.",
+            "The dog looks fat and happy, so the wolf asks about food."
+          ],
+          "middle1": [
+            "On the road, he met a friendly dog with a shiny coat.",
+            "'You look thin and hungry,' said the dog.",
+            "The dog looked well fed and happy."
+          ],
+          "middle2": [
+            "As he wandered onto the moonlit road, he met a plump house dog whose coat shone like polished wood.",
+            "The friendly dog looked healthy and strong, and his tail wagged with confidence.",
+            "'Good evening, Wolf,' said the dog politely."
+          ],
+          "starter": [
+            "He meets a friendly house dog."
+          ]
+        }
+      },
+      {
+        "background": "The dog invites the wolf to live at his house and shows his comfortable home.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "'Come and live with me,' says the dog.",
+            "The food is good, and you will never be hungry."
+          ],
+          "middle1": [
+            "'Come and live at my house,' said the dog kindly.",
+            "'My master gives me warm bread and meat every day.'",
+            "The wolf liked the warm home and the soft bed."
+          ],
+          "middle2": [
+            "'Come and live at my master's house,' the dog offered warmly.",
+            "'You will sleep by a warm fire, and delicious meals will be brought to you every day.'",
+            "The wolf felt a pang of envy for such a comfortable home."
+          ],
+          "starter": [
+            "'Come to my house,' says the dog."
+          ]
+        }
+      },
+      {
+        "background": "The wolf notices a mark on the dog's neck made by his collar and chain.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "But the wolf sees a mark on the dog's neck.",
+            "'What made that mark?' he asks.",
+            "'My collar and chain made it,' says the dog."
+          ],
+          "middle1": [
+            "The wolf saw a strange mark on the dog's neck.",
+            "'What is that?' he asked.",
+            "'It is where my collar and chain rub,' said the dog."
+          ],
+          "middle2": [
+            "As they walked together, the wolf noticed a bald patch on the dog's neck.",
+            "'What caused that mark?' he asked, stopping in the road.",
+            "'It is where my collar and chain rub when I am tied up at night,' said the dog."
+          ],
+          "starter": [
+            "The wolf sees a mark.",
+            "'What is that?' he asks."
+          ]
+        }
+      },
+      {
+        "background": "The wolf thanks the dog, refuses the offer and chooses freedom.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The wolf looks at the chain and steps back.",
+            "'Thank you, but I want to be free,' says the wolf.",
+            "Freedom is better than a full bowl."
+          ],
+          "middle1": [
+            "'Thank you, but no,' said the wolf.",
+            "'I want to be free, even if I am hungry.'",
+            "He ran quickly back to his free forest."
+          ],
+          "middle2": [
+            "The wolf stopped and thought carefully about the generous offer.",
+            "'Thank you, kind friend, but I cannot accept,' he said at last.",
+            "'A full belly is not worth a chained neck; I would rather be hungry and free.'"
+          ],
+          "starter": [
+            "'Thank you,' says the wolf.",
+            "He runs away to be free."
+          ]
+        }
+      },
+      {
+        "background": "The wolf runs free in the woods.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The wolf runs quickly into the open woods.",
+            "He enjoys his new happy life without chains."
+          ],
+          "middle1": [
+            "The wolf ran free in the green woods.",
+            "He felt happy and strong again.",
+            "Now he lives wild and free."
+          ],
+          "middle2": [
+            "The wolf sprinted through the sunlit woods, feeling the wind rush past his fur.",
+            "Every step echoed his choice, a promise to stay wild and free.",
+            "He howled with joy at his freedom, the sound travelling far across the hills."
+          ],
+          "starter": [
+            "He runs to the green woods.",
+            "He is happy and free."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "wolf",
+        "dog",
+        "hungry",
+        "chain",
+        "freedom",
+        "happy"
+      ],
+      "middle1": [
+        "wolf",
+        "dog",
+        "forest",
+        "home",
+        "chain",
+        "free",
+        "hungry",
+        "friendly"
+      ],
+      "middle2": [
+        "wolf",
+        "dog",
+        "forest",
+        "home",
+        "chain",
+        "free",
+        "hungry",
+        "friendly",
+        "comfort",
+        "freedom"
+      ],
+      "starter": [
+        "wolf",
+        "dog",
+        "hungry",
+        "free"
+      ]
+    },
+    "title": "The Wolf and the House Dog"
+  }
+}

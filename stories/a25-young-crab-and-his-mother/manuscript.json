@@ -1,0 +1,193 @@
+{
+  "story": {
+    "actors": [
+      "young crab",
+      "mother crab"
+    ],
+    "id": "young-crab-and-his-mother",
+    "interactionLevel": 2,
+    "moral": "Example is better than advice.",
+    "scenes": [
+      {
+        "background": "A sunny beach where the young crab lives with his mother.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "The young crab lived with his mother on a sunny beach.",
+            "He loved to walk sideways on the soft sand."
+          ],
+          "middle1": [
+            "The young crab lived with his mother on a sunny beach by the sea.",
+            "He loved to scuttle sideways on the soft sand."
+          ],
+          "middle2": [
+            "On a sunny beach where the waves whispered against the shore, a young crab lived happily with his mother.",
+            "Every day he scuttled sideways on the soft sand, and every day he loved it."
+          ],
+          "starter": [
+            "The young crab lives by the sea."
+          ]
+        }
+      },
+      {
+        "background": "Mother crab watches her son and tells him to walk straight.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "One morning Mother watched him walk sideways on the sand.",
+            "'Walk straight, little one,' said Mother.",
+            "'Do not walk sideways,' she said."
+          ],
+          "middle1": [
+            "One morning Mother crab watched her son scuttle sideways across the wet sand.",
+            "'Why do you always walk sideways?' she asked.",
+            "'Try to walk straight ahead, like me,' she said."
+          ],
+          "middle2": [
+            "One bright morning Mother crab watched her son dash sideways across the wet sand.",
+            "'Why do you always walk sideways?' she asked, tapping the sand with one claw.",
+            "'Try to walk straight ahead, like me,' she said, 'because it looks far better.'"
+          ],
+          "starter": [
+            "'Walk straight, little one,' says Mother.",
+            "He must not walk sideways."
+          ]
+        }
+      },
+      {
+        "background": "The young crab tries hard to walk straight.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "He tried to step forward, but his legs went sideways.",
+            "He felt sad because he could not walk straight."
+          ],
+          "middle1": [
+            "The young crab tried hard to walk straight across the sand.",
+            "But his legs would not go that way at all."
+          ],
+          "middle2": [
+            "The young crab lifted his legs and tried to walk straight across the damp sand.",
+            "'I will be different from everyone,' he said, practising his bold new steps.",
+            "But his legs crossed, and his shell wobbled from side to side."
+          ],
+          "starter": [
+            "He tries to walk straight.",
+            "But he can only move sideways."
+          ]
+        }
+      },
+      {
+        "background": "The young crab asks his mother to show him how.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "'Show me first, Mum, because I want to learn,' he said.",
+            "Mother smiled and said, 'Watch me now, my dear.'"
+          ],
+          "middle1": [
+            "'Show me first, Mum,' said the young crab.",
+            "'I want to learn how to walk straight,' he said.",
+            "Mother smiled and said, 'Watch me now, my dear.'"
+          ],
+          "middle2": [
+            "'Show me first, Mum,' said the young crab, 'because I want to learn.'",
+            "Mother smiled and pulled herself upright to show him the right way.",
+            "'Watch me,' she said, 'and copy what I do now.'"
+          ],
+          "starter": [
+            "'Show me, Mum,' says the young crab."
+          ]
+        }
+      },
+      {
+        "background": "Mother crab tries to walk straight, but she walks sideways too.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "Mum tried to walk straight, but her legs went sideways.",
+            "She laughed because she walked sideways too.",
+            "The young crab laughed with her."
+          ],
+          "middle1": [
+            "'Watch me, then,' said his mother, and she tried to walk straight.",
+            "But she wobbled, tipped over and fell on the sand.",
+            "They began to laugh and laugh in the warm sun."
+          ],
+          "middle2": [
+            "'Nonsense,' declared his mother, 'watch me and I will show you how it is done.'",
+            "But when she tried to step forward, she wobbled, toppled sideways and landed with a gentle bump.",
+            "The young crab began to giggle, and soon they were both laughing in the warm sun.",
+            "'Perhaps,' said his mother with a smile, 'my example was not a very good one.'"
+          ],
+          "starter": [
+            "Mum tries, but she walks sideways too.",
+            "They laugh in the sun."
+          ]
+        }
+      },
+      {
+        "background": "The two crabs walk sideways together, happily.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "They laughed and walked sideways together along the shore.",
+            "They were happy now, and they felt free."
+          ],
+          "middle1": [
+            "The young crab laughed and walked beside his mother.",
+            "They moved sideways together and felt happy.",
+            "They were a funny but loving family."
+          ],
+          "middle2": [
+            "The young crab laughed, and his mother smiled as the two happy crabs walked sideways together along the shore.",
+            "'Perhaps example is better than advice,' she said, 'so let us both practise what we can truly do.'"
+          ],
+          "starter": [
+            "They walk sideways together and laugh.",
+            "They are happy now."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "crab",
+        "walk",
+        "sideways",
+        "straight",
+        "mother",
+        "happy"
+      ],
+      "middle1": [
+        "crab",
+        "walk",
+        "sideways",
+        "straight",
+        "mother",
+        "happy",
+        "laugh",
+        "sand"
+      ],
+      "middle2": [
+        "crab",
+        "walk",
+        "sideways",
+        "straight",
+        "mother",
+        "happy",
+        "laugh",
+        "sand",
+        "example",
+        "practise"
+      ],
+      "starter": [
+        "crab",
+        "walk",
+        "sideways",
+        "mother"
+      ]
+    },
+    "title": "The Young Crab and His Mother"
+  }
+}
