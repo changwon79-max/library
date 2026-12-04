@@ -1,0 +1,21 @@
+# d09-afraid-of-dark — Afraid of the Dark
+
+*목록 EVERYDAY_LIST_DRAFT.md · 교훈: Brave means doing it even when you are afraid.*
+
+## 단계별 진행
+
+- [x] 1단계 원고 — 스토리담당자 (네모트론+GLM-flash)
+- [x] 원고 취합·검수 — Mu (전수 검증 ALL PASS — Starter/Easy/Int1/Int2 61/123/132/251단어, 미국식 철자 0개)
+- [ ] 2단계 연출 가이드 — 연출담당자
+- [ ] 테마 + 이미지 — 디자인담당자
+- [ ] 가이드 취합·검수 — Mu
+- [ ] 코드 구현 — 코드담당자
+- [ ] Won 승인 → 배포
+
+## 산출물 (이 폴더 안에)
+
+| 파일 | 담당 | 상태 |
+| --- | --- | --- |
+| `manuscript.json` | 스토리담당자 | 취합 완료·검증 통과 |
+| `guide.md` | 연출담당자 | 대기 |
+| `design.md` (+ 이미지) | 디자인담당자 | 대기 |

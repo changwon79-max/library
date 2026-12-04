@@ -1,0 +1,190 @@
+{
+  "story": {
+    "actors": [
+      "Akello",
+      "Jajja",
+      "guest"
+    ],
+    "id": "guest",
+    "interactionLevel": 2,
+    "moral": "Guests are a blessing.",
+    "scenes": [
+      {
+        "background": "Jajja tells Akello a friend will visit",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "Jajja tells Akello that a friend will visit today.",
+            "Akello feels happy because she likes visitors."
+          ],
+          "middle1": [
+            "Jajja told Akello an old friend would visit very soon today.",
+            "Akello smiled brightly and put on her favourite yellow flower dress."
+          ],
+          "middle2": [
+            "Jajja told Akello that an old friend from the village would visit later today.",
+            "Akello felt a thrill of excitement and smoothed her red ribbons carefully.",
+            "She slipped into her favourite yellow flower dress and tied her small cloth bag."
+          ],
+          "starter": [
+            "Jajja says a friend comes."
+          ]
+        }
+      },
+      {
+        "background": "Akello prepares tea and snacks for the guest",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "Akello prepares tea and groundnut biscuits for the guest.",
+            "She stirs the tea slowly with a wooden spoon."
+          ],
+          "middle1": [
+            "Akello boiled fresh water and added tea leaves with a spoon of sugar.",
+            "She carefully placed groundnut biscuits on a clean wooden tray."
+          ],
+          "middle2": [
+            "Akello boiled water in a metal kettle over the open fire.",
+            "She stirred in tea leaves and a generous spoon of sugar.",
+            "She arranged crunchy groundnut biscuits on a polished wooden tray for the guest."
+          ],
+          "starter": [
+            "Akello makes tea for the guest.",
+            "She pours hot water now."
+          ]
+        }
+      },
+      {
+        "background": "A boda boda brings the guest to the house",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "A boda boda arrives and the guest steps down.",
+            "The driver smiles and waves at Akello."
+          ],
+          "middle1": [
+            "A noisy boda boda arrived and stopped right at the gate.",
+            "The guest stepped down smiling warmly and Akello ran forward eagerly."
+          ],
+          "middle2": [
+            "A loud boda boda roared up the dusty path and halted at the gate.",
+            "The elderly guest stepped down with a warm smile and a walking stick.",
+            "Akello hurried forward, her braids bouncing, and greeted him with bright eyes."
+          ],
+          "starter": [
+            "A boda boda arrives here."
+          ]
+        }
+      },
+      {
+        "background": "Akello welcomes the guest warmly",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "Akello greets the guest warmly and offers a seat.",
+            "The guest sits down and smiles back."
+          ],
+          "middle1": [
+            "Akello welcomed the guest kindly and offered a comfortable seat under the mango tree.",
+            "The guest thanked her sincerely for the warm welcome and kindness."
+          ],
+          "middle2": [
+            "Akello welcomed the guest with a bright smile and a polite bow.",
+            "She invited him to sit beneath the spreading mango tree in the yard.",
+            "The guest expressed heartfelt gratitude for the warm and generous welcome."
+          ],
+          "starter": [
+            "Akello greets the guest warmly."
+          ]
+        }
+      },
+      {
+        "background": "They share tea under the mango tree",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "They sit under the mango tree and share tea together.",
+            "They talk about school and the garden."
+          ],
+          "middle1": [
+            "They shared sweet tea and crunchy groundnut biscuits beneath the large mango tree.",
+            "Nono the goat watched quietly from the cool shade nearby."
+          ],
+          "middle2": [
+            "They sipped sweet tea together under the cool shade of the mango tree.",
+            "Akello offered the guest crunchy groundnut biscuits from the wooden tray with a smile.",
+            "Nono the goat grazed quietly nearby while Simba the dog dozed at their feet."
+          ],
+          "starter": [
+            "They drink tea together now."
+          ]
+        }
+      },
+      {
+        "background": "The guest thanks them and leaves",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The guest thanks them and rides away on the boda boda.",
+            "Akello waves goodbye as the boda boda leaves.",
+            "Jajja says, 'Guests are a blessing.'"
+          ],
+          "middle1": [
+            "The guest thanked Akello and Jajja gratefully before climbing onto the boda boda.",
+            "Akello waved goodbye happily as the boda boda disappeared down the dusty road.",
+            "Jajja smiled and said, 'Guests are a blessing.'"
+          ],
+          "middle2": [
+            "The guest thanked Akello and Jajja sincerely for their kindness and hospitality.",
+            "He climbed onto the waiting boda boda and rode away down the road.",
+            "Akello waved until the boda boda vanished, feeling happy and proud.",
+            "Jajja smiled and said, 'Guests are a blessing.'"
+          ],
+          "starter": [
+            "The guest says, 'Thank you.'",
+            "Jajja says, 'Guests are a blessing.'"
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "friend",
+        "tea",
+        "guest",
+        "boda",
+        "mango",
+        "garden"
+      ],
+      "middle1": [
+        "friend",
+        "visit",
+        "yellow",
+        "tea",
+        "groundnut",
+        "boda",
+        "guest",
+        "mango"
+      ],
+      "middle2": [
+        "friend",
+        "visit",
+        "yellow",
+        "tea",
+        "groundnut",
+        "boda",
+        "guest",
+        "mango",
+        "kindness",
+        "blessing"
+      ],
+      "starter": [
+        "friend",
+        "tea",
+        "guest",
+        "boda"
+      ]
+    },
+    "title": "The Guest"
+  }
+}

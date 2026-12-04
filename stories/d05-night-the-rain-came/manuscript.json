@@ -1,0 +1,201 @@
+{
+  "story": {
+    "id": "night-the-rain-came",
+    "title": "The Night the Rain Came",
+    "moral": "A family is stronger together.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "rain",
+        "water",
+        "roof",
+        "family"
+      ],
+      "easy": [
+        "night",
+        "rain",
+        "water",
+        "roof",
+        "family",
+        "together"
+      ],
+      "middle1": [
+        "rain",
+        "roof",
+        "water",
+        "night",
+        "help",
+        "dry",
+        "together",
+        "strong"
+      ],
+      "middle2": [
+        "rain",
+        "roof",
+        "water",
+        "night",
+        "help",
+        "dry",
+        "together",
+        "strong",
+        "family",
+        "morning"
+      ]
+    },
+    "actors": [
+      "Akello",
+      "Okello",
+      "Apio",
+      "Jajja",
+      "Etop"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Evening outside the mud-brick house as dark clouds gather over the village.",
+        "sentences": {
+          "starter": [
+            "Akello sits with Jajja in the evening.",
+            "The sky grows dark."
+          ],
+          "easy": [
+            "One evening Akello sat with Jajja under the big mango tree.",
+            "The sky grew dark because the rainy season was starting."
+          ],
+          "middle1": [
+            "One evening, dark clouds gathered over the village.",
+            "'The rain is coming tonight,' said Jajja.",
+            "Akello looked up at the sky from under the big mango tree."
+          ],
+          "middle2": [
+            "One evening, big grey clouds gathered over the village while Akello sat under the mango tree.",
+            "'The rainy season is starting,' said Jajja, watching the sky from her chair.",
+            "Akello picked ripe mangoes while little Etop played in the yard."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Heavy rain falls on the tin roof during the night.",
+        "sentences": {
+          "starter": [
+            "Heavy rain falls on the tin roof.",
+            "Akello wakes up."
+          ],
+          "easy": [
+            "At night, heavy rain fell on the tin roof.",
+            "'Wake up, the roof is leaking!' Akello called."
+          ],
+          "middle1": [
+            "At night, heavy rain fell hard on the tin roof.",
+            "It was so loud that Akello could not sleep.",
+            "The sound grew louder each minute."
+          ],
+          "middle2": [
+            "During the night, heavy rain hammered on the tin roof like drums.",
+            "Akello pulled her blanket over her head, but the noise would not stop.",
+            "The wind pushed the rain hard against the walls of the mud-brick house."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Water drips through the roof onto Etop's bed.",
+        "sentences": {
+          "starter": [
+            "Water drips through the roof.",
+            "It falls on Etop's small bed."
+          ],
+          "easy": [
+            "Water dripped through the roof and fell on Etop's bed.",
+            "Etop woke up, so Apio lifted him onto a dry mat."
+          ],
+          "middle1": [
+            "Then water dripped through the roof onto Etop's bed.",
+            "'Mama! My bed is wet!' cried Etop.",
+            "Akello held her little brother's cold hand."
+          ],
+          "middle2": [
+            "Suddenly, cold water dripped through the roof onto Etop's bed.",
+            "'Mama, Papa, my bed is wet!' cried Etop, waking everyone in the house.",
+            "Akello lit a small lamp and saw water spreading across the floor."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Okello moves the bed and the family blocks the leaks with pots.",
+        "sentences": {
+          "starter": [
+            "Okello moves the bed.",
+            "Apio puts a big pot down."
+          ],
+          "easy": [
+            "Okello pushed the bed away, but more water dripped down.",
+            "Jajja showed everyone how to block the leaks."
+          ],
+          "middle1": [
+            "Okello moved the bed away from the drips.",
+            "Apio put pots under the holes in the roof.",
+            "'We will keep the house dry,' said Okello."
+          ],
+          "middle2": [
+            "Okello quickly moved the bed away from the dripping roof.",
+            "Apio placed pots and basins under every hole, and the rain drummed loudly on them.",
+            "'If we work together, we will keep this house dry,' said Okello."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Akello and Etop help with cloths to keep the floor dry.",
+        "sentences": {
+          "starter": [
+            "Akello brings dry cloths.",
+            "Etop helps his big sister."
+          ],
+          "easy": [
+            "Akello brought cloths and Etop carried a small pot.",
+            "The family worked together and kept the floor dry."
+          ],
+          "middle1": [
+            "Akello and Etop spread old cloths on the wet floor.",
+            "They worked until the floor was dry.",
+            "'Thank you for your help,' said Apio."
+          ],
+          "middle2": [
+            "Akello and Etop spread old cloths over the wet floor to soak up the water.",
+            "Although Etop was small, he carried the cloths bravely from corner to corner.",
+            "'Thank you for your help,' said Apio, hugging them both.",
+            "Together they sealed every leak."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Morning sunshine after the rain as Jajja shares the moral.",
+        "sentences": {
+          "starter": [
+            "The rain stops in the morning.",
+            "Jajja says, 'A family is stronger together.'"
+          ],
+          "easy": [
+            "In the morning the rain stopped and the sun came out.",
+            "'A family is stronger together,' said Jajja with a smile."
+          ],
+          "middle1": [
+            "In the morning, the sun shone over the village.",
+            "'Last night the rain was strong, but we were stronger,' said Jajja.",
+            "Then she smiled and said, 'A family is stronger together.'"
+          ],
+          "middle2": [
+            "In the morning, golden sunshine fell across the yard, and the garden glistened with rain.",
+            "Jajja called the children close and smiled at them all.",
+            "'Last night the rain was strong, but our family was stronger,' she said.",
+            "Then she added, 'A family is stronger together.'"
+          ]
+        }
+      }
+    ]
+  }
+}

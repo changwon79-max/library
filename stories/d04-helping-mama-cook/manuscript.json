@@ -1,0 +1,194 @@
+{
+  "story": {
+    "actors": [
+      "Akello",
+      "Apio",
+      "Jajja"
+    ],
+    "id": "helping-mama-cook",
+    "interactionLevel": 2,
+    "moral": "Little hands can help a lot.",
+    "scenes": [
+      {
+        "background": "Morning kitchen, Apio lights the cooking fire.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "Akello watches Apio light the fire.",
+            "The flames dance and crackle loudly."
+          ],
+          "middle1": [
+            "Apio lit the cooking fire in the kitchen early in the morning.",
+            "Thin smoke rose and curled around the black pots.",
+            "Akello stood nearby wearing her bright yellow flower dress."
+          ],
+          "middle2": [
+            "In the early morning Apio lit the cooking fire, and thin smoke curled around the blackened pots.",
+            "Akello, wearing her favourite yellow flower dress, watched the flames dance with curious eyes.",
+            "She whispered, 'I want to help you today, Mama.'"
+          ],
+          "starter": [
+            "Akello watches Apio light fire.",
+            "The fire crackles."
+          ]
+        }
+      },
+      {
+        "background": "Akello fetches water from the borehole.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "She walks to the borehole for water.",
+            "The bucket feels heavy but she carries it."
+          ],
+          "middle1": [
+            "Akello walked ten minutes to the village borehole.",
+            "She lifted the heavy metal bucket with careful hands.",
+            "Cool clear water splashed as she carried it home."
+          ],
+          "middle2": [
+            "Akello walked ten minutes along the dusty path to the village borehole, her small cloth bag swinging.",
+            "She lifted the heavy metal bucket, feeling the cool water splash against her fingers.",
+            "Returning home, she called, 'Here is the water, Mama.'"
+          ],
+          "starter": [
+            "She fetches water from the borehole.",
+            "Water is cool."
+          ]
+        }
+      },
+      {
+        "background": "Apio teaches Akello to stir posho.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "Apio shows Akello how to stir posho.",
+            "She explains that slow stirring prevents lumps."
+          ],
+          "middle1": [
+            "Apio poured white maize flour into the boiling water.",
+            "She handed Akello a smooth wooden spoon very gently.",
+            "The thick mixture bubbled slowly under their steady hands."
+          ],
+          "middle2": [
+            "Apio poured white maize flour into the boiling water, stirring steadily as the mixture thickened.",
+            "She handed Akello a smooth wooden spoon and said, 'Stir slowly, little one.'",
+            "Akello copied the motion, feeling the posho swirl beneath the spoon."
+          ],
+          "starter": [
+            "Apio shows how to stir.",
+            "Stir slowly now."
+          ]
+        }
+      },
+      {
+        "background": "Akello's hand goes too near the hot pot.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The pot is very hot, and steam rises up.",
+            "Akello's hand goes too near, and she nearly burns herself.",
+            "'Stop!' cried Mama Apio."
+          ],
+          "middle1": [
+            "Her hand went too near the hot pot.",
+            "She pulled it back very quickly.",
+            "The fire was very hot."
+          ],
+          "middle2": [
+            "Suddenly her hand went too near the hot pot, and she quickly pulled it back.",
+            "'Ow, that was close!' she cried, shaking her fingers in the cool air.",
+            "'Be careful, my dear,' said Apio quickly."
+          ],
+          "starter": [
+            "Akello nearly burns her hand.",
+            "'Careful!' says Mama Apio."
+          ]
+        }
+      },
+      {
+        "background": "Apio shows careful stirring technique.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "Apio teaches her to stir gently now.",
+            "They work together so the posho cooks evenly."
+          ],
+          "middle1": [
+            "Apio demonstrated a slow careful stirring technique with patience.",
+            "Akello copied the motion and stirred slowly and carefully."
+          ],
+          "middle2": [
+            "Apio demonstrated a slow careful stirring technique, guiding Akello's hand with gentle pressure.",
+            "Akello followed the rhythm, and the posho turned smooth and soft.",
+            "She smiled and whispered, 'I can do it, Mama.'"
+          ],
+          "starter": [
+            "Akello stirs slowly and carefully.",
+            "They smile together."
+          ]
+        }
+      },
+      {
+        "background": "Family enjoys the finished posho meal.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "Finally they serve the steaming posho.",
+            "Akello smiles because her help made dinner ready."
+          ],
+          "middle1": [
+            "The whole family gathered around the steaming posho bowl.",
+            "Everyone enjoyed the warm meal together very happily."
+          ],
+          "middle2": [
+            "The whole family gathered around the steaming posho bowl, sharing stories and laughter.",
+            "Everyone enjoyed the warm meal together, grateful for the simple feast.",
+            "Jajja nodded and said, 'Little hands can help a lot.'"
+          ],
+          "starter": [
+            "They eat posho together happily.",
+            "Meal is ready."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "fire",
+        "water",
+        "stir",
+        "posho",
+        "burn",
+        "help"
+      ],
+      "middle1": [
+        "fire",
+        "borehole",
+        "bucket",
+        "flour",
+        "spoon",
+        "posho",
+        "family"
+      ],
+      "middle2": [
+        "fire",
+        "borehole",
+        "posho",
+        "stir",
+        "hot",
+        "careful",
+        "family",
+        "meal",
+        "together"
+      ],
+      "starter": [
+        "fire",
+        "water",
+        "stir",
+        "posho"
+      ]
+    },
+    "title": "Helping Mama Cook"
+  }
+}

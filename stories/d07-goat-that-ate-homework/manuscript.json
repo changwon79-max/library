@@ -1,0 +1,199 @@
+{
+  "story": {
+    "actors": [
+      "Akello",
+      "Nono"
+    ],
+    "id": "goat-that-ate-homework",
+    "interactionLevel": 2,
+    "moral": "When things go wrong, start again.",
+    "scenes": [
+      {
+        "background": "Akello does her homework under the mango tree in the evening.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "Akello sits under the mango tree and writes her homework.",
+            "She uses a pencil and a notebook."
+          ],
+          "middle1": [
+            "Akello sits under the big mango tree.",
+            "She opens her notebook and begins writing.",
+            "The evening sun shines on her yellow dress."
+          ],
+          "middle2": [
+            "Akello settles beneath the wide mango tree, her yellow flower dress swaying in the gentle breeze.",
+            "She opens her notebook and begins to write the maths problems with careful concentration.",
+            "Her grandmother's bracelet glints on her left wrist as she works.",
+            "Simba the dog lies nearby, watching her with sleepy eyes."
+          ],
+          "starter": [
+            "Akello writes her homework now.",
+            "She uses a blue pencil."
+          ]
+        }
+      },
+      {
+        "background": "Mum calls Akello to fetch water, and Nono eats the homework while she is away.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "Mum asks Akello to fetch water at the borehole.",
+            "Akello leaves her book under the tree.",
+            "Nono the goat finds the paper and eats it."
+          ],
+          "middle1": [
+            "Mum calls Akello to fetch water from the borehole.",
+            "Akello leaves her book under the tree.",
+            "Nono the goat sniffs the pages and eats them."
+          ],
+          "middle2": [
+            "Soon her mother Apio calls from the house, asking Akello to fetch water from the borehole.",
+            "Akello leaves her notebook near the tree and walks away with her jerrycan.",
+            "Nono the curious goat trots over and sniffs the fresh paper.",
+            "In a flash he chews the homework, swallowing the numbers whole."
+          ],
+          "starter": [
+            "Mum calls Akello to fetch water.",
+            "Nono eats the homework paper."
+          ]
+        }
+      },
+      {
+        "background": "Akello comes back and finds her homework gone.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "Akello comes back and looks for her homework.",
+            "She cannot find it, and she feels upset."
+          ],
+          "middle1": [
+            "Akello comes back and looks around for her book.",
+            "Her notebook is empty on the grass.",
+            "She feels sad and surprised."
+          ],
+          "middle2": [
+            "When Akello returns, she stares at the empty spot where her work once lay.",
+            "She feels a wave of disappointment rise in her chest.",
+            "Tears prick her eyes but she refuses to give up."
+          ],
+          "starter": [
+            "Akello looks for her homework.",
+            "She feels very sad now."
+          ]
+        }
+      },
+      {
+        "background": "Grandmother Jajja comforts Akello.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "Grandmother Jajja hugs Akello and says not to worry.",
+            "'When things go wrong, start again,' Jajja says."
+          ],
+          "middle1": [
+            "Jajja comes and holds Akello's hand.",
+            "She says, 'When things go wrong, start again.'",
+            "Together they breathe and smile."
+          ],
+          "middle2": [
+            "Jajja arrives, her voice soft as she wraps an arm around Akello.",
+            "'Do not worry, my child,' she whispers, 'mistakes are chances to begin again.'",
+            "Together they sit under the mango tree, breathing slowly and smiling."
+          ],
+          "starter": [
+            "Jajja hugs Akello very gently.",
+            "Akello smiles a little bit."
+          ]
+        }
+      },
+      {
+        "background": "Akello writes the homework again.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "Akello sits down and rewrites the homework carefully.",
+            "She finishes before dinner."
+          ],
+          "middle1": [
+            "Akello takes a fresh sheet of paper.",
+            "She copies the questions carefully again.",
+            "Her pencil moves fast across the page."
+          ],
+          "middle2": [
+            "Akello fetches a clean sheet from her small cloth bag and sharpens her pencil.",
+            "She copies each question carefully, remembering the steps her teacher showed.",
+            "The evening light filters through the leaves as she writes steadily.",
+            "When she finishes, she folds the paper neatly and places it in her bag."
+          ],
+          "starter": [
+            "Akello writes the homework again.",
+            "She finishes quickly and neatly."
+          ]
+        }
+      },
+      {
+        "background": "Madam Rose receives the new homework at school.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "Madam Rose receives the homework and smiles.",
+            "Akello feels proud."
+          ],
+          "middle1": [
+            "Madam Rose takes the new homework.",
+            "She reads it and nods happily.",
+            "Akello feels proud of her effort."
+          ],
+          "middle2": [
+            "Madam Rose greets Akello at the classroom door and takes the fresh homework.",
+            "She reads the answers, nods approvingly, and says, 'Well done, Akello.'",
+            "Akello beams with pride, knowing she started again and succeeded."
+          ],
+          "starter": [
+            "Madam Rose takes the homework.",
+            "Akello feels happy and proud."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "homework",
+        "goat",
+        "upset",
+        "writes",
+        "proud"
+      ],
+      "middle1": [
+        "mango",
+        "goat",
+        "homework",
+        "paper",
+        "sad",
+        "smile",
+        "writing",
+        "reads"
+      ],
+      "middle2": [
+        "mango",
+        "goat",
+        "homework",
+        "paper",
+        "disappointment",
+        "whispers",
+        "writes",
+        "reads",
+        "pride",
+        "started"
+      ],
+      "starter": [
+        "homework",
+        "write",
+        "again",
+        "sad"
+      ]
+    },
+    "title": "The Goat That Ate the Homework"
+  }
+}

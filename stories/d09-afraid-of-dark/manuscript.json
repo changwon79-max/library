@@ -1,0 +1,199 @@
+{
+  "story": {
+    "actors": [
+      "Akello",
+      "Jajja",
+      "Simba"
+    ],
+    "id": "afraid-of-dark",
+    "interactionLevel": 2,
+    "moral": "Brave means doing it even when you are afraid.",
+    "scenes": [
+      {
+        "background": "Evening falls at Akello's mud-brick home with the big mango tree.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "The sun goes down behind the mango tree.",
+            "Akello is afraid of the dark because she cannot see."
+          ],
+          "middle1": [
+            "Evening fell over the mud-brick house and the big mango tree.",
+            "Akello sat inside the house.",
+            "She did not like the dark."
+          ],
+          "middle2": [
+            "The orange sun slipped behind the big mango tree, painting the yard in gold.",
+            "Inside, nine-year-old Akello felt afraid of the dark that crept through the door.",
+            "Her little brother Etop was already asleep."
+          ],
+          "starter": [
+            "Night comes to Akello's home.",
+            "Akello is afraid of the dark."
+          ]
+        }
+      },
+      {
+        "background": "Jajja calls Akello to sit with her outside the house.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "'Come and sit with me,' says Jajja.",
+            "She tells Akello a story about a girl long ago."
+          ],
+          "middle1": [
+            "Jajja called her outside.",
+            "'Come and sit with me, Akello,' she said.",
+            "The moon was small and bright above the trees."
+          ],
+          "middle2": [
+            "Jajja called from outside, 'Come and sit with me, Akello, before the moon climbs higher.'",
+            "Akello stepped out slowly and sat beside her grandmother on the wooden stool.",
+            "The moonlight lay silver on the cassava garden, and a boda boda hummed towards Soroti."
+          ],
+          "starter": [
+            "Jajja calls Akello to sit.",
+            "She tells a story."
+          ]
+        }
+      },
+      {
+        "background": "Jajja tells a story about a girl who walked in the dark.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "'The girl walked in the dark to fetch water,' says Jajja.",
+            "She was afraid, but she helped her mother."
+          ],
+          "middle1": [
+            "Jajja told a story about a girl who walked in the dark.",
+            "'The night is full of friends, not scary things,' said Jajja."
+          ],
+          "middle2": [
+            "Jajja told a story about a girl who walked alone in the dark to fetch water.",
+            "'Her lamp blew out, yet she listened to the night and kept walking,' said Jajja.",
+            "'The crickets sang for her, and the moon showed her the path home.'"
+          ],
+          "starter": [
+            "A brave girl walks in the dark."
+          ]
+        }
+      },
+      {
+        "background": "Akello asks Jajja about the girl in the story.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "'Was the girl brave?' asks Akello.",
+            "'Yes,' says Jajja.",
+            "'Brave means doing it even when you are afraid.'"
+          ],
+          "middle1": [
+            "'Was the girl afraid?' asked Akello.",
+            "'Yes, but brave means doing it even when you are afraid,' said Jajja.",
+            "'She learned to walk with the moon.'"
+          ],
+          "middle2": [
+            "'Jajja, was the girl afraid when her lamp went out?' asked Akello.",
+            "'Yes, but brave means doing it even when you are afraid,' Jajja replied, smiling.",
+            "Akello touched the bracelet on her wrist, and something warm grew inside her."
+          ],
+          "starter": [
+            "'Is the girl afraid?' asks Akello.",
+            "'Yes, but she is brave,' says Jajja."
+          ]
+        }
+      },
+      {
+        "background": "Simba the dog barks outside in the dark yard.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "Simba barks outside in the dark.",
+            "Akello wants to call him in, but her legs shake.",
+            "She remembers Jajja's words and walks out."
+          ],
+          "middle1": [
+            "Then Simba barked loudly in the dark yard.",
+            "'He needs me,' said Akello.",
+            "Her heart beat fast."
+          ],
+          "middle2": [
+            "Suddenly Simba barked in the dark yard, and his voice sounded worried.",
+            "'He never barks like that,' said Akello, standing up quickly.",
+            "Jajja smiled: 'Then perhaps he needs you tonight.'"
+          ],
+          "starter": [
+            "Simba barks in the dark.",
+            "Akello goes to find him."
+          ]
+        }
+      },
+      {
+        "background": "Akello walks on the moonlit path and finds Simba.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The moon shines on the path, so Akello can see.",
+            "She finds Simba by the mango tree and smiles.",
+            "Akello feels proud because she walked in the dark."
+          ],
+          "middle1": [
+            "Akello walked on the moonlit path to find him.",
+            "She held her bracelet.",
+            "'I am brave,' she whispered, and Simba wagged his tail."
+          ],
+          "middle2": [
+            "Akello took a deep breath and stepped onto the moonlit path, whispering, 'I can do this.'",
+            "The shadows moved, but she kept walking until she found Simba waiting by the mango tree.",
+            "Simba wagged his tail, and Akello laughed because the dark did not feel scary any more.",
+            "'Good dog,' she whispered, and together they walked back towards Jajja's warm voice."
+          ],
+          "starter": [
+            "The moon shines on the path.",
+            "Akello finds Simba and smiles."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "dark",
+        "brave",
+        "afraid",
+        "story",
+        "moon",
+        "water"
+      ],
+      "middle1": [
+        "dark",
+        "brave",
+        "story",
+        "moon",
+        "night",
+        "afraid",
+        "path",
+        "walk"
+      ],
+      "middle2": [
+        "dark",
+        "afraid",
+        "brave",
+        "story",
+        "moonlight",
+        "shadow",
+        "path",
+        "night",
+        "moon",
+        "deep"
+      ],
+      "starter": [
+        "dark",
+        "brave",
+        "story",
+        "moon"
+      ]
+    },
+    "title": "Afraid of the Dark"
+  }
+}
