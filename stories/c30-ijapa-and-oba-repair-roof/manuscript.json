@@ -1,0 +1,218 @@
+{
+  "story": {
+    "id": "ijapa-and-oba-repair-roof",
+    "title": "Ijapa and the Oba Repair a Roof",
+    "moral": "Small hands can do great work.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "rain",
+        "roof",
+        "king",
+        "tortoise"
+      ],
+      "easy": [
+        "palace",
+        "leaks",
+        "volunteers",
+        "climbs",
+        "patches"
+      ],
+      "middle1": [
+        "rain",
+        "roof",
+        "king",
+        "help",
+        "tortoise",
+        "climb",
+        "patch"
+      ],
+      "middle2": [
+        "rain",
+        "roof",
+        "king",
+        "help",
+        "tortoise",
+        "climb",
+        "patch",
+        "thank",
+        "great"
+      ]
+    },
+    "actors": [
+      "Ijapa",
+      "Oba"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Rain leaks through the Oba's palace roof.",
+        "sentences": {
+          "starter": [
+            "Rain falls on the king's roof."
+          ],
+          "easy": [
+            "Heavy rain leaks through the palace roof.",
+            "The Oba watches the water drip."
+          ],
+          "middle1": [
+            "Rain dripped through the Oba's palace roof.",
+            "The Oba frowned at the wet floor.",
+            "The walls shone with wet streaks."
+          ],
+          "middle2": [
+            "Heavy rain poured through the Oba's palace roof.",
+            "Water gathered on the polished floor.",
+            "The Oba looked up with worry.",
+            "Thunder rolled as the clouds darkened overhead."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The Oba calls for help.",
+        "sentences": {
+          "starter": [
+            "The king calls for help."
+          ],
+          "easy": [
+            "The Oba shouts for someone to help.",
+            "He hopes a brave friend will come."
+          ],
+          "middle1": [
+            "The Oba shouted for help.",
+            "Villagers heard the call and hurried.",
+            "The king waited patiently for aid."
+          ],
+          "middle2": [
+            "The Oba called loudly for help to mend the roof.",
+            "Many people gathered in the courtyard.",
+            "The king waited patiently for aid."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Strong workmen try to reach the high roof and fail.",
+        "sentences": {
+          "starter": [
+            "Big men try.",
+            "The roof is too high."
+          ],
+          "easy": [
+            "Strong workmen came and tried, but the roof was very high.",
+            "They slipped and climbed down again."
+          ],
+          "middle1": [
+            "Two strong workmen climbed up with long ladders.",
+            "But the roof was too high, and they slipped down.",
+            "'We cannot do it,' they said sadly."
+          ],
+          "middle2": [
+            "Two strong workmen arrived with tall ladders and began to climb.",
+            "Although their arms were powerful, the roof was too high, and down they slid.",
+            "'Forgive us, Oba,' they muttered.",
+            "'The roof is too much for us.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Little Ijapa steps forward while the workmen laugh at him.",
+        "sentences": {
+          "starter": [
+            "Ijapa the tortoise steps forward.",
+            "The men laugh."
+          ],
+          "easy": [
+            "Ijapa the tortoise volunteers to fix it.",
+            "He feels small but very determined.",
+            "The workmen laughed because he was small."
+          ],
+          "middle1": [
+            "Ijapa the tortoise stepped forward bravely.",
+            "He said 'I can fix it'.",
+            "The big workmen laughed at him."
+          ],
+          "middle2": [
+            "Ijapa the tortoise stepped forward with quiet confidence.",
+            "'I will try,' said little Ijapa, and the big workmen burst out laughing.",
+            "The Oba nodded and gave permission.",
+            "Children watched from the courtyard with wonder."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Ijapa climbs up slowly and works carefully on the roof.",
+        "sentences": {
+          "starter": [
+            "Ijapa climbs and patches the roof."
+          ],
+          "easy": [
+            "Ijapa climbs the tall roof carefully.",
+            "He patches the hole with strong leaves."
+          ],
+          "middle1": [
+            "Ijapa climbed the ladder to the roof.",
+            "He patched the hole with mud and leaves.",
+            "He worked carefully until the job was done."
+          ],
+          "middle2": [
+            "Ijapa climbed the tall ladder until he reached the slippery tiles.",
+            "He pressed a patch of mud and dry leaves into the crack.",
+            "The patch held firm against the wind.",
+            "He sang a soft tune while he worked."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Rain falls again and the palace stays dry.",
+        "sentences": {
+          "starter": [
+            "The rain stops and the roof holds."
+          ],
+          "easy": [
+            "The rain stops and the roof holds firm.",
+            "Everyone cheers for the clever tortoise."
+          ],
+          "middle1": [
+            "The rain stopped and the roof held.",
+            "Everyone cheered for the little hero.",
+            "The sun rose and dried the floor."
+          ],
+          "middle2": [
+            "When the dark clouds gathered again, everyone in the palace watched the sky.",
+            "The rain hammered on the roof, but not a single drop fell inside.",
+            "The floors stayed dry, and the Oba smiled at last."
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "The Oba praises Ijapa before all the people.",
+        "sentences": {
+          "starter": [
+            "The king thanks Ijapa for the work."
+          ],
+          "easy": [
+            "The Oba thanks Ijapa with a bright smile.",
+            "He says small hands can do great work."
+          ],
+          "middle1": [
+            "The Oba thanked Ijapa with a smile.",
+            "He said 'Small hands can do great work'.",
+            "The village sang a song of praise."
+          ],
+          "middle2": [
+            "The Oba called all the people together, thanked Ijapa, and lifted little Ijapa high.",
+            "'Look at this small friend!' he said.",
+            "'While strong arms failed, his patient little hands succeeded.'",
+            "'Small hands can do great work.'"
+          ]
+        }
+      }
+    ]
+  }
+}

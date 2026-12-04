@@ -1,0 +1,188 @@
+{
+  "story": {
+    "id": "sun-and-moon-in-sky",
+    "title": "Why the Sun and the Moon Live in the Sky",
+    "moral": "Know your limits, even when you welcome a guest.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "house",
+        "water",
+        "fish",
+        "sky"
+      ],
+      "easy": [
+        "house",
+        "water",
+        "fish",
+        "roof",
+        "sky",
+        "visit"
+      ],
+      "middle1": [
+        "house",
+        "friend",
+        "visit",
+        "fish",
+        "deep",
+        "roof",
+        "sky",
+        "climb"
+      ],
+      "middle2": [
+        "house",
+        "friend",
+        "visit",
+        "fish",
+        "deep",
+        "roof",
+        "sky",
+        "climb",
+        "rise",
+        "earth"
+      ]
+    },
+    "actors": [
+      "sun",
+      "moon",
+      "water"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Sun and Moon's house on the earth, near their friend Water.",
+        "sentences": {
+          "starter": [
+            "Sun and Moon live in a house."
+          ],
+          "easy": [
+            "Long ago, Sun and Moon lived in a house on the earth."
+          ],
+          "middle1": [
+            "Long ago, Sun and Moon lived on the earth in a small house.",
+            "Their friend Water lived close by, and they often talked together."
+          ],
+          "middle2": [
+            "Long ago, when the world was young, Sun and Moon lived on the earth in a large house.",
+            "Their good friend Water lived very near, and they often talked and laughed together."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Sun invites Water to visit, and Water warns that his people are many.",
+        "sentences": {
+          "starter": [
+            "Sun says, 'Come and visit us, Water.'"
+          ],
+          "easy": [
+            "One day Sun said, 'Water, please come and visit us.'",
+            "Water said, 'My people are many, but I will come.'"
+          ],
+          "middle1": [
+            "One day Sun said, 'Water, please come and visit our house.'",
+            "Water replied, 'My people are many. Is your house big enough?'",
+            "Sun smiled and said, 'Yes, come soon with all your people.'"
+          ],
+          "middle2": [
+            "One morning Sun called out, 'Water, my friend, please come to visit us soon!'",
+            "Water answered, 'I would love to come, but my people are very many indeed.'",
+            "'The fish and all my people take up a great deal of room,' he warned.",
+            "But Sun laughed and said, 'My house is big enough for everyone.'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Water arrives with all the fish and his people, and the water begins to rise.",
+        "sentences": {
+          "starter": [
+            "Water comes with all the fish."
+          ],
+          "easy": [
+            "Water came with all the fish and all his people.",
+            "The water rose and rose, so it filled the house."
+          ],
+          "middle1": [
+            "Water came with all the fish and his people.",
+            "The water rose higher and higher until it reached Sun's knees."
+          ],
+          "middle2": [
+            "The next day Water arrived, and behind him came the fish and all his people.",
+            "The water rose quickly, first to their knees and then to their waists.",
+            "'Is this the highest you will come?' asked Sun, beginning to feel afraid."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The water keeps rising, so Sun and Moon climb onto the roof.",
+        "sentences": {
+          "starter": [
+            "The water rises.",
+            "Sun and Moon climb onto the roof."
+          ],
+          "easy": [
+            "The water rose higher because more people kept coming.",
+            "Sun and Moon climbed onto the roof."
+          ],
+          "middle1": [
+            "'The water is too deep!' cried Sun.",
+            "So Sun and Moon had to climb onto the roof."
+          ],
+          "middle2": [
+            "Water called back, 'No, my people are still coming, and the water will rise much higher!'",
+            "Soon the water was so deep that Sun and Moon had to climb onto the roof.",
+            "They sat there, watching the fish swim past below."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The water reaches the roof, so Sun and Moon climb up into the sky.",
+        "sentences": {
+          "starter": [
+            "The water rises more.",
+            "Sun and Moon climb into the sky."
+          ],
+          "easy": [
+            "Soon the water reached the roof too.",
+            "So Sun and Moon climbed up into the sky."
+          ],
+          "middle1": [
+            "But the water kept rising and reached the roof too.",
+            "'We must go higher,' said Moon, so they climbed into the sky."
+          ],
+          "middle2": [
+            "But the water kept rising until it reached the very roof where they sat.",
+            "'We cannot stay here,' said Moon, 'or the water will swallow us too.'",
+            "So Sun and Moon climbed higher still, up into the great blue sky."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Sun and Moon stay in the sky, where they live to this day.",
+        "sentences": {
+          "starter": [
+            "Sun and Moon stay in the sky.",
+            "That is why they live up there."
+          ],
+          "easy": [
+            "The water went down at last, but they stayed there.",
+            "That is why Sun and Moon live in the sky today."
+          ],
+          "middle1": [
+            "The water went down at last, but Sun and Moon stayed in the sky.",
+            "They shine there to this day, high above the earth."
+          ],
+          "middle2": [
+            "At last the water went down, and the dry earth appeared once more.",
+            "But Sun and Moon did not come down, for they had found a new home in the sky.",
+            "They shine there to this day, and that is why Sun and Moon live in the sky."
+          ]
+        }
+      }
+    ]
+  }
+}
