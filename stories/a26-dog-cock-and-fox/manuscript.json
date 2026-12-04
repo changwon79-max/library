@@ -1,0 +1,197 @@
+{
+  "story": {
+    "actors": [
+      "dog",
+      "cock",
+      "fox"
+    ],
+    "id": "dog-cock-and-fox",
+    "interactionLevel": 2,
+    "moral": "Cleverness can turn danger away.",
+    "scenes": [
+      {
+        "background": "A dog and a cock set off together along a sunny country path.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "One morning, a dog and a cock went on a journey.",
+            "They were good friends."
+          ],
+          "middle1": [
+            "A dog and a cock were good friends.",
+            "One sunny day they set off along a dusty path.",
+            "'What a fine day for travelling!' said the cock happily."
+          ],
+          "middle2": [
+            "A dog and a cock were great friends; one bright morning they set off along a winding country path.",
+            "'What a glorious day for travelling!' crowed the cock proudly.",
+            "The dog wagged his tail, glad to share the adventure."
+          ],
+          "starter": [
+            "Dog and Cock go on a long trip.",
+            "The sun is warm."
+          ]
+        }
+      },
+      {
+        "background": "Night falls and the two friends settle to sleep by a tall tree.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "When night came, the cock flew up into a tree.",
+            "The dog slept in a warm hollow below."
+          ],
+          "middle1": [
+            "When night fell, they stopped beside a tall tree.",
+            "The cock flew up to sleep on a high branch.",
+            "The dog curled up at the bottom, warm and safe."
+          ],
+          "middle2": [
+            "When evening came, they found shelter beneath a tall, leafy tree.",
+            "While the cock flapped up to a high branch, the dog curled up among the roots.",
+            "'Sleep well, my friend,' murmured the dog, 'and wake us if anything stirs.'"
+          ],
+          "starter": [
+            "Night comes.",
+            "Cock sleeps in a tree with Dog below."
+          ]
+        }
+      },
+      {
+        "background": "Morning light arrives and the cock crows from his high perch.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "In the morning, the cock crowed loudly.",
+            "His song rang through the quiet wood."
+          ],
+          "middle1": [
+            "In the morning the cock crowed from his perch.",
+            "'Cock-a-doodle-doo! What a lovely morning!' he sang."
+          ],
+          "middle2": [
+            "As soon as the first light crept over the hills, the cock crowed from his perch.",
+            "'Cock-a-doodle-doo! A brand-new day is here!'",
+            "His clear song rang through the quiet fields like a bell."
+          ],
+          "starter": [
+            "Morning comes.",
+            "Cock sings a loud, happy song."
+          ]
+        }
+      },
+      {
+        "background": "A hungry fox slinks out of the wood towards the cock's song.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "A hungry fox heard the song and crept close.",
+            "He wanted a tasty breakfast."
+          ],
+          "middle1": [
+            "A hungry fox heard the song and crept out of the wood.",
+            "'What a tasty breakfast!' he thought."
+          ],
+          "middle2": [
+            "Deep in the wood, a hungry fox pricked up his ears at the delicious sound.",
+            "Slipping between the trees, he crept closer and closer to the singing bird.",
+            "'That plump cock would make the finest breakfast ever,' he whispered."
+          ],
+          "starter": [
+            "A fox hears the happy song.",
+            "He is very hungry."
+          ]
+        }
+      },
+      {
+        "background": "The fox flatters the cock from below while the cock thinks fast.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "'Dear cock, come down,' said the fox sweetly.",
+            "But the clever cock had a plan.",
+            "'My doorkeeper sleeps at the bottom, so ask him,' he said."
+          ],
+          "middle1": [
+            "'Dear cock, your voice is so beautiful!' called the fox sweetly.",
+            "'Please come down so I can hear you better,' said the fox.",
+            "But the clever cock said, 'Wake the doorkeeper at the bottom first.'"
+          ],
+          "middle2": [
+            "'Good morning, magnificent bird!' the fox called, his voice dripping with flattery.",
+            "'Never have I heard such a wonderful voice; you deserve to sing for a king!'",
+            "Although his heart thumped, the clever cock kept calm and thought fast.",
+            "'Thank you, kind sir, but first you must wake the doorkeeper at the bottom,' he replied."
+          ],
+          "starter": [
+            "Cock is clever.",
+            "'Wake my friend below,' says Cock."
+          ]
+        }
+      },
+      {
+        "background": "The fox peers at the base of the tree and meets the waiting dog.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The fox looked below, and the dog jumped up.",
+            "The frightened fox ran away and never came back.",
+            "The cock smiled because his clever plan worked."
+          ],
+          "middle1": [
+            "The fox peered at the bottom of the tree.",
+            "There sat the dog, growling loudly, and away ran the frightened fox!",
+            "'Your quick thinking kept us safe,' laughed the dog."
+          ],
+          "middle2": [
+            "Eager for his meal, the fox peered round the base of the tree.",
+            "At once the dog leapt up with a fierce growl, and the terrified fox fled back into the wood.",
+            "'Your quick thinking saved us both,' laughed the dog, 'for cleverness can turn danger away!'"
+          ],
+          "starter": [
+            "Fox looks below.",
+            "Dog jumps up and Fox runs away."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "journey",
+        "hollow",
+        "crept",
+        "clever",
+        "doorkeeper"
+      ],
+      "middle1": [
+        "friends",
+        "path",
+        "travelling",
+        "morning",
+        "song",
+        "hungry",
+        "clever",
+        "safe"
+      ],
+      "middle2": [
+        "friends",
+        "path",
+        "travelling",
+        "morning",
+        "voice",
+        "hungry",
+        "delicious",
+        "clever",
+        "danger",
+        "perch"
+      ],
+      "starter": [
+        "dog",
+        "fox",
+        "tree",
+        "song"
+      ]
+    },
+    "title": "The Dog, the Cock and the Fox"
+  }
+}

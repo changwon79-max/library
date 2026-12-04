@@ -1,0 +1,173 @@
+{
+  "story": {
+    "actors": [
+      "gnat",
+      "bull"
+    ],
+    "id": "gnat-and-bull",
+    "interactionLevel": 2,
+    "moral": "We often think we matter more than we do.",
+    "scenes": [
+      {
+        "background": "A tiny gnat flies over a green field looking for somewhere to rest.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A little gnat flies over a green field because she is tired.",
+            "She wants a quiet place to rest."
+          ],
+          "middle1": [
+            "A tiny gnat flew over a green field in the warm sun.",
+            "She had flown a long way that morning.",
+            "She was tired and wanted a quiet place to rest."
+          ],
+          "middle2": [
+            "One bright morning a tiny gnat flew over a wide green field, looking for somewhere to rest.",
+            "Her wings were tired from travelling so far, and the warm air made her feel sleepy.",
+            "'There must be a good spot for me down there,' she thought to herself."
+          ],
+          "starter": [
+            "A little gnat flies over a field.",
+            "She wants a place to rest."
+          ]
+        }
+      },
+      {
+        "background": "The gnat lands proudly on the horn of a big bull.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "She lands on the horn of a big brown bull.",
+            "'Now I am very important,' she says proudly."
+          ],
+          "middle1": [
+            "Below her stood a big brown bull eating grass.",
+            "The gnat landed proudly on the tip of his sharp horn.",
+            "'What a fine seat this is for me!' she said."
+          ],
+          "middle2": [
+            "Below her stood a huge brown bull, and the proud gnat landed on the tip of his sharp horn.",
+            "His coat was dark brown, and his horns curved above his broad head.",
+            "'What a magnificent seat I have found!' she called out happily.",
+            "'Every insect in this field will be jealous of me now.'"
+          ],
+          "starter": [
+            "She lands on a bull's horn.",
+            "'I am big now!' she says."
+          ]
+        }
+      },
+      {
+        "background": "The bull quietly eats grass, unaware of the gnat.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "The bull eats grass all morning and does not look up.",
+            "He never noticed the tiny visitor on his horn."
+          ],
+          "middle1": [
+            "The bull quietly chewed the sweet green grass.",
+            "He did not look up once.",
+            "The little gnat felt grand and important."
+          ],
+          "middle2": [
+            "The bull, however, simply carried on eating his grass, chewing slowly in the sunshine.",
+            "He did not notice the gnat at all, because she was far too little to feel.",
+            "The gnat sat there feeling grand, as if she owned the whole field."
+          ],
+          "starter": [
+            "The bull eats grass.",
+            "He does not see the gnat."
+          ]
+        }
+      },
+      {
+        "background": "The gnat prepares to leave and asks the bull if he will miss her.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "After a long rest, the gnat gets ready to fly home.",
+            "'Shall I go, Bull, so I do not trouble you?' she asks."
+          ],
+          "middle1": [
+            "Soon the gnat decided it was time to fly home.",
+            "'Will you miss me when I go?' she asked.",
+            "'You will be sad without me,' she said."
+          ],
+          "middle2": [
+            "After a while the gnat decided it was time to leave, so she spread her tiny wings.",
+            "'Before I fly away, I must ask you something,' she said politely.",
+            "'Will you miss me terribly when I am gone?'"
+          ],
+          "starter": [
+            "'Goodbye, Bull,' says the gnat.",
+            "'Will you miss me?' she asks."
+          ]
+        }
+      },
+      {
+        "background": "The bull admits he never noticed the gnat, who flies away feeling small.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "'I never noticed you arrive,' says the bull.",
+            "The gnat flew away, and she felt very small."
+          ],
+          "middle1": [
+            "'Miss you?' said the bull with a kind smile.",
+            "'I never saw you land on my horn at all.'",
+            "The gnat flew away and felt very small indeed."
+          ],
+          "middle2": [
+            "The bull looked up with a gentle, puzzled smile and shook his heavy head.",
+            "'To tell you the truth, I never noticed that you had landed,' he admitted.",
+            "The gnat flew away feeling very small, because she had thought she mattered far more than she did."
+          ],
+          "starter": [
+            "'I never saw you,' says the bull.",
+            "The gnat flies away."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "gnat",
+        "bull",
+        "horn",
+        "noticed",
+        "flew",
+        "rest"
+      ],
+      "middle1": [
+        "field",
+        "flew",
+        "rest",
+        "landed",
+        "horn",
+        "grass",
+        "miss",
+        "small"
+      ],
+      "middle2": [
+        "field",
+        "flew",
+        "rest",
+        "landed",
+        "horn",
+        "grass",
+        "notice",
+        "small",
+        "proud",
+        "miss"
+      ],
+      "starter": [
+        "gnat",
+        "bull",
+        "horn",
+        "flies"
+      ]
+    },
+    "title": "The Gnat and the Bull"
+  }
+}

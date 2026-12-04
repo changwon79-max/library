@@ -1,0 +1,194 @@
+{
+  "story": {
+    "actors": [
+      "wolf",
+      "crane"
+    ],
+    "id": "wolf-and-crane",
+    "interactionLevel": 2,
+    "moral": "Expect no reward for serving the wicked.",
+    "scenes": [
+      {
+        "background": "A hungry wolf eats his supper very quickly in the forest.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "One day, a hungry wolf ate his supper very fast."
+          ],
+          "middle1": [
+            "A hungry wolf ate his supper very fast in the dark forest.",
+            "'Delicious!' he cried with a full mouth.",
+            "He wanted more meat at once."
+          ],
+          "middle2": [
+            "One evening a hungry wolf ate his supper in the forest so quickly that he hardly tasted it.",
+            "'What a wonderful supper!' he cried, licking his lips.",
+            "He gulped down every piece of meat without stopping once."
+          ],
+          "starter": [
+            "The hungry wolf eats his supper fast."
+          ]
+        }
+      },
+      {
+        "background": "The wolf holds his throat because a bone has got stuck.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "A sharp bone stuck in his throat, and he could not swallow.",
+            "It hurt so much that he cried for help."
+          ],
+          "middle1": [
+            "Suddenly a sharp bone stuck in his throat.",
+            "He held his neck with both paws and cried.",
+            "'I cannot eat or drink!'"
+          ],
+          "middle2": [
+            "Suddenly a sharp bone stuck fast in his throat, and the poor wolf could not swallow it down.",
+            "He held his throat with his paws and howled in pain.",
+            "'How can I eat or drink now?' he groaned."
+          ],
+          "starter": [
+            "A bone sticks in his throat.",
+            "He cannot eat his food."
+          ]
+        }
+      },
+      {
+        "background": "The wolf begs a crane standing nearby to help him.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "He saw a crane and said, 'Please help me, Crane.'",
+            "'I will give you a big reward.'"
+          ],
+          "middle1": [
+            "A crane stood quietly near the trees.",
+            "'Please help me,' begged the wolf.",
+            "'Pull out the bone and I will pay you well.'"
+          ],
+          "middle2": [
+            "A crane was standing nearby, watching him with her bright eyes.",
+            "'Please help me, kind crane,' begged the wolf.",
+            "'If you pull out the bone with your long beak, I will give you a rich reward.'"
+          ],
+          "starter": [
+            "'Help me, Crane,' says the wolf."
+          ]
+        }
+      },
+      {
+        "background": "The crane pulls the bone out of the wolf's throat with her long beak.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The kind crane put her long beak deep into his mouth.",
+            "She pulled and pulled until the bone came out."
+          ],
+          "middle1": [
+            "The kind crane put her long beak deep into his throat.",
+            "Carefully, she pulled the bone out.",
+            "The wolf felt much better."
+          ],
+          "middle2": [
+            "The crane was nervous, but she agreed to help.",
+            "She pushed her long beak deep into the wolf's throat and carefully drew out the bone.",
+            "'There,' she said.",
+            "'The bone is gone, and you are safe.'"
+          ],
+          "starter": [
+            "The crane puts her long beak in.",
+            "She pulls the bone out."
+          ]
+        }
+      },
+      {
+        "background": "The crane asks the wolf for the reward he promised her.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The crane was tired and hungry, so she asked for her reward."
+          ],
+          "middle1": [
+            "'Now give me my reward,' said the crane.",
+            "'You promised to pay me.'",
+            "The wolf laughed at her."
+          ],
+          "middle2": [
+            "'Now I would like my reward, please,' said the crane politely.",
+            "'You promised to pay me well for my help.'",
+            "The wolf gave her a cold, cruel smile."
+          ],
+          "starter": [
+            "'Where is my reward?' asks Crane."
+          ]
+        }
+      },
+      {
+        "background": "The wolf refuses to pay and the crane flies away.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The crane asked nicely, but the wolf just laughed.",
+            "'Be happy I did not bite you,' he said.",
+            "The sad crane flew away because the wolf was wicked."
+          ],
+          "middle1": [
+            "'Your reward is that your head is safe,' he said.",
+            "The clever crane flew far away.",
+            "She never helped a wolf again."
+          ],
+          "middle2": [
+            "'You should be thankful that I did not bite off your head,' growled the wolf.",
+            "'That is payment enough for serving a wolf like me.'",
+            "The crane spread her wings and flew away, and she never trusted a wicked creature again.",
+            "She learnt to expect no reward for serving the wicked."
+          ],
+          "starter": [
+            "The wolf says no to her.",
+            "The sad crane flies away."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "bone",
+        "throat",
+        "beak",
+        "reward",
+        "hungry",
+        "wicked"
+      ],
+      "middle1": [
+        "hungry",
+        "supper",
+        "bone",
+        "throat",
+        "crane",
+        "beak",
+        "reward",
+        "promised"
+      ],
+      "middle2": [
+        "hungry",
+        "supper",
+        "swallow",
+        "throat",
+        "beak",
+        "reward",
+        "promised",
+        "nervous",
+        "wicked",
+        "crane"
+      ],
+      "starter": [
+        "bone",
+        "throat",
+        "beak",
+        "help"
+      ]
+    },
+    "title": "The Wolf and the Crane"
+  }
+}

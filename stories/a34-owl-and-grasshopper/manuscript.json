@@ -1,0 +1,196 @@
+{
+  "story": {
+    "actors": [
+      "owl",
+      "grasshopper"
+    ],
+    "id": "owl-and-grasshopper",
+    "interactionLevel": 2,
+    "moral": "Do not be fooled by flattery.",
+    "scenes": [
+      {
+        "background": "A grasshopper sings happily in a tall green tree on a sunny day.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A grasshopper lived in a tall green tree.",
+            "He sang all day because he loved his own voice."
+          ],
+          "middle1": [
+            "One sunny day, a grasshopper sat in a tall green tree.",
+            "He loved to sing.",
+            "He sang his loudest song all afternoon."
+          ],
+          "middle2": [
+            "On a bright sunny day, a grasshopper sat among the leaves of a tall green tree.",
+            "He drew in a deep breath and sang his favourite song at the top of his voice.",
+            "The whole forest could hear his merry tune."
+          ],
+          "starter": [
+            "A grasshopper sings in the tall green tree."
+          ]
+        }
+      },
+      {
+        "background": "An owl tries to sleep in the tree but the singing is too loud.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "An old owl slept in the same tree.",
+            "The loud song woke her up, so she could not rest."
+          ],
+          "middle1": [
+            "High above, an old owl tried to sleep.",
+            "She had worked all night.",
+            "The singing was much too loud for her."
+          ],
+          "middle2": [
+            "High in the same tree, an old owl was trying to sleep after a long night of hunting.",
+            "Every loud note made her head ache.",
+            "She groaned and pulled her wings over her ears."
+          ],
+          "starter": [
+            "An owl wants to sleep.",
+            "The song is very loud."
+          ]
+        }
+      },
+      {
+        "background": "The owl asks the grasshopper to be quiet but he sings even louder.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "The owl asked the grasshopper to stop.",
+            "But the grasshopper sang louder because he thought his song was wonderful."
+          ],
+          "middle1": [
+            "'Please stop singing,' said the owl politely.",
+            "But the grasshopper only sang louder and louder.",
+            "He did not care about her sleep."
+          ],
+          "middle2": [
+            "'Please stop singing,' the owl called down politely.",
+            "'I need my rest.'",
+            "But the grasshopper only sang louder, because he thought her plea was part of the fun."
+          ],
+          "starter": [
+            "The owl says, 'Please stop singing now.'",
+            "The grasshopper sings more and more."
+          ]
+        }
+      },
+      {
+        "background": "The owl hides a clever plan behind sweet, flattering words.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "Then the owl had a clever plan.",
+            "'Your voice is the sweetest in the whole forest,' she said.",
+            "'Come up and share my supper.'"
+          ],
+          "middle1": [
+            "The owl thought of a clever plan.",
+            "'What a beautiful voice you have!' she said sweetly.",
+            "'Will you sing for me up here?'"
+          ],
+          "middle2": [
+            "The owl decided to try a clever plan instead.",
+            "'What a beautiful voice you have!' she said in her sweetest tones.",
+            "'It is finer even than the nightingale's.",
+            "Please come up to my nest and sing for me.'"
+          ],
+          "starter": [
+            "The owl makes a clever plan.",
+            "'Your song is lovely!'"
+          ]
+        }
+      },
+      {
+        "background": "The flattered grasshopper flies up to the owl's nest in the tree.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The grasshopper felt very proud.",
+            "He flew up to the owl's warm nest at once."
+          ],
+          "middle1": [
+            "The grasshopper felt very proud of his voice.",
+            "He flew up to the owl's nest at once."
+          ],
+          "middle2": [
+            "The grasshopper swelled with pride at such lovely words.",
+            "Nobody had ever praised him like that before.",
+            "Flapping his wings happily, he flew straight up to the owl's nest."
+          ],
+          "starter": [
+            "'Come to my home, little friend.'",
+            "The happy grasshopper flies up."
+          ]
+        }
+      },
+      {
+        "background": "The owl catches the grasshopper, showing that sweet words can hide a trap.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The owl caught him at once.",
+            "Do not be fooled by flattery."
+          ],
+          "middle1": [
+            "Quick as a flash, the wise owl caught him.",
+            "Sweet words had hidden a trap.",
+            "Do not be fooled by flattery."
+          ],
+          "middle2": [
+            "The moment he arrived, the wise old owl seized him.",
+            "The sweet words had been nothing but a trap from the very start.",
+            "Do not be fooled by flattery."
+          ],
+          "starter": [
+            "The owl catches him.",
+            "Do not be fooled by flattery."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "grasshopper",
+        "owl",
+        "song",
+        "voice",
+        "sweetest",
+        "plan"
+      ],
+      "middle1": [
+        "tree",
+        "sing",
+        "loud",
+        "sleep",
+        "sweet",
+        "clever",
+        "voice",
+        "proud"
+      ],
+      "middle2": [
+        "tree",
+        "sing",
+        "sleep",
+        "loud",
+        "sweet",
+        "voice",
+        "clever",
+        "nest",
+        "wings",
+        "beautiful"
+      ],
+      "starter": [
+        "owl",
+        "grasshopper",
+        "song",
+        "sleep"
+      ]
+    },
+    "title": "The Owl and the Grasshopper"
+  }
+}

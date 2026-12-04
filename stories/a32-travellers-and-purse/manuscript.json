@@ -1,0 +1,173 @@
+{
+  "story": {
+    "actors": [
+      "travellers"
+    ],
+    "id": "travellers-and-purse",
+    "interactionLevel": 2,
+    "moral": "Share bad fortune as well as good.",
+    "scenes": [
+      {
+        "background": "Two travellers walk together along a dusty country road.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "Two travellers walked along a dusty road.",
+            "They were going to the next town because it was market day."
+          ],
+          "middle1": [
+            "Two friends were travelling along a dusty road one warm morning.",
+            "'What a lovely day for a walk,' said the first traveller.",
+            "'Yes,' smiled his friend, 'the sun is bright and the road is quiet.'"
+          ],
+          "middle2": [
+            "One bright morning two friends were travelling along a dusty road towards the next town.",
+            "They had walked a long way, and their feet ached, but they chatted happily together.",
+            "The sun was warm, and the road stretched far ahead of them."
+          ],
+          "starter": [
+            "Two travellers walk along a dusty road."
+          ]
+        }
+      },
+      {
+        "background": "One traveller spots a purse lying on the ground.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "One traveller saw a purse on the ground.",
+            "'I found a purse!' he shouted."
+          ],
+          "middle1": [
+            "Suddenly the first traveller saw a purse lying on the ground.",
+            "'Look!' he shouted happily. 'I have found a purse full of gold!'"
+          ],
+          "middle2": [
+            "Suddenly the first traveller stopped and pointed at something lying in the dust.",
+            "'Look, I have found a purse!' he cried, picking it up eagerly.",
+            "He shook it gently, and the sound of gold coins rang out like music."
+          ],
+          "starter": [
+            "One traveller sees a purse.",
+            "'Look! I see a purse!'"
+          ]
+        }
+      },
+      {
+        "background": "The second traveller tells his friend to say we, not I.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "His friend smiled.",
+            "'Do not say I.'",
+            "'Say we found it!'"
+          ],
+          "middle1": [
+            "'Do not say I,' said the second traveller. 'Say we have found it.'",
+            "'We are friends,' he added, 'so we should share everything.'"
+          ],
+          "middle2": [
+            "His friend frowned and shook his head slowly.",
+            "'Do not say I have found a purse,' he said quietly.",
+            "'We are friends, so you must say we have found it, not I.'",
+            "But the first traveller only laughed and hugged the purse tightly to his chest."
+          ],
+          "starter": [
+            "'Do not say I!' says his friend.",
+            "'Say we!'"
+          ]
+        }
+      },
+      {
+        "background": "The purse is full of gold coins but an angry crowd runs towards them.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The traveller opened the purse and found gold coins inside.",
+            "But a big crowd of angry people ran up the road.",
+            "They wanted their gold back."
+          ],
+          "middle1": [
+            "Just then an angry crowd came running towards them along the road.",
+            "'They think we stole the purse!' cried the first traveller.",
+            "'Do not say they,' said his friend. 'Say we must run!'"
+          ],
+          "middle2": [
+            "Just then a great shout rose behind them, and an angry crowd came running.",
+            "'Stop, thieves!' the people yelled, waving their arms in the air.",
+            "The travellers saw that the crowd belonged to a rich man who had lost his gold.",
+            "Their hearts began to beat fast with fear."
+          ],
+          "starter": [
+            "The purse is full of gold coins.",
+            "A big crowd runs up the road."
+          ]
+        }
+      },
+      {
+        "background": "The crowd chases the travellers who learn to share good and bad luck.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "'We are in trouble!' cried the first traveller.",
+            "'Say I am in trouble, not we!' said his friend.",
+            "So the travellers share everything, good and bad."
+          ],
+          "middle1": [
+            "The travellers dropped the purse and ran until they were safe.",
+            "'Good luck and bad luck come to us both,' said the first traveller.",
+            "From that day on, the friends shared everything, happy or sad."
+          ],
+          "middle2": [
+            "The two friends dropped the purse and ran as fast as their legs could carry them.",
+            "'We are in terrible trouble now!' gasped the first traveller.",
+            "'Ah,' said his friend, 'now you say we, just as you should have done before.'",
+            "From that day on, they agreed to share everything, both good luck and bad."
+          ],
+          "starter": [
+            "'We are in trouble!' cries the first traveller.",
+            "'Say I, not we!' says his friend."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "purse",
+        "gold",
+        "road",
+        "crowd",
+        "share"
+      ],
+      "middle1": [
+        "road",
+        "purse",
+        "gold",
+        "found",
+        "friends",
+        "share",
+        "crowd",
+        "ran"
+      ],
+      "middle2": [
+        "road",
+        "purse",
+        "gold",
+        "coins",
+        "friend",
+        "share",
+        "luck",
+        "crowd",
+        "together",
+        "shout"
+      ],
+      "starter": [
+        "purse",
+        "gold",
+        "road",
+        "crowd"
+      ]
+    },
+    "title": "The Travellers and the Purse"
+  }
+}

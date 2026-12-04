@@ -1,0 +1,210 @@
+{
+  "story": {
+    "actors": [
+      "frogs"
+    ],
+    "id": "frogs-who-wished-for-a-king",
+    "interactionLevel": 2,
+    "moral": "Be content with what you have.",
+    "scenes": [
+      {
+        "background": "A peaceful pond with lily pads where happy frogs swim and play.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "The frogs lived in a quiet pond.",
+            "They splashed and played, and they were happy."
+          ],
+          "middle1": [
+            "The frogs lived happily in a clear green pond.",
+            "They swam and sang on the lily pads."
+          ],
+          "middle2": [
+            "In a warm green pond, the frogs spent their days swimming and singing.",
+            "Life was simple and sweet, and every evening they croaked happy songs together."
+          ],
+          "starter": [
+            "The frogs live in a pond.",
+            "They swim and sing."
+          ]
+        }
+      },
+      {
+        "background": "The frogs gather at the edge of the pond, looking up at the sky.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "But the frogs were not content.",
+            "'We want a king,' they croaked to the sky."
+          ],
+          "middle1": [
+            "One day the frogs said, 'We need a strong king!'",
+            "They looked up at the sky and asked for a ruler."
+          ],
+          "middle2": [
+            "But one evening a young frog stood up and said, 'We need a king to rule over us!'",
+            "The other frogs agreed, and they all looked up at the sky and called out for a king."
+          ],
+          "starter": [
+            "'We want a king!' they shout."
+          ]
+        }
+      },
+      {
+        "background": "A big wooden log splashing down into the middle of the pond.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "A big log fell into the pond with a splash.",
+            "The frogs hid in fear."
+          ],
+          "middle1": [
+            "Suddenly a big log fell from the sky with a splash.",
+            "The water jumped up and the frogs dived away."
+          ],
+          "middle2": [
+            "Soon the sky rumbled, and a huge wooden log crashed into the middle of the pond with a great splash.",
+            "Waves rolled across the water, and the frightened frogs scrambled onto the lily pads."
+          ],
+          "starter": [
+            "A big log falls into the pond."
+          ]
+        }
+      },
+      {
+        "background": "The log floating still and silent on the water while the frogs watch.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "But the log just sat there and did nothing.",
+            "The frogs climbed onto the log and found only wood."
+          ],
+          "middle1": [
+            "The log floated still and silent on the water.",
+            "'Is that our king?' asked a small frog.",
+            "It never moved, so the frogs were not happy."
+          ],
+          "middle2": [
+            "But after the splash, the log simply floated there, still and silent.",
+            "'Is this our mighty king?' asked an old frog, tapping it with one toe.",
+            "The log never answered, and the frogs began to grumble again."
+          ],
+          "starter": [
+            "The log does not move."
+          ]
+        }
+      },
+      {
+        "background": "The frogs call out to the sky for a better king.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "'This king is too quiet!' they said.",
+            "So they asked for a better king."
+          ],
+          "middle1": [
+            "'This king is too quiet,' croaked the frogs.",
+            "'We want a strong new king.'",
+            "They called out to the sky again."
+          ],
+          "middle2": [
+            "'A log is not enough!' shouted the frogs.",
+            "'We wished for a real king who can march and frighten our enemies.'",
+            "They called towards the clouds, and their voices echoed across the pond."
+          ],
+          "starter": [
+            "'Send a better king!' they shout."
+          ]
+        }
+      },
+      {
+        "background": "A tall stork with a long beak landing beside the pond.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "Then a tall stork flew down to the pond.",
+            "'I am your new king,' it said.",
+            "Some frogs went away and did not come back."
+          ],
+          "middle1": [
+            "Then a tall stork with a long beak came to the pond.",
+            "'I will be your king,' it said with a smile.",
+            "It was hungry, and the frogs had to hide."
+          ],
+          "middle2": [
+            "The next morning, a large stork with a long sharp beak landed softly beside the pond.",
+            "'You wished for a king,' it said, 'and a king is what you shall have.'",
+            "Day by day, fewer frogs sat on the lily pads, and the pond grew quiet with fear."
+          ],
+          "starter": [
+            "A stork comes to be king.",
+            "Some frogs go away."
+          ]
+        }
+      },
+      {
+        "background": "Frogs peeking out from under a lily pad in the quiet pond.",
+        "id": "s7",
+        "sentences": {
+          "easy": [
+            "The frogs hid under the lily pads.",
+            "Now they are happy with their pond."
+          ],
+          "middle1": [
+            "The frogs hid under a lily pad and stayed very quiet.",
+            "'We were silly to ask for a king,' they said.",
+            "From that day, they were happy with what they had."
+          ],
+          "middle2": [
+            "The rest of the frogs hid beneath a lily pad, hardly daring to breathe.",
+            "'We were foolish to ask for a king,' whispered the old frog sadly.",
+            "From that day on, the frogs were content with their pond, and they troubled the sky no more."
+          ],
+          "starter": [
+            "The frogs hide under a lily pad.",
+            "'We like our pond,' they say."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "frogs",
+        "pond",
+        "king",
+        "log",
+        "stork",
+        "happy"
+      ],
+      "middle1": [
+        "pond",
+        "king",
+        "log",
+        "splash",
+        "stork",
+        "hungry",
+        "quiet",
+        "hide"
+      ],
+      "middle2": [
+        "pond",
+        "king",
+        "log",
+        "splash",
+        "stork",
+        "beak",
+        "silent",
+        "wished",
+        "quiet",
+        "fear"
+      ],
+      "starter": [
+        "frogs",
+        "pond",
+        "king",
+        "log"
+      ]
+    },
+    "title": "The Frogs Who Wished for a King"
+  }
+}

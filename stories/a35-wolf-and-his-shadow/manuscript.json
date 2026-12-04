@@ -1,0 +1,196 @@
+{
+  "story": {
+    "actors": [
+      "wolf"
+    ],
+    "id": "wolf-and-his-shadow",
+    "interactionLevel": 2,
+    "moral": "Pride goes before a fall.",
+    "scenes": [
+      {
+        "background": "At sunrise the wolf sees his long shadow on the grass.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "In the morning, the wolf sees his shadow on the grass.",
+            "It looks very big and long."
+          ],
+          "middle1": [
+            "At sunrise, the wolf saw his long shadow on the grass.",
+            "He thought he looked big and strong.",
+            "'No animal is bigger than me,' he said proudly."
+          ],
+          "middle2": [
+            "At sunrise, the wolf noticed that his shadow stretched enormously across the dewy grass.",
+            "He puffed out his chest, sure that he was the largest creature in the forest.",
+            "'Just look at my enormous size,' he boasted to the empty meadow."
+          ],
+          "starter": [
+            "The wolf wakes at sunrise.",
+            "He sees his big shadow."
+          ]
+        }
+      },
+      {
+        "background": "The proud wolf boasts that he is as big as a lion.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "He told the rabbit that he was the biggest.",
+            "'I am as big as a lion!' he cried."
+          ],
+          "middle1": [
+            "'Look how big I am!' cried the wolf.",
+            "He told the rabbits that he was as big as a lion.",
+            "'I am the biggest animal here!' he shouted."
+          ],
+          "middle2": [
+            "He boasted to the rabbits that his shadow was the largest in the forest.",
+            "'Look how big and strong I am!' he cried.",
+            "'I could frighten a hundred lions with one growl!'",
+            "He believed every word of his own boasting."
+          ],
+          "starter": [
+            "'I am the biggest!' says Wolf.",
+            "He is very proud today."
+          ]
+        }
+      },
+      {
+        "background": "The wolf walks to the open field to find the lion.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "He is proud and he feels brave.",
+            "So he walks to find the lion."
+          ],
+          "middle1": [
+            "The proud wolf wanted to find the lion.",
+            "He walked to the open field and called the lion.",
+            "'Come and see how strong I am!' he shouted."
+          ],
+          "middle2": [
+            "With foolish confidence, the proud wolf decided to travel across the valley until he found the lion.",
+            "He imagined the lion small and afraid, and he practised his fiercest roar beside the river.",
+            "'Come here, lion, and accept my challenge!' he shouted."
+          ],
+          "starter": [
+            "He wants to find the lion.",
+            "He walks to the field."
+          ]
+        }
+      },
+      {
+        "background": "The sun climbs high and the wolf's long shadow shrinks.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The sun climbed high in the sky.",
+            "His shadow grew small and short.",
+            "The wolf felt worried now."
+          ],
+          "middle1": [
+            "The sun climbed high, and the shadow grew short.",
+            "The wolf stared at his small shadow in surprise.",
+            "'Where has my big shadow gone?' he cried."
+          ],
+          "middle2": [
+            "As the sun climbed higher, the wolf's wonderful long shadow began to shrink away until it was tiny.",
+            "The wolf stared in surprise at the small, ordinary creature he had become.",
+            "Without his great shadow, he felt as small as a mouse."
+          ],
+          "starter": [
+            "The sun goes up high.",
+            "Now the shadow is small."
+          ]
+        }
+      },
+      {
+        "background": "The lion steps out and the frightened wolf runs away.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "A lion came out of the trees.",
+            "The wolf was scared, so he ran away fast.",
+            "He was not a giant after all."
+          ],
+          "middle1": [
+            "Just then, a big lion stepped out of the trees.",
+            "The little wolf forgot his pride and ran away fast.",
+            "'I am only small after all,' he panted."
+          ],
+          "middle2": [
+            "Just then, a mighty and dangerous lion stepped out from behind the trees and let out a roar.",
+            "The frightened little wolf forgot all about being grand and ran away as fast as he could.",
+            "All his courage disappeared as he fled back towards the dark forest."
+          ],
+          "starter": [
+            "A lion comes now.",
+            "The wolf runs away fast."
+          ]
+        }
+      },
+      {
+        "background": "The wolf hides under a tree and learns to be humble.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "He hides under a tree in the forest.",
+            "He is not proud now.",
+            "He has learnt his lesson."
+          ],
+          "middle1": [
+            "He hid under a tree in the forest and shook with fear.",
+            "The shadow was only a trick of the light.",
+            "He learnt a quiet lesson under the tree."
+          ],
+          "middle2": [
+            "At last he found shelter under an old oak tree, and he listened to the quiet wind.",
+            "Trembling, he understood at last that the sunrise shadow had only made him look huge.",
+            "'I am not the king of the forest,' he said with a humble heart."
+          ],
+          "starter": [
+            "He hides in the forest.",
+            "He is not proud now."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "morning",
+        "proud",
+        "shadow",
+        "lion",
+        "brave",
+        "forest"
+      ],
+      "middle1": [
+        "shadow",
+        "proud",
+        "lion",
+        "field",
+        "forest",
+        "tree",
+        "lesson"
+      ],
+      "middle2": [
+        "enormous",
+        "confidence",
+        "challenge",
+        "dangerous",
+        "disappeared",
+        "trembling",
+        "shelter",
+        "humble"
+      ],
+      "starter": [
+        "shadow",
+        "big",
+        "lion",
+        "proud"
+      ]
+    },
+    "title": "The Wolf and His Shadow"
+  }
+}
