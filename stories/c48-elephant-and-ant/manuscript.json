@@ -1,0 +1,190 @@
+{
+  "story": {
+    "id": "elephant-and-ant",
+    "title": "The Elephant and the Ant",
+    "moral": "Do not scorn the small.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "easy": [
+        "elephant",
+        "ant",
+        "trunk",
+        "laughs",
+        "tickle",
+        "gives"
+      ],
+      "middle1": [
+        "elephant",
+        "ant",
+        "walked",
+        "laughed",
+        "foot",
+        "trunk",
+        "tickled",
+        "stopped"
+      ],
+      "middle2": [
+        "elephant",
+        "ant",
+        "path",
+        "laughed",
+        "foot",
+        "trunk",
+        "tickle",
+        "sneeze",
+        "humbled",
+        "promise"
+      ],
+      "starter": [
+        "big",
+        "small",
+        "runs",
+        "tickles"
+      ]
+    },
+    "actors": [
+      "elephant",
+      "ant"
+    ],
+    "scenes": [
+      {
+        "background": "Elephant walks on a path and sees an ant.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "A huge elephant walks along the dusty path.",
+            "He sees a tiny ant on a leaf."
+          ],
+          "middle1": [
+            "The elephant walked slowly along a dusty path.",
+            "He noticed a tiny ant near his foot.",
+            "The bright sun shone high above them."
+          ],
+          "middle2": [
+            "The massive elephant trudged along a winding dusty path beneath a pale morning sky.",
+            "He paused when a minute ant scurried across the warm earth near his enormous foot.",
+            "Curiosity flickered in his deep eyes as he observed the tiny creature."
+          ],
+          "starter": [
+            "A big elephant walks on the path."
+          ]
+        }
+      },
+      {
+        "background": "Elephant laughs at the tiny ant.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "The elephant laughs loudly at the ant.",
+            "He thinks the ant cannot hurt him."
+          ],
+          "middle1": [
+            "The elephant laughed loudly at the little ant.",
+            "'You are far too small,' he said.",
+            "The ant stayed perfectly calm and quiet."
+          ],
+          "middle2": [
+            "He laughed, and a low rumble of laughter escaped him as he towered over the minuscule ant.",
+            "'You are far too small to matter,' he declared with a booming voice.",
+            "The ant remained perfectly still, its antennae twitching with quiet confidence."
+          ],
+          "starter": [
+            "The elephant laughs at a small ant."
+          ]
+        }
+      },
+      {
+        "background": "Elephant tries to stamp the ant.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "The elephant raises a massive foot to stamp.",
+            "But the ant quickly climbs up the trunk."
+          ],
+          "middle1": [
+            "He lifted his massive foot to stamp down.",
+            "The clever ant dodged quickly to the side.",
+            "A cloud of dust rose around them."
+          ],
+          "middle2": [
+            "The elephant raised his colossal foot, intending to crush the insolent insect beneath his weight.",
+            "With a swift flick, the ant darted sideways, evading the descending sole effortlessly.",
+            "A plume of dust billowed around them as the ground trembled slightly."
+          ],
+          "starter": [
+            "The elephant tries to stamp the ant."
+          ]
+        }
+      },
+      {
+        "background": "Ant climbs into the elephant's trunk.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "Inside the trunk the ant begins to tickle.",
+            "The elephant feels a strange itch and shakes."
+          ],
+          "middle1": [
+            "The ant climbed bravely into the elephant's trunk.",
+            "He hid deep inside the dark passage.",
+            "The trunk felt warm and very snug."
+          ],
+          "middle2": [
+            "Undeterred, the ant scrambled up the rough hide and slipped into the elephant's cavernous trunk.",
+            "Inside, the air was humid and scented with earth, wrapping the intruder in darkness.",
+            "The ant settled near the sensitive lining, ready to enact its clever plan."
+          ],
+          "starter": [
+            "The ant runs into the trunk."
+          ]
+        }
+      },
+      {
+        "background": "Ant tickles the elephant inside the trunk.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The tickling grows stronger and the elephant sneezes.",
+            "He cannot bear the feeling and stops."
+          ],
+          "middle1": [
+            "The ant tickled the elephant gently from within.",
+            "'Stop at once!' the elephant roared loudly.",
+            "A sudden sneeze shook the huge animal."
+          ],
+          "middle2": [
+            "The ant began to tickle the inner walls with delicate legs, sending shivers through the giant beast.",
+            "'Cease this instant!' the elephant bellowed, his trunk convulsing with uncontrollable laughter.",
+            "A sudden sneeze erupted, shaking the massive frame and echoing across the savannah."
+          ],
+          "starter": [
+            "The ant tickles the elephant inside."
+          ]
+        }
+      },
+      {
+        "background": "Elephant gives up and stops.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "The elephant lowers his foot and gives up.",
+            "He learns that even a small creature can be strong."
+          ],
+          "middle1": [
+            "The elephant gave up and stopped moving.",
+            "He learned never to mock the small.",
+            "Peace returned to the quiet dusty path."
+          ],
+          "middle2": [
+            "Exhausted and humbled, the elephant lowered his foot and ceased his futile assault.",
+            "He whispered a solemn promise never to despise the small again.",
+            "Tranquillity settled over the path as the sun climbed higher in the azure sky."
+          ],
+          "starter": [
+            "The elephant stops and gives up."
+          ]
+        }
+      }
+    ]
+  }
+}

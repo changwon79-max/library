@@ -1,0 +1,195 @@
+{
+  "story": {
+    "id": "little-wise-woman",
+    "title": "The Little Wise Woman",
+    "moral": "Wisdom is in the heart, not in size.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "small",
+        "wise",
+        "lion",
+        "village"
+      ],
+      "easy": [
+        "small",
+        "wise",
+        "lion",
+        "village",
+        "water",
+        "afraid"
+      ],
+      "middle1": [
+        "wise",
+        "small",
+        "village",
+        "lion",
+        "hungry",
+        "water",
+        "hole",
+        "heart"
+      ],
+      "middle2": [
+        "wise",
+        "small",
+        "village",
+        "lion",
+        "hungry",
+        "water",
+        "hole",
+        "heart",
+        "edge",
+        "saved"
+      ]
+    },
+    "actors": [
+      "wise woman",
+      "villagers"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A Khoikhoi village where a very small woman known for her wisdom lives.",
+        "sentences": {
+          "starter": [
+            "A small woman lives in a village.",
+            "Everyone calls her the wise woman."
+          ],
+          "easy": [
+            "A very small woman lives in a village near the hills.",
+            "Everyone calls her the wise woman because she always gives good advice."
+          ],
+          "middle1": [
+            "Long ago, a wise woman lived in a Khoikhoi village.",
+            "She was very small, but her clever mind was famous."
+          ],
+          "middle2": [
+            "Long ago, in a Khoikhoi village among golden hills, lived a wise woman no taller than a child.",
+            "Although she was the smallest person in the village, her clever mind was famous far and wide."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A big hungry lion arrives at the edge of the village.",
+        "sentences": {
+          "starter": [
+            "One day a big lion comes.",
+            "The villagers are afraid."
+          ],
+          "easy": [
+            "One day a big hungry lion comes to the village.",
+            "It roars at the villagers, and everyone runs inside their huts."
+          ],
+          "middle1": [
+            "One day, a big hungry lion arrived at the village.",
+            "It roared so loudly that the ground seemed to shake.",
+            "The people hid inside their huts."
+          ],
+          "middle2": [
+            "One dry season, a huge hungry lion arrived at the edge of the village.",
+            "It roared so fiercely that the birds rose shrieking from the trees.",
+            "The people slammed their doors and trembled behind the walls."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The frightened villagers go to the little wise woman for help.",
+        "sentences": {
+          "starter": [
+            "They ask the wise woman for help."
+          ],
+          "easy": [
+            "The villagers are strong, but they are too afraid to fight.",
+            "So they ask the little wise woman for help."
+          ],
+          "middle1": [
+            "The frightened villagers ran to the wise woman for help.",
+            "'Please help us, wise woman,' they begged.",
+            "'That lion is bigger than ten men!'"
+          ],
+          "middle2": [
+            "The frightened villagers ran to the wise woman's hut and begged her for help.",
+            "'You are small, wise woman, but you are the only one with a plan,' they cried.",
+            "'That beast will devour every goat in the village by morning!'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The wise woman tells the lion to look into the water hole.",
+        "sentences": {
+          "starter": [
+            "'Look in the water,' she says.",
+            "The lion sees a big lion."
+          ],
+          "easy": [
+            "The wise woman thinks hard and then smiles.",
+            "'Look into the water hole,' she calls to the lion."
+          ],
+          "middle1": [
+            "The brave wise woman walked up to the lion.",
+            "'Look into the water hole,' she said quietly.",
+            "'A huge lion is hiding there, and he wants your dinner.'"
+          ],
+          "middle2": [
+            "The wise woman walked calmly out to the lion, although her heart was beating fast.",
+            "'Great lion,' she said politely, 'why waste your strength on thin goats?'",
+            "'Look into the water hole, for a fat rival is guarding better food there.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The lion sees its own reflection, thinks it is a rival, and flees.",
+        "sentences": {
+          "starter": [
+            "It is scared and runs away.",
+            "The village is safe."
+          ],
+          "easy": [
+            "The lion looks down and sees a fierce face in the water.",
+            "It thinks another lion waits there, so it runs away."
+          ],
+          "middle1": [
+            "The hungry lion peered into the water.",
+            "He saw his own face and thought it was another lion.",
+            "He roared in fear and ran far away."
+          ],
+          "middle2": [
+            "The lion padded to the water hole and peered down into the still, dark water.",
+            "When he saw his own fierce face staring back, he believed it was a huge rival lion.",
+            "He roared a challenge, but the other lion roared too, so he turned and fled across the plain."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The villagers celebrate because the danger is gone for good.",
+        "sentences": {
+          "starter": [
+            "The villagers cheer for the wise woman.",
+            "The village is happy."
+          ],
+          "easy": [
+            "The lion never came back.",
+            "The villagers cheered for their small wise friend.",
+            "Wisdom is in the heart, not in size."
+          ],
+          "middle1": [
+            "The villagers came out and danced with joy.",
+            "'Our small friend saved us all,' they cheered.",
+            "Wisdom is in the heart, not in size."
+          ],
+          "middle2": [
+            "The villagers poured out of their huts, singing and clapping until the stars came out.",
+            "'Our little wise woman has saved us all,' they cheered, lifting her onto their shoulders.",
+            "The lion never came back, because he believed a stronger beast guarded the water.",
+            "Wisdom is in the heart, not in size."
+          ]
+        }
+      }
+    ]
+  }
+}

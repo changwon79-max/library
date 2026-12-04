@@ -1,0 +1,198 @@
+{
+  "story": {
+    "id": "mufaros-beautiful-daughters",
+    "title": "Mufaro's Beautiful Daughters",
+    "moral": "Kindness brings blessing.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "kind",
+        "help",
+        "king",
+        "queen"
+      ],
+      "easy": [
+        "kind",
+        "help",
+        "king",
+        "queen",
+        "road",
+        "snake"
+      ],
+      "middle1": [
+        "kind",
+        "road",
+        "king",
+        "snake",
+        "food",
+        "queen",
+        "old",
+        "city"
+      ],
+      "middle2": [
+        "kind",
+        "road",
+        "king",
+        "snake",
+        "old",
+        "food",
+        "queen",
+        "palace",
+        "travelling",
+        "refused"
+      ]
+    },
+    "actors": [
+      "Nyasha",
+      "Manyara"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A village home where two sisters live with very different hearts.",
+        "sentences": {
+          "starter": [
+            "Nyasha and Manyara are sisters.",
+            "Nyasha is kind, but Manyara is cross."
+          ],
+          "easy": [
+            "Nyasha and Manyara were sisters, and everyone said they were beautiful.",
+            "Nyasha was kind, but Manyara was selfish and cross."
+          ],
+          "middle1": [
+            "Nyasha and Manyara lived with their father, Mufaro, in a sunny village.",
+            "Nyasha was kind to everyone, but Manyara was proud and cross.",
+            "'One day I will be queen,' Manyara said."
+          ],
+          "middle2": [
+            "In a quiet village, Mufaro lived with his two daughters, gentle Nyasha and proud Manyara.",
+            "Nyasha helped everyone with a smiling heart, while Manyara thought only of herself.",
+            "'One day I shall be queen,' Manyara often said."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A dusty road leading from the village to the king's city.",
+        "sentences": {
+          "starter": [
+            "The king wants a wife.",
+            "The sisters walk to the city."
+          ],
+          "easy": [
+            "One day the king asked for a wife.",
+            "So the sisters walked along the road to the city."
+          ],
+          "middle1": [
+            "That morning the king called every girl to his city.",
+            "Mufaro sent both sisters travelling down the long, dusty road.",
+            "Manyara hurried ahead to be first."
+          ],
+          "middle2": [
+            "When the king invited every daughter in the land to his city, Mufaro sent the sisters travelling.",
+            "Manyara slipped away in the dark, determined to reach the palace first."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The road where Manyara meets an old man and a snake.",
+        "sentences": {
+          "starter": [
+            "An old man asks for help.",
+            "'No,' says Manyara."
+          ],
+          "easy": [
+            "Manyara walked first.",
+            "An old man asked for help, but she said no.",
+            "She was rude to a snake too."
+          ],
+          "middle1": [
+            "On the road, an old man asked Manyara for food.",
+            "'No! It is mine,' she said, and walked on.",
+            "A snake in a tree spoke, but she just laughed."
+          ],
+          "middle2": [
+            "On the way, Manyara met an old man who asked for food, but she refused to share her basket.",
+            "'Get out of my way!' she snapped.",
+            "Later a wise snake in a tree called out a warning, but she laughed at him and ran on."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The same road where Nyasha meets the old man and the snake.",
+        "sentences": {
+          "starter": [
+            "Nyasha gives him food.",
+            "She helps a snake too."
+          ],
+          "easy": [
+            "Nyasha shared her food with the old man.",
+            "She was gentle with the snake, because she was kind to everyone."
+          ],
+          "middle1": [
+            "Later, Nyasha walked the same road.",
+            "She gave the old man her food, and he smiled.",
+            "She was kind to the snake too, and it hissed, 'Thank you.'"
+          ],
+          "middle2": [
+            "The next morning, Nyasha walked the same road and greeted everyone with a warm smile.",
+            "She gladly gave her food to the hungry old man, who blessed her softly.",
+            "When the snake spoke kindly, she listened politely, and he whispered, 'You have a beautiful heart, Nyasha.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The king's palace in the city, where the truth is revealed.",
+        "sentences": {
+          "starter": [
+            "The old man is the king.",
+            "'Be my queen,' he says."
+          ],
+          "easy": [
+            "At the palace, the old man smiled at Nyasha.",
+            "'I am the king, and you will be my queen,' he said."
+          ],
+          "middle1": [
+            "At the palace, the snake stood up and became the king.",
+            "'I was the old man too,' he said gently.",
+            "'Your kind heart will make you a fine queen.'"
+          ],
+          "middle2": [
+            "At the palace, Nyasha was astonished to see the snake again in the royal garden.",
+            "Then he rose up and grew tall until he stood before her as the king himself.",
+            "'I was also the old man on the road,' the king explained.",
+            "'You were kind when nobody was watching, so you shall be my queen.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The village home where the sisters make peace.",
+        "sentences": {
+          "starter": [
+            "Manyara goes back home.",
+            "She learns kindness, and Nyasha forgives her."
+          ],
+          "easy": [
+            "Manyara felt sorry, so she went back home.",
+            "She learned to be kind, and Nyasha forgave her.",
+            "Kindness brings blessing."
+          ],
+          "middle1": [
+            "Manyara went back home, quiet and sad.",
+            "'I am sorry, Nyasha,' she said, and Nyasha hugged her.",
+            "Mufaro smiled and said, 'Kindness brings blessing.'"
+          ],
+          "middle2": [
+            "Manyara crept home, sorry for every unkind word she had spoken.",
+            "'Forgive me, Nyasha,' she whispered, and her sister embraced her at once.",
+            "From that day Manyara practised being kind, and Mufaro smiled as he told the village, 'Kindness brings blessing.'"
+          ]
+        }
+      }
+    ]
+  }
+}

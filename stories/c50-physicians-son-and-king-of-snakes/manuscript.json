@@ -1,0 +1,190 @@
+{
+  "story": {
+    "actors": [
+      "physician's son",
+      "king of the snakes"
+    ],
+    "id": "physicians-son-and-king-of-snakes",
+    "interactionLevel": 2,
+    "moral": "Kindness returns, and giving comes back.",
+    "scenes": [
+      {
+        "background": "The physician's son discovers a wounded snake by the river.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "The physician's son walks by the river and finds a wounded snake.",
+            "He feels pity and decides to help."
+          ],
+          "middle1": [
+            "The physician's son walked beside the quiet river.",
+            "He saw a small snake lying hurt on the bank.",
+            "He felt pity for the wounded creature."
+          ],
+          "middle2": [
+            "One sunny morning the physician's son strolled beside the sparkling river.",
+            "He noticed a slender snake lying motionless on the muddy bank.",
+            "Compassion stirred in his heart for the injured creature."
+          ],
+          "starter": [
+            "The physician's son sees a small hurt snake."
+          ]
+        }
+      },
+      {
+        "background": "He carefully bandages the snake's injury.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "He carefully cleans the cut and wraps it with a soft cloth.",
+            "The snake watches him with grateful eyes."
+          ],
+          "middle1": [
+            "He gently cleaned the snake's cut with water.",
+            "He wrapped a soft bandage around the injury.",
+            "The snake seemed grateful for the care."
+          ],
+          "middle2": [
+            "He knelt and washed the snake's wound with clean water.",
+            "Then he wrapped a soft bandage around the delicate injury.",
+            "The snake lifted its head and whispered, 'Thank you, kind friend.'"
+          ],
+          "starter": [
+            "The physician's son wraps the snake very gently."
+          ]
+        }
+      },
+      {
+        "background": "The snake guides the boy to the king of the snakes' palace.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "The snake leads the boy to the king's palace beneath the earth.",
+            "They travel through bright tunnels together."
+          ],
+          "middle1": [
+            "The healed snake led the boy along a hidden path.",
+            "They arrived at a bright palace made of stones.",
+            "The palace glowed with warm light."
+          ],
+          "middle2": [
+            "The grateful snake slithered ahead, guiding the boy through a secret tunnel.",
+            "Soon they entered a magnificent palace illuminated by gentle golden light.",
+            "The walls shimmered with colourful stones, and the air felt warm."
+          ],
+          "starter": [
+            "The snake guides him to the palace."
+          ]
+        }
+      },
+      {
+        "background": "The king of the snakes welcomes the boy warmly.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The king of the snakes welcomes the boy with a warm smile.",
+            "He thanks the boy for his kindness."
+          ],
+          "middle1": [
+            "The king of the snakes greeted the boy with a smile.",
+            "He thanked the boy for saving his subject.",
+            "The king offered a seat beside his throne."
+          ],
+          "middle2": [
+            "The king of the snakes rose from his throne and welcomed the visitor warmly.",
+            "He said, 'Your kindness has saved one of my people, and I am grateful.'",
+            "The king invited the boy to sit beside him on a cushioned seat."
+          ],
+          "starter": [
+            "The king of the snakes greets him kindly."
+          ]
+        }
+      },
+      {
+        "background": "The king gives the boy a magical herb as a reward.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The king of the snakes gives a glowing herb that cures illness.",
+            "The boy promises to use it wisely."
+          ],
+          "middle1": [
+            "The king handed the boy a glowing herb.",
+            "He said the herb could cure many illnesses.",
+            "The boy accepted the gift with gratitude."
+          ],
+          "middle2": [
+            "The king presented a luminous herb, its leaves glowing like tiny stars.",
+            "He explained, 'This herb can heal any sickness when used with care.'",
+            "The boy accepted the precious gift with deep gratitude."
+          ],
+          "starter": [
+            "The king gives him a magic herb."
+          ]
+        }
+      },
+      {
+        "background": "The boy returns home and uses the herb to heal many.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "He returns home and shares the herb with the village healers.",
+            "Many sick people recover because of his gift."
+          ],
+          "middle1": [
+            "The boy travelled home carrying the precious herb.",
+            "He used the herb to heal sick villagers.",
+            "Everyone praised his kindness and the herb's power."
+          ],
+          "middle2": [
+            "The physician's son journeyed home, clutching the magical herb tightly.",
+            "He applied the herb to the ailments of many villagers, and they recovered swiftly.",
+            "The village celebrated his generosity, and the story of kindness spread far."
+          ],
+          "starter": [
+            "The physician's son heals many sick people now."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "physician's",
+        "wounded",
+        "palace",
+        "glowing",
+        "healers",
+        "gift"
+      ],
+      "middle1": [
+        "river",
+        "snake",
+        "bandage",
+        "palace",
+        "king",
+        "herb",
+        "heal",
+        "home"
+      ],
+      "middle2": [
+        "river",
+        "snake",
+        "bandage",
+        "palace",
+        "king",
+        "herb",
+        "heal",
+        "home",
+        "gift",
+        "gratitude"
+      ],
+      "starter": [
+        "physician's",
+        "snake",
+        "king",
+        "herb"
+      ]
+    },
+    "title": "The Physician's Son and the King of the Snakes"
+  }
+}

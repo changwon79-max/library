@@ -1,0 +1,196 @@
+{
+  "story": {
+    "actors": [
+      "three friends"
+    ],
+    "id": "three-friends-cross-water",
+    "interactionLevel": 2,
+    "moral": "A friend is one who holds your hand in trouble.",
+    "scenes": [
+      {
+        "background": "Three friends arrive at the wide river bank.",
+        "id": "s1",
+        "sentences": {
+          "easy": [
+            "The three friends arrived at the river bank early.",
+            "They looked at the wide water and smiled."
+          ],
+          "middle1": [
+            "The three friends reached the river bank.",
+            "They looked at the wide water.",
+            "The sun shone bright above them."
+          ],
+          "middle2": [
+            "The three friends arrived at the river bank as the morning light glittered on the water.",
+            "They paused, feeling the cool breeze and hearing the gentle rush of the current.",
+            "Each friend smiled, ready to cross together.",
+            "Their hearts beat with courage."
+          ],
+          "starter": [
+            "Three good friends stand by the wide river.",
+            "The water moves fast."
+          ]
+        }
+      },
+      {
+        "background": "The friends decide to cross the river together.",
+        "id": "s2",
+        "sentences": {
+          "easy": [
+            "They decided to cross the river together.",
+            "So they hold hands and step forward."
+          ],
+          "middle1": [
+            "They agreed to cross the river together.",
+            "One friend said, 'We will help each other.'",
+            "The plan felt strong and kind."
+          ],
+          "middle2": [
+            "They decided to cross the river together, knowing the current could be swift.",
+            "One friend whispered, 'We will hold each other's hands if trouble comes.'",
+            "The friends nodded, their eyes bright with trust.",
+            "They stepped forward as a team."
+          ],
+          "starter": [
+            "They decide to cross together."
+          ]
+        }
+      },
+      {
+        "background": "The friends step into the cold water.",
+        "id": "s3",
+        "sentences": {
+          "easy": [
+            "They step into the cold water together.",
+            "The water pulls at their legs."
+          ],
+          "middle1": [
+            "The friends stepped into the cool water.",
+            "Their feet sank into the soft sand.",
+            "They moved slowly, feeling the current."
+          ],
+          "middle2": [
+            "The friends stepped into the cool water, feeling the gentle tug of the river around their legs.",
+            "Their feet sank into the soft sand, and the current whispered against their ankles.",
+            "They moved slowly, each step measured and careful.",
+            "They held on to each other."
+          ],
+          "starter": [
+            "They carefully step into the cold water."
+          ]
+        }
+      },
+      {
+        "background": "The strong current pulls one friend downstream.",
+        "id": "s4",
+        "sentences": {
+          "easy": [
+            "The water rose quickly and the current grew strong.",
+            "One friend slipped but the others caught him."
+          ],
+          "middle1": [
+            "Suddenly the current pulled one friend downstream.",
+            "He shouted, 'Help me!'",
+            "The other two friends reached out quickly."
+          ],
+          "middle2": [
+            "Suddenly the current seized one friend and dragged him toward the deeper channel.",
+            "He cried out, 'Help me, please!' his voice trembling with fear.",
+            "The other two friends lunged forward, their hands stretching toward him.",
+            "The water roared, but their resolve did not waver."
+          ],
+          "starter": [
+            "The strong current pulls one friend."
+          ]
+        }
+      },
+      {
+        "background": "The other two friends hold his hands and pull him to safety.",
+        "id": "s5",
+        "sentences": {
+          "easy": [
+            "The two friends gripped his hands tightly so he would not fall.",
+            "They pulled him toward the far shore."
+          ],
+          "middle1": [
+            "They grabbed his hands and pulled hard.",
+            "Together they brought him to safety.",
+            "The friend smiled, grateful and safe."
+          ],
+          "middle2": [
+            "They seized his hands firmly and pulled with all their strength.",
+            "Together they guided him back to the shallow bank, the current losing its grip.",
+            "The rescued friend breathed deeply, his eyes shining with gratitude.",
+            "A quiet laugh rose among them as relief settled."
+          ],
+          "starter": [
+            "The other two hold his hands tightly."
+          ]
+        }
+      },
+      {
+        "background": "All three friends reach the far bank safely.",
+        "id": "s6",
+        "sentences": {
+          "easy": [
+            "Soon all three stood on the far bank safely.",
+            "They laughed and thanked each other for the help."
+          ],
+          "middle1": [
+            "All three friends reached the far bank safely.",
+            "They hugged and laughed with joy.",
+            "A friend is one who holds your hand in trouble."
+          ],
+          "middle2": [
+            "All three friends arrived on the far bank, safe and smiling after the ordeal.",
+            "They embraced, their laughter ringing across the water.",
+            "A friend is one who holds your hand in trouble, a truth they now knew.",
+            "The river flowed on, witness to their bond."
+          ],
+          "starter": [
+            "All three reach the far bank safely."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "easy": [
+        "friends",
+        "river",
+        "cross",
+        "water",
+        "hold",
+        "bank"
+      ],
+      "middle1": [
+        "river",
+        "bank",
+        "water",
+        "current",
+        "hand",
+        "pull",
+        "safe",
+        "friend"
+      ],
+      "middle2": [
+        "river",
+        "bank",
+        "water",
+        "current",
+        "hand",
+        "pull",
+        "safe",
+        "friend",
+        "together",
+        "courage"
+      ],
+      "starter": [
+        "friends",
+        "river",
+        "cross",
+        "water"
+      ]
+    },
+    "title": "Three Friends Cross the Water"
+  }
+}
