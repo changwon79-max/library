@@ -1,0 +1,192 @@
+{
+  "story": {
+    "actors": [
+      "wind",
+      "sun"
+    ],
+    "id": "wind-and-sun",
+    "interactionLevel": 2,
+    "moral": "Gentleness is stronger than force.",
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "The wind and the sun argue about who is stronger.",
+        "sentences": {
+          "starter": [
+            "The wind and the sun argue loudly."
+          ],
+          "easy": [
+            "The wind and the sun argued about who was stronger.",
+            "They decided to test their power on a traveller."
+          ],
+          "middle1": [
+            "The wind and the sun argued loudly about who was stronger.",
+            "'I am stronger,' said the wind proudly.",
+            "They argued loudly under the bright sky."
+          ],
+          "middle2": [
+            "The wind and the sun argued fiercely about which of them was stronger.",
+            "'I can blow harder than any breeze,' boasted the wind.",
+            "The sun replied calmly that gentle warmth could win any contest."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "They see a traveller wearing a coat.",
+        "sentences": {
+          "starter": [
+            "They see a traveller wearing a coat."
+          ],
+          "easy": [
+            "A traveller walked along the road wearing a coat.",
+            "'Let us test our strength on him,' said the wind."
+          ],
+          "middle1": [
+            "They saw an old traveller wearing a coat.",
+            "'Let us test our strength on him,' said the wind.",
+            "The traveller walked slowly along the road."
+          ],
+          "middle2": [
+            "They spotted a lone traveller wrapped in a thick coat walking along the dusty road.",
+            "'What a fine coat,' murmured the sun with a smile.",
+            "The wind whispered that he could strip the coat away in moments."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The wind blows hard to remove the coat.",
+        "sentences": {
+          "starter": [
+            "The wind blows hard.",
+            "The traveller holds his coat."
+          ],
+          "easy": [
+            "The wind blew hard but the traveller held the coat tighter.",
+            "The wind grew tired and stopped blowing."
+          ],
+          "middle1": [
+            "The wind blew hard to remove the coat.",
+            "Cold gusts pushed the coat tighter.",
+            "The traveller held the coat tighter."
+          ],
+          "middle2": [
+            "The wind blew a fierce gust trying to remove the coat from the traveller.",
+            "'I will blow it away!' shouted the wind.",
+            "But the traveller clutched the coat tighter against the biting cold."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The sun shines warmly and the traveller removes his coat.",
+        "sentences": {
+          "starter": [
+            "The sun shines warm.",
+            "The traveller takes off his coat."
+          ],
+          "easy": [
+            "Then the sun shone warmly on the traveller.",
+            "The traveller felt the heat and loosened the coat.",
+            "Soon the traveller took off the coat completely."
+          ],
+          "middle1": [
+            "The sun shone warmly on the traveller.",
+            "'Feel the warmth,' whispered the sun.",
+            "Soon the traveller took off his coat and smiled."
+          ],
+          "middle2": [
+            "The sun shone warmly, spreading golden light across the weary traveller.",
+            "'Feel the gentle heat,' whispered the sun as the air softened.",
+            "Bright rays caressed the coat, loosening its grip without any struggle.",
+            "At last the traveller took off his coat."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The wind admits defeat and praises the sun's gentle way.",
+        "sentences": {
+          "starter": [
+            "'You win,' says the wind.",
+            "'You are kind and warm.'"
+          ],
+          "easy": [
+            "'You win,' the wind said, 'because you were gentle, not rough.'",
+            "The sun smiled at his friend."
+          ],
+          "middle1": [
+            "'You have won,' the wind said in a small voice.",
+            "'Your gentle way is far better than my rough blowing.'"
+          ],
+          "middle2": [
+            "The wind sighed, because he knew that he had truly lost the contest.",
+            "'You are the stronger one,' he admitted, 'for your gentle way succeeded where my fury failed.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The wind and the sun stay friends under the moral of the tale.",
+        "sentences": {
+          "starter": [
+            "The sun is gentle.",
+            "Gentleness is stronger than force."
+          ],
+          "easy": [
+            "From that day, they played together as friends.",
+            "Gentleness is stronger than force."
+          ],
+          "middle1": [
+            "From that day, the wind and the sun stayed good friends.",
+            "And everyone learnt that gentleness is stronger than force."
+          ],
+          "middle2": [
+            "From that day on, the wind and the sun stayed the best of friends.",
+            "Whenever travellers passed below, the sun shone brightly and the wind blew a soft, friendly breeze.",
+            "And so the old tale teaches us that gentleness is stronger than force."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "starter": [
+        "wind",
+        "sun",
+        "coat",
+        "traveller"
+      ],
+      "easy": [
+        "wind",
+        "sun",
+        "coat",
+        "traveller",
+        "stronger",
+        "gentleness"
+      ],
+      "middle1": [
+        "wind",
+        "sun",
+        "stronger",
+        "coat",
+        "traveller",
+        "warm",
+        "gentle"
+      ],
+      "middle2": [
+        "argued",
+        "traveller",
+        "coat",
+        "blew",
+        "remove",
+        "tighter",
+        "force",
+        "gentle",
+        "bright",
+        "shone"
+      ]
+    },
+    "title": "The Wind and the Sun"
+  }
+}

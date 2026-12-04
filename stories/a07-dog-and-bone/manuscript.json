@@ -1,0 +1,189 @@
+{
+  "story": {
+    "actors": [
+      "dog"
+    ],
+    "id": "dog-and-bone",
+    "interactionLevel": 2,
+    "moral": "Be happy with what you have.",
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Dog discovers a bone on the path.",
+        "sentences": {
+          "starter": [
+            "A dog finds a bone."
+          ],
+          "easy": [
+            "A dog found a shiny bone on the path.",
+            "He felt happy and proud."
+          ],
+          "middle1": [
+            "A dog found a bone on the path.",
+            "He felt very happy with his prize.",
+            "He wagged his tail with joy."
+          ],
+          "middle2": [
+            "A scruffy dog discovered a gleaming bone lying on the dusty path.",
+            "He lifted it proudly and felt a surge of happy joy.",
+            "'What a wonderful find!' he barked to the empty air."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Dog walks home carrying the bone.",
+        "sentences": {
+          "starter": [
+            "The dog walks home slowly."
+          ],
+          "easy": [
+            "The dog walked home with the bone.",
+            "He wanted to show his friends."
+          ],
+          "middle1": [
+            "The dog walked home carrying the bone.",
+            "He sang a little tune on the way.",
+            "The sun shone bright above him."
+          ],
+          "middle2": [
+            "The dog trotted homeward on his journey, the bone clenched tightly in his jaws.",
+            "Sunlight painted the road gold as he hummed a merry tune.",
+            "'Soon I will share this treasure,' he whispered to himself."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Dog looks into a pond and sees his reflection.",
+        "sentences": {
+          "starter": [
+            "He sees his reflection in water."
+          ],
+          "easy": [
+            "He stopped by a clear pond.",
+            "He saw his reflection in the water."
+          ],
+          "middle1": [
+            "He stopped by a pond and looked down.",
+            "His reflection stared back at him.",
+            "The water was calm and clear."
+          ],
+          "middle2": [
+            "He paused beside a calm pond and peered into its glassy surface.",
+            "His own reflection stared back, eyes bright with curiosity.",
+            "'Who is that handsome fellow?' he wondered aloud."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Dog thinks the reflection has a bigger bone.",
+        "sentences": {
+          "starter": [
+            "He thinks the reflection has a bigger bone."
+          ],
+          "easy": [
+            "He thought the reflection held a larger bone.",
+            "So he barked at the image."
+          ],
+          "middle1": [
+            "The reflection seemed to hold a bigger bone.",
+            "The dog thought the other bone was better.",
+            "He imagined a feast with two bones."
+          ],
+          "middle2": [
+            "The mirrored dog appeared to clutch a larger, juicier bone.",
+            "Envy sparked in the real dog's heart as he compared the two.",
+            "'That bone looks far better than mine,' he muttered."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Dog drops his bone to grab the reflected one.",
+        "sentences": {
+          "starter": [
+            "He drops his bone to grab it."
+          ],
+          "easy": [
+            "He dropped his bone to catch the other.",
+            "But the bone fell into the water."
+          ],
+          "middle1": [
+            "He dropped his bone to grab the other.",
+            "The water swallowed the real bone quickly.",
+            "He watched the bone sink away."
+          ],
+          "middle2": [
+            "Impulsively he released his own bone and lunged for the phantom prize.",
+            "The cold water swallowed the genuine bone before he could retrieve it.",
+            "'Oh no!' he cried, watching the treasure disappear beneath ripples."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Dog loses the bone and learns a lesson.",
+        "sentences": {
+          "starter": [
+            "He loses the bone and feels sad."
+          ],
+          "easy": [
+            "The dog watched the bone sink away.",
+            "He learnt to be happy with what he has."
+          ],
+          "middle1": [
+            "The dog sat sad and learnt a lesson.",
+            "He promised to be content.",
+            "Be happy with what you have."
+          ],
+          "middle2": [
+            "The dog sat on the bank, heart heavy with regret and loss.",
+            "He realised that greed had taught him a hard lesson.",
+            "'I will be content with what I have,' he vowed softly."
+          ]
+        }
+      }
+    ],
+    "targetWords": {
+      "starter": [
+        "dog",
+        "bone",
+        "water",
+        "sad"
+      ],
+      "easy": [
+        "dog",
+        "bone",
+        "water",
+        "happy",
+        "learnt",
+        "reflection"
+      ],
+      "middle1": [
+        "dog",
+        "bone",
+        "path",
+        "pond",
+        "reflection",
+        "happy",
+        "learnt",
+        "content"
+      ],
+      "middle2": [
+        "dog",
+        "bone",
+        "pond",
+        "reflection",
+        "happy",
+        "lesson",
+        "content",
+        "journey",
+        "bright",
+        "calm"
+      ]
+    },
+    "title": "The Dog and the Bone"
+  }
+}
