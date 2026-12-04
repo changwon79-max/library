@@ -1,0 +1,195 @@
+{
+  "story": {
+    "id": "what-is-true-happiness",
+    "title": "What Is True Happiness?",
+    "moral": "True happiness is found in what you already have.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "house",
+        "small",
+        "big",
+        "happy"
+      ],
+      "easy": [
+        "house",
+        "small",
+        "noisy",
+        "quiet",
+        "animals",
+        "happy"
+      ],
+      "middle1": [
+        "house",
+        "small",
+        "happy",
+        "goat",
+        "rabbi",
+        "quiet",
+        "noisy",
+        "family"
+      ],
+      "middle2": [
+        "house",
+        "small",
+        "unhappy",
+        "crowded",
+        "rabbi",
+        "advice",
+        "goat",
+        "chickens",
+        "quiet",
+        "children"
+      ]
+    },
+    "actors": [
+      "man",
+      "rabbi"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "The man's small house, where he lives unhappily with his family.",
+        "sentences": {
+          "starter": [
+            "The man is not happy.",
+            "His house is small."
+          ],
+          "easy": [
+            "A man lives in a small house with his family.",
+            "The house feels too small, so he is not happy."
+          ],
+          "middle1": [
+            "Long ago, a man lived in a small house with his big family.",
+            "The house was noisy and crowded, and the man was not happy."
+          ],
+          "middle2": [
+            "Long ago, a man lived in a small house with his wife and many children.",
+            "Because the rooms were always crowded and noisy, the man felt unhappy every day.",
+            "'This house is too small for us,' he complained, although his family loved their warm home."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The rabbi's home, where the man comes to ask for help.",
+        "sentences": {
+          "starter": [
+            "He goes to the rabbi.",
+            "'My house is small,' he says."
+          ],
+          "easy": [
+            "He goes to the rabbi because he wants help.",
+            "He says, 'My house is too small and I am not happy.'"
+          ],
+          "middle1": [
+            "One day, the man went to see the rabbi.",
+            "'Rabbi, my house is too small. Please help me,' he said.",
+            "The rabbi thought and said, 'Go home and bring your goat inside.'"
+          ],
+          "middle2": [
+            "One morning, the man walked to the rabbi's house to ask for help.",
+            "'Rabbi, I cannot bear this crowded house any longer,' he said. 'What should I do?'",
+            "The wise rabbi gave him strange advice: 'Go home and take your goat inside.'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Inside the man's house after the goat comes in.",
+        "sentences": {
+          "starter": [
+            "'Bring in your goat,' says the rabbi.",
+            "The house is noisy now."
+          ],
+          "easy": [
+            "The rabbi says, 'Bring your goat into the house tonight.'",
+            "The man did it, but the goat made a big mess."
+          ],
+          "middle1": [
+            "The man brought his goat into the house.",
+            "The goat jumped on the table and ate everything.",
+            "'This is worse!' cried the man."
+          ],
+          "middle2": [
+            "The confused man obeyed, and the goat trotted straight into the house.",
+            "It jumped on the table, chewed the cloth and knocked over the supper dishes.",
+            "'This is worse than before!' the man groaned, holding his aching head."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The crowded house with the goat, cow and chickens inside.",
+        "sentences": {
+          "starter": [
+            "'Bring the cow too,' says the rabbi.",
+            "The house is so full."
+          ],
+          "easy": [
+            "The rabbi says, 'Now bring in the cow and the chickens too.'",
+            "The house is very noisy, and nobody can sleep."
+          ],
+          "middle1": [
+            "The rabbi then said, 'Bring in your chickens and cow too.'",
+            "Soon the house was full of noisy animals everywhere.",
+            "The man could not sleep or eat."
+          ],
+          "middle2": [
+            "Following the rabbi's orders, the man brought in his chickens and his cow too.",
+            "Soon every corner was crowded with flapping wings, clucking beaks and one enormous cow.",
+            "The goat ate the bread while the cow blocked the door, and nobody could sit down."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The man runs back to the rabbi's house.",
+        "sentences": {
+          "starter": [
+            "'Take the animals out,' says the rabbi.",
+            "The man takes them out."
+          ],
+          "easy": [
+            "The man runs back because the house is too noisy.",
+            "The rabbi smiles and says, 'Take all the animals out now.'"
+          ],
+          "middle1": [
+            "The man ran back to the rabbi's house.",
+            "'Rabbi, please, I cannot live like this!' he cried.",
+            "The rabbi smiled and said, 'Go home and send all the animals out.'"
+          ],
+          "middle2": [
+            "Early next morning, the man ran to the rabbi, crying, 'I cannot live like this!'",
+            "The rabbi smiled gently and said, 'Go home and send all the animals outside.'",
+            "'All of them?' the man asked, and the rabbi nodded slowly."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The man's quiet house after all the animals go outside.",
+        "sentences": {
+          "starter": [
+            "The house feels big.",
+            "The man is happy."
+          ],
+          "easy": [
+            "The man takes the animals out, and the house is quiet.",
+            "Now the house feels big, and the man is happy at last."
+          ],
+          "middle1": [
+            "The man sent all the animals outside.",
+            "The house felt quiet and big again.",
+            "'Now I see,' the man said. 'My house is a happy home.'"
+          ],
+          "middle2": [
+            "The man chased the goat, the cow and the chickens outside at once.",
+            "Suddenly the rooms felt quiet and wide, and his children danced round the clean table.",
+            "'So this is true happiness,' the man laughed. 'It was here all the time.'"
+          ]
+        }
+      }
+    ]
+  }
+}

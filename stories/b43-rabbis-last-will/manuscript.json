@@ -1,0 +1,190 @@
+{
+  "story": {
+    "id": "rabbis-last-will",
+    "title": "A Rabbi's Last Will",
+    "moral": "Leave behind a good name and a good life.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "rabbi",
+        "sons",
+        "truth",
+        "name"
+      ],
+      "easy": [
+        "ill",
+        "gold",
+        "truth",
+        "kind",
+        "name",
+        "trust"
+      ],
+      "middle1": [
+        "wise",
+        "treasure",
+        "gold",
+        "honest",
+        "kind",
+        "trust",
+        "name"
+      ],
+      "middle2": [
+        "treasure",
+        "gold",
+        "honour",
+        "trust",
+        "honest",
+        "kind",
+        "generous",
+        "gentle",
+        "wisdom",
+        "name"
+      ]
+    },
+    "actors": [
+      "rabbi",
+      "sons"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A very old rabbi, ill in bed, calls his sons to him.",
+        "sentences": {
+          "starter": [
+            "The rabbi is old and very ill.",
+            "He calls his two sons to him."
+          ],
+          "easy": [
+            "A rabbi is very old and ill.",
+            "He calls his sons because he wants to talk."
+          ],
+          "middle1": [
+            "A wise old rabbi lay ill in his bed one quiet evening.",
+            "He called his sons to his side and spoke in a soft voice.",
+            "'Come close, my dear sons,' he whispered."
+          ],
+          "middle2": [
+            "In a small house at the edge of town, a very old rabbi lay ill in his bed.",
+            "He called his sons to his side, for he knew his time was near.",
+            "'Come close to me, my dear sons,' he whispered gently."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The sons ask what their father will leave them.",
+        "sentences": {
+          "starter": [
+            "'What will you leave us?' they ask."
+          ],
+          "easy": [
+            "The sons ask, 'What will you leave us?'",
+            "They hope for gold and land, but the rabbi has no gold."
+          ],
+          "middle1": [
+            "The sons sat down and asked what their father would leave them.",
+            "'Father, what treasure will you give us?' they asked."
+          ],
+          "middle2": [
+            "The sons sat beside the bed, their hearts heavy with worry.",
+            "'Father, you own no gold, so what will you leave us?' the eldest asked.",
+            "'What treasure have you kept for us?' the youngest added with tears."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The rabbi tells his sons about his real treasure.",
+        "sentences": {
+          "starter": [
+            "'A good name is my gift,' he says."
+          ],
+          "easy": [
+            "The rabbi says, 'I leave you a good name.'",
+            "'A good name is worth more than gold.'"
+          ],
+          "middle1": [
+            "The rabbi smiled and said his treasure was not gold or silver.",
+            "'My treasure is a good name and a good life,' he said.",
+            "'Be honest and kind, and people will trust you,' he added."
+          ],
+          "middle2": [
+            "The rabbi smiled, and his tired eyes shone warmly in the dim room.",
+            "'My treasure is not silver or gold but a good name and a good life,' he said.",
+            "'Be honest and kind, and people will honour and trust you all your days.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The rabbi gives his final words and passes away.",
+        "sentences": {
+          "starter": [
+            "'Tell the truth and be kind.'",
+            "Then the rabbi passes away."
+          ],
+          "easy": [
+            "'Tell the truth and be kind to people,' he says.",
+            "Soon the rabbi passed away."
+          ],
+          "middle1": [
+            "'Keep my words in your hearts,' the rabbi whispered.",
+            "Then he closed his eyes and passed away in peace."
+          ],
+          "middle2": [
+            "He held their hands and whispered his final words with his last strength.",
+            "'Be generous to the poor and gentle with everyone you meet,' he said.",
+            "Then he closed his eyes and passed away peacefully in the quiet night."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The sons live by their father's last words.",
+        "sentences": {
+          "starter": [
+            "The sons remember his words.",
+            "They live well and honestly."
+          ],
+          "easy": [
+            "The sons remembered his words.",
+            "They told the truth and were kind, and people trust them now."
+          ],
+          "middle1": [
+            "The sons remembered every word and were honest each day.",
+            "They helped their neighbours and shared what they had."
+          ],
+          "middle2": [
+            "From that day on, the sons lived by their father's last words.",
+            "They were honest in every dealing and shared their bread with the poor.",
+            "Whenever riches tempted them, they remembered their father's wisdom and chose the right path."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "People love and trust the sons, and the good name lives on.",
+        "sentences": {
+          "starter": [
+            "People love and trust the sons.",
+            "A good name is a great gift."
+          ],
+          "easy": [
+            "People loved and trusted the sons because they lived well.",
+            "The rabbi's will was true: a good name is the best gift."
+          ],
+          "middle1": [
+            "People loved and trusted the two brothers.",
+            "'They are their father's true sons,' the people said with warm smiles.",
+            "The rabbi's good name lived on for many long years."
+          ],
+          "middle2": [
+            "Soon people throughout the town came to love and trust the brothers.",
+            "'They are their father's true sons,' the neighbours said with warm smiles.",
+            "Long afterwards, the rabbi's good name and good life lived on in his sons."
+          ]
+        }
+      }
+    ]
+  }
+}
