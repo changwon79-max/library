@@ -1,0 +1,216 @@
+{
+  "story": {
+    "id": "children-and-elephant",
+    "title": "Unanana-bosele (The Children and the Elephant)",
+    "moral": "Courage and wit save friends.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "elephant",
+        "flower",
+        "brave",
+        "sneeze"
+      ],
+      "easy": [
+        "elephant",
+        "flower",
+        "brave",
+        "sneezed",
+        "safe",
+        "hugged"
+      ],
+      "middle1": [
+        "children",
+        "elephant",
+        "brave",
+        "flower",
+        "tickly",
+        "sneeze",
+        "swallowed",
+        "safe"
+      ],
+      "middle2": [
+        "children",
+        "elephant",
+        "brave",
+        "flower",
+        "tickly",
+        "sneeze",
+        "swallowed",
+        "mighty",
+        "politely",
+        "trick"
+      ]
+    },
+    "actors": [
+      "boy",
+      "children",
+      "elephant"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "The children go out to play in the tall grass.",
+        "sentences": {
+          "starter": [
+            "The children skip to the tall grass."
+          ],
+          "easy": [
+            "One sunny morning the children skipped to the tall grass to play."
+          ],
+          "middle1": [
+            "One sunny morning, the children went to play in the tall grass.",
+            "'Let's play hide and seek!' said the boy.",
+            "They laughed and ran under the warm sun."
+          ],
+          "middle2": [
+            "One bright morning, the children ran out to play in the tall grass.",
+            "'Let's play hide and seek before the sun gets high!' shouted the boy.",
+            "They laughed as they darted between the waving green stems."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A big grey elephant appears and swallows the children.",
+        "sentences": {
+          "starter": [
+            "Gulp!",
+            "A big grey elephant swallows the children."
+          ],
+          "easy": [
+            "A big grey elephant came out of the trees.",
+            "It swallowed the children in one big gulp."
+          ],
+          "middle1": [
+            "Suddenly a big grey elephant appeared.",
+            "It swallowed the children in one big gulp.",
+            "'Oh no!' cried the boy."
+          ],
+          "middle2": [
+            "Suddenly the grass rustled, and a big grey elephant stepped out into the open.",
+            "Before anyone could run, it opened its great mouth and swallowed the children in one gulp."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The brave boy hides safely and finds a tickly yellow flower.",
+        "sentences": {
+          "starter": [
+            "The brave boy hides and finds a flower."
+          ],
+          "easy": [
+            "But the brave boy hid behind a rock.",
+            "He picked a tickly yellow flower because he had a plan."
+          ],
+          "middle1": [
+            "The brave boy hid quickly behind a bush.",
+            "There he found a tickly yellow flower.",
+            "'This flower will help,' he said."
+          ],
+          "middle2": [
+            "The brave boy had hidden behind a bush, so the elephant had not seen him.",
+            "Peeping out, he spotted a tickly yellow flower nodding in the breeze.",
+            "'That flower will make the elephant sneeze,' he whispered to himself."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The boy politely offers the flower to the elephant.",
+        "sentences": {
+          "starter": [
+            "'Please smell this flower,' says the boy."
+          ],
+          "easy": [
+            "'Please smell this lovely flower,' said the boy.",
+            "The elephant looked at the boy and sniffed the flower."
+          ],
+          "middle1": [
+            "The boy walked up to the elephant.",
+            "'Please smell this lovely flower,' he said politely.",
+            "The elephant looked down at the little boy."
+          ],
+          "middle2": [
+            "Taking a deep breath, the boy stepped out and walked towards the enormous animal.",
+            "'Good day, Elephant,' he said politely. 'Please smell this lovely yellow flower.'",
+            "The elephant lowered its huge head and looked at the small boy."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The elephant sniffs the flower and sneezes a mighty sneeze.",
+        "sentences": {
+          "starter": [
+            "The elephant sniffs the flower.",
+            "Achoo! What a big sneeze!"
+          ],
+          "easy": [
+            "The flower tickled the elephant's nose, so it sneezed a big sneeze.",
+            "Achoo!"
+          ],
+          "middle1": [
+            "The elephant sniffed the tickly flower.",
+            "It sneezed a mighty 'Achoo!'",
+            "The ground shook with the big sneeze."
+          ],
+          "middle2": [
+            "The elephant sniffed the tickly flower, and its long nose began to wriggle and twitch.",
+            "'Achoo!' it sneezed, a mighty sneeze that shook the leaves on the trees.",
+            "The sneeze blew the tall grass flat."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The children come out safe and hug the brave boy.",
+        "sentences": {
+          "starter": [
+            "The children land safe on soft grass.",
+            "They hug the brave boy."
+          ],
+          "easy": [
+            "The children came out safe on the soft grass.",
+            "They hugged the brave boy because he had saved them."
+          ],
+          "middle1": [
+            "Out came the children, safe on the soft grass!",
+            "They hugged the brave boy tightly.",
+            "'You saved us!' they cheered."
+          ],
+          "middle2": [
+            "Out came the children, safe and well, tumbling onto the soft grass.",
+            "They hugged the brave boy and cheered, 'You saved us all!'",
+            "'The tickly flower was a clever trick,' laughed the boy."
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "The children go home happy, and the moral is shared.",
+        "sentences": {
+          "starter": [
+            "The children go home with the boy.",
+            "Courage and wit save friends."
+          ],
+          "easy": [
+            "The happy children walked home with the boy.",
+            "Courage and wit save friends."
+          ],
+          "middle1": [
+            "The happy children walked home to their mum.",
+            "'Courage and wit save friends,' said the boy with a smile.",
+            "That night they all smiled together."
+          ],
+          "middle2": [
+            "Hand in hand, the children walked home happy to tell their mum the news.",
+            "'Remember, courage and wit save friends,' said the boy with a proud smile.",
+            "Everyone agreed the boy had a big heart."
+          ]
+        }
+      }
+    ]
+  }
+}

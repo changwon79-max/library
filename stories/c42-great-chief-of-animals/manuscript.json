@@ -1,0 +1,219 @@
+{
+  "story": {
+    "id": "great-chief-of-animals",
+    "title": "The Great Chief of the Animals",
+    "moral": "Laughter melts a hard heart.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "laugh",
+        "chief",
+        "big",
+        "animals"
+      ],
+      "easy": [
+        "laugh",
+        "chief",
+        "animals",
+        "heart",
+        "together",
+        "soft"
+      ],
+      "middle1": [
+        "laugh",
+        "chief",
+        "animals",
+        "tickle",
+        "soft",
+        "heart",
+        "rock",
+        "happy"
+      ],
+      "middle2": [
+        "chief",
+        "animals",
+        "laugh",
+        "tickle",
+        "feathers",
+        "heart",
+        "plan",
+        "gentle",
+        "together",
+        "warm"
+      ]
+    },
+    "actors": [
+      "chief",
+      "animals"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "The great chief of the animals sits alone on his rock and never laughs.",
+        "sentences": {
+          "starter": [
+            "The chief sits on a big rock.",
+            "He never laughs."
+          ],
+          "easy": [
+            "Long ago, a great chief ruled all the animals.",
+            "He sat on a high rock, and his heart was hard."
+          ],
+          "middle1": [
+            "The great chief of the animals sat alone on his big rock.",
+            "He never laughed, not even one time.",
+            "'Our chief never laughs,' said little Bird."
+          ],
+          "middle2": [
+            "Long ago, the great chief of the animals sat alone on his rock, silent and stern.",
+            "While other creatures played in the sunshine, he never smiled or laughed.",
+            "'Our chief has a heart as hard as stone,' whispered little Bird."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The animals gather together and plan to make their chief laugh.",
+        "sentences": {
+          "starter": [
+            "The animals want to hear him laugh."
+          ],
+          "easy": [
+            "One day the animals held a meeting.",
+            "They wanted to hear their chief laugh, so they made a plan."
+          ],
+          "middle1": [
+            "All the animals came together under a tall tree.",
+            "'We must make our chief laugh,' said Monkey.",
+            "Everyone had a happy plan."
+          ],
+          "middle2": [
+            "The next morning, the animals gathered beneath the old baobab tree to make a plan.",
+            "'We must find a way to make our chief laugh,' declared Monkey.",
+            "One by one, they promised to try their very best."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Monkey performs funny faces and jumps for the chief.",
+        "sentences": {
+          "starter": [
+            "Monkey makes funny faces.",
+            "The chief does not laugh."
+          ],
+          "easy": [
+            "Monkey went first.",
+            "He jumped and made funny faces, but the chief did not laugh."
+          ],
+          "middle1": [
+            "Monkey jumped high and made funny faces.",
+            "The chief did not laugh.",
+            "'That is not funny,' he said."
+          ],
+          "middle2": [
+            "First, Monkey leapt in front of the rock, pulling silly faces and tumbling over his feet.",
+            "He jumped and spun until he was dizzy, but the chief watched with cold, quiet eyes.",
+            "'Is that all you can do?' asked the chief."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Elephant tickles the chief with his trunk.",
+        "sentences": {
+          "starter": [
+            "Elephant tickles him with his trunk.",
+            "The chief is quiet."
+          ],
+          "easy": [
+            "Elephant tried next.",
+            "He tickled the chief with his trunk, but no laugh came."
+          ],
+          "middle1": [
+            "Elephant tickled the chief with his long trunk.",
+            "The chief stayed still as a stone.",
+            "'Still no laugh,' said Elephant sadly."
+          ],
+          "middle2": [
+            "Next, gentle Elephant tickled the chief with the soft tip of his long trunk.",
+            "The chief wiggled a little, yet he pressed his lips together and refused to laugh.",
+            "'Nearly!' cheered the watching animals."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Little Bird tickles the chief's ears with soft feathers.",
+        "sentences": {
+          "starter": [
+            "Bird tickles his ears.",
+            "Still the chief does not laugh."
+          ],
+          "easy": [
+            "Little Bird tickled his ears with soft feathers.",
+            "The chief did not laugh because his heart was hard."
+          ],
+          "middle1": [
+            "Little Bird tickled the chief's ears with soft feathers.",
+            "The chief's mouth wiggled a tiny bit.",
+            "But he still did not laugh."
+          ],
+          "middle2": [
+            "Then little Bird fluttered close and tickled the chief's ears with her softest feathers.",
+            "A tiny giggle almost escaped, but the chief held it deep inside.",
+            "'I can feel it coming!' Bird sang."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "All the animals tickle the chief at the same time.",
+        "sentences": {
+          "starter": [
+            "All the animals tickle him together."
+          ],
+          "easy": [
+            "Then all the animals tickled him together.",
+            "Soft paws and tickly feathers covered the chief."
+          ],
+          "middle1": [
+            "Then all the animals tickled the chief at the same time.",
+            "They tickled his toes, his tail and his tummy.",
+            "'Tickle, tickle!' they all shouted."
+          ],
+          "middle2": [
+            "At last, all the animals tickled the chief at the same time, his toes, his tail and his tummy.",
+            "'Tickle, tickle!' they shouted, working feathers, trunks and paws together.",
+            "'Laugh, chief, laugh!' the animals cheered."
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "The chief finally laughs and laughs, and his hard heart melts.",
+        "sentences": {
+          "starter": [
+            "At last the chief laughs.",
+            "The animals cheer."
+          ],
+          "easy": [
+            "At last the great chief laughed and laughed.",
+            "His hard heart was soft now.",
+            "All the animals cheered and danced with joy."
+          ],
+          "middle1": [
+            "At last the chief began to laugh.",
+            "He laughed and laughed until his hard heart melted.",
+            "'I feel warm and happy!' cried the chief."
+          ],
+          "middle2": [
+            "Suddenly the chief burst out laughing, so loudly that the whole savannah heard him.",
+            "He laughed and laughed until his hard heart melted, leaving him warm and kind.",
+            "'Laughter melts a hard heart,' he said, smiling at his friends."
+          ]
+        }
+      }
+    ]
+  }
+}

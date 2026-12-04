@@ -1,0 +1,194 @@
+{
+  "story": {
+    "id": "untombinde-tall-girl",
+    "title": "Untombinde, the Tall Girl",
+    "moral": "Kindness and patience win over trials.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "tall",
+        "kind",
+        "smiles",
+        "helps"
+      ],
+      "easy": [
+        "tall",
+        "kind",
+        "water",
+        "smile",
+        "patient"
+      ],
+      "middle1": [
+        "tall",
+        "smile",
+        "water",
+        "carry",
+        "fruit",
+        "tree",
+        "rain",
+        "kind"
+      ],
+      "middle2": [
+        "tall",
+        "height",
+        "smile",
+        "gentle",
+        "heavy",
+        "water",
+        "fruit",
+        "feast",
+        "patient",
+        "kind"
+      ]
+    },
+    "actors": [
+      "Untombinde"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Untombinde, a very tall girl, lives in a Swati village with her mum.",
+        "sentences": {
+          "starter": [
+            "Untombinde is a tall girl.",
+            "She lives with her mum."
+          ],
+          "easy": [
+            "Untombinde is a very tall girl in a Swati village.",
+            "She is taller than the trees, so people smile up at her."
+          ],
+          "middle1": [
+            "Untombinde was a very tall girl in a Swati village.",
+            "She lived there with her mum in a small round house."
+          ],
+          "middle2": [
+            "In a Swati village among green hills, Untombinde lived with her mum in a round house.",
+            "She was so tall that her head rose above the tall grass and the doorway.",
+            "'One day your height will be a gift,' her mum said with a gentle smile."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Some children laugh at Untombinde's height, but she answers with a smile.",
+        "sentences": {
+          "starter": [
+            "Some children laugh at her.",
+            "Untombinde smiles and stays kind."
+          ],
+          "easy": [
+            "Some children laugh at Untombinde, but she does not cry.",
+            "She smiles because she is kind and patient."
+          ],
+          "middle1": [
+            "Some children laughed at her height.",
+            "'You are so tall!' they called.",
+            "Untombinde only answered with a warm smile."
+          ],
+          "middle2": [
+            "Some children laughed and pointed when Untombinde walked past.",
+            "'Why do you scrape the clouds?' they teased.",
+            "Untombinde felt a sting in her heart, yet she answered every unkind word with a patient smile."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "On a hot day, Untombinde helps carry heavy water pots for the villagers.",
+        "sentences": {
+          "starter": [
+            "The water pots are heavy.",
+            "Untombinde helps carry water."
+          ],
+          "easy": [
+            "One hot day, the water pots feel heavy.",
+            "Untombinde carries them for everyone, so all the people drink."
+          ],
+          "middle1": [
+            "One hot day, the water pots felt very heavy.",
+            "'I will carry them for you,' said Untombinde kindly.",
+            "She helped every villager with a happy heart."
+          ],
+          "middle2": [
+            "On a burning hot day, the villagers struggled with heavy water pots from the river.",
+            "'Let me carry them,' Untombinde offered, and she stacked the pots along her strong arms.",
+            "Because she was tall and steady, she could carry more than anyone else."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Untombinde picks fruit from a tall tree for an old woman.",
+        "sentences": {
+          "starter": [
+            "Fruit grows high up.",
+            "Untombinde picks it for an old woman."
+          ],
+          "easy": [
+            "An old woman wants fruit from a tall tree.",
+            "Untombinde reaches up and picks it."
+          ],
+          "middle1": [
+            "An old woman wanted fruit from a tall tree.",
+            "Untombinde reached up and picked the sweet fruit.",
+            "'Thank you, child,' the old woman said."
+          ],
+          "middle2": [
+            "An old woman stood beneath a tall tree, sighing at fruit she could not reach.",
+            "Untombinde stretched up her long arms and filled the woman's basket with ripe fruit.",
+            "'You are as kind as you are tall,' the old woman whispered."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Rain falls on the way to the village feast and Untombinde shelters the children.",
+        "sentences": {
+          "starter": [
+            "Rain falls on the path.",
+            "Untombinde waits with the little ones."
+          ],
+          "easy": [
+            "Rain falls on the way to the village feast.",
+            "Untombinde waits patiently and shelters the children, so they stay dry."
+          ],
+          "middle1": [
+            "On the way to the feast, rain began to fall.",
+            "Untombinde held her arms over the children like a roof.",
+            "'Stay close and stay dry,' she said."
+          ],
+          "middle2": [
+            "When the whole village travelled to the great feast, dark clouds gathered and rain poured down.",
+            "Untombinde spread her arms like a wide roof, and the small children huddled safely beneath them.",
+            "'Stay close, little ones,' she said, 'and the rain will never touch you.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The village celebrates kind Untombinde at the feast.",
+        "sentences": {
+          "starter": [
+            "Now everyone loves Untombinde.",
+            "Kindness and patience win over trials."
+          ],
+          "easy": [
+            "At the feast, everyone cheers for kind Untombinde.",
+            "The children give her their favourite flowers.",
+            "Kindness and patience win over trials."
+          ],
+          "middle1": [
+            "At the feast, the village sang for kind Untombinde.",
+            "'Our tall girl has a tall heart!' they cheered.",
+            "Untombinde smiled all evening long."
+          ],
+          "middle2": [
+            "At the feast, drums thundered and the elders called Untombinde forward before everyone.",
+            "'Our tallest girl is also our kindest,' the chief announced, and everyone cheered loudly.",
+            "Untombinde smiled, because she knew that her height had become a gift after all."
+          ]
+        }
+      }
+    ]
+  }
+}

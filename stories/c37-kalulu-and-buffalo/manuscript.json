@@ -1,0 +1,176 @@
+{
+  "story": {
+    "id": "kalulu-and-buffalo",
+    "title": "Kalulu the Hare and the Buffalo",
+    "moral": "Even the smallest can save the village when they are brave.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "field",
+        "race",
+        "small",
+        "buffalo"
+      ],
+      "easy": [
+        "field",
+        "race",
+        "sunrise",
+        "brave",
+        "village",
+        "small"
+      ],
+      "middle1": [
+        "field",
+        "village",
+        "race",
+        "sunrise",
+        "path",
+        "tired",
+        "buffalo",
+        "win"
+      ],
+      "middle2": [
+        "village",
+        "field",
+        "race",
+        "sunrise",
+        "path",
+        "brave",
+        "clever",
+        "won",
+        "share",
+        "small"
+      ]
+    },
+    "actors": [
+      "Kalulu",
+      "buffalo"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "The village works together planting a big maize field.",
+        "sentences": {
+          "starter": [
+            "The village plants a big field.",
+            "Everyone works in the hot sun."
+          ],
+          "easy": [
+            "Long ago, the village planted a big field of maize together.",
+            "Everyone worked hard because they all wanted food."
+          ],
+          "middle1": [
+            "The village planted a big maize field together one bright morning.",
+            "Kalulu the hare helped carry the small seeds in his basket.",
+            "'We will share the maize,' everyone sang happily."
+          ],
+          "middle2": [
+            "Long ago, the people of a Tumbuka village worked side by side, planting a wide field of maize.",
+            "Even small Kalulu the hare helped, hopping between the rows with seeds in his paws.",
+            "'When the maize grows tall,' the villagers said happily, 'every family will share a full basket.'"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Ngombe the buffalo marches in and claims the field for himself.",
+        "sentences": {
+          "starter": [
+            "Ngombe the buffalo walks into the field.",
+            "'This field is mine now,' he says."
+          ],
+          "easy": [
+            "One day, Ngombe the buffalo walked into the field.",
+            "'This field is mine now,' he said, 'so go away.'"
+          ],
+          "middle1": [
+            "One day Ngombe the buffalo marched into the field.",
+            "'This field is mine now,' he bellowed.",
+            "'Go away, little animals!' he shouted, and the scared villagers ran home."
+          ],
+          "middle2": [
+            "One morning, heavy hooves thundered across the field as Ngombe the buffalo marched in.",
+            "'This green field belongs to me now,' he bellowed, stamping his enormous hooves on the soft earth.",
+            "The villagers trembled because nobody was strong enough to argue with such a huge animal."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The frightened villagers listen as small Kalulu proposes a race at sunrise.",
+        "sentences": {
+          "starter": [
+            "The people are scared of big Ngombe.",
+            "'Let us race,' says small Kalulu."
+          ],
+          "easy": [
+            "The people were afraid, but small Kalulu had a plan.",
+            "'Let us race at sunrise,' said Kalulu.",
+            "The winner keeps the field."
+          ],
+          "middle1": [
+            "The frightened villagers sat together and wondered what to do.",
+            "Small Kalulu stood up and said, 'I will race Ngombe at sunrise.'",
+            "'Watch me win our field back,' he promised."
+          ],
+          "middle2": [
+            "While the frightened villagers whispered together, tiny Kalulu hopped forward with a bright idea.",
+            "'Let Ngombe and me run a race at sunrise,' he said calmly. 'The winner keeps the field.'",
+            "Ngombe laughed at the little hare, but he agreed because he loved to boast."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "At sunrise the race begins, and Kalulu slips away down a secret short path.",
+        "sentences": {
+          "starter": [
+            "The race starts at sunrise.",
+            "Kalulu takes a short path through the grass."
+          ],
+          "easy": [
+            "At sunrise, the race began.",
+            "Ngombe ran fast, but Kalulu took a short path.",
+            "He hid near the big tree at the end."
+          ],
+          "middle1": [
+            "At sunrise Ngombe stamped his hoof and the race began.",
+            "Kalulu hopped away down a secret short path through the tall grass.",
+            "He rested near the finish line and waited for Ngombe."
+          ],
+          "middle2": [
+            "At sunrise, the villagers gathered at the starting line, and the race began with a mighty roar.",
+            "Ngombe charged straight down the long dusty road, but clever Kalulu slipped away down a secret short path.",
+            "He knew every twist of that hidden trail, so he ran lightly and never once looked back."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Ngombe arrives tired and last, so Kalulu wins and the village gets its field back.",
+        "sentences": {
+          "starter": [
+            "Ngombe is slow and tired.",
+            "Kalulu wins the race for the village."
+          ],
+          "easy": [
+            "Tired Ngombe arrived last, so Kalulu won the field back.",
+            "The village cheered for brave Kalulu.",
+            "Even the smallest can save the village when they are brave."
+          ],
+          "middle1": [
+            "Ngombe ran and ran until he was hot and tired.",
+            "When he arrived last, clever Kalulu was already waiting at the end.",
+            "'You lost the race, so the field belongs to the village,' laughed Kalulu."
+          ],
+          "middle2": [
+            "When Ngombe finally arrived, hot and tired, Kalulu was already waiting at the far end, nibbling grass.",
+            "'You ran well,' smiled Kalulu, 'but I won the race, so the field is ours again.'",
+            "Ngombe shuffled away in shame, and the cheering villagers danced around their small, brave hero.",
+            "Even the smallest can save the village when they are brave."
+          ]
+        }
+      }
+    ]
+  }
+}

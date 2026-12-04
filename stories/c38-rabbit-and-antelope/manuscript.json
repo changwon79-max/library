@@ -1,0 +1,208 @@
+{
+  "story": {
+    "id": "rabbit-and-antelope",
+    "title": "The Rabbit and the Antelope",
+    "moral": "If you shun the work but want the good, you will be found out.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "water",
+        "dig",
+        "night",
+        "well"
+      ],
+      "easy": [
+        "water",
+        "well",
+        "thirsty",
+        "night",
+        "sticky",
+        "work"
+      ],
+      "middle1": [
+        "thirsty",
+        "dig",
+        "well",
+        "water",
+        "night",
+        "footprints",
+        "sticky",
+        "work"
+      ],
+      "middle2": [
+        "thirsty",
+        "gathered",
+        "dig",
+        "sneaked",
+        "footprints",
+        "clever",
+        "sticky",
+        "caught",
+        "honest",
+        "refused"
+      ]
+    },
+    "actors": [
+      "rabbit",
+      "antelope"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A hot dry day; the river has dried up and the animals are thirsty.",
+        "sentences": {
+          "starter": [
+            "The sun is hot.",
+            "No water is in the river."
+          ],
+          "easy": [
+            "The sun was very hot and the river was dry.",
+            "The animals were thirsty because there was no water."
+          ],
+          "middle1": [
+            "The river was dry and all the animals were thirsty.",
+            "The sun was hot every day."
+          ],
+          "middle2": [
+            "One long dry season, the river shrank to cracked mud, and every animal grew thirsty.",
+            "Even the shade of the old trees felt hot by midday."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The animals gather and agree to dig a well together.",
+        "sentences": {
+          "starter": [
+            "The animals want to dig a well."
+          ],
+          "easy": [
+            "'Let us dig a well,' said Antelope.",
+            "All the animals came to help."
+          ],
+          "middle1": [
+            "The animals met under a big tree.",
+            "'Let us dig a well together,' said Antelope."
+          ],
+          "middle2": [
+            "The animals gathered beneath the great tree, where Antelope spoke for them all.",
+            "'If we dig a well together, we will never fear the dry season again,' she said.",
+            "So they all agreed to bring a digging stick at dawn."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Rabbit makes an excuse and refuses to help with the digging.",
+        "sentences": {
+          "starter": [
+            "Rabbit says, 'My paws are soft.'"
+          ],
+          "easy": [
+            "Rabbit did not come.",
+            "'Digging will hurt my soft paws,' he said."
+          ],
+          "middle1": [
+            "Rabbit did not want to work.",
+            "'My tummy hurts today,' he said with a small smile.",
+            "He hopped away to sleep."
+          ],
+          "middle2": [
+            "Rabbit, however, had no wish to dig under the hot sun.",
+            "'I would love to help, but my paw is badly hurt,' he said, holding it up.",
+            "Then he hopped home to rest in his cool burrow."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "At night, Rabbit sneaks to the well and drinks the water.",
+        "sentences": {
+          "starter": [
+            "At night, Rabbit drinks the water."
+          ],
+          "easy": [
+            "But at night Rabbit crept to the well and drank.",
+            "The water went down and down."
+          ],
+          "middle1": [
+            "At night, Rabbit crept to the well.",
+            "He drank the cool water again and again."
+          ],
+          "middle2": [
+            "That night, when the moon was high, Rabbit sneaked to the new well.",
+            "He drank deeply, splashed his ears and slipped away before anyone could wake."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "In the morning, Antelope finds footprints and realises a thief is drinking.",
+        "sentences": {
+          "starter": [
+            "Antelope sees small prints in the mud."
+          ],
+          "easy": [
+            "In the morning Antelope saw little footprints in the mud.",
+            "'A thief drinks our water,' she said."
+          ],
+          "middle1": [
+            "In the morning, Antelope saw little footprints by the well.",
+            "'A thief is drinking our water!' she said."
+          ],
+          "middle2": [
+            "In the morning, Antelope found small footprints pressed into the soft earth beside the well.",
+            "'Someone who never helped is stealing our water,' she said quietly.",
+            "She was clever, and she began to plan."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Antelope sets a clever trap: a sticky figure beside the well.",
+        "sentences": {
+          "starter": [
+            "Antelope makes a sticky figure by the well."
+          ],
+          "easy": [
+            "So Antelope made a sticky figure and stood it by the well."
+          ],
+          "middle1": [
+            "Antelope made a sticky figure and put it beside the well.",
+            "'Now we will see,' she said."
+          ],
+          "middle2": [
+            "Antelope shaped a figure from sticky tree gum and stood it beside the well.",
+            "'Now the thief will show himself,' she thought with a smile."
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Rabbit gets stuck to the figure and Antelope catches him; now he must work.",
+        "sentences": {
+          "starter": [
+            "Rabbit hits it and his paws stick.",
+            "'Now you will work,' says Antelope."
+          ],
+          "easy": [
+            "Rabbit talked to it, but it said nothing.",
+            "He hit it and his paws stuck fast.",
+            "Antelope caught him, so now Rabbit must work and carry water too."
+          ],
+          "middle1": [
+            "That night, Rabbit touched the figure and stuck fast.",
+            "'Please let me go! I will dig!' he cried.",
+            "So Rabbit worked hard every day after that."
+          ],
+          "middle2": [
+            "That night Rabbit came again, but when he touched the figure, his paw stuck fast.",
+            "He pulled and pulled until Antelope stepped out of the shadows and caught him at last.",
+            "'You refused to work, yet you drank our water, so now you will dig every day,' said Antelope.",
+            "From that day on, Rabbit was honest and worked harder than anyone."
+          ]
+        }
+      }
+    ]
+  }
+}

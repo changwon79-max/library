@@ -1,0 +1,190 @@
+{
+  "story": {
+    "id": "monyohe",
+    "title": "Monyohe",
+    "moral": "Travel and trials help us grow.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "village",
+        "friend",
+        "water",
+        "help"
+      ],
+      "easy": [
+        "journey",
+        "village",
+        "friends",
+        "path",
+        "water"
+      ],
+      "middle1": [
+        "bird",
+        "bread",
+        "kind",
+        "road",
+        "water",
+        "world",
+        "journey",
+        "friends"
+      ],
+      "middle2": [
+        "journey",
+        "kind",
+        "bread",
+        "bird",
+        "water",
+        "path",
+        "village",
+        "strong",
+        "home"
+      ]
+    },
+    "actors": [
+      "Monyohe"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Monyohe leaves his village in Lesotho to see the wide world.",
+        "sentences": {
+          "starter": [
+            "Monyohe leaves his village to see the world."
+          ],
+          "easy": [
+            "Monyohe lived in a small village with his mum.",
+            "One day he set out because he wanted to see the world."
+          ],
+          "middle1": [
+            "Monyohe lived in a small village in Lesotho.",
+            "'I want to see the wide world,' he said.",
+            "So he packed his bag and set off."
+          ],
+          "middle2": [
+            "One bright morning in Lesotho, Monyohe packed his bag and waved goodbye to his mum.",
+            "'I want to see the wide world,' he said bravely.",
+            "The path stretched ahead like a long ribbon, and his heart beat fast with hope."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "On the road, a kind old woman shares bread and advice with Monyohe.",
+        "sentences": {
+          "starter": [
+            "An old woman gives him bread.",
+            "'Go east, child,' she says."
+          ],
+          "easy": [
+            "Monyohe met an old woman, and she gave him bread.",
+            "'Walk east, child, and you will find friends,' she said."
+          ],
+          "middle1": [
+            "On the road, Monyohe met a kind old woman.",
+            "'You look hungry,' she said, sharing her bread.",
+            "'Be kind to everyone you meet,' she smiled."
+          ],
+          "middle2": [
+            "When the sun climbed high, a kind old woman smiled at him from the roadside.",
+            "'You look hungry, child,' she said, sharing her warm bread.",
+            "'Be kind to everyone you meet,' she added, and Monyohe remembered her words all day."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Monyohe frees a little bird caught in a bush, and it guides him along the path.",
+        "sentences": {
+          "starter": [
+            "Monyohe helps a bird stuck in a bush."
+          ],
+          "easy": [
+            "A little bird was stuck in a bush, so Monyohe freed it.",
+            "The bird flew ahead and showed him the path."
+          ],
+          "middle1": [
+            "Soon Monyohe heard a little bird crying in a bush.",
+            "He gently freed it, and it flew ahead to guide him."
+          ],
+          "middle2": [
+            "Further along, Monyohe heard a tiny cry coming from a thorny bush.",
+            "Carefully, he freed a little bird whose wing was caught, and it hopped onto his hand.",
+            "'Follow me,' it seemed to sing, flying ahead to show him the safest path."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Under a hot sun, a friendly herd boy shares his water with Monyohe.",
+        "sentences": {
+          "starter": [
+            "The road is long and hot.",
+            "A friend shares his water."
+          ],
+          "easy": [
+            "The sun was hot, but Monyohe walked on and on.",
+            "A herd boy shared his cool water, so they walked on together."
+          ],
+          "middle1": [
+            "The sun grew hot, and Monyohe became thirsty.",
+            "A friendly herd boy shared his cool water.",
+            "'Thank you,' said Monyohe. 'Kindness makes the road short.'"
+          ],
+          "middle2": [
+            "Under a burning sun, Monyohe grew thirsty and his legs felt heavy.",
+            "A friendly herd boy ran over with his gourd. 'Share my water,' he said kindly.",
+            "They sat in the shade, laughing until Monyohe felt strong again."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Monyohe reaches a far village where the people welcome him warmly.",
+        "sentences": {
+          "starter": [
+            "Monyohe reaches a far village.",
+            "The people welcome him."
+          ],
+          "easy": [
+            "At last Monyohe reached a far village, and the people welcomed him.",
+            "He helped with the cattle and learnt many things."
+          ],
+          "middle1": [
+            "At last Monyohe reached a far village beyond the hills.",
+            "The people welcomed him warmly and shared their evening meal."
+          ],
+          "middle2": [
+            "At last, Monyohe reached a far village where the people welcomed him warmly.",
+            "'Welcome, traveller!' they called, bringing him milk and a soft mat to rest on.",
+            "He told them about the old woman, the bird and the herd boy, and everyone listened happily."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Monyohe returns home grown tall and strong from his long journey.",
+        "sentences": {
+          "starter": [
+            "Monyohe walks home, tall and strong.",
+            "'Travel and trials help us grow,' he says."
+          ],
+          "easy": [
+            "Monyohe walked home again, tall and strong after his long journey.",
+            "'Travel and trials help us grow,' he said with a big smile."
+          ],
+          "middle1": [
+            "Monyohe travelled home, helped by friends along the way.",
+            "His mum saw he had grown tall and strong.",
+            "'The journey taught me so much,' he said proudly."
+          ],
+          "middle2": [
+            "When Monyohe finally walked home, his mum could hardly believe her eyes.",
+            "He had grown tall and strong, and his smile was brighter than ever.",
+            "'The journey made me who I am,' he said happily.",
+            "Travel and trials help us grow."
+          ]
+        }
+      }
+    ]
+  }
+}

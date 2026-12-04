@@ -1,0 +1,199 @@
+{
+  "story": {
+    "id": "tortoise-and-elephant-at-water",
+    "title": "The Tortoise and the Elephant at the Water",
+    "moral": "A calm heart beats the greatest strength.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "water",
+        "shell",
+        "big",
+        "dry"
+      ],
+      "easy": [
+        "water",
+        "shell",
+        "strong",
+        "share",
+        "sunset",
+        "dry"
+      ],
+      "middle1": [
+        "water",
+        "shell",
+        "small",
+        "hard",
+        "break",
+        "share",
+        "sunset",
+        "whole"
+      ],
+      "middle2": [
+        "water",
+        "shell",
+        "break",
+        "share",
+        "hard",
+        "sunset",
+        "thirsty",
+        "promise",
+        "whole",
+        "quietly"
+      ]
+    },
+    "actors": [
+      "tortoise",
+      "elephant"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A drought dries the land and the animals search for water.",
+        "sentences": {
+          "starter": [
+            "The land is dry.",
+            "All the animals want water."
+          ],
+          "easy": [
+            "The rain does not come, so the land is very dry.",
+            "All the animals are thirsty and they look for water."
+          ],
+          "middle1": [
+            "The sun was very hot and the land was dry.",
+            "For many days no rain fell.",
+            "The animals walked far and wide to find water."
+          ],
+          "middle2": [
+            "The rains did not come, and the dry season lay over the land like a heavy blanket.",
+            "Rivers shrank to cracked mud, and the thirsty animals wandered for days looking for water.",
+            "'There must be water somewhere,' the small tortoise said quietly to herself."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The elephant claims the last waterhole and refuses to share.",
+        "sentences": {
+          "starter": [
+            "Big Elephant sits in the waterhole.",
+            "'This water is mine,' he says."
+          ],
+          "easy": [
+            "Big Elephant stands in the last waterhole because he is strong.",
+            "'This water is mine,' he says.",
+            "'Nobody else may drink today.'"
+          ],
+          "middle1": [
+            "The elephant found the last waterhole.",
+            "'This water is mine now,' he said.",
+            "'No one may drink here but me.'"
+          ],
+          "middle2": [
+            "At last the elephant discovered the final waterhole, shaded by an old baobab tree.",
+            "He stood over it like a giant and refused to let anyone come near.",
+            "'This water belongs to the strongest animal,' he trumpeted, 'and that is me.'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The small tortoise makes her wager at the edge of the waterhole.",
+        "sentences": {
+          "starter": [
+            "Small Tortoise walks up.",
+            "'Break my shell by sunset,' she says."
+          ],
+          "easy": [
+            "Small Tortoise walks up to the waterhole.",
+            "'Break my shell by sunset,' she says.",
+            "'If you cannot, you must share the water.'"
+          ],
+          "middle1": [
+            "Then the small tortoise walked up to the waterhole.",
+            "'Try to break my shell,' she said.",
+            "'If it is whole at sunset, you must share the water.'"
+          ],
+          "middle2": [
+            "While the other animals hung their heads, the tortoise walked calmly to the water's edge.",
+            "'If you cannot break my shell by sunset, you must share the water,' she said.",
+            "The elephant laughed at such a bold wager from so small a creature."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The elephant stamps on the tortoise's hard shell again and again.",
+        "sentences": {
+          "starter": [
+            "Elephant stamps on the shell again and again.",
+            "It does not break."
+          ],
+          "easy": [
+            "Elephant is strong, so he stamps on the shell.",
+            "He stamps again and again, but the shell does not break."
+          ],
+          "middle1": [
+            "The elephant laughed and stamped on her shell.",
+            "He stamped again and again.",
+            "But the hard shell did not break."
+          ],
+          "middle2": [
+            "The elephant raised his great foot and stamped down on the little shell again and again.",
+            "The ground shook with every stamp, but the hard shell stayed whole.",
+            "Inside, the tortoise waited as patiently as a stone."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The sun sets and the shell is still unbroken.",
+        "sentences": {
+          "starter": [
+            "The sun goes down.",
+            "The shell is safe."
+          ],
+          "easy": [
+            "The sun went down, but the shell was not broken.",
+            "Elephant was tired, but Tortoise was calm."
+          ],
+          "middle1": [
+            "The sun went down behind the hills.",
+            "The shell was still whole.",
+            "The big elephant was very tired."
+          ],
+          "middle2": [
+            "The sun sank low and painted the sky in shades of orange and gold.",
+            "Although the elephant stamped until his legs ached, the shell remained unbroken.",
+            "'It cannot be,' he puffed, wobbling with tiredness."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The elephant honours the wager and everyone shares the water.",
+        "sentences": {
+          "starter": [
+            "Elephant shares the water at last.",
+            "A calm heart beats the greatest strength."
+          ],
+          "easy": [
+            "'You did not break my shell,' says Tortoise.",
+            "Elephant keeps his promise and all the animals drink.",
+            "A calm heart beats the greatest strength."
+          ],
+          "middle1": [
+            "'A deal is a deal,' said the elephant.",
+            "'Come and share my water.'",
+            "All the animals drank together that evening."
+          ],
+          "middle2": [
+            "When the sun finally set, the tortoise stretched her neck out and smiled.",
+            "'A promise is a promise,' she said, 'so the water must be shared.'",
+            "The elephant honoured the wager, and every animal drank together in the cool evening."
+          ]
+        }
+      }
+    ]
+  }
+}

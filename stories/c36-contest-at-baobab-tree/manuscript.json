@@ -1,0 +1,208 @@
+{
+  "story": {
+    "id": "contest-at-baobab-tree",
+    "title": "Contest at the Baobab Tree",
+    "moral": "Wit is better than strength.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "tree",
+        "big",
+        "strong",
+        "pull"
+      ],
+      "easy": [
+        "strong",
+        "rope",
+        "pull",
+        "clever",
+        "win"
+      ],
+      "middle1": [
+        "tree",
+        "strong",
+        "small",
+        "rope",
+        "pull",
+        "clever",
+        "win"
+      ],
+      "middle2": [
+        "tree",
+        "strong",
+        "small",
+        "laugh",
+        "rope",
+        "pull",
+        "clever",
+        "win",
+        "night",
+        "morning"
+      ]
+    },
+    "actors": [
+      "animals"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "The animals gather under the great baobab tree and agree to hold a contest.",
+        "sentences": {
+          "starter": [
+            "The animals meet under the big tree."
+          ],
+          "easy": [
+            "All the animals meet under the great baobab tree.",
+            "They hold a contest to find the strongest animal."
+          ],
+          "middle1": [
+            "One day the animals met under the great baobab tree.",
+            "'Let us hold a contest,' said Elephant, 'to find the strongest animal here.'"
+          ],
+          "middle2": [
+            "One bright morning the animals gathered in the cool shade of the great baobab tree.",
+            "'Let us hold a contest,' announced Elephant, 'to see which animal is the strongest.'",
+            "All the animals cheered at the idea of a game."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Elephant shows his strength by lifting a heavy log.",
+        "sentences": {
+          "starter": [
+            "Strong Elephant lifts a heavy log."
+          ],
+          "easy": [
+            "Elephant lifts a heavy log high in the air.",
+            "'I am the strongest,' he says."
+          ],
+          "middle1": [
+            "Elephant lifted a heavy log above his head.",
+            "'Look at my strength!' he trumpeted proudly."
+          ],
+          "middle2": [
+            "Elephant lifted a fallen log high above his head with his mighty trunk.",
+            "'Look at my strength!' he trumpeted, while the smaller animals watched."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Lion shows his strength by pushing a big rock.",
+        "sentences": {
+          "starter": [
+            "Lion pushes a big rock."
+          ],
+          "easy": [
+            "Lion pushes a big rock across the grass.",
+            "Everyone claps because he is so strong."
+          ],
+          "middle1": [
+            "Lion pushed a big rock across the dusty ground.",
+            "'I am very strong,' he roared, 'and nobody can beat me.'"
+          ],
+          "middle2": [
+            "Lion was next, and he pushed a huge rock across the dusty ground.",
+            "'I am very strong,' roared Lion, 'and no creature in this land can beat me.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Little Mouse asks for a turn and the big animals laugh.",
+        "sentences": {
+          "starter": [
+            "Little Mouse wants a turn too."
+          ],
+          "easy": [
+            "Then little Mouse asks for a turn.",
+            "The big animals laugh, but Mouse does not run away."
+          ],
+          "middle1": [
+            "Little Mouse asked for a turn too.",
+            "The big animals laughed at her.",
+            "'You are too small,' they said."
+          ],
+          "middle2": [
+            "Then little Mouse stepped forward and asked politely for a turn.",
+            "The big animals began to laugh, because Mouse was the smallest of all.",
+            "'You are far too small,' laughed Lion, 'so run home before you get hurt.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Mouse challenges Elephant to a game of pulling a rope.",
+        "sentences": {
+          "starter": [
+            "'Pull this rope,' says Mouse."
+          ],
+          "easy": [
+            "'Pull this rope against me,' says Mouse.",
+            "Elephant laughs and takes the rope in his trunk."
+          ],
+          "middle1": [
+            "'I challenge Elephant to a pulling game,' said Mouse.",
+            "We will each hold one end of the rope and pull."
+          ],
+          "middle2": [
+            "Mouse did not cry, although her eyes shone with clever ideas.",
+            "'I challenge Elephant to a pulling game,' she said, 'and we will hold opposite ends of a rope.'",
+            "Elephant agreed at once, sure that no small animal could beat him."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Mouse ties the rope to the baobab tree and Elephant cannot move it.",
+        "sentences": {
+          "starter": [
+            "Mouse ties it to the tree.",
+            "Elephant pulls, but it does not move."
+          ],
+          "easy": [
+            "Mouse ties the other end round the baobab tree.",
+            "Elephant pulls and pulls, but the rope will not move."
+          ],
+          "middle1": [
+            "Mouse tied one end of the rope to the baobab tree.",
+            "Elephant pulled and pulled, but the rope did not move.",
+            "'That tree is stronger than you!' laughed Mouse."
+          ],
+          "middle2": [
+            "That night Mouse quietly tied one end of the rope around the baobab tree.",
+            "In the morning she called out, and Elephant began to pull.",
+            "He pulled until his legs trembled, but the rope did not move at all.",
+            "'The tree is stronger than you!' squeaked Mouse, dancing with joy."
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Mouse is declared the winner and the animals learn the lesson.",
+        "sentences": {
+          "starter": [
+            "'I win!' says Mouse.",
+            "Wit is better than strength."
+          ],
+          "easy": [
+            "'I win the contest,' says little Mouse.",
+            "Elephant smiles because clever Mouse beat his strength.",
+            "Wit is better than strength."
+          ],
+          "middle1": [
+            "The animals clapped for clever little Mouse.",
+            "She had used a trick to win the contest.",
+            "From that day, they knew wit is better than strength."
+          ],
+          "middle2": [
+            "Elephant dropped the rope and hung his great head in shame.",
+            "'Little Mouse has managed to win,' admitted Lion, 'because she used her clever mind.'",
+            "From that day on, the animals understood that wit is better than strength."
+          ]
+        }
+      }
+    ]
+  }
+}

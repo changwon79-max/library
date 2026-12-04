@@ -1,0 +1,199 @@
+{
+  "story": {
+    "id": "kaggen-the-mantis",
+    "title": "Kaggen the Mantis",
+    "moral": "A small trick beats great strength.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "small",
+        "water",
+        "strong",
+        "trick"
+      ],
+      "easy": [
+        "clever",
+        "share",
+        "village",
+        "hide",
+        "strong",
+        "water"
+      ],
+      "middle1": [
+        "small",
+        "water",
+        "trick",
+        "strong",
+        "clever",
+        "beast",
+        "share",
+        "village"
+      ],
+      "middle2": [
+        "small",
+        "water",
+        "trick",
+        "strong",
+        "clever",
+        "beast",
+        "share",
+        "village",
+        "huge",
+        "crack"
+      ]
+    },
+    "actors": [
+      "Kaggen",
+      "animals"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Kaggen the small mantis lives near a village at the edge of the dry hills.",
+        "sentences": {
+          "starter": [
+            "Kaggen is a small mantis.",
+            "He lives near a village."
+          ],
+          "easy": [
+            "Kaggen is a small mantis, but he is very clever.",
+            "He lives near a little village in the dry hills."
+          ],
+          "middle1": [
+            "Kaggen was a small green mantis.",
+            "He lived near a village at the edge of the dry hills.",
+            "Every day he watched the people there."
+          ],
+          "middle2": [
+            "Kaggen was a small green mantis who lived near a village at the edge of the dry hills.",
+            "Although he was tiny, his bright eyes missed nothing, and he loved to watch the people and the animals.",
+            "The sun was hot there, and everyone dreamed of cool water."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Big strong animals guard the only water hole and refuse to share it.",
+        "sentences": {
+          "starter": [
+            "Big animals keep all the water.",
+            "They say no to everyone."
+          ],
+          "easy": [
+            "Big strong animals keep all the water.",
+            "'No, you cannot share it!' they say.",
+            "The people are thirsty."
+          ],
+          "middle1": [
+            "The dry hills had only one water hole.",
+            "Big strong animals stood there and would not share.",
+            "'Go away!' they growled at everyone."
+          ],
+          "middle2": [
+            "But the only water hole was guarded by big strong animals who refused to share it with anyone.",
+            "'This water belongs to us!' they bellowed at the thirsty village people.",
+            "'Go away, or you will be sorry!'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Kaggen tricks the animals by telling them a huge beast is coming.",
+        "sentences": {
+          "starter": [
+            "Kaggen has a clever trick.",
+            "He says a big beast is coming."
+          ],
+          "easy": [
+            "Kaggen has a clever trick.",
+            "He tells them a huge beast is coming.",
+            "The big animals believe him because he looks so calm."
+          ],
+          "middle1": [
+            "Kaggen had a clever idea.",
+            "'A huge beast is coming!' he shouted.",
+            "'It wants all the water for itself!'"
+          ],
+          "middle2": [
+            "Kaggen could not bear to see the village suffer, so he crept towards the water hole with a plan.",
+            "'Run!' he cried in a trembling voice.",
+            "'A huge beast is coming over the hills, and it wants all the water for itself!'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The strongest animal chases Kaggen, who escapes into a tiny crack in the rocks.",
+        "sentences": {
+          "starter": [
+            "A strong animal chases Kaggen.",
+            "He hides and escapes."
+          ],
+          "easy": [
+            "The strongest animal is very angry and chases Kaggen.",
+            "Kaggen can hide in a tiny crack in the rocks.",
+            "The big animal cannot reach him, so it gives up."
+          ],
+          "middle1": [
+            "The strongest animal was very angry.",
+            "It chased Kaggen across the hot sand.",
+            "But Kaggen slipped into a tiny crack in the rocks."
+          ],
+          "middle2": [
+            "The strongest animal was furious and chased Kaggen across the burning sand while he zigzagged this way and that.",
+            "Just as the strong animal caught up with him, Kaggen squeezed into a tiny crack in the rocks.",
+            "'You cannot catch me,' he whispered, safe and sound."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The frightened animals flee and the water is free for all.",
+        "sentences": {
+          "starter": [
+            "The big animals run away.",
+            "Now the water is free."
+          ],
+          "easy": [
+            "The scared animals ran far away.",
+            "Now everyone can drink the cool water."
+          ],
+          "middle1": [
+            "The animals were frightened.",
+            "They believed the huge beast was near, so they ran away fast.",
+            "Then the water was free for all."
+          ],
+          "middle2": [
+            "Because Kaggen had shouted so loudly, the frightened animals believed the huge beast was really coming.",
+            "They stampeded away across the hills and never once looked back.",
+            "From that day on, the water was free for every creature and every person."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The grateful village celebrates clever Kaggen and his small trick.",
+        "sentences": {
+          "starter": [
+            "The village drinks and sings.",
+            "A small trick beats great strength."
+          ],
+          "easy": [
+            "The village people sing and dance for clever Kaggen.",
+            "A small trick beats great strength."
+          ],
+          "middle1": [
+            "The village people were happy.",
+            "They thanked clever Kaggen and sang songs for him.",
+            "His small trick had saved the day."
+          ],
+          "middle2": [
+            "The grateful village people danced and sang songs to celebrate clever Kaggen and his small trick.",
+            "'You are braver than any strong animal,' they told him.",
+            "And Kaggen smiled, because he knew that a small trick beats great strength."
+          ]
+        }
+      }
+    ]
+  }
+}

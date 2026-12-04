@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "leuk-and-bouki",
+    "title": "Leuk the Hare and Bouki the Hyena",
+    "moral": "Thinking can be faster than running.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "runs",
+        "thinks",
+        "fast",
+        "king"
+      ],
+      "easy": [
+        "lost",
+        "prize",
+        "search",
+        "because",
+        "thinks",
+        "finds"
+      ],
+      "middle1": [
+        "king",
+        "golden",
+        "bracelet",
+        "river",
+        "tree",
+        "think",
+        "run",
+        "shiny"
+      ],
+      "middle2": [
+        "king",
+        "golden",
+        "bracelet",
+        "river",
+        "tree",
+        "thinking",
+        "fast",
+        "shiny",
+        "search",
+        "win"
+      ]
+    },
+    "actors": [
+      "Leuk",
+      "Bouki"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "At the palace, the king announces a contest about the lion's lost golden bracelet.",
+        "sentences": {
+          "starter": [
+            "The lion loses his golden bracelet.",
+            "The king offers a big prize."
+          ],
+          "easy": [
+            "The lion has lost his golden bracelet.",
+            "'Whoever finds it first wins a prize,' says the king."
+          ],
+          "middle1": [
+            "One day the king called every animal to his palace.",
+            "'The lion has lost his golden bracelet,' he said.",
+            "'Whoever finds it will win a fine prize!'"
+          ],
+          "middle2": [
+            "One bright morning, the king gathered every animal at his palace and made a wonderful promise.",
+            "'Whoever finds the lion's lost golden bracelet shall win a great prize,' he announced.",
+            "Bouki the hyena laughed loudly, certain that her fast legs would beat everyone."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "All the animals dash off across the savannah to search for the bracelet.",
+        "sentences": {
+          "starter": [
+            "Everyone runs to look for it.",
+            "Bouki runs very fast."
+          ],
+          "easy": [
+            "Everyone runs off to search, and Bouki runs the fastest.",
+            "She looks here, there and everywhere, but she finds nothing."
+          ],
+          "middle1": [
+            "All the animals dashed off across the hot savannah.",
+            "Bouki the hyena ran fastest of all.",
+            "'You are too slow, Leuk!' Bouki shouted with a laugh."
+          ],
+          "middle2": [
+            "All the animals dashed off across the hot savannah, kicking up dust as they ran.",
+            "Bouki sprinted past the cheetahs, sniffing every bush along the way.",
+            "'I will search quicker than any of you!' she called over her shoulder."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Leuk the hare sits quietly under a tree instead of running.",
+        "sentences": {
+          "starter": [
+            "Leuk the hare sits down.",
+            "He thinks and thinks."
+          ],
+          "easy": [
+            "Leuk does not run, so he sits under a tree.",
+            "He thinks and thinks about the bracelet."
+          ],
+          "middle1": [
+            "But Leuk the hare sat quietly under a shady tree.",
+            "'I will think first,' he said, 'and run later.'"
+          ],
+          "middle2": [
+            "But Leuk the hare did not run at all.",
+            "He sat quietly under a shady tree while the others raced about.",
+            "'Why are you sitting there, Leuk?' shouted Bouki as she thundered by.",
+            "'Because thinking is my fastest pair of legs,' Leuk replied calmly."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Under the tree, Leuk thinks hard about the lion's habits.",
+        "sentences": {
+          "starter": [
+            "'Where does the lion walk?' he asks."
+          ],
+          "easy": [
+            "'Where did the lion walk this morning?' Leuk asks himself.",
+            "'He walks to the river every day, because he loves cool water.'"
+          ],
+          "middle1": [
+            "Leuk thought hard about the lion and his habits.",
+            "The lion loved to drink at the river each morning.",
+            "'Perhaps the bracelet slipped off there,' Leuk said."
+          ],
+          "middle2": [
+            "Under the tree, Leuk closed his eyes and thought hard about the lion's habits.",
+            "The lion loved to drink at the river every evening, he remembered.",
+            "'A golden bracelet would slip off when he splashed in the cool water,' Leuk murmured."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "By the river, Leuk searches the bank and spots something shiny.",
+        "sentences": {
+          "starter": [
+            "Leuk looks by the river.",
+            "The golden bracelet shines there."
+          ],
+          "easy": [
+            "Leuk walks slowly to the river and searches in the tall grass.",
+            "There it is!",
+            "The golden bracelet shines in the wet mud."
+          ],
+          "middle1": [
+            "So Leuk hopped to the wide, brown river.",
+            "He searched the wet bank carefully, sniffing the mud.",
+            "Something shiny sparkled there — the lion's golden bracelet!"
+          ],
+          "middle2": [
+            "So Leuk hopped down to the wide river and began to search along the muddy bank.",
+            "He looked behind stones, under reeds and inside the great footprints of the lion.",
+            "Suddenly something shiny glittered between two smooth pebbles.",
+            "'The golden bracelet!' cried Leuk, pulling it from the soft sand."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Back at the palace, Leuk presents the bracelet and wins the wager.",
+        "sentences": {
+          "starter": [
+            "Leuk gives the bracelet to the king.",
+            "'Thinking can be faster than running,' says Leuk."
+          ],
+          "easy": [
+            "Leuk carries the bracelet to the king, and Bouki cheers too.",
+            "'Thinking can be faster than running,' says clever Leuk."
+          ],
+          "middle1": [
+            "Leuk carried the bracelet back to the palace.",
+            "'Here is the golden bracelet, Your Majesty,' he said.",
+            "The king smiled, and Bouki could only stare."
+          ],
+          "middle2": [
+            "Back at the palace, Leuk laid the bracelet gently before the astonished king.",
+            "Bouki returned tired and dusty, with nothing but sore paws to show.",
+            "'Thinking can be faster than running,' the king declared with a warm smile."
+          ]
+        }
+      }
+    ]
+  }
+}
