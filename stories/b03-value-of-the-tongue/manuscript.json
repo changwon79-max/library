@@ -1,0 +1,194 @@
+{
+  "story": {
+    "id": "value-of-the-tongue",
+    "title": "The Value of the Tongue",
+    "moral": "Words have great power, so choose them with care.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "king",
+        "servant",
+        "tongue",
+        "words"
+      ],
+      "easy": [
+        "king",
+        "servant",
+        "tongue",
+        "words",
+        "dish"
+      ],
+      "middle1": [
+        "king",
+        "servant",
+        "tongue",
+        "dish",
+        "best",
+        "worst",
+        "kind",
+        "hurt"
+      ],
+      "middle2": [
+        "king",
+        "servant",
+        "palace",
+        "cook",
+        "dish",
+        "tongue",
+        "best",
+        "worst",
+        "kind",
+        "hurt"
+      ]
+    },
+    "actors": [
+      "king",
+      "servant"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A king and his servant live together in a grand palace.",
+        "sentences": {
+          "starter": [
+            "A king lives in a big palace.",
+            "His servant helps him."
+          ],
+          "easy": [
+            "A king lived in a grand palace.",
+            "His clever servant cooked for him."
+          ],
+          "middle1": [
+            "Long ago, a king lived in a grand palace.",
+            "His servant cooked every meal for him.",
+            "The king trusted his clever servant."
+          ],
+          "middle2": [
+            "Long ago, a wise king and his faithful servant lived together in a grand palace with shining towers.",
+            "The servant cooked every meal, and the king trusted him completely."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The king asks his servant to cook a dish from the best part of an animal.",
+        "sentences": {
+          "starter": [
+            "'Cook the best part,' says the king."
+          ],
+          "easy": [
+            "One day, the king wanted a special dish.",
+            "'Use the best part of an animal,' he said."
+          ],
+          "middle1": [
+            "One morning, the king wanted a special dish.",
+            "'Cook a dish from the best part of an animal,' he said.",
+            "The servant bowed and went to the kitchen."
+          ],
+          "middle2": [
+            "One morning the king called his servant and said, 'Cook me a dish from the best part of an animal.'",
+            "The servant bowed and went to the market to choose carefully."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The servant serves a dish made of tongues, and the king is surprised.",
+        "sentences": {
+          "starter": [
+            "The servant brings tongues.",
+            "The king is surprised."
+          ],
+          "easy": [
+            "The servant cooked all morning, and the king expected a fine dish.",
+            "But he saw tongues instead."
+          ],
+          "middle1": [
+            "At dinner, the servant brought in a silver dish.",
+            "The king lifted the lid and saw tongues.",
+            "He stared at the strange dish in surprise."
+          ],
+          "middle2": [
+            "At dinner, the servant placed a steaming dish before the king, who lifted the silver lid and gasped.",
+            "'Tongues!' cried the king.",
+            "'You have cooked me a plate of tongues!'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The servant explains that the tongue is the best part because it speaks kind words.",
+        "sentences": {
+          "starter": [
+            "'Why tongues?' asks the king.",
+            "'The tongue speaks kind words,' says the servant."
+          ],
+          "easy": [
+            "'Why tongues?' asked the king.",
+            "'Because the tongue speaks kind words,' said the servant.",
+            "'Kind words make people happy.'"
+          ],
+          "middle1": [
+            "'Why tongues?' asked the king.",
+            "'The tongue is the best part,' said the servant.",
+            "'It speaks kind words, and kind words make people happy.'"
+          ],
+          "middle2": [
+            "The servant smiled and explained, 'The tongue is the best part, Your Majesty, because it can speak kind words.'",
+            "'A gentle tongue can comfort a sad heart and make a friend smile.'",
+            "The king nodded slowly, pleased by the clever answer."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The next day, the king asks the servant to cook the worst part of an animal.",
+        "sentences": {
+          "starter": [
+            "The next day, the king asks again.",
+            "'Cook the worst part,' he says."
+          ],
+          "easy": [
+            "The next day, the king asked for a new dish.",
+            "'Cook the worst part this time,' he said."
+          ],
+          "middle1": [
+            "The next day, the king asked for another dish.",
+            "'This time, cook the worst part of an animal,' he said.",
+            "He waited to see what the servant would bring."
+          ],
+          "middle2": [
+            "The next day, the king asked for a dish from the worst part of an animal.",
+            "He wondered what the clever servant would bring this time."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The servant serves tongues again and explains that bad words hurt, so the king finally understands.",
+        "sentences": {
+          "starter": [
+            "The servant brings tongues again.",
+            "'Bad words hurt,' he says."
+          ],
+          "easy": [
+            "Again, the servant brought tongues.",
+            "'Bad words hurt people, so choose them with care,' he said.",
+            "The king smiled, because now he understood."
+          ],
+          "middle1": [
+            "Again, the servant brought in tongues.",
+            "'Bad words hurt people,' said the servant.",
+            "The king smiled, because now he understood."
+          ],
+          "middle2": [
+            "To his astonishment, the servant carried in tongues again, arranged neatly on the same silver plate.",
+            "'Why, they are tongues once more!' exclaimed the king, frowning at the puzzling sight.",
+            "'The tongue is also the worst part,' said the servant softly, 'because cruel words can hurt people deeply.'",
+            "From that day on, the king chose his own words with great care."
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "story": {
+    "id": "woodcutter-and-trees",
+    "title": "The Woodcutter and the Trees",
+    "moral": "Do not give your enemy the means to harm you.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "axe",
+        "trees",
+        "wood",
+        "forest"
+      ],
+      "easy": [
+        "axe",
+        "trees",
+        "branch",
+        "wood",
+        "forest",
+        "cut"
+      ],
+      "middle1": [
+        "axe",
+        "forest",
+        "branch",
+        "handle",
+        "help",
+        "cut",
+        "tall"
+      ],
+      "middle2": [
+        "axe",
+        "branch",
+        "forest",
+        "handle",
+        "sharp",
+        "tall",
+        "broken",
+        "help",
+        "cut"
+      ]
+    },
+    "actors": [
+      "woodcutter",
+      "trees"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A woodcutter walks into the forest with his broken axe.",
+        "sentences": {
+          "starter": [
+            "A woodcutter walks into the forest.",
+            "His axe handle is broken."
+          ],
+          "easy": [
+            "One day, a woodcutter walked into the forest.",
+            "His axe handle was broken, so he could not chop."
+          ],
+          "middle1": [
+            "One cold morning, a woodcutter walked into the forest.",
+            "His old axe was broken, and he felt sad.",
+            "He hoped to chop wood for his warm fire."
+          ],
+          "middle2": [
+            "One morning a woodcutter walked into the green forest with his broken axe on his shoulder.",
+            "The sharp metal head swung loose because the wooden handle had snapped in two.",
+            "He searched the tall trees, hoping they might help a poor man in need."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The woodcutter asks the tall trees for a small branch.",
+        "sentences": {
+          "starter": [
+            "He asks the trees for help.",
+            "'Please give me one branch.'"
+          ],
+          "easy": [
+            "He spoke to the tall trees.",
+            "'Please give me one small branch, because I need a new handle.'"
+          ],
+          "middle1": [
+            "He spoke to the tall trees.",
+            "'Please give me one small branch,' he said kindly."
+          ],
+          "middle2": [
+            "'Please, kind trees,' he called, 'may I take one small branch to mend my axe?'",
+            "The tall trees whispered together and wondered what harm one little branch could do."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The kind trees give the woodcutter a branch.",
+        "sentences": {
+          "starter": [
+            "The trees give him a branch."
+          ],
+          "easy": [
+            "The trees were kind, so they gave him a branch.",
+            "But they did not think it was dangerous."
+          ],
+          "middle1": [
+            "The trees whispered together and agreed.",
+            "'We are happy to help you,' they said."
+          ],
+          "middle2": [
+            "The kind trees agreed at once and let him take a strong straight branch.",
+            "'Take it with our blessing,' they said, feeling proud of their generous gift."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The woodcutter makes a new handle and fixes his axe.",
+        "sentences": {
+          "starter": [
+            "He makes a new handle.",
+            "His axe is strong again."
+          ],
+          "easy": [
+            "The woodcutter made a new handle and fixed his axe.",
+            "Now the axe was strong again."
+          ],
+          "middle1": [
+            "The woodcutter made a new handle from the branch.",
+            "He worked carefully until it sat just right.",
+            "Soon his strong axe was fixed and ready."
+          ],
+          "middle2": [
+            "The woodcutter shaped the branch into a smooth new handle and fixed it to his axe.",
+            "Soon the sharp blade stood firm and ready, and the woodcutter smiled a wicked smile."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The woodcutter cuts down the trees one by one.",
+        "sentences": {
+          "starter": [
+            "The woodcutter cuts down the trees.",
+            "One by one, they fall."
+          ],
+          "easy": [
+            "Then he cut down the trees, one by one.",
+            "He chopped all day, and many trees fell."
+          ],
+          "middle1": [
+            "Then he began to cut the trees down, one by one.",
+            "The tall trunks fell to the ground.",
+            "The forest grew quiet and bare."
+          ],
+          "middle2": [
+            "He lifted his mended axe and began to cut down the trees one by one.",
+            "Crash after crash rang through the forest as the tall trunks fell to the ground."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The trees cry out that they helped to destroy themselves.",
+        "sentences": {
+          "starter": [
+            "'We gave him the wood!' cry the trees."
+          ],
+          "easy": [
+            "'We gave him the wood,' the trees cried.",
+            "'Because of that, he could destroy us.'"
+          ],
+          "middle1": [
+            "The trees cried out with sorrow.",
+            "'We gave him the branch, and so we helped to destroy ourselves!'"
+          ],
+          "middle2": [
+            "'We are lost!' the trees cried out in sorrow.",
+            "'We gave the woodcutter the very branch that made the axe which destroys us now.'",
+            "The trees wept, for they had helped to bring about their own destruction."
+          ]
+        }
+      }
+    ]
+  }
+}

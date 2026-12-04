@@ -1,0 +1,195 @@
+{
+  "story": {
+    "id": "lions-share",
+    "title": "The Lion's Share",
+    "moral": "Do not go hunting with those stronger than you.",
+    "interactionLevel": 2,
+    "targetWords": {
+      "starter": [
+        "lion",
+        "fox",
+        "share",
+        "big"
+      ],
+      "easy": [
+        "lion",
+        "fox",
+        "share",
+        "meat",
+        "angry"
+      ],
+      "middle1": [
+        "forest",
+        "hunting",
+        "share",
+        "divide",
+        "angry",
+        "clever",
+        "learnt",
+        "strong"
+      ],
+      "middle2": [
+        "forest",
+        "hunting",
+        "share",
+        "divide",
+        "equal",
+        "angry",
+        "clever",
+        "learnt",
+        "strong",
+        "proud"
+      ]
+    },
+    "actors": [
+      "lion",
+      "fox",
+      "wolf"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A lion, a fox and a wolf set off together to hunt in the forest.",
+        "sentences": {
+          "starter": [
+            "The lion, fox and wolf go hunting."
+          ],
+          "easy": [
+            "A lion, a fox and a wolf go hunting together.",
+            "They are hungry, so they look for a deer."
+          ],
+          "middle1": [
+            "One morning, a lion, a fox and a wolf went hunting in the forest.",
+            "'We will hunt together,' said the lion.",
+            "The strong lion led the way."
+          ],
+          "middle2": [
+            "Early one morning, a lion, a fox and a wolf set off hunting in the deep green forest.",
+            "'I am the strongest, so I will lead,' announced the lion, and the others agreed at once.",
+            "The fox and the wolf, who were both rather nervous, followed the strong lion into the trees."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The three hunters spot and catch a large deer.",
+        "sentences": {
+          "starter": [
+            "They see a big deer.",
+            "They catch the deer."
+          ],
+          "easy": [
+            "Soon they see a big deer.",
+            "They chase it, and they catch it."
+          ],
+          "middle1": [
+            "Soon they saw a large deer.",
+            "The three hunters caught it quickly.",
+            "'What a fine meal!' cried the lion."
+          ],
+          "middle2": [
+            "Before long, they spotted a large deer grazing in a sunny clearing, and the three hunters crept closer.",
+            "Working together, they caught it, and the proud lion declared that it was a splendid catch."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The lion orders the wolf to divide the deer into three shares.",
+        "sentences": {
+          "starter": [
+            "The lion says, 'Share the meat.'",
+            "The wolf makes three little piles."
+          ],
+          "easy": [
+            "The lion says, 'Wolf, share the meat into three parts.'",
+            "The wolf makes three equal piles, one for each of them."
+          ],
+          "middle1": [
+            "'Wolf, divide the deer into three shares,' ordered the lion.",
+            "The wolf made three equal parts.",
+            "'One share for each of us,' he said."
+          ],
+          "middle2": [
+            "When the deer lay ready, the lion ordered the wolf to divide it into three shares.",
+            "'One share for each hunter,' said the wolf, who made three equal piles on the grass."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The angry lion claims all the meat and the wolf disappears.",
+        "sentences": {
+          "starter": [
+            "The lion is very angry.",
+            "The wolf is gone."
+          ],
+          "easy": [
+            "The lion looks at the piles and grows angry.",
+            "He wants all the meat for himself.",
+            "The wolf is gone, and nobody sees him again."
+          ],
+          "middle1": [
+            "The lion grew very angry.",
+            "'That is my share, my share and my share again!' he roared.",
+            "The wolf disappeared and was never seen again."
+          ],
+          "middle2": [
+            "The angry lion stared at the equal piles and then rose slowly to his feet.",
+            "'This is my share because I am strongest, and this and this are mine too!' he roared.",
+            "The wolf disappeared into the forest so quickly that nobody ever saw him again."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The fox divides the meat, keeping almost everything for the lion.",
+        "sentences": {
+          "starter": [
+            "The fox makes a big pile.",
+            "It is all for the lion."
+          ],
+          "easy": [
+            "Now the lion asks the fox to share the meat.",
+            "The fox makes one huge pile for the lion.",
+            "For herself she keeps only a tiny piece."
+          ],
+          "middle1": [
+            "'Fox, you divide the meat now,' said the lion.",
+            "The clever fox put almost everything in one pile.",
+            "'This big share is yours, and the small one is mine.'"
+          ],
+          "middle2": [
+            "Then the lion turned to the clever fox and told her to divide the meat.",
+            "The fox pushed almost all the meat into one enormous pile and kept only a tiny bone for herself.",
+            "'This huge share is for you, sire,' she said, 'and the little one is mine.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The lion asks the fox who taught her, and she answers that she learnt from the wolf.",
+        "sentences": {
+          "starter": [
+            "The lion asks, 'Who teaches you?'",
+            "'The wolf teaches me,' says the fox."
+          ],
+          "easy": [
+            "'Who taught you to share so well?' asks the lion.",
+            "'I learnt it from the wolf,' says the fox."
+          ],
+          "middle1": [
+            "'Who taught you to share so well?' asked the lion.",
+            "'I learnt it from the wolf,' replied the fox.",
+            "After that, the fox never hunted with the lion again."
+          ],
+          "middle2": [
+            "The lion, greatly pleased by this, asked who had taught her to divide so wisely.",
+            "'I learnt it from the wolf,' answered the clever fox with a small, sad smile.",
+            "After that day, the fox was careful never to go hunting with anyone stronger than herself."
+          ]
+        }
+      }
+    ]
+  }
+}
