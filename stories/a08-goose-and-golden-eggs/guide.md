@@ -3,105 +3,128 @@
 *교훈: Greed can make you lose everything. · Interaction Level: 2 · 장면 6개 · 기준: manuscript.json (Int1 문장)*
 
 ## 캐릭터 시트
-- goose — 외형: 흰색 거위 · 포즈: idle, lay-egg, sleep, walk
-- farmer — 외형: 소박한 옷차림의 농부 · 포즈: idle, hold-egg, greedy, sad, walk
+- goose — 외형: 흰색 거위 · 포즈: idle, lay-egg, sleep, scared
+- farmer — 외형: 소박한 옷차림의 농부 · 포즈: idle, hold-egg, greedy, sad, walk, happy
 
-## s1 — A farmer finds a white goose in his garden and takes it home.
-- 배경: A farmer finds a white goose in his garden and takes it home.
+## 사물 시트
+- golden-egg — 상태: laid → held → sold
+- coin — 상태: paid → carried
+
+## s1 — The goose arrives
+- 배경: bg-01
 - 등장: farmer idle [0.3, 0.7]; goose idle [0.6, 0.7]
-- 카메라: k1 zoom-in goose 1.3x 1500ms
+- 카메라: k1 zoom-in goose 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter farmer from left, pose idle
   - c2: enter goose from right, pose idle
-  - c3: move farmer towards goose, pose idle
-  - c4: emphasise farmer happy
-  - c5: pose goose sleep
-  - c6: fx warm light
+  - c3: move farmer to [0.5, 0.7], pose idle
+  - c4: pose goose sleep
+  - c5: fx warm light
 - 문장 (Int1):
   1. "One morning a farmer found a white goose in his garden." — c1, c2, k1
-  2. "'What a lovely goose,' he said, and took her home." — c3, c4
-  3. "He gave her corn and a warm place to sleep." — c5, c6
+  2. "'What a lovely goose,' he said, and took her home." — c3
+  3. "He gave her corn and a warm place to sleep." — c4, c5
+- Starter 연결: 1→c1, c2 · 2→c3
+- Easy 연결: 1→c1, c2 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2, c3 · 3→c4
 
-## s2 — The next morning the goose lays a shiny golden egg.
-- 배경: The next morning the goose lays a shiny golden egg.
-- 등장: goose lay-egg [0.4, 0.7]; farmer idle [0.6, 0.7]
+## s2 — The golden egg
+- 배경: bg-02
+- 등장: goose lay-egg [0.4, 0.7]; farmer hold-egg [0.6, 0.7]
 - 카메라: k1 focus farmer 1.2x 1000ms
 - 연출:
   - c1: pose goose lay-egg
-  - c2: enter farmer from left, pose idle
-  - c3: pose farmer hold-egg
-  - c4: emphasise farmer joy
-  - c5: move farmer hold-egg up
+  - c2: pose golden-egg laid
+  - c3: enter farmer from left, pose idle
+  - c4: pose farmer hold-egg
+  - c5: pose golden-egg held
+  - c6: pose farmer happy
 - 문장 (Int1):
-  1. "The next morning the farmer found a shiny golden egg." — c1, c2
-  2. "'A golden egg!' he shouted with joy." — c3, c4
-  3. "He held it up to the morning light." — c5, k1
+  1. "The next morning the farmer found a shiny golden egg." — c1, c2, c3
+  2. "'A golden egg!' he shouted with joy." — c6, k1
+  3. "He held it up to the morning light." — c4, c5
+- Starter 연결: 1→c1, c2 · 2→c6
+- Easy 연결: 1→c1, c2 · 2→c6, k1
+- Int2 연결: 1→c1, c3 · 2→c6 · 3→c4, c5
 
-## s3 — The farmer sells the egg at the market and feels rich.
-- 배경: The farmer sells the egg at the market and feels rich.
+## s3 — Market day
+- 배경: bg-03
 - 등장: farmer walk [0.5, 0.7]
-- 카메라: k1 pan market 1.0x 2000ms
 - 연출:
   - c1: enter farmer from left, pose walk
-  - c2: pose farmer hold-egg
-  - c3: emphasise farmer happy
-  - c4: move farmer to right
+  - c2: move golden-egg to [0.8, 0.7], pose sold
+  - c3: pose coin paid
+  - c4: pose farmer happy
+  - c5: move farmer to [0.7, 0.7], pose walk
+  - c6: move coin to [0.6, 0.8], pose carried
 - 문장 (Int1):
-  1. "He sold the egg at the busy market for many coins." — c1, c2, k1
-  2. "'I feel rich!' he laughed on the way home." — c3, c4
+  1. "He sold the egg at the busy market for many coins." — c1, c2, c3
+  2. "'I feel rich!' he laughed on the way home." — c4, c5, c6
+- Starter 연결: 1→c2, c3 · 2→c4
+- Easy 연결: 1→c1, c2 · 2→c4, c5
+- Int2 연결: 1→c2, c3 · 2→c4 · 3→c5, c6
 
-## s4 — The goose lays one egg each day, but the farmer wants more.
-- 배경: The goose lays one egg each day, but the farmer wants more.
+## s4 — One egg a day
+- 배경: bg-02
 - 등장: goose lay-egg [0.4, 0.7]; farmer greedy [0.6, 0.7]
-- 카메라: k1 zoom-in farmer 1.3x 1500ms
+- 카메라: k1 zoom-in farmer 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose goose lay-egg
-  - c2: pose farmer greedy
-  - c3: emphasise farmer greedy
-  - c4: pose farmer idle
+  - c2: pose golden-egg laid
+  - c3: pose farmer greedy
+  - c4: emphasise farmer greedy
 - 문장 (Int1):
-  1. "Each day the goose laid one more golden egg." — c1
-  2. "But the farmer grew greedy and wanted more gold." — c2, k1
-  3. "'Why only one egg each day?' he grumbled." — c3, c4
+  1. "Each day the goose laid one more golden egg." — c1, c2
+  2. "But the farmer grew greedy and wanted more gold." — c3, k1
+  3. "'Why only one egg each day?' he grumbled." — c4
+- Starter 연결: 1→c1 · 2→c3
+- Easy 연결: 1→c1, c2 · 2→c3
+- Int2 연결: 1→c1, c2 · 2→c3 · 3→c4, k1
 
-## s5 — The farmer looks inside the goose for all the gold.
-- 배경: The farmer looks inside the goose for all the gold.
-- 등장: farmer greedy [0.4, 0.7]; goose idle [0.6, 0.7]
+## s5 — The dark plan
+- 배경: bg-02
+- 등장: farmer greedy [0.4, 0.7]; goose scared [0.6, 0.7]
 - 카메라: k1 focus goose 1.2x 1000ms
 - 연출:
   - c1: pose farmer greedy
-  - c2: move farmer to goose, pose idle
-  - c3: emphasise goose react scared
-  - c4: pose farmer sad
+  - c2: move farmer to [0.55, 0.7], pose greedy
+  - c3: react goose scared
+  - c4: fx barn light dims and the scene fades to dark
 - 문장 (Int1):
   1. "'Perhaps all the gold is hiding inside her,' he thought." — c1, k1
-  2. "So he made a plan to look inside the goose." — c2, c3
+  2. "So he made a plan to look inside the goose." — c2, c3, c4
+- Starter 연결: 1→c1 · 2→c2, c3
+- Easy 연결: 1→c1 · 2→c2, c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3, c4
 
-## s6 — The farmer finds nothing and has lost his wonderful goose.
-- 배경: The farmer finds nothing and has lost his wonderful goose.
-- 등장: farmer sad [0.5, 0.7]
-- 카메라: k1 zoom-out farmer 1.0x 2000ms
+## s6 — Nothing left
+- 배경: bg-02
+- 등장: farmer sad [0.5, 0.7]; goose idle [0.6, 0.7]
+- 카메라: k1 zoom-out farmer 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose farmer sad
-  - c2: emphasise farmer sad
-  - c3: fx sad sound
+  - c2: exit goose to fade
+  - c3: fx soft sad sound
 - 문장 (Int1):
   1. "But he found nothing inside, not one piece of gold." — c1
-  2. "Now no golden eggs would ever come again." — c2
-  3. "The farmer had lost his wonderful goose forever." — c2, c3, k1
+  2. "Now no golden eggs would ever come again." — c1, c3
+  3. "The farmer had lost his wonderful goose forever." — c2, k1
+- Starter 연결: 1→c1 · 2→c2
+- Easy 연결: 1→c1 · 2→c1 · 3→c2, k1
+- Int2 연결: 1→c1 · 2→c1, c3 · 3→c2, k1
 
 ## 인터랙션 (3–6개, 전부 건너뛰기 가능)
 - i1: predict, after s2 — 'What will the farmer do with the golden egg?' · 선택지: Sell it, Keep it, Give it away · 정답: Sell it · 힌트: He goes to the market.
-- i2: tap, after s3 — 'Tap the farmer to see his happy dance.' · 반응: farmer react happy dance
-- i3: predict, after s4 — 'Will the farmer be patient?' · 선택지: Yes, No · 정답: No · 힌트: He grows greedy.
-- i4: quiz, after s5 — 'What does the farmer find inside the goose?' · 선택지: Gold, Nothing, More eggs · 정답: Nothing · 힌트: The goose is not made of gold.
+- i2: tap, after s3 — 'Tap the farmer to see his happy dance.' · 대상: farmer · 반응: happy react
+- i3: tap, after s4 — 'Tap the farmer to see his greedy look.' · 대상: farmer · 반응: greedy react
+- i4: quiz, after s6 — 'What did the farmer find inside the goose?' · 선택지: Gold, Nothing, More eggs · 정답: Nothing · 힌트: The goose is not made of gold.
 
 ## 오디오
 - 내레이션: 영국식 영어, 따뜻하고 명확한 목소리
 - 효과음: s2 알 낳는 소리, s3 시장 소리, s6 슬픈 소리
 
 ## 일러스트 명세
-- 배경 (6장): bg-01 garden; bg-02 nest; bg-03 market; bg-04 home; bg-05 home examining; bg-06 empty home
-- 인물 포즈: goose idle, lay-egg, sleep, walk; farmer idle, hold-egg, greedy, sad, walk
-- 핵심 사물 (3–5개): golden egg; corn; coins; market stall; nest
-- 총 파일 수: 20개 (상한 24개)
+- 배경 (3장): bg-01 sunny garden; bg-02 warm little barn; bg-03 busy market
+- 인물 포즈: goose idle, lay-egg, sleep, scared; farmer idle, hold-egg, greedy, sad, walk, happy
+- 핵심 사물: golden-egg laid; golden-egg held; golden-egg sold; coin paid; coin carried
+- 총 파일 수: 18개 (상한 24개)
