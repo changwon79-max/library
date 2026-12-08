@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Storybooks · Amen Christian School Library</title>
+  <meta name="description" content="Illustrated storybooks with moving characters, read-aloud and little questions. Works offline once opened.">
+  <meta name="theme-color" content="#172554">
+  <link rel="icon" href="../icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="storybook.css?v=0.1.0">
+</head>
+<body class="sbk">
+  <a class="sbk-skip" href="#app">Skip to the story</a>
+  <header class="sbk-top">
+    <a class="sbk-home" href="../" aria-label="Back to the library">
+      <span aria-hidden="true">📚</span><span class="sbk-home-t">Library</span>
+    </a>
+    <h1 class="sbk-title" id="sbkTitle">Storybooks</h1>
+    <div class="sbk-tools">
+      <button type="button" class="sbk-tool" id="btnVoice" aria-pressed="false" title="Read to me">
+        <span aria-hidden="true">🔊</span><span class="sbk-tool-t">Read to me</span>
+      </button>
+      <button type="button" class="sbk-tool" id="btnMotion" aria-pressed="false" title="Calm mode: less movement">
+        <span aria-hidden="true">🌿</span><span class="sbk-tool-t">Calm</span>
+      </button>
+      <button type="button" class="sbk-tool" id="btnFull" title="Full screen">
+        <span aria-hidden="true">⛶</span><span class="sbk-tool-t">Full screen</span>
+      </button>
+    </div>
+  </header>
+  <main id="app" tabindex="-1">
+    <p class="sbk-loading">Opening the books…</p>
+  </main>
+  <noscript><p class="sbk-loading">Storybooks need JavaScript. Please turn it on.</p></noscript>
+  <script src="storybook.js?v=0.1.0"></script>
+</body>
+</html>

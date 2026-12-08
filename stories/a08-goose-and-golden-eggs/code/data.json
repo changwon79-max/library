@@ -1,0 +1,1014 @@
+{
+ "id": "goose-and-golden-eggs",
+ "folder": "a08-goose-and-golden-eggs",
+ "title": "The Goose and the Golden Eggs",
+ "moral": "Greed can make you lose everything.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [
+   "goose",
+   "golden",
+   "egg",
+   "farmer"
+  ],
+  "easy": [
+   "goose",
+   "golden",
+   "egg",
+   "farmer",
+   "gold",
+   "money"
+  ],
+  "middle1": [
+   "goose",
+   "golden",
+   "egg",
+   "gold",
+   "market",
+   "rich",
+   "greedy",
+   "morning"
+  ],
+  "middle2": [
+   "farmer",
+   "goose",
+   "golden",
+   "egg",
+   "morning",
+   "market",
+   "gold",
+   "rich",
+   "treasure",
+   "everything"
+  ]
+ },
+ "actors": {
+  "goose": {
+   "label": "goose",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "goose_idle.webp",
+     "w": 303,
+     "h": 640
+    },
+    "lay-egg": {
+     "file": "goose_lay-egg.webp",
+     "w": 475,
+     "h": 512
+    },
+    "sleep": {
+     "file": "goose_sleep.webp",
+     "w": 640,
+     "h": 438
+    },
+    "scared": {
+     "file": "goose_scared.webp",
+     "w": 482,
+     "h": 640
+    }
+   }
+  },
+  "farmer": {
+   "label": "farmer",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "farmer_idle.webp",
+     "w": 285,
+     "h": 640
+    },
+    "hold-egg": {
+     "file": "farmer_hold-egg.webp",
+     "w": 307,
+     "h": 640
+    },
+    "greedy": {
+     "file": "farmer_greedy.webp",
+     "w": 374,
+     "h": 640
+    },
+    "sad": {
+     "file": "farmer_sad.webp",
+     "w": 345,
+     "h": 640
+    },
+    "walk": {
+     "file": "farmer_walk.webp",
+     "w": 385,
+     "h": 640
+    },
+    "happy": {
+     "file": "farmer_happy.webp",
+     "w": 456,
+     "h": 640
+    }
+   }
+  },
+  "golden-egg": {
+   "label": "golden-egg",
+   "kind": "object",
+   "poses": {
+    "laid": {
+     "file": "golden-egg_laid.webp",
+     "w": 512,
+     "h": 349
+    },
+    "held": {
+     "file": "golden-egg_held.webp",
+     "w": 550,
+     "h": 567
+    },
+    "sold": {
+     "file": "golden-egg_sold.webp",
+     "w": 640,
+     "h": 517
+    }
+   }
+  },
+  "coin": {
+   "label": "coin",
+   "kind": "object",
+   "poses": {
+    "paid": {
+     "file": "coin_paid.webp",
+     "w": 640,
+     "h": 318
+    },
+    "carried": {
+     "file": "coin_carried.webp",
+     "w": 640,
+     "h": 580
+    }
+   }
+  }
+ },
+ "backgrounds": {
+  "bg-01": {
+   "file": "bg-01.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "bg-02": {
+   "file": "bg-02.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "bg-03": {
+   "file": "bg-03.webp",
+   "w": 1280,
+   "h": 853
+  }
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "The goose arrives",
+   "stage": [
+    {
+     "actor": "farmer",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "actor": "goose",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "farmer",
+     "from": "left",
+     "pose": "idle"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "goose",
+     "from": "right",
+     "pose": "idle"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "farmer",
+     "to": [
+      0.5,
+      0.7
+     ],
+     "pose": "idle"
+    },
+    "c4": {
+     "do": "pose",
+     "actor": "goose",
+     "pose": "sleep"
+    },
+    "c5": {
+     "do": "fx",
+     "text": "warm light"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "goose",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A farmer finds a white goose.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He takes it home.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "One day a poor farmer finds a white goose in his garden.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He takes it home because he likes birds.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "One morning a farmer found a white goose in his garden.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ]
+     },
+     {
+      "text": "'What a lovely goose,' he said, and took her home.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "He gave her corn and a warm place to sleep.",
+      "cues": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "Early one morning, a farmer found a big white goose standing quietly in his garden.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "'Where did you come from?' he wondered, leading the gentle bird towards his warm little barn.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "'You look hungry and tired,' he said kindly, 'so you may stay with me tonight.'",
+      "cues": [
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s2",
+   "title": "The golden egg",
+   "stage": [
+    {
+     "actor": "goose",
+     "pose": "lay-egg",
+     "at": [
+      0.4,
+      0.7
+     ]
+    },
+    {
+     "actor": "farmer",
+     "pose": "hold-egg",
+     "at": [
+      0.6,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "goose",
+     "pose": "lay-egg"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "golden-egg",
+     "pose": "laid"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "farmer",
+     "from": "left",
+     "pose": "idle"
+    },
+    "c4": {
+     "do": "pose",
+     "actor": "farmer",
+     "pose": "hold-egg"
+    },
+    "c5": {
+     "do": "pose",
+     "actor": "golden-egg",
+     "pose": "held"
+    },
+    "c6": {
+     "do": "pose",
+     "actor": "farmer",
+     "pose": "happy"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "focus",
+     "focus": "farmer",
+     "to": 1.2,
+     "ms": 1000
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The goose lays a golden egg.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "'A golden egg!' says the farmer.",
+      "cues": [
+       "c6"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The next morning the goose lays a golden egg.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "'A golden egg!' says the farmer.",
+      "cues": [
+       "c6",
+       "k1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The next morning the farmer found a shiny golden egg.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "'A golden egg!' he shouted with joy.",
+      "cues": [
+       "c6",
+       "k1"
+      ]
+     },
+     {
+      "text": "He held it up to the morning light.",
+      "cues": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The next morning, the farmer hurried to the barn and stopped in complete surprise.",
+      "cues": [
+       "c1",
+       "c3"
+      ]
+     },
+     {
+      "text": "Beside the sleepy goose lay a large egg that shone like the sun itself.",
+      "cues": [
+       "c6"
+      ]
+     },
+     {
+      "text": "'A golden egg!' he cried. 'Nothing so beautiful has ever shone in my barn!'",
+      "cues": [
+       "c4",
+       "c5"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s3",
+   "title": "Market day",
+   "stage": [
+    {
+     "actor": "farmer",
+     "pose": "walk",
+     "at": [
+      0.5,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "farmer",
+     "from": "left",
+     "pose": "walk"
+    },
+    "c2": {
+     "do": "move",
+     "actor": "golden-egg",
+     "to": [
+      0.8,
+      0.7
+     ],
+     "pose": "sold"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "coin",
+     "pose": "paid"
+    },
+    "c4": {
+     "do": "pose",
+     "actor": "farmer",
+     "pose": "happy"
+    },
+    "c5": {
+     "do": "move",
+     "actor": "farmer",
+     "to": [
+      0.7,
+      0.7
+     ],
+     "pose": "walk"
+    },
+    "c6": {
+     "do": "move",
+     "actor": "coin",
+     "to": [
+      0.6,
+      0.8
+     ],
+     "pose": "carried"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "He sells the egg.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "He is very happy.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "He sells the egg and gets lots of money.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He buys bread and a warm coat.",
+      "cues": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "He sold the egg at the busy market for many coins.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "'I feel rich!' he laughed on the way home.",
+      "cues": [
+       "c4",
+       "c5",
+       "c6"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "At the busy market, a jeweller paid him a bag of shining gold coins.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "He bought a warm coat, new boots and a big box of biscuits.",
+      "cues": [
+       "c4"
+      ]
+     },
+     {
+      "text": "'I feel wonderfully rich,' he laughed, walking home along the dusty lane.",
+      "cues": [
+       "c5",
+       "c6"
+      ]
+     }
+    ]
+   },
+   "background": "bg-03"
+  },
+  {
+   "id": "s4",
+   "title": "One egg a day",
+   "stage": [
+    {
+     "actor": "goose",
+     "pose": "lay-egg",
+     "at": [
+      0.4,
+      0.7
+     ]
+    },
+    {
+     "actor": "farmer",
+     "pose": "greedy",
+     "at": [
+      0.6,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "goose",
+     "pose": "lay-egg"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "golden-egg",
+     "pose": "laid"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "farmer",
+     "pose": "greedy"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "farmer",
+     "pose": "greedy"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "farmer",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The goose lays one egg each day.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The farmer wants more.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "Every day the goose lays one more egg.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "But the farmer wants all the gold at once.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "Each day the goose laid one more golden egg.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "But the farmer grew greedy and wanted more gold.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     },
+     {
+      "text": "'Why only one egg each day?' he grumbled.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "Day after day, the goose laid one golden egg, and the farmer grew richer.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "But soon one egg each morning did not seem enough for his greedy heart.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "'If she lays one golden egg each day, she must carry lots of gold inside,' he thought.",
+      "cues": [
+       "c4",
+       "k1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s5",
+   "title": "The dark plan",
+   "stage": [
+    {
+     "actor": "farmer",
+     "pose": "greedy",
+     "at": [
+      0.4,
+      0.7
+     ]
+    },
+    {
+     "actor": "goose",
+     "pose": "scared",
+     "at": [
+      0.6,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "farmer",
+     "pose": "greedy"
+    },
+    "c2": {
+     "do": "move",
+     "actor": "farmer",
+     "to": [
+      0.55,
+      0.7
+     ],
+     "pose": "greedy"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "goose",
+     "pose": "scared"
+    },
+    "c4": {
+     "do": "fx",
+     "text": "barn light dims and the scene fades to dark"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "focus",
+     "focus": "goose",
+     "to": 1.2,
+     "ms": 1000
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "He wants all the gold now.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He looks inside the goose.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "He looks inside the goose, but there is nothing there.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "There are no eggs and no gold.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "'Perhaps all the gold is hiding inside her,' he thought.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "So he made a plan to look inside the goose.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "One dark evening, the farmer decided to look inside the goose for hidden gold.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "'Give me your treasure now, not one egg at a time,' he told the frightened bird.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "But when he searched, there was not a single piece of gold inside.",
+      "cues": [
+       "c3",
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s6",
+   "title": "Nothing left",
+   "stage": [
+    {
+     "actor": "farmer",
+     "pose": "sad",
+     "at": [
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "actor": "goose",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "farmer",
+     "pose": "sad"
+    },
+    "c2": {
+     "do": "exit",
+     "actor": "goose",
+     "to": "fade"
+    },
+    "c3": {
+     "do": "fx",
+     "text": "soft sad sound"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-out",
+     "focus": "farmer",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2000
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "There are no eggs inside.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "Now he has no goose.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "Now he has no goose and no golden eggs.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He is sad because he was too greedy.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "Greed can make you lose everything.",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "But he found nothing inside, not one piece of gold.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "Now no golden eggs would ever come again.",
+      "cues": [
+       "c1",
+       "c3"
+      ]
+     },
+     {
+      "text": "The farmer had lost his wonderful goose forever.",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "There was no treasure at all, only feathers, and the wonderful goose was gone forever.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The farmer sat alone in the quiet barn while big tears rolled down his cheeks.",
+      "cues": [
+       "c1",
+       "c3"
+      ]
+     },
+     {
+      "text": "'I had a treasure,' he whispered, 'but my greed took everything away.'",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  }
+ ],
+ "interactions": [
+  {
+   "id": "i1",
+   "type": "predict",
+   "afterScene": "s2",
+   "prompt": "What will the farmer do with the golden egg?",
+   "options": [
+    "Sell it",
+    "Keep it",
+    "Give it away"
+   ],
+   "answer": 0,
+   "hint": "He goes to the market."
+  },
+  {
+   "id": "i2",
+   "type": "tap",
+   "afterScene": "s3",
+   "prompt": "Tap the farmer to see his happy dance.",
+   "target": "farmer",
+   "pose": "happy",
+   "reaction": "happy react"
+  },
+  {
+   "id": "i3",
+   "type": "tap",
+   "afterScene": "s4",
+   "prompt": "Tap the farmer to see his greedy look.",
+   "target": "farmer",
+   "pose": "greedy",
+   "reaction": "greedy react"
+  },
+  {
+   "id": "i4",
+   "type": "quiz",
+   "afterScene": "s6",
+   "prompt": "What did the farmer find inside the goose?",
+   "options": [
+    "Gold",
+    "Nothing",
+    "More eggs"
+   ],
+   "answer": 1,
+   "hint": "The goose is not made of gold."
+  }
+ ]
+}

@@ -1,0 +1,930 @@
+{
+ "id": "boy-who-cried-wolf",
+ "folder": "a02-boy-who-cried-wolf",
+ "title": "The Boy Who Cried Wolf",
+ "moral": "No one believes a liar, even when he tells the truth.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "easy": [
+   "boy",
+   "sheep",
+   "wolf",
+   "village",
+   "shout",
+   "help"
+  ],
+  "middle1": [
+   "boy",
+   "sheep",
+   "wolf",
+   "village",
+   "shout",
+   "laugh",
+   "help",
+   "lie"
+  ],
+  "middle2": [
+   "boy",
+   "sheep",
+   "wolf",
+   "village",
+   "shout",
+   "laugh",
+   "help",
+   "ignore",
+   "real",
+   "lie"
+  ],
+  "starter": [
+   "boy",
+   "sheep",
+   "wolf",
+   "help"
+  ]
+ },
+ "actors": {
+  "boy": {
+   "label": "boy",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "boy_idle.webp",
+     "w": 302,
+     "h": 640
+    },
+    "shout": {
+     "file": "boy_shout.webp",
+     "w": 338,
+     "h": 640
+    },
+    "laugh": {
+     "file": "boy_laugh.webp",
+     "w": 306,
+     "h": 640
+    },
+    "mischief": {
+     "file": "boy_mischief.webp",
+     "w": 250,
+     "h": 640
+    },
+    "weep": {
+     "file": "boy_weep.webp",
+     "w": 294,
+     "h": 640
+    }
+   }
+  },
+  "wolf": {
+   "label": "wolf",
+   "kind": "character",
+   "poses": {
+    "lurk": {
+     "file": "wolf_lurk.webp",
+     "w": 640,
+     "h": 451
+    },
+    "prowl": {
+     "file": "wolf_prowl.webp",
+     "w": 512,
+     "h": 385
+    }
+   }
+  },
+  "villagers": {
+   "label": "villagers",
+   "kind": "character",
+   "poses": {
+    "run": {
+     "file": "villagers_run.webp",
+     "w": 448,
+     "h": 287
+    },
+    "warn": {
+     "file": "villagers_warn.webp",
+     "w": 384,
+     "h": 330
+    }
+   }
+  },
+  "sheep": {
+   "label": "sheep",
+   "kind": "character",
+   "poses": {
+    "graze": {
+     "file": "sheep_graze.webp",
+     "w": 640,
+     "h": 249
+    },
+    "scatter": {
+     "file": "sheep_scatter.webp",
+     "w": 448,
+     "h": 279
+    }
+   }
+  }
+ },
+ "backgrounds": {
+  "bg-01": {
+   "file": "bg-01.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "bg-02": {
+   "file": "bg-02.webp",
+   "w": 1280,
+   "h": 853
+  }
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "The boy on the hill",
+   "stage": [
+    {
+     "actor": "boy",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "actor": "sheep",
+     "pose": "graze",
+     "at": [
+      0.6,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "boy",
+     "from": "left",
+     "pose": "idle"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "sheep",
+     "pose": "graze"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "boy",
+     "pose": "idle"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "boy",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The boy watches sheep on the hill.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He is bored.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The boy tended his sheep on the green hill.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He felt bored and wanted excitement.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The boy tended his sheep on the green hill each morning.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He whispered, 'I wish something would happen.'",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The quiet day made him restless.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "Each morning the boy led his flock of sheep across the rolling green hill, humming quietly.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He enjoyed the fresh air but felt a growing restlessness in his heart.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "One bright day he whispered, 'I wish something exciting would happen.'",
+      "cues": [
+       "c1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s2",
+   "title": "The false alarm",
+   "stage": [
+    {
+     "actor": "boy",
+     "pose": "shout",
+     "at": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "actor": "villagers",
+     "pose": "run",
+     "at": [
+      0.7,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "boy",
+     "pose": "shout"
+    },
+    "c2": {
+     "do": "fx",
+     "text": "shout echo down the hill"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "villagers",
+     "to": [
+      0.5,
+      0.7
+     ],
+     "pose": "run"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "pan",
+     "dir": "right",
+     "amount": 0.3,
+     "ms": 2500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "He shouts, 'Wolf! Wolf!'",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The people run up the hill.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "One day he shouted, 'Wolf!' to trick the village.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The villagers ran up because they heard the shout.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "One afternoon he shouted, 'Wolf!' to scare the village.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The villagers rushed up the hill because they heard the shout.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     },
+     {
+      "text": "They found no wolf and felt angry.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "One afternoon he shouted, 'Wolf!' at the top of his voice, hoping to startle the village.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The villagers, hearing the urgent shout, sprinted up the hill with tools in hand.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     },
+     {
+      "text": "They searched every bush but discovered no predator lurking nearby.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s3",
+   "title": "No wolf at all",
+   "stage": [
+    {
+     "actor": "boy",
+     "pose": "laugh",
+     "at": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "actor": "villagers",
+     "pose": "warn",
+     "at": [
+      0.7,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "boy",
+     "pose": "laugh"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "villagers",
+     "pose": "warn"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "boy",
+     "pose": "mischief"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "No wolf is there.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The boy laughs.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "They searched the hill but found no wolf.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The boy laughed and said it was a joke.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The boy laughed and said, 'It was only a joke.'",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The villagers warned him not to lie again.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "He promised but his eyes glittered with mischief.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The angry villagers warned him sternly, 'Do not lie again or we will not come.'",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "He nodded but his eyes sparkled with mischief, promising another trick.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "Days passed and the memory of the false alarm faded slowly.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s4",
+   "title": "The trick again",
+   "stage": [
+    {
+     "actor": "boy",
+     "pose": "shout",
+     "at": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "actor": "villagers",
+     "pose": "run",
+     "at": [
+      0.7,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "boy",
+     "pose": "shout"
+    },
+    "c2": {
+     "do": "move",
+     "actor": "villagers",
+     "to": [
+      0.5,
+      0.7
+     ],
+     "pose": "run"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "villagers",
+     "pose": "warn"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "The boy shouts 'Wolf!' again.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The people come again.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "Later he shouted, 'Wolf!' again for fun.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The villagers came again but saw nothing.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "Days later he shouted, 'Wolf!' again for fun.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The villagers came again but saw nothing.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "They muttered, 'He will never learn.'",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "Later he shouted, 'Wolf!' once more, enjoying the frantic rush of the villagers and his own laugh.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The villagers arrived again, breathless, only to find an empty pasture.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "They muttered, 'He will never learn,' and turned back in frustration.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s5",
+   "title": "A real wolf",
+   "stage": [
+    {
+     "actor": "wolf",
+     "pose": "lurk",
+     "at": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "actor": "boy",
+     "pose": "shout",
+     "at": [
+      0.7,
+      0.6
+     ]
+    },
+    {
+     "actor": "sheep",
+     "pose": "graze",
+     "at": [
+      0.5,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "wolf",
+     "from": "right",
+     "pose": "lurk"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "boy",
+     "pose": "shout"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "sheep",
+     "pose": "graze"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "wolf",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A real wolf comes to the sheep.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The boy shouts, 'Help!'",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "A real wolf appeared near the flock at dusk.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "The boy cried for help but nobody believed him.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "A real wolf appeared near the flock at dusk.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "The boy screamed, 'Help! The wolf is here!'",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "No one moved because they remembered his lies.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "At dusk a real wolf emerged from the shadows, its eyes gleaming near the flock.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "The boy screamed, 'Help! The wolf is here!' but his voice trembled.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The villagers heard the cry yet chose to ignore it, recalling his past lies.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s6",
+   "title": "The empty field",
+   "stage": [
+    {
+     "actor": "wolf",
+     "pose": "prowl",
+     "at": [
+      0.2,
+      0.7
+     ]
+    },
+    {
+     "actor": "sheep",
+     "pose": "scatter",
+     "at": [
+      0.8,
+      0.75
+     ]
+    },
+    {
+     "actor": "boy",
+     "pose": "weep",
+     "at": [
+      0.5,
+      0.6
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "move",
+     "actor": "wolf",
+     "to": [
+      0.3,
+      0.7
+     ],
+     "pose": "prowl"
+    },
+    "c2": {
+     "do": "move",
+     "actor": "sheep",
+     "to": [
+      0.9,
+      0.75
+     ],
+     "pose": "scatter"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "boy",
+     "pose": "weep"
+    },
+    "c4": {
+     "do": "fx",
+     "text": "distant bleating fades away"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "The wolf scares the sheep away.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The boy is sad now.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The wolf came to the field while the villagers ignored his cries.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The sheep were gone because the boy had lied before.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The wolf came to the field while the villagers ignored the cries.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The sheep were gone and the boy wept.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "He learned that no one believes a liar.",
+      "cues": [
+       "c3",
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The wolf came and scattered the flock while nobody came to help.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The sheep were gone, and the boy wept bitterly in the empty field.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "He finally understood that no one believes a liar, even when he tells the truth.",
+      "cues": [
+       "c3",
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  }
+ ],
+ "interactions": [
+  {
+   "id": "i1",
+   "type": "predict",
+   "afterScene": "s3",
+   "prompt": "Will the boy cry wolf again?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "hint": "His eyes glitter with mischief."
+  },
+  {
+   "id": "i2",
+   "type": "tap",
+   "afterScene": "s2",
+   "prompt": "Tap the boy to hear his shout.",
+   "target": "boy",
+   "pose": "shout",
+   "reaction": "shout react"
+  },
+  {
+   "id": "i3",
+   "type": "quiz",
+   "afterScene": "s4",
+   "prompt": "Why did the villagers come up the hill?",
+   "options": [
+    "They heard the shout",
+    "They wanted to play",
+    "They lost their sheep"
+   ],
+   "answer": 0,
+   "hint": "The boy shouted loudly."
+  },
+  {
+   "id": "i4",
+   "type": "tap",
+   "afterScene": "s6",
+   "prompt": "Tap the sheep to see them scatter.",
+   "target": "sheep",
+   "pose": "scatter",
+   "reaction": "scatter react"
+  }
+ ]
+}

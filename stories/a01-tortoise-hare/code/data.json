@@ -1,0 +1,882 @@
+{
+ "id": "tortoise-hare",
+ "folder": "a01-tortoise-hare",
+ "title": "The Tortoise and the Hare",
+ "moral": "Slow and steady wins the race.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "easy": [
+   "hare",
+   "tortoise",
+   "race",
+   "win",
+   "steady",
+   "tired"
+  ],
+  "middle1": [
+   "hare",
+   "tortoise",
+   "race",
+   "win",
+   "steady",
+   "finish",
+   "proud",
+   "challenge"
+  ],
+  "middle2": [
+   "hare",
+   "tortoise",
+   "race",
+   "win",
+   "steady",
+   "finish",
+   "proud",
+   "challenge",
+   "victory",
+   "metres"
+  ],
+  "starter": [
+   "hare",
+   "tortoise",
+   "race",
+   "win"
+  ]
+ },
+ "actors": {
+  "hare": {
+   "label": "hare",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "hare_idle.webp",
+     "w": 300,
+     "h": 640
+    },
+    "run": {
+     "file": "hare_run.webp",
+     "w": 448,
+     "h": 427
+    },
+    "sleep": {
+     "file": "hare_sleep.webp",
+     "w": 640,
+     "h": 402
+    },
+    "boast": {
+     "file": "hare_boast.webp",
+     "w": 299,
+     "h": 640
+    },
+    "startled": {
+     "file": "hare_startled.webp",
+     "w": 250,
+     "h": 640
+    }
+   }
+  },
+  "tortoise": {
+   "label": "tortoise",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "tortoise_idle.webp",
+     "w": 640,
+     "h": 495
+    },
+    "walk": {
+     "file": "tortoise_walk.webp",
+     "w": 640,
+     "h": 577
+    },
+    "win": {
+     "file": "tortoise_win.webp",
+     "w": 531,
+     "h": 640
+    }
+   }
+  },
+  "crowd": {
+   "label": "crowd",
+   "kind": "character",
+   "poses": {
+    "cheer": {
+     "file": "crowd_cheer.webp",
+     "w": 511,
+     "h": 271
+    }
+   }
+  }
+ },
+ "backgrounds": {
+  "bg-01": {
+   "file": "bg-01.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "bg-02": {
+   "file": "bg-02.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "bg-03": {
+   "file": "bg-03.webp",
+   "w": 1280,
+   "h": 853
+  }
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "The challenge",
+   "stage": [
+    {
+     "actor": "hare",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "actor": "tortoise",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "hare",
+     "from": "left",
+     "pose": "idle"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "tortoise",
+     "from": "right",
+     "pose": "idle"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "hare",
+     "pose": "boast"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "tortoise",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The hare is very fast.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The tortoise is very slow.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The hare was very fast but the tortoise was very slow.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "They decided to have a race.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "One sunny morning the hare challenged the tortoise to a race.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He said, 'You are so slow!'",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "The tortoise replied, 'I can beat you.'",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The arrogant hare announced his challenge to the gathered animals, 'I am undoubtedly the swiftest creature in the meadow.'",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The patient tortoise merely smiled and replied, 'Persistence often outruns raw speed.'",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "A gentle breeze whispered through the grass as the competitors prepared for the contest.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s2",
+   "title": "The race begins",
+   "stage": [
+    {
+     "actor": "hare",
+     "pose": "run",
+     "at": [
+      0.2,
+      0.7
+     ]
+    },
+    {
+     "actor": "tortoise",
+     "pose": "walk",
+     "at": [
+      0.5,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "move",
+     "actor": "hare",
+     "to": [
+      0.8,
+      0.7
+     ],
+     "pose": "run"
+    },
+    "c2": {
+     "do": "move",
+     "actor": "tortoise",
+     "to": [
+      0.6,
+      0.75
+     ],
+     "pose": "walk"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "pan",
+     "dir": "right",
+     "amount": 0.3,
+     "ms": 2500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "They start the big race.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The hare runs very fast.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The race started and the hare ran fast.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "The tortoise walked slowly behind him.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The race began and the hare sprinted down the path.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "The tortoise moved forward at a slow, steady pace.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "Soon the hare was only a small dot.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "When the starter's flag fell, the hare surged forward, his powerful legs covering the metres in seconds.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "He glanced back and shouted, 'You will never catch me, slowcoach!'",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The tortoise began her steady march, each step measured and deliberate.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s3",
+   "title": "The hare rests",
+   "stage": [
+    {
+     "actor": "hare",
+     "pose": "sleep",
+     "at": [
+      0.4,
+      0.6
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "hare",
+     "pose": "sleep"
+    },
+    "c2": {
+     "do": "fx",
+     "text": "soft snore sound"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "The hare sees a big tree.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He sleeps under it.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The hare was far ahead and he felt tired.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He slept under a big tree.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The hare stopped under a large tree because he wanted a rest.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "'I have plenty of time,' he said.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He closed his eyes in the cool shade.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The hare looked back and laughed because he could not see his competitor anywhere.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He found a shady oak tree and decided that a short nap would not hurt at all.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "'I will sleep for a few minutes,' he muttered, stretching out in the cool shade.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ]
+   },
+   "background": "bg-03"
+  },
+  {
+   "id": "s4",
+   "title": "The tortoise passes",
+   "stage": [
+    {
+     "actor": "tortoise",
+     "pose": "walk",
+     "at": [
+      0.3,
+      0.75
+     ]
+    },
+    {
+     "actor": "hare",
+     "pose": "sleep",
+     "at": [
+      0.6,
+      0.6
+     ]
+    },
+    {
+     "actor": "crowd",
+     "pose": "cheer",
+     "at": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "move",
+     "actor": "tortoise",
+     "to": [
+      0.7,
+      0.75
+     ],
+     "pose": "walk"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "crowd",
+     "pose": "cheer"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "The tortoise walks very slowly.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "She does not stop.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The tortoise walked slowly but she did not stop.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "She walked past the sleeping hare.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The tortoise walked past the tree but she did not stop.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "She kept her eyes on the finish line.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "Her friends cheered quietly as she moved along.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The tortoise maintained a calm rhythm, never pausing, because she knew consistency conquers haste.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "She whispered to herself, 'One step, then another, until the line is reached.'",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The crowd watched in quiet admiration as the gap between them narrowed steadily.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s5",
+   "title": "The hare wakes",
+   "stage": [
+    {
+     "actor": "hare",
+     "pose": "run",
+     "at": [
+      0.2,
+      0.7
+     ]
+    },
+    {
+     "actor": "tortoise",
+     "pose": "win",
+     "at": [
+      0.8,
+      0.75
+     ]
+    },
+    {
+     "actor": "crowd",
+     "pose": "cheer",
+     "at": [
+      0.5,
+      0.5
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "hare",
+     "pose": "startled"
+    },
+    "c2": {
+     "do": "move",
+     "actor": "hare",
+     "to": [
+      0.8,
+      0.7
+     ],
+     "pose": "run"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "crowd",
+     "pose": "cheer"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-out",
+     "focus": "tortoise",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2000
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The hare wakes up.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He runs very fast.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The hare woke up and ran to the finish.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "But the tortoise was already there.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The hare opened his eyes and saw the sun low in the sky.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He sprinted to the finish but the tortoise was already there.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The crowd was cheering for the winner.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "When the hare finally opened his eyes, the sky had turned a deep orange and the race was nearly over.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He darted towards the finish line as fast as he could, but the tortoise had already crossed it.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The animals cheered proudly for the triumphant tortoise.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s6",
+   "title": "The winner",
+   "stage": [
+    {
+     "actor": "tortoise",
+     "pose": "win",
+     "at": [
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "actor": "hare",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "actor": "crowd",
+     "pose": "cheer",
+     "at": [
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "tortoise",
+     "pose": "win"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "hare",
+     "pose": "idle"
+    },
+    "c3": {
+     "do": "fx",
+     "text": "cheering sound"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "The tortoise wins the race.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "She is slow but very steady.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The tortoise won the race at last.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "All the animals cheered for the slow but steady winner.",
+      "cues": [
+       "c1",
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The tortoise was the winner at last.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The crowd cheered proudly, 'Well done, steady friend!'",
+      "cues": [
+       "c1",
+       "c3"
+      ]
+     },
+     {
+      "text": "The hare said, 'You win because you are steady.'",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "At last the tortoise stood as the winner, her head held high, and the meadow erupted in cheers of victory.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The humbled hare bowed low, acknowledging, 'Slow and steady truly wins the race.'",
+      "cues": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  }
+ ],
+ "interactions": [
+  {
+   "id": "i1",
+   "type": "predict",
+   "afterScene": "s3",
+   "prompt": "Will the hare wake up in time?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "hint": "He sleeps soundly under the tree."
+  },
+  {
+   "id": "i2",
+   "type": "tap",
+   "afterScene": "s2",
+   "prompt": "Tap the hare to see him run.",
+   "target": "hare",
+   "pose": "run",
+   "reaction": "run react"
+  },
+  {
+   "id": "i3",
+   "type": "tap",
+   "afterScene": "s6",
+   "prompt": "Tap the tortoise to celebrate.",
+   "target": "tortoise",
+   "pose": "win",
+   "reaction": "win react"
+  }
+ ],
+ "layout": {
+  "scale": {
+   "hare": 0.62,
+   "tortoise": 0.5,
+   "crowd": 0.42
+  }
+ }
+}

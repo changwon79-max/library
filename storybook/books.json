@@ -1,0 +1,104 @@
+{
+ "books": [
+  {
+   "id": "tortoise-hare",
+   "folder": "a01-tortoise-hare",
+   "title": "The Tortoise and the Hare",
+   "moral": "Slow and steady wins the race.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "boy-who-cried-wolf",
+   "folder": "a02-boy-who-cried-wolf",
+   "title": "The Boy Who Cried Wolf",
+   "moral": "No one believes a liar, even when he tells the truth.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "ant-and-grasshopper",
+   "folder": "a03-ant-and-grasshopper",
+   "title": "The Ant and the Grasshopper",
+   "moral": "Work today, so you are ready for tomorrow.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "fox-and-grapes",
+   "folder": "a04-fox-and-grapes",
+   "title": "The Fox and the Grapes",
+   "moral": "It is easy to say you do not want what you cannot have.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "lion-and-mouse",
+   "folder": "a05-lion-and-mouse",
+   "title": "The Lion and the Mouse",
+   "moral": "Little friends can be great friends.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "wind-and-sun",
+   "folder": "a06-wind-and-sun",
+   "title": "The Wind and the Sun",
+   "moral": "Gentleness is stronger than force.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "dog-and-bone",
+   "folder": "a07-dog-and-bone",
+   "title": "The Dog and the Bone",
+   "moral": "Be happy with what you have.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "goose-and-golden-eggs",
+   "folder": "a08-goose-and-golden-eggs",
+   "title": "The Goose and the Golden Eggs",
+   "moral": "Greed can make you lose everything.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "crow-and-pitcher",
+   "folder": "a09-crow-and-pitcher",
+   "title": "The Crow and the Pitcher",
+   "moral": "Where there is a will, there is a way.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  },
+  {
+   "id": "town-mouse-and-country-mouse",
+   "folder": "a10-town-mouse-and-country-mouse",
+   "title": "The Town Mouse and the Country Mouse",
+   "moral": "A simple life with peace is better than a rich life with fear.",
+   "cover": "bg-01.webp",
+   "interactionLevel": 2,
+   "scenes": 6,
+   "genre": "aesop"
+  }
+ ]
+}

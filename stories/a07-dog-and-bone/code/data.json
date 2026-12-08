@@ -1,0 +1,936 @@
+{
+ "id": "dog-and-bone",
+ "folder": "a07-dog-and-bone",
+ "title": "The Dog and the Bone",
+ "moral": "Be happy with what you have.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [
+   "dog",
+   "bone",
+   "water",
+   "sad"
+  ],
+  "easy": [
+   "dog",
+   "bone",
+   "water",
+   "happy",
+   "learnt",
+   "reflection"
+  ],
+  "middle1": [
+   "dog",
+   "bone",
+   "path",
+   "pond",
+   "reflection",
+   "happy",
+   "learnt",
+   "content"
+  ],
+  "middle2": [
+   "dog",
+   "bone",
+   "pond",
+   "reflection",
+   "happy",
+   "lesson",
+   "content",
+   "journey",
+   "bright",
+   "calm"
+  ]
+ },
+ "actors": {
+  "dog": {
+   "label": "dog",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "dog_idle.webp",
+     "w": 467,
+     "h": 640
+    },
+    "walk": {
+     "file": "dog_walk.webp",
+     "w": 640,
+     "h": 576
+    },
+    "happy": {
+     "file": "dog_happy.webp",
+     "w": 615,
+     "h": 640
+    },
+    "look-down": {
+     "file": "dog_look-down.webp",
+     "w": 478,
+     "h": 640
+    },
+    "bark": {
+     "file": "dog_bark.webp",
+     "w": 443,
+     "h": 640
+    },
+    "sad": {
+     "file": "dog_sad.webp",
+     "w": 534,
+     "h": 640
+    },
+    "curious": {
+     "file": "dog_curious.webp",
+     "w": 472,
+     "h": 640
+    },
+    "greedy": {
+     "file": "dog_greedy.webp",
+     "w": 462,
+     "h": 640
+    }
+   }
+  },
+  "bone": {
+   "label": "bone",
+   "kind": "object",
+   "poses": {
+    "on-path": {
+     "file": "bone_on-path.webp",
+     "w": 640,
+     "h": 298
+    },
+    "in-mouth": {
+     "file": "bone_in-mouth.webp",
+     "w": 640,
+     "h": 450
+    },
+    "falling": {
+     "file": "bone_falling.webp",
+     "w": 640,
+     "h": 619
+    },
+    "sunk": {
+     "file": "bone_sunk.webp",
+     "w": 384,
+     "h": 331
+    }
+   }
+  },
+  "reflection": {
+   "label": "reflection",
+   "kind": "object",
+   "poses": {
+    "clear": {
+     "file": "reflection_clear.webp",
+     "w": 640,
+     "h": 458
+    },
+    "bigger-bone": {
+     "file": "reflection_bigger-bone.webp",
+     "w": 640,
+     "h": 273
+    },
+    "gone": {
+     "file": "reflection_gone.webp",
+     "w": 640,
+     "h": 361
+    }
+   }
+  }
+ },
+ "backgrounds": {
+  "bg-01": {
+   "file": "bg-01.webp",
+   "w": 1280,
+   "h": 853
+  },
+  "bg-02": {
+   "file": "bg-02.webp",
+   "w": 1280,
+   "h": 853
+  }
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "The bone found",
+   "stage": [
+    {
+     "actor": "dog",
+     "pose": "happy",
+     "at": [
+      0.5,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "dog",
+     "from": "left",
+     "pose": "happy"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "bone",
+     "pose": "on-path"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "bone",
+     "pose": "in-mouth"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "dog",
+     "pose": "happy"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "dog",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A dog finds a bone.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "A dog found a shiny bone on the path.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He felt happy and proud.",
+      "cues": [
+       "c3",
+       "c4"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "A dog found a bone on the path.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He felt very happy with his prize.",
+      "cues": [
+       "c3",
+       "c4"
+      ]
+     },
+     {
+      "text": "He wagged his tail with joy.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "A scruffy dog discovered a gleaming bone lying on the dusty path.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He lifted it proudly and felt a surge of happy joy.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "'What a wonderful find!' he barked to the empty air.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s2",
+   "title": "Walking home",
+   "stage": [
+    {
+     "actor": "dog",
+     "pose": "walk",
+     "at": [
+      0.3,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "move",
+     "actor": "dog",
+     "to": [
+      0.7,
+      0.7
+     ],
+     "pose": "walk"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "bone",
+     "pose": "in-mouth"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "dog",
+     "pose": "happy"
+    },
+    "c4": {
+     "do": "fx",
+     "text": "warm sunlight"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "pan",
+     "dir": "right",
+     "amount": 0.3,
+     "ms": 2500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The dog walks home slowly.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The dog walked home with the bone.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "He wanted to show his friends.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The dog walked home carrying the bone.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ]
+     },
+     {
+      "text": "He sang a little tune on the way.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "The sun shone bright above him.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The dog trotted homeward on his journey, the bone clenched tightly in his jaws.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "Sunlight painted the road gold as he hummed a merry tune.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "'Soon I will share this treasure,' he whispered to himself.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s3",
+   "title": "The reflection",
+   "stage": [
+    {
+     "actor": "dog",
+     "pose": "look-down",
+     "at": [
+      0.5,
+      0.65
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "move",
+     "actor": "dog",
+     "to": [
+      0.5,
+      0.65
+     ],
+     "pose": "look-down"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "reflection",
+     "pose": "clear"
+    },
+    "c3": {
+     "do": "fx",
+     "text": "mirrored dog layer flipped left to right in the water"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "dog",
+     "pose": "curious"
+    },
+    "c5": {
+     "do": "fx",
+     "text": "soft water ripple"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "reflection",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "He sees his reflection in water.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "He stopped by a clear pond.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He saw his reflection in the water.",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "He stopped by a pond and looked down.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "His reflection stared back at him.",
+      "cues": [
+       "c2",
+       "c3",
+       "k1"
+      ]
+     },
+     {
+      "text": "The water was calm and clear.",
+      "cues": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "He paused beside a calm pond and peered into its glassy surface.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "His own reflection stared back, eyes bright with curiosity.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "'Who is that handsome fellow?' he wondered aloud.",
+      "cues": [
+       "c4",
+       "c5"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s4",
+   "title": "A bigger bone",
+   "stage": [
+    {
+     "actor": "dog",
+     "pose": "look-down",
+     "at": [
+      0.5,
+      0.65
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "reflection",
+     "pose": "bigger-bone"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "dog",
+     "pose": "look-down"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "dog",
+     "pose": "greedy"
+    },
+    "c4": {
+     "do": "pose",
+     "actor": "dog",
+     "pose": "happy"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "focus",
+     "focus": "reflection",
+     "to": 1.2,
+     "ms": 1200
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "He thinks the reflection has a bigger bone.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "He thought the reflection held a larger bone.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "So he barked at the image.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The reflection seemed to hold a bigger bone.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "The dog thought the other bone was better.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "He imagined a feast with two bones.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The mirrored dog appeared to clutch a larger, juicier bone.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "Envy sparked in the real dog's heart as he compared the two.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     },
+     {
+      "text": "'That bone looks far better than mine,' he muttered.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s5",
+   "title": "The bone drops",
+   "stage": [
+    {
+     "actor": "dog",
+     "pose": "bark",
+     "at": [
+      0.5,
+      0.65
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "dog",
+     "pose": "bark"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "bone",
+     "pose": "falling"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "bone",
+     "pose": "sunk"
+    },
+    "c4": {
+     "do": "pose",
+     "actor": "reflection",
+     "pose": "gone"
+    },
+    "c5": {
+     "do": "pose",
+     "actor": "dog",
+     "pose": "sad"
+    },
+    "c6": {
+     "do": "fx",
+     "text": "splash sound"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-out",
+     "focus": "reflection",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2000
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "He drops his bone to grab it.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "He dropped his bone to catch the other.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "But the bone fell into the water.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "He dropped his bone to grab the other.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The water swallowed the real bone quickly.",
+      "cues": [
+       "c3",
+       "c6",
+       "k1"
+      ]
+     },
+     {
+      "text": "He watched the bone sink away.",
+      "cues": [
+       "c5",
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "Impulsively he released his own bone and lunged for the phantom prize.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The cold water swallowed the genuine bone before he could retrieve it.",
+      "cues": [
+       "c3",
+       "c6"
+      ]
+     },
+     {
+      "text": "'Oh no!' he cried, watching the treasure disappear beneath ripples.",
+      "cues": [
+       "c5",
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s6",
+   "title": "The lesson",
+   "stage": [
+    {
+     "actor": "dog",
+     "pose": "sad",
+     "at": [
+      0.5,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "dog",
+     "pose": "sad"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "dog",
+     "pose": "idle"
+    },
+    "c3": {
+     "do": "fx",
+     "text": "gentle breeze"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-out",
+     "focus": "dog",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2000
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "He loses the bone and feels sad.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The dog watched the bone sink away.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He learnt to be happy with what he has.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The dog sat sad and learnt a lesson.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He promised to be content.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "Be happy with what you have.",
+      "cues": [
+       "c2",
+       "c3",
+       "k1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The dog sat on the bank, heart heavy with regret and loss.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He realised that greed had taught him a hard lesson.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "'I will be content with what I have,' he vowed softly.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  }
+ ],
+ "interactions": [
+  {
+   "id": "i1",
+   "type": "tap",
+   "afterScene": "s1",
+   "prompt": "Tap the bone to see the dog pick it up.",
+   "target": "bone",
+   "pose": "in-mouth",
+   "reaction": "in-mouth react"
+  },
+  {
+   "id": "i2",
+   "type": "predict",
+   "afterScene": "s2",
+   "prompt": "What will the dog see in the pond?",
+   "options": [
+    "His reflection",
+    "A fish",
+    "A bigger bone"
+   ],
+   "answer": 0,
+   "hint": "The water is calm and clear."
+  },
+  {
+   "id": "i3",
+   "type": "tap",
+   "afterScene": "s3",
+   "prompt": "Tap the dog to see him peer at the water.",
+   "target": "dog",
+   "pose": "look-down",
+   "reaction": "look-down react"
+  },
+  {
+   "id": "i4",
+   "type": "quiz",
+   "afterScene": "s5",
+   "prompt": "What happened to the real bone?",
+   "options": [
+    "It sank",
+    "It floated",
+    "It disappeared"
+   ],
+   "answer": 0,
+   "hint": "The water swallowed it."
+  },
+  {
+   "id": "i5",
+   "type": "tap",
+   "afterScene": "s6",
+   "prompt": "Tap the dog to see him promise to be content.",
+   "target": "dog",
+   "pose": "idle",
+   "reaction": "idle react"
+  }
+ ],
+ "layout": {
+  "at": {
+   "s3:dog": [
+    0.5,
+    0.52
+   ],
+   "s4:dog": [
+    0.5,
+    0.52
+   ],
+   "s5:dog": [
+    0.5,
+    0.52
+   ],
+   "s6:dog": [
+    0.5,
+    0.54
+   ]
+  },
+  "scale": {
+   "dog": 0.5,
+   "bone": 0.3
+  }
+ }
+}

@@ -1,0 +1,907 @@
+{
+ "id": "crow-and-pitcher",
+ "folder": "a09-crow-and-pitcher",
+ "title": "The Crow and the Pitcher",
+ "moral": "Where there is a will, there is a way.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "easy": [
+   "thirsty",
+   "pitcher",
+   "plan",
+   "pebbles",
+   "water",
+   "idea"
+  ],
+  "middle1": [
+   "crow",
+   "water",
+   "pitcher",
+   "pebble",
+   "plan",
+   "proud",
+   "happy"
+  ],
+  "middle2": [
+   "crow",
+   "water",
+   "pitcher",
+   "pebble",
+   "stone",
+   "pride",
+   "determination",
+   "joyful",
+   "horizon",
+   "clever"
+  ],
+  "starter": [
+   "crow",
+   "pitcher",
+   "water",
+   "stone"
+  ]
+ },
+ "actors": {
+  "crow": {
+   "label": "crow",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "crow_idle.webp",
+     "w": 479,
+     "h": 640
+    },
+    "thirsty": {
+     "file": "crow_thirsty.webp",
+     "w": 477,
+     "h": 640
+    },
+    "think": {
+     "file": "crow_think.webp",
+     "w": 520,
+     "h": 640
+    },
+    "pick": {
+     "file": "crow_pick.webp",
+     "w": 476,
+     "h": 640
+    },
+    "drop": {
+     "file": "crow_drop.webp",
+     "w": 628,
+     "h": 640
+    },
+    "drink": {
+     "file": "crow_drink.webp",
+     "w": 495,
+     "h": 640
+    },
+    "happy": {
+     "file": "crow_happy.webp",
+     "w": 512,
+     "h": 470
+    },
+    "hopeful": {
+     "file": "crow_hopeful.webp",
+     "w": 478,
+     "h": 640
+    }
+   }
+  },
+  "pitcher": {
+   "label": "pitcher",
+   "kind": "object",
+   "poses": {
+    "standing": {
+     "file": "pitcher_standing.webp",
+     "w": 441,
+     "h": 640
+    }
+   }
+  },
+  "water-level": {
+   "label": "water-level",
+   "kind": "object",
+   "poses": {
+    "low": {
+     "file": "water-level_low.webp",
+     "w": 434,
+     "h": 640
+    },
+    "mid": {
+     "file": "water-level_mid.webp",
+     "w": 487,
+     "h": 640
+    },
+    "high": {
+     "file": "water-level_high.webp",
+     "w": 432,
+     "h": 640
+    }
+   }
+  },
+  "pebble": {
+   "label": "pebble",
+   "kind": "object",
+   "poses": {
+    "on-ground": {
+     "file": "pebble_on-ground.webp",
+     "w": 640,
+     "h": 313
+    },
+    "in-beak": {
+     "file": "pebble_in-beak.webp",
+     "w": 640,
+     "h": 573
+    },
+    "sunk": {
+     "file": "pebble_sunk.webp",
+     "w": 640,
+     "h": 480
+    }
+   }
+  }
+ },
+ "backgrounds": {
+  "bg-01": {
+   "file": "bg-01.webp",
+   "w": 1280,
+   "h": 960
+  }
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "A thirsty crow",
+   "stage": [
+    {
+     "actor": "crow",
+     "pose": "thirsty",
+     "at": [
+      0.3,
+      0.65
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "crow",
+     "from": "left",
+     "pose": "thirsty"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "pitcher",
+     "pose": "standing"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "water-level",
+     "pose": "low"
+    },
+    "c4": {
+     "do": "fx",
+     "text": "bright sunlight"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "focus",
+     "focus": "water-level",
+     "to": 1.2,
+     "ms": 1200
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A thirsty crow flies to a pitcher.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "It is very hot today.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "A thirsty crow flies to a pitcher on a hot day.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He sees water inside but it is too low.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "A thirsty crow found a pitcher with water.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The water looked cool and inviting in the hot sun.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     },
+     {
+      "text": "The sun shone brightly on the ground.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "A thirsty crow spotted a clay pitcher half filled with cool water.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "The sun beat down on the dry earth, making the bird desperate.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "He peered inside and saw the shimmering surface just out of reach.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s2",
+   "title": "Too low to reach",
+   "stage": [
+    {
+     "actor": "crow",
+     "pose": "thirsty",
+     "at": [
+      0.4,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "move",
+     "actor": "crow",
+     "to": [
+      0.5,
+      0.7
+     ],
+     "pose": "thirsty"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "water-level",
+     "pose": "low"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "crow",
+     "pose": "hopeful"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "water-level",
+     "from": 1.0,
+     "to": 1.4,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The water is very low now.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He cannot reach it now.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The crow tries to drink but cannot reach the water.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He feels sad because he is very thirsty.",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The crow tried to reach the water.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "But the level was too low.",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     },
+     {
+      "text": "The crow felt frustrated but hopeful.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The crow stretched his neck but the water remained far below.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "Frustration rose, yet the bird refused to give up.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "A sudden thought flickered like a candle in the dark.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s3",
+   "title": "A clever plan",
+   "stage": [
+    {
+     "actor": "crow",
+     "pose": "think",
+     "at": [
+      0.5,
+      0.6
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "crow",
+     "pose": "think"
+    },
+    "c2": {
+     "do": "fx",
+     "text": "bright idea sparkle"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "crow",
+     "to": [
+      0.35,
+      0.65
+     ],
+     "pose": "pick"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "focus",
+     "focus": "crow",
+     "to": 1.2,
+     "ms": 1200
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The crow thinks very hard.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He finds a good idea.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The clever crow thinks of a plan.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He decides to drop small stones into the pitcher.",
+      "cues": [
+       "c2",
+       "k1"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The bird thought of a clever plan.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He decided to drop small stones.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ]
+     },
+     {
+      "text": "A bright idea sparkled in his mind.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The clever crow remembered an old trick using small stones.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He gathered smooth pebbles from the riverbank one by one.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "'If I drop in pebbles, the water will rise!' he thought.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s4",
+   "title": "Pebbles, one by one",
+   "stage": [
+    {
+     "actor": "crow",
+     "pose": "pick",
+     "at": [
+      0.35,
+      0.65
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "move",
+     "actor": "crow",
+     "to": [
+      0.35,
+      0.65
+     ],
+     "pose": "pick"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "pebble",
+     "pose": "in-beak"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "crow",
+     "to": [
+      0.65,
+      0.7
+     ],
+     "pose": "drop"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "pebble",
+     "to": [
+      0.7,
+      0.7
+     ],
+     "pose": "sunk"
+    },
+    "c5": {
+     "do": "pose",
+     "actor": "water-level",
+     "pose": "mid"
+    },
+    "c6": {
+     "do": "fx",
+     "text": "soft plop sound"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "focus",
+     "focus": "water-level",
+     "to": 1.2,
+     "ms": 1200
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "He drops a small stone inside.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "He drops many small pebbles.",
+      "cues": [
+       "c4"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "He picks up pebbles and drops them one by one.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The stones sink and push the water up.",
+      "cues": [
+       "c3",
+       "c4"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The crow picked up pebbles one by one.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "Each pebble fell into the pitcher.",
+      "cues": [
+       "c3",
+       "c4",
+       "c5"
+      ]
+     },
+     {
+      "text": "The sound of stones echoed softly.",
+      "cues": [
+       "c6"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The water level climbed steadily as the stones filled the space.",
+      "cues": [
+       "c5"
+      ]
+     },
+     {
+      "text": "Soon the surface rose within easy reach of the eager beak.",
+      "cues": [
+       "c5",
+       "k1"
+      ]
+     },
+     {
+      "text": "The crow chirped triumphantly, feeling the reward of persistence.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s5",
+   "title": "The water rises",
+   "stage": [
+    {
+     "actor": "crow",
+     "pose": "drink",
+     "at": [
+      0.4,
+      0.65
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "water-level",
+     "pose": "high"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "crow",
+     "pose": "drink"
+    },
+    "c3": {
+     "do": "fx",
+     "text": "water glitter"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-out",
+     "focus": "water-level",
+     "from": 1.4,
+     "to": 1.0,
+     "ms": 2000
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The water goes up.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "Now he can finally drink.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "Soon the water rises high enough for him.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "The crow can now drink easily.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "Slowly the water rose higher and higher.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "Soon the crow could drink easily.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The water glittered like tiny stars.",
+      "cues": [
+       "c1",
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The bird drank deeply, savouring the fresh, cool liquid.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "A warm glow of pride and determination spread through his feathers.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The sun set, painting the horizon gold.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s6",
+   "title": "A happy drink",
+   "stage": [
+    {
+     "actor": "crow",
+     "pose": "drink",
+     "at": [
+      0.45,
+      0.65
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "crow",
+     "pose": "drink"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "crow",
+     "pose": "happy"
+    },
+    "c3": {
+     "do": "fx",
+     "text": "happy tune notes"
+    }
+   },
+   "camera": {},
+   "sentences": {
+    "starter": [
+     {
+      "text": "The crow drinks very happily.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He feels very glad now.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "He drinks happily and feels proud of his idea.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He is glad his clever plan worked.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The crow drank the fresh water happily.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He felt proud of his smart idea.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The crow sang a happy tune.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The crow flew away, singing a joyful tune across the sky.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "'Where there is a will, there is a way,' he sang, flying across the sunny field.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  }
+ ],
+ "interactions": [
+  {
+   "id": "i1",
+   "type": "predict",
+   "afterScene": "s2",
+   "prompt": "How will the crow raise the water?",
+   "options": [
+    "Drop stones",
+    "Tip the pitcher",
+    "Wait for rain"
+   ],
+   "answer": 0,
+   "hint": "Think about what sinks in water."
+  },
+  {
+   "id": "i2",
+   "type": "tap",
+   "afterScene": "s2",
+   "prompt": "Tap the pitcher to see the water level.",
+   "target": "pitcher",
+   "pose": "standing",
+   "reaction": "standing react"
+  },
+  {
+   "id": "i3",
+   "type": "tap",
+   "afterScene": "s4",
+   "prompt": "Tap the crow to help him drop a pebble.",
+   "target": "crow",
+   "pose": "drop",
+   "reaction": "drop react"
+  },
+  {
+   "id": "i4",
+   "type": "quiz",
+   "afterScene": "s5",
+   "prompt": "How did the crow raise the water?",
+   "options": [
+    "He dropped pebbles",
+    "He tipped the pitcher",
+    "He waited for rain"
+   ],
+   "answer": 0,
+   "hint": "Remember the small stones."
+  }
+ ]
+}

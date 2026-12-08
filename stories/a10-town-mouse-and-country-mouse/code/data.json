@@ -1,0 +1,922 @@
+{
+ "id": "town-mouse-and-country-mouse",
+ "folder": "a10-town-mouse-and-country-mouse",
+ "title": "The Town Mouse and the Country Mouse",
+ "moral": "A simple life with peace is better than a rich life with fear.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "easy": [
+   "mouse",
+   "home",
+   "food",
+   "city",
+   "cat",
+   "peace"
+  ],
+  "middle1": [
+   "mouse",
+   "field",
+   "town",
+   "city",
+   "cat",
+   "peace",
+   "simple",
+   "travel"
+  ],
+  "middle2": [
+   "simple",
+   "city",
+   "cat",
+   "fear",
+   "peace",
+   "friend",
+   "invited",
+   "travelled",
+   "quiet"
+  ],
+  "starter": [
+   "mouse",
+   "home",
+   "food",
+   "peace"
+  ]
+ },
+ "actors": {
+  "country-mouse": {
+   "label": "country mouse",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "country-mouse_idle.webp",
+     "w": 496,
+     "h": 640
+    },
+    "eat": {
+     "file": "country-mouse_eat.webp",
+     "w": 489,
+     "h": 640
+    },
+    "run": {
+     "file": "country-mouse_run.webp",
+     "w": 640,
+     "h": 479
+    },
+    "sleep": {
+     "file": "country-mouse_sleep.webp",
+     "w": 624,
+     "h": 640
+    },
+    "agree": {
+     "file": "country-mouse_agree.webp",
+     "w": 492,
+     "h": 640
+    },
+    "happy": {
+     "file": "country-mouse_happy.webp",
+     "w": 508,
+     "h": 640
+    }
+   }
+  },
+  "town-mouse": {
+   "label": "town mouse",
+   "kind": "character",
+   "poses": {
+    "idle": {
+     "file": "town-mouse_idle.webp",
+     "w": 460,
+     "h": 640
+    },
+    "talk": {
+     "file": "town-mouse_talk.webp",
+     "w": 474,
+     "h": 640
+    },
+    "eat": {
+     "file": "town-mouse_eat.webp",
+     "w": 483,
+     "h": 640
+    },
+    "run": {
+     "file": "town-mouse_run.webp",
+     "w": 640,
+     "h": 517
+    },
+    "invite": {
+     "file": "town-mouse_invite.webp",
+     "w": 476,
+     "h": 640
+    }
+   }
+  },
+  "cat": {
+   "label": "cat",
+   "kind": "character",
+   "poses": {
+    "prowl": {
+     "file": "cat_prowl.webp",
+     "w": 640,
+     "h": 435
+    },
+    "sniff": {
+     "file": "cat_sniff.webp",
+     "w": 640,
+     "h": 458
+    }
+   }
+  },
+  "crack": {
+   "label": "crack",
+   "kind": "object",
+   "poses": {
+    "narrow": {
+     "file": "crack_narrow.webp",
+     "w": 640,
+     "h": 309
+    }
+   }
+  }
+ },
+ "backgrounds": {
+  "bg-01": {
+   "file": "bg-01.webp",
+   "w": 1280,
+   "h": 960
+  },
+  "bg-02": {
+   "file": "bg-02.webp",
+   "w": 1280,
+   "h": 960
+  }
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "Home in the field",
+   "stage": [
+    {
+     "actor": "country-mouse",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "country-mouse",
+     "from": "left",
+     "pose": "idle"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "country-mouse",
+     "pose": "idle"
+    },
+    "c3": {
+     "do": "fx",
+     "text": "warm sunrise light"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "country-mouse",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A country mouse lives in a quiet field.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The country mouse lives in a quiet field.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He enjoys the calm and the fresh air.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The country mouse lived in a quiet field.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He enjoyed fresh grass and clean water.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "He watched the sunrise over the green hills.",
+      "cues": [
+       "c2",
+       "c3",
+       "k1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "The country mouse lived in a quiet field beside a gentle stream.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He enjoyed the soft grass and the sweet scent of wild flowers.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "Each morning he sang a cheerful tune while the sun rose.",
+      "cues": [
+       "c3",
+       "k1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s2",
+   "title": "A visitor arrives",
+   "stage": [
+    {
+     "actor": "town-mouse",
+     "pose": "talk",
+     "at": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "actor": "country-mouse",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "town-mouse",
+     "from": "right",
+     "pose": "talk"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "town-mouse",
+     "pose": "talk"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "country-mouse",
+     "pose": "idle"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "pan",
+     "dir": "right",
+     "amount": 0.3,
+     "ms": 2500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A town mouse visits the country mouse.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "One day a town mouse arrives to visit.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "They talk about their different homes.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "One day the town mouse arrived for a visit.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "He talked about bright lights and busy streets.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The country mouse listened with curious eyes.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "One bright day the town mouse arrived with a polite knock.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "'Good morning,' he said, 'I have travelled far to see you.'",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The country mouse welcomed his guest with a warm smile.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s3",
+   "title": "A simple meal",
+   "stage": [
+    {
+     "actor": "town-mouse",
+     "pose": "eat",
+     "at": [
+      0.4,
+      0.75
+     ]
+    },
+    {
+     "actor": "country-mouse",
+     "pose": "eat",
+     "at": [
+      0.6,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "town-mouse",
+     "pose": "eat"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "country-mouse",
+     "pose": "eat"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "country-mouse",
+     "pose": "happy"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "country-mouse",
+     "from": 1.0,
+     "to": 1.2,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "They eat seeds and berries.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "Together they share seeds and berries.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "The food is plain but very tasty.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "They shared a simple meal of seeds and berries.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ]
+     },
+     {
+      "text": "The country mouse felt happy and safe.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "They laughed while eating the tiny seeds.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "They sat on a flat stone and shared a simple meal of seeds and berries.",
+      "cues": [
+       "c1",
+       "c2"
+      ]
+     },
+     {
+      "text": "'These seeds are delicious,' whispered the town mouse, tasting one.",
+      "cues": [
+       "c3"
+      ]
+     },
+     {
+      "text": "The country mouse felt content and grateful for the quiet feast.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s4",
+   "title": "An invitation",
+   "stage": [
+    {
+     "actor": "town-mouse",
+     "pose": "invite",
+     "at": [
+      0.4,
+      0.7
+     ]
+    },
+    {
+     "actor": "country-mouse",
+     "pose": "agree",
+     "at": [
+      0.6,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "pose",
+     "actor": "town-mouse",
+     "pose": "invite"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "town-mouse",
+     "pose": "talk"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "country-mouse",
+     "pose": "agree"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "focus",
+     "focus": "town-mouse",
+     "to": 1.2,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The town mouse invites the country mouse.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The town mouse invites his friend to the city.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "He promises exciting treats and bright lights.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The town mouse invited his friend to the city.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "He promised fine cheese and soft beds.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The country mouse agreed to travel soon.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "Later the town mouse invited his friend to the bustling city.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "'You will see grand houses and bright lights,' he promised with excitement.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "The country mouse hesitated but agreed to the adventure.",
+      "cues": [
+       "c3"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  },
+  {
+   "id": "s5",
+   "title": "The cat appears",
+   "stage": [
+    {
+     "actor": "town-mouse",
+     "pose": "run",
+     "at": [
+      0.3,
+      0.7
+     ]
+    },
+    {
+     "actor": "country-mouse",
+     "pose": "run",
+     "at": [
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "actor": "cat",
+     "pose": "prowl",
+     "at": [
+      0.7,
+      0.6
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "cat",
+     "from": "right",
+     "pose": "prowl"
+    },
+    "c2": {
+     "do": "move",
+     "actor": "town-mouse",
+     "to": [
+      0.82,
+      0.7
+     ],
+     "pose": "run"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "country-mouse",
+     "to": [
+      0.88,
+      0.7
+     ],
+     "pose": "run"
+    },
+    "c4": {
+     "do": "pose",
+     "actor": "crack",
+     "pose": "narrow"
+    },
+    "c5": {
+     "do": "pose",
+     "actor": "cat",
+     "pose": "sniff"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-out",
+     "focus": "cat",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2000
+    },
+    "k2": {
+     "do": "focus",
+     "focus": "crack",
+     "to": 1.2,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "In town they see food and a cat.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "In the city they find rich cakes and biscuits.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "Suddenly a cat appears and they run away.",
+      "cues": [
+       "c2",
+       "c3"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "In the city a large cat appeared suddenly.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "Both mice ran fast to hide in a crack.",
+      "cues": [
+       "c2",
+       "c3",
+       "k2"
+      ]
+     },
+     {
+      "text": "The cat sniffed but could not catch them.",
+      "cues": [
+       "c4",
+       "c5"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "In the city a sleek cat prowled near a shining kitchen.",
+      "cues": [
+       "c1",
+       "k1"
+      ]
+     },
+     {
+      "text": "'Run!' shouted the town mouse, and they darted into a narrow alley.",
+      "cues": [
+       "c2",
+       "c3",
+       "k2"
+      ]
+     },
+     {
+      "text": "The country mouse trembled with fear as the cat's eyes glowed.",
+      "cues": [
+       "c5"
+      ]
+     }
+    ]
+   },
+   "background": "bg-02"
+  },
+  {
+   "id": "s6",
+   "title": "Home again",
+   "stage": [
+    {
+     "actor": "country-mouse",
+     "pose": "sleep",
+     "at": [
+      0.5,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "country-mouse",
+     "from": "right",
+     "pose": "idle"
+    },
+    "c2": {
+     "do": "pose",
+     "actor": "country-mouse",
+     "pose": "happy"
+    },
+    "c3": {
+     "do": "pose",
+     "actor": "country-mouse",
+     "pose": "sleep"
+    },
+    "c4": {
+     "do": "fx",
+     "text": "soft cricket sounds"
+    }
+   },
+   "camera": {
+    "k1": {
+     "do": "zoom-in",
+     "focus": "country-mouse",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 1500
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The country mouse returns home for peace.",
+      "cues": [
+       "c1"
+      ]
+     }
+    ],
+    "easy": [
+     {
+      "text": "The country mouse decides to go back home.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He prefers a simple life with peace.",
+      "cues": [
+       "c2"
+      ]
+     }
+    ],
+    "middle1": [
+     {
+      "text": "The country mouse returned to his peaceful field.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "He chose a simple life with peace.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "Now he sleeps soundly under the stars.",
+      "cues": [
+       "c3",
+       "c4",
+       "k1"
+      ]
+     }
+    ],
+    "middle2": [
+     {
+      "text": "At dawn the country mouse slipped away and hurried back to his field.",
+      "cues": [
+       "c1"
+      ]
+     },
+     {
+      "text": "'Peace is sweeter than any feast,' he whispered to the wind.",
+      "cues": [
+       "c2"
+      ]
+     },
+     {
+      "text": "He settled into his cosy nest and slept without a worry.",
+      "cues": [
+       "c3",
+       "c4"
+      ]
+     }
+    ]
+   },
+   "background": "bg-01"
+  }
+ ],
+ "interactions": [
+  {
+   "id": "i1",
+   "type": "predict",
+   "afterScene": "s2",
+   "prompt": "Will the country mouse go to the city?",
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 0,
+   "hint": "He agreed to travel soon."
+  },
+  {
+   "id": "i2",
+   "type": "tap",
+   "afterScene": "s3",
+   "prompt": "Tap the country mouse to see him eat.",
+   "target": "country-mouse",
+   "pose": "eat",
+   "reaction": "eat react"
+  },
+  {
+   "id": "i3",
+   "type": "quiz",
+   "afterScene": "s5",
+   "prompt": "Why could the cat not catch them?",
+   "options": [
+    "They hid in a crack",
+    "They ran too fast",
+    "The cat was sleepy"
+   ],
+   "answer": 0,
+   "hint": "Look at where they hid."
+  },
+  {
+   "id": "i4",
+   "type": "tap",
+   "afterScene": "s6",
+   "prompt": "Tap the country mouse to see him sleep soundly.",
+   "target": "country-mouse",
+   "pose": "sleep",
+   "reaction": "sleep react"
+  }
+ ]
+}
