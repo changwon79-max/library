@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Story Reader</title>
+<link rel="stylesheet" href="reader.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Story list -->
+<section id="list-view" class="view" aria-labelledby="list-title">
+  <header class="topbar">
+    <h1 id="list-title">Stories</h1>
+  </header>
+  <main id="main">
+    <ul id="story-list" class="story-list"></ul>
+    <p id="list-empty" class="empty" hidden>No stories yet.</p>
+  </main>
+</section>
+
+<!-- Reader -->
+<section id="read-view" class="view" hidden aria-labelledby="story-title">
+  <header class="topbar reader-bar">
+    <button id="btn-back" class="btn icon" type="button" aria-label="Back to stories">&#8592;</button>
+    <h1 id="story-title"></h1>
+    <div class="tools">
+      <div class="level-group" role="radiogroup" aria-label="Reading level" id="level-group"></div>
+      <button id="btn-font-down" class="btn icon" type="button" aria-label="Smaller text">A&#8722;</button>
+      <button id="btn-font-up" class="btn icon" type="button" aria-label="Bigger text">A+</button>
+      <button id="btn-motion" class="btn toggle" type="button" aria-pressed="false">Less motion</button>
+      <button id="btn-sound" class="btn toggle" type="button" aria-pressed="true">Sound</button>
+    </div>
+  </header>
+
+  <div class="reader-body">
+    <div class="stage-wrap">
+      <div id="stage" class="stage" aria-label="Story picture">
+        <div id="world" class="world">
+          <img id="bg" class="bg" alt="">
+          <div id="layer-back" class="layer"></div>
+          <div id="layer-actors" class="layer"></div>
+          <div id="layer-front" class="layer"></div>
+        </div>
+        <div id="fx" class="fx" aria-live="polite"></div>
+        <div id="scene-fade" class="scene-fade"></div>
+      </div>
+      <p id="scene-count" class="scene-count" aria-live="polite"></p>
+    </div>
+
+    <div id="text-panel" class="text-panel" aria-live="polite"></div>
+
+    <div id="interaction" class="interaction" hidden role="dialog" aria-modal="false" aria-labelledby="ix-prompt">
+      <p id="ix-prompt" class="ix-prompt"></p>
+      <div id="ix-options" class="ix-options"></div>
+      <p id="ix-feedback" class="ix-feedback" aria-live="assertive"></p>
+      <div class="ix-actions">
+        <button id="ix-skip" class="btn" type="button">Skip</button>
+        <button id="ix-continue" class="btn primary" type="button" hidden>Next &#8594;</button>
+      </div>
+    </div>
+
+    <div id="moral" class="moral" hidden role="dialog" aria-labelledby="moral-title">
+      <h2 id="moral-title">The moral of the story</h2>
+      <p id="moral-text" class="moral-text"></p>
+      <div class="ix-actions">
+        <button id="btn-retry" class="btn" type="button" hidden>Try again</button>
+        <button id="btn-again" class="btn" type="button">Read again</button>
+        <button id="btn-list" class="btn primary" type="button">All stories</button>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Pages">
+      <button id="btn-prev" class="btn" type="button">&#8592; Back</button>
+      <button id="btn-next" class="btn primary" type="button">Next &#8594;</button>
+    </nav>
+  </div>
+</section>
+
+<script src="stories-bundle.js"></script>
+<script src="reader.js"></script>
+</body>
+</html>

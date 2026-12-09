@@ -1,0 +1,872 @@
+/* Story Reader — plays stories/<id>/code/data.json (Production Guide §5–§8).
+   Static files only. No server, no network, no generated text.
+   All story text, cues, camera moves and interactions come from data.json. */
+(function () {
+  "use strict";
+
+  var B = self.READER_BUNDLE || { stories: [], audio: [], files: [] };
+  var LEVELS = [
+    { id: "starter", label: "Starter" },
+    { id: "easy", label: "Easy" },
+    { id: "middle1", label: "Intermediate 1", short: "Int 1" },
+    { id: "middle2", label: "Intermediate 2", short: "Int 2" }
+  ];
+  var MS = { enter: 900, exit: 900, move: 1200, pose: 300, react: 600, emphasise: 500, idle: 1500, fx: 1500, pulse: 400, sceneFade: 500, camera: 2000 };
+  var MAX_SCALE = 1.5;
+  var FEEDBACK = { good: "Well done!", again: "Try again!", near: "Nearly there!" };
+  var audioSet = {};
+  (B.audio || []).forEach(function (a) { audioSet[a] = true; });
+
+  // ---------- settings (light per-viewer convenience) ----------
+  var settings = { level: "starter", font: 1, reduce: false, sound: true };
+  try {
+    settings.reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    var saved = JSON.parse(localStorage.getItem("storyReaderSettings") || "null");
+    if (saved) Object.keys(settings).forEach(function (k) { if (k in saved) settings[k] = saved[k]; });
+  } catch (e) { /* storage unavailable: defaults */ }
+  function saveSettings() {
+    try { localStorage.setItem("storyReaderSettings", JSON.stringify(settings)); } catch (e) { /* ignore */ }
+  }
+
+  var $ = function (id) { return document.getElementById(id); };
+  var el = {
+    listView: $("list-view"), readView: $("read-view"), list: $("story-list"), empty: $("list-empty"),
+    title: $("story-title"), levels: $("level-group"), stage: $("stage"), world: $("world"), bg: $("bg"),
+    layers: { back: $("layer-back"), actors: $("layer-actors"), front: $("layer-front") },
+    fx: $("fx"), fade: $("scene-fade"), count: $("scene-count"), text: $("text-panel"),
+    ix: $("interaction"), ixPrompt: $("ix-prompt"), ixOptions: $("ix-options"), ixFeedback: $("ix-feedback"),
+    ixSkip: $("ix-skip"), ixContinue: $("ix-continue"), moral: $("moral"), moralText: $("moral-text"),
+    prev: $("btn-prev"), next: $("btn-next"), retry: $("btn-retry")
+  };
+
+  // ---------- reading state ----------
+  var S = null;           // current story session
+  var LIVE = null;        // stage state after the current sentence
+  var actorEls = {};      // actor id -> button element
+  var running = [];       // Web Animations in flight
+  var timers = [];
+  var camBusyUntil = 0;
+  var currentAudio = null;
+  var bgSize = {};        // background src -> {w, h}
+
+  function storyByFolder(f) {
+    for (var i = 0; i < B.stories.length; i++) if (B.stories[i].folder === f) return B.stories[i];
+    return null;
+  }
+  function sceneById(id) {
+    var sc = S.story.scenes;
+    for (var i = 0; i < sc.length; i++) if (sc[i].id === id) return sc[i];
+    return null;
+  }
+  function scene() { return sceneById(S.sceneId); }
+  function rows(sc, lv) { return ((sc || scene()).sentences[lv || settings.level]) || []; }
+  function linearScenes() { return S.story.scenes.filter(function (s) { return !s.branch && !s.ending; }); }
+  function firstScene(story) {
+    for (var i = 0; i < story.scenes.length; i++) if (!story.scenes[i].branch && !story.scenes[i].ending) return story.scenes[i].id;
+    return story.scenes[0].id;
+  }
+
+  // ======================================================================
+  // List
+  // ======================================================================
+  function renderList() {
+    el.list.innerHTML = "";
+    el.empty.hidden = B.stories.length > 0;
+    B.stories.forEach(function (st) {
+      var li = document.createElement("li");
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "story-card";
+      var img = document.createElement("img");
+      img.src = "../" + st.folder + "/design/" + st.scenes[0].background;
+      img.alt = st.scenes[0].alt || "";
+      img.loading = "lazy";
+      var meta = document.createElement("div");
+      meta.className = "meta";
+      var h = document.createElement("h2");
+      h.textContent = st.title;
+      var badges = document.createElement("div");
+      badges.className = "badges";
+      LEVELS.forEach(function (lv) {
+        var has = st.scenes.some(function (s) { return (s.sentences[lv.id] || []).length; });
+        if (!has) return;
+        var sp = document.createElement("span");
+        sp.className = "badge";
+        sp.textContent = lv.short || lv.label;
+        badges.appendChild(sp);
+      });
+      var il = document.createElement("span");
+      il.className = "badge il";
+      il.textContent = "Interaction L" + st.interactionLevel;
+      badges.appendChild(il);
+      meta.appendChild(h);
+      meta.appendChild(badges);
+      b.appendChild(img);
+      b.appendChild(meta);
+      b.addEventListener("click", function () { location.hash = "#story=" + encodeURIComponent(st.folder); });
+      li.appendChild(b);
+      el.list.appendChild(li);
+    });
+  }
+
+  // ======================================================================
+  // Stage state
+  // ======================================================================
+  function actorDef(id) { return S.story.actors[id]; }
+
+  function initialState(sc, lv) {
+    var st = { actors: {}, cam: { scale: sc.camera.scale || 1, fx: sc.camera.focus[0], fy: sc.camera.focus[1] } };
+    // An actor waits off stage only if this level actually links its enter cue.
+    // If a level never links it, the actor is simply on stage (it is in the scene's cast).
+    var used = {};
+    rows(sc, lv).forEach(function (r) { r.cues.forEach(function (k) { used[k] = true; }); });
+    var entering = {};
+    Object.keys(sc.cues).forEach(function (k) {
+      var c = sc.cues[k];
+      if (c.do === "enter" && used[k]) entering[c.actor] = c.from || "fade";
+    });
+    sc.cast.forEach(function (c) {
+      st.actors[c.actor] = { x: c.at[0], y: c.at[1], pose: c.pose, visible: !entering[c.actor], from: entering[c.actor], layer: c.layer };
+    });
+    return st;
+  }
+
+  function clone(st) { return JSON.parse(JSON.stringify(st)); }
+
+  function focusPoint(st, actorId) {
+    var a = st.actors[actorId];
+    if (!a) return null;
+    var size = actorDef(actorId).size || 0.3;
+    return [a.x, Math.max(0, a.y - size / 2)];
+  }
+
+  function applyCue(st, cue) {
+    if (cue.camera) {
+      var cam = st.cam;
+      if (cue.camera === "pan") {
+        var amt = cue.amount || 0;
+        if (cue.dir === "right") cam.fx += amt;
+        if (cue.dir === "left") cam.fx -= amt;
+        if (cue.dir === "down") cam.fy += amt;
+        if (cue.dir === "up") cam.fy -= amt;
+      } else {
+        if (cue.focus) {
+          var p = focusPoint(st, cue.focus);
+          if (p) { cam.fx = p[0]; cam.fy = p[1]; }
+        }
+        if (typeof cue.to === "number") cam.scale = Math.min(MAX_SCALE, cue.to);
+      }
+      clampCam(cam);
+      return;
+    }
+    var a = cue.actor && st.actors[cue.actor];
+    if (!a) return;
+    switch (cue.do) {
+      case "enter": a.visible = true; break;
+      case "exit": a.visible = false; break;
+      case "move": a.x = cue.to[0]; a.y = cue.to[1]; break;
+    }
+    if (cue.pose && actorDef(cue.actor).poses[cue.pose]) a.pose = cue.pose;
+  }
+
+  function stateAt(sc, lv, idx) {
+    var st = initialState(sc, lv);
+    clampCam(st.cam);
+    var r = rows(sc, lv);
+    for (var i = 0; i <= idx && i < r.length; i++) {
+      r[i].cues.forEach(function (k) { applyCue(st, sc.cues[k]); });
+    }
+    return st;
+  }
+
+  // ======================================================================
+  // Geometry
+  // ======================================================================
+  var geo = { W: 0, H: 0, Ww: 0, Wh: 0 };
+  function measure() {
+    var r = el.stage.getBoundingClientRect();
+    geo.W = r.width; geo.H = r.height;
+    var size = bgSize[el.bg.getAttribute("src")] || { w: 4, h: 3 };
+    var ratio = size.w / size.h;
+    if (ratio >= geo.W / geo.H) { geo.Wh = geo.H; geo.Ww = geo.H * ratio; }
+    else { geo.Ww = geo.W; geo.Wh = geo.W / ratio; }
+    el.world.style.width = geo.Ww + "px";
+    el.world.style.height = geo.Wh + "px";
+  }
+  function clampCam(cam) {
+    if (!geo.Ww) return;
+    cam.scale = Math.max(1, Math.min(MAX_SCALE, cam.scale));
+    var hx = geo.W / (2 * geo.Ww * cam.scale), hy = geo.H / (2 * geo.Wh * cam.scale);
+    cam.fx = Math.min(1 - hx, Math.max(hx, cam.fx));
+    cam.fy = Math.min(1 - hy, Math.max(hy, cam.fy));
+  }
+  function camTransform(cam) {
+    var c = settings.reduce ? { scale: 1, fx: 0.5, fy: 0.5 } : cam;
+    var s = c.scale;
+    var tx = geo.W / 2 - c.fx * geo.Ww * s;
+    var ty = geo.H / 2 - c.fy * geo.Wh * s;
+    tx = Math.min(0, Math.max(geo.W - geo.Ww * s, tx));
+    ty = Math.min(0, Math.max(geo.H - geo.Wh * s, ty));
+    return "translate(" + tx + "px," + ty + "px) scale(" + s + ")";
+  }
+  function visibleLeft(cam) {
+    var t = camTransform(cam).match(/translate\(([-\d.e]+)px,([-\d.e]+)px\) scale\(([\d.]+)\)/);
+    var s = parseFloat(t[3]);
+    return { x0: -parseFloat(t[1]) / s, y0: -parseFloat(t[2]) / s, w: geo.W / s, h: geo.H / s };
+  }
+
+  // ======================================================================
+  // Drawing
+  // ======================================================================
+  function imgPath(file) { return "../" + S.story.folder + "/design/" + file; }
+
+  function buildActors(sc) {
+    Object.keys(el.layers).forEach(function (k) { el.layers[k].innerHTML = ""; });
+    actorEls = {};
+    sc.cast.forEach(function (c) {
+      var def = actorDef(c.actor);
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "actor";
+      b.setAttribute("aria-label", def.name);
+      b.dataset.actor = c.actor;
+      var img = document.createElement("img");
+      img.draggable = false;
+      b.appendChild(img);
+      b.addEventListener("click", function (ev) { ev.stopPropagation(); onActorTap(c.actor); });
+      var layer = c.layer || (def.kind === "prop" ? "front" : "actors");
+      (el.layers[layer] || el.layers.actors).appendChild(b);
+      actorEls[c.actor] = b;
+    });
+  }
+
+  function setPoseImg(id, pose) {
+    var b = actorEls[id];
+    var def = actorDef(id);
+    var img = b.firstChild;
+    var file = def.poses[pose];
+    if (file && img.getAttribute("src") !== imgPath(file)) img.src = imgPath(file);
+    img.alt = def.name + " (" + pose + ")";
+  }
+
+  function placeActor(id, a, withTransition, ms) {
+    var b = actorEls[id];
+    if (!b) return;
+    var side = (actorDef(id).size || 0.3) * geo.Wh;
+    b.style.transition = withTransition ? "left " + ms + "ms ease-in-out, top " + ms + "ms ease-in-out, opacity " + ms + "ms ease" : "none";
+    b.style.width = side + "px";
+    b.style.height = side + "px";
+    b.style.left = a.x * geo.Ww + "px";
+    b.style.top = a.y * geo.Wh + "px";
+    b.style.opacity = a.visible ? "1" : "0";
+    b.classList.toggle("hidden", !a.visible);
+    b.tabIndex = a.visible ? 0 : -1;
+    setPoseImg(id, a.pose);
+  }
+
+  function drawInstant(st) {
+    stopRunning();
+    Object.keys(st.actors).forEach(function (id) { placeActor(id, st.actors[id], false, 0); });
+    el.world.style.transition = "none";
+    el.world.style.transform = camTransform(st.cam);
+  }
+
+  function stopRunning() {
+    running.forEach(function (a) { try { a.cancel(); } catch (e) { /* ignore */ } });
+    running = [];
+    timers.forEach(clearTimeout);
+    timers = [];
+    el.fx.innerHTML = "";
+    document.querySelectorAll(".name-tag").forEach(function (n) { n.remove(); });
+  }
+
+  function anim(node, frames, ms, opts) {
+    if (!node || !node.animate) return null;
+    var o = { duration: ms, easing: "ease-in-out" };
+    if (opts) Object.keys(opts).forEach(function (k) { o[k] = opts[k]; });
+    var a = node.animate(frames, o);
+    running.push(a);
+    return a;
+  }
+
+  function bounce(id, ms) {
+    anim(actorEls[id] && actorEls[id].firstChild, [
+      { transform: "translateY(0)" }, { transform: "translateY(-10%)" }, { transform: "translateY(0)" }
+    ], ms);
+  }
+  function pulse(id, ms, amount) {
+    anim(actorEls[id] && actorEls[id].firstChild, [
+      { transform: "scale(1)" }, { transform: "scale(" + amount + ")" }, { transform: "scale(1)" }
+    ], ms);
+  }
+
+  function showFx(text) {
+    var d = document.createElement("div");
+    d.className = "fx-badge";
+    d.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>';
+    var t = document.createElement("span");
+    t.textContent = text;
+    d.appendChild(t);
+    el.fx.appendChild(d);
+    if (!settings.reduce) anim(d, [{ opacity: 0 }, { opacity: 1, offset: 0.2 }, { opacity: 1, offset: 0.8 }, { opacity: 0 }], MS.fx);
+    timers.push(setTimeout(function () { d.remove(); }, MS.fx));
+  }
+
+  // Animate the cues of one sentence from state `before`.
+  function runCues(sc, keys, before) {
+    var st = clone(before);
+    var camCues = [];
+    keys.forEach(function (k) {
+      var cue = sc.cues[k];
+      if (!cue) return;
+      if (cue.camera) { camCues.push(cue); return; }
+      var id = cue.actor;
+      var prev = id ? clone(st.actors[id] || {}) : null;
+      applyCue(st, cue);
+      if (cue.do === "fx") { showFx(cue.fx); return; }
+      var a = st.actors[id];
+      if (!a || !actorEls[id]) return;
+      var changed = prev.x !== a.x || prev.y !== a.y || prev.visible !== a.visible || prev.pose !== a.pose;
+      if (settings.reduce) { placeActor(id, a, false, 0); return; }
+      switch (cue.do) {
+        case "enter":
+          if (!prev.visible) {
+            var v = visibleLeft(st.cam);
+            var side = (actorDef(id).size || 0.3) * geo.Wh;
+            var start = { x: a.x, y: a.y, pose: a.pose, visible: true };
+            var from = cue.from || "fade";
+            if (from === "left") start.x = (v.x0 - side) / geo.Ww;
+            if (from === "right") start.x = (v.x0 + v.w + side) / geo.Ww;
+            if (from === "top") start.y = (v.y0 - 4) / geo.Wh;
+            placeActor(id, start, false, 0);
+            actorEls[id].style.opacity = (from === "fade" || from === "pop") ? "0" : "1";
+            void actorEls[id].offsetWidth;
+            placeActor(id, a, true, MS.enter);
+            if (from === "pop") pulse(id, MS.enter, 1.12);
+          } else pulse(id, MS.pulse, 1.06);
+          break;
+        case "exit":
+          var v2 = visibleLeft(st.cam);
+          var side2 = (actorDef(id).size || 0.3) * geo.Wh;
+          var end = clone(prev);
+          if (cue.to === "left") end.x = (v2.x0 - side2) / geo.Ww;
+          else if (cue.to === "right") end.x = (v2.x0 + v2.w + side2) / geo.Ww;
+          end.visible = false;
+          placeActor(id, end, true, MS.exit);
+          timers.push(setTimeout(function () { placeActor(id, a, false, 0); }, MS.exit));
+          break;
+        case "move":
+          if (changed) placeActor(id, a, true, MS.move);
+          else pulse(id, MS.pulse, 1.06);
+          break;
+        case "pose":
+          placeActor(id, a, false, 0);
+          if (prev.pose !== a.pose) anim(actorEls[id].firstChild, [{ opacity: 0.2 }, { opacity: 1 }], MS.pose);
+          else pulse(id, MS.pulse, 1.06);
+          break;
+        case "react":
+          placeActor(id, a, false, 0);
+          bounce(id, MS.react);
+          break;
+        case "emphasise":
+          placeActor(id, a, false, 0);
+          pulse(id, MS.emphasise, 1.15);
+          break;
+        case "idle":
+          placeActor(id, a, false, 0);
+          pulse(id, MS.idle, 1.03);
+          break;
+        default:
+          placeActor(id, a, false, 0);
+      }
+    });
+    camCues.forEach(function (cue) {
+      var fromT = camTransform(st.cam);
+      applyCue(st, cue);
+      if (settings.reduce) return;
+      var ms = cue.ms || MS.camera;
+      var toT = camTransform(st.cam);
+      var frames = [{ transform: fromT }];
+      // zoom-out written as "1.3x -> 1.0x": the scene opens on the full view (§7.3),
+      // so the camera first eases in to the "from" scale, then pulls back out.
+      if (cue.camera === "zoom-out" && typeof cue.from === "number" && cue.from > parseScale(fromT)) {
+        var mid = clone(st.cam);
+        mid.scale = Math.min(MAX_SCALE, cue.from);
+        clampCam(mid);
+        frames.push({ transform: camTransform(mid), offset: 0.4 });
+      }
+      frames.push({ transform: toT });
+      el.world.style.transition = "none";
+      el.world.style.transform = toT;
+      anim(el.world, frames, ms);
+      camBusyUntil = Math.max(camBusyUntil, Date.now() + ms);
+      timers.push(setTimeout(updateIxEnabled, ms + 20));
+    });
+    updateIxEnabled();
+    return st;
+  }
+  function parseScale(t) { var m = /scale\(([\d.]+)\)/.exec(t); return m ? parseFloat(m[1]) : 1; }
+  function camBusy() { return Date.now() < camBusyUntil; }
+
+  // ======================================================================
+  // Scene / sentence rendering
+  // ======================================================================
+  function loadBg(sc, cb) {
+    var src = imgPath(sc.background);
+    el.bg.alt = sc.alt || "";
+    el.stage.setAttribute("aria-label", "Story picture: " + (sc.alt || ""));
+    if (el.bg.getAttribute("src") === src && bgSize[src]) { cb(); return; }
+    var probe = new Image();
+    probe.onload = function () {
+      bgSize[src] = { w: probe.naturalWidth, h: probe.naturalHeight };
+      el.bg.src = src;
+      cb();
+    };
+    probe.onerror = function () { bgSize[src] = { w: 4, h: 3 }; el.bg.src = src; cb(); };
+    probe.src = src;
+  }
+
+  function enterScene(id, sentIdx, animate) {
+    S.sceneId = id;
+    var sc = scene();
+    S.sent = Math.max(0, Math.min(sentIdx || 0, rows(sc).length - 1));
+    camBusyUntil = 0;
+    loadBg(sc, function () {
+      if (S.sceneId !== id) return;
+      measure();
+      buildActors(sc);
+      if (animate && !settings.reduce) {
+        anim(el.fade, [{ opacity: 1 }, { opacity: 0 }], MS.sceneFade);
+      }
+      renderStep(animate);
+    });
+  }
+
+  function renderStep(animate) {
+    var sc = scene();
+    var r = rows(sc);
+    if (S.sent > r.length - 1) S.sent = Math.max(0, r.length - 1);
+    if (animate && r.length) {
+      var before = stateAt(sc, settings.level, S.sent - 1);
+      drawInstant(before);
+      LIVE = runCues(sc, r[S.sent].cues, before);
+    } else {
+      LIVE = stateAt(sc, settings.level, S.sent);
+      drawInstant(LIVE);
+    }
+    renderText();
+    renderNav();
+    if (animate) playAudio();
+  }
+
+  function relayout() {
+    if (!S || !LIVE || el.readView.hidden) return;
+    measure();
+    Object.keys(LIVE.actors).forEach(function (id) { placeActor(id, LIVE.actors[id], false, 0); });
+    clampCam(LIVE.cam);
+    el.world.style.transition = "none";
+    el.world.style.transform = camTransform(LIVE.cam);
+  }
+
+  // ---------- text ----------
+  function norm(w) { return w.toLowerCase().replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, ""); }
+  function isTarget(w) {
+    var list = (S.story.targetWords && S.story.targetWords[settings.level]) || [];
+    for (var i = 0; i < list.length; i++) {
+      var t = list[i].toLowerCase();
+      if (w === t || w === t + "s" || w === t + "es") return true;
+    }
+    return false;
+  }
+
+  function renderText() {
+    var r = rows();
+    el.text.innerHTML = "";
+    if (S.phase === "moral") { el.text.hidden = true; return; }
+    el.text.hidden = false;
+    for (var i = 0; i <= S.sent && i < r.length; i++) {
+      var p = document.createElement("p");
+      p.className = "sentence" + (i === S.sent ? " current" : "");
+      if (i === S.sent) p.setAttribute("aria-current", "true");
+      r[i].text.split(/(\s+)/).forEach(function (tok) {
+        if (!tok) return;
+        if (/^\s+$/.test(tok)) { p.appendChild(document.createTextNode(tok)); return; }
+        var sp = document.createElement("span");
+        sp.className = "word";
+        sp.textContent = tok;
+        var w = norm(tok);
+        if (w && isTarget(w)) sp.classList.add("target");
+        sp.addEventListener("click", function (ev) {
+          ev.stopPropagation();
+          var on = !sp.classList.contains("hl");
+          el.text.querySelectorAll(".word.hl").forEach(function (n) { n.classList.remove("hl"); });
+          if (on) sp.classList.add("hl");
+        });
+        p.appendChild(sp);
+      });
+      el.text.appendChild(p);
+    }
+  }
+
+  function renderNav() {
+    var linear = linearScenes();
+    var idx = linear.map(function (s) { return s.id; }).indexOf(S.sceneId);
+    el.count.textContent = idx >= 0 ? "Page " + (idx + 1) + " of " + linear.length : "";
+    var atStart = S.sent === 0 && S.history.length === 0;
+    el.prev.disabled = atStart && S.phase === "read";
+    el.next.disabled = S.phase !== "read";
+    el.next.hidden = S.phase === "moral";
+  }
+
+  function playAudio() {
+    if (currentAudio) { try { currentAudio.pause(); } catch (e) { /* ignore */ } currentAudio = null; }
+    if (!settings.sound || S.phase !== "read") return;
+    var row = rows()[S.sent];
+    if (!row || !row.audio) return;
+    var key = S.story.folder + "/" + row.audio;
+    if (!audioSet[key]) return; // no recording yet: text only
+    currentAudio = new Audio("../" + S.story.folder + "/audio/" + row.audio);
+    currentAudio.play().catch(function () { /* blocked or missing: text only */ });
+  }
+
+  // ======================================================================
+  // Flow
+  // ======================================================================
+  function next() {
+    if (!S || S.phase !== "read") return;
+    var r = rows();
+    if (S.sent < r.length - 1) {
+      S.sent++;
+      renderStep(true);
+    } else {
+      finishScene();
+    }
+  }
+
+  function prev() {
+    if (!S) return;
+    if (S.phase === "ix" || S.phase === "moral") {
+      hideIx();
+      el.moral.hidden = true;
+      S.phase = "read";
+      renderStep(false);
+      return;
+    }
+    if (S.sent > 0) {
+      S.sent--;
+      renderStep(false);
+    } else if (S.history.length) {
+      var back = S.history.pop();
+      if (back.rejoin !== undefined) S.rejoin = back.rejoin;
+      enterScene(back.id, rows(sceneById(back.id)).length - 1, false);
+    }
+  }
+
+  function pendingIx() {
+    return (S.story.interactions || []).filter(function (it) {
+      return it.afterScene === S.sceneId && !S.done[it.id];
+    });
+  }
+
+  function finishScene() {
+    var p = pendingIx();
+    if (p.length) { showIx(p[0]); return; }
+    goNextScene(null);
+  }
+
+  function nextSceneId(jump) {
+    if (jump) return jump;
+    var sc = scene();
+    if (sc.ending) return null;
+    if (sc.next) return sc.next;
+    if (sc.branch && S.rejoin) { var r = S.rejoin; S.rejoin = null; return r; }
+    var list = S.story.scenes;
+    for (var i = list.indexOf(sc) + 1; i < list.length; i++) {
+      if (!list[i].branch && !list[i].ending) return list[i].id;
+    }
+    return null;
+  }
+
+  function goNextScene(jump) {
+    var cur = S.sceneId;
+    var rejoinBefore = S.rejoin;
+    var nid = nextSceneId(jump);
+    if (!nid) { showMoral(); return; }
+    S.history.push({ id: cur, rejoin: rejoinBefore });
+    S.phase = "read";
+    enterScene(nid, 0, true);
+  }
+
+  function showMoral() {
+    S.phase = "moral";
+    hideIx();
+    el.moralText.textContent = S.story.moral;
+    el.retry.hidden = !S.endingChoice;
+    el.moral.hidden = false;
+    renderText();
+    renderNav();
+    el.moral.setAttribute("tabindex", "-1");
+    el.moral.focus({ preventScroll: true });
+  }
+
+  // ======================================================================
+  // Interactions (guide.md only; all skippable; praise-first feedback)
+  // ======================================================================
+  function hideIx() {
+    el.ix.hidden = true;
+    Object.keys(actorEls).forEach(function (k) { actorEls[k].classList.remove("target"); });
+    S && (S.ix = null);
+  }
+
+  function updateIxEnabled() {
+    var busy = camBusy();
+    el.ixOptions.querySelectorAll("button").forEach(function (b) { if (!b.dataset.locked) b.disabled = busy; });
+  }
+
+  function showIx(it) {
+    S.phase = "ix";
+    S.ix = { it: it, tries: 0 };
+    el.ix.hidden = false;
+    el.ixPrompt.textContent = it.prompt || "";
+    el.ixOptions.innerHTML = "";
+    el.ixFeedback.textContent = "";
+    el.ixContinue.hidden = true;
+    el.ixSkip.hidden = false;
+    if (it.type === "tap") {
+      var b = actorEls[it.target];
+      if (b) b.classList.add("target");
+    } else {
+      (it.options || []).forEach(function (opt, i) {
+        var label = typeof opt === "string" ? opt : opt.label;
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn";
+        btn.textContent = label;
+        btn.addEventListener("click", function () { onOption(i, btn); });
+        el.ixOptions.appendChild(btn);
+      });
+    }
+    renderNav();
+    updateIxEnabled();
+    var first = el.ixOptions.querySelector("button") || el.ixSkip;
+    first.focus({ preventScroll: true });
+  }
+
+  function lockOptions() {
+    el.ixOptions.querySelectorAll("button").forEach(function (b) { b.disabled = true; b.dataset.locked = "1"; });
+  }
+
+  function praise(text, extra) {
+    el.ixFeedback.textContent = text;
+    if (extra) {
+      var h = document.createElement("span");
+      h.className = "hint";
+      h.textContent = extra;
+      el.ixFeedback.appendChild(h);
+    }
+  }
+
+  function finishIx(jump) {
+    S.done[S.ix.it.id] = true;
+    el.ixSkip.hidden = true;
+    el.ixContinue.hidden = false;
+    S.ix.jump = jump || null;
+    el.ixContinue.focus({ preventScroll: true });
+  }
+
+  function onOption(i, btn) {
+    if (camBusy()) return;
+    var it = S.ix.it;
+    if (it.type === "predict" || it.type === "quiz") {
+      if (i === it.answer) {
+        lockOptions();
+        btn.classList.add("answer");
+        praise(FEEDBACK.good);
+        finishIx();
+      } else {
+        S.ix.tries++;
+        if (S.ix.tries < 2) {
+          btn.disabled = true; btn.dataset.locked = "1";
+          praise(FEEDBACK.again, it.hint || "");
+        } else {
+          lockOptions();
+          el.ixOptions.children[it.answer].classList.add("answer");
+          praise(FEEDBACK.near, (typeof it.options[it.answer] === "string" ? it.options[it.answer] : it.options[it.answer].label));
+          finishIx();
+        }
+      }
+    } else if (it.type === "choose-path" || it.type === "choose-ending") {
+      var opt = it.options[i];
+      lockOptions();
+      btn.classList.add("answer");
+      if (it.type === "choose-path") S.rejoin = it.rejoinAt || null;
+      if (it.type === "choose-ending") S.endingChoice = { ix: it.id, scene: S.sceneId };
+      praise(FEEDBACK.good);
+      finishIx(opt.goto);
+    }
+  }
+
+  function onActorTap(id) {
+    if (!S || !LIVE) return;
+    var a = LIVE.actors[id];
+    if (!a || !a.visible) return;
+    var ix = S.ix && S.ix.it;
+    if (S.phase === "ix" && ix && ix.type === "tap" && ix.target === id && !S.done[ix.id]) {
+      if (camBusy()) return;
+      var cue = { actor: id, do: ix.reaction.do || "react", pose: ix.reaction.pose };
+      var before = clone(LIVE);
+      var tmp = { cues: { r: cue } };
+      LIVE = runCues(tmp, ["r"], before);
+      actorEls[id].classList.remove("target");
+      praise(FEEDBACK.good);
+      finishIx();
+      return;
+    }
+    // L1 tap-scene: show the name and a small react
+    showNameTag(id);
+    if (!settings.reduce) bounce(id, MS.react);
+  }
+
+  function showNameTag(id) {
+    var b = actorEls[id];
+    b.querySelectorAll(".name-tag").forEach(function (n) { n.remove(); });
+    var tag = document.createElement("span");
+    tag.className = "name-tag";
+    tag.textContent = actorDef(id).name;
+    b.appendChild(tag);
+    timers.push(setTimeout(function () { tag.remove(); }, 1500));
+  }
+
+  function continueAfterIx(skipped) {
+    if (!S.ix) return;
+    if (skipped) S.done[S.ix.it.id] = true;
+    var jump = S.ix.jump;
+    hideIx();
+    S.phase = "read";
+    var more = pendingIx();
+    if (more.length && !jump) { showIx(more[0]); return; }
+    goNextScene(jump);
+  }
+
+  // ======================================================================
+  // Open / close story
+  // ======================================================================
+  function openStory(story) {
+    S = { story: story, sceneId: firstScene(story), sent: 0, phase: "read", history: [], done: {}, rejoin: null, ix: null, endingChoice: null };
+    el.title.textContent = story.title;
+    el.listView.hidden = true;
+    el.readView.hidden = false;
+    el.moral.hidden = true;
+    hideIx();
+    renderLevels();
+    enterScene(S.sceneId, 0, true);
+    document.title = story.title + " — Story Reader";
+  }
+
+  function closeStory() {
+    stopRunning();
+    if (currentAudio) { try { currentAudio.pause(); } catch (e) { /* ignore */ } }
+    S = null; LIVE = null;
+    el.readView.hidden = true;
+    el.listView.hidden = false;
+    document.title = "Story Reader";
+  }
+
+  function renderLevels() {
+    el.levels.innerHTML = "";
+    LEVELS.forEach(function (lv) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "btn";
+      b.setAttribute("role", "radio");
+      b.setAttribute("aria-checked", String(settings.level === lv.id));
+      b.textContent = lv.short || lv.label;
+      b.title = lv.label;
+      b.setAttribute("aria-label", lv.label);
+      b.addEventListener("click", function () { setLevel(lv.id); });
+      el.levels.appendChild(b);
+    });
+  }
+
+  function setLevel(lv) {
+    if (settings.level === lv) return;
+    settings.level = lv;
+    saveSettings();
+    renderLevels();
+    if (!S) return;
+    if (S.phase === "read") {
+      renderStep(false);
+    } else {
+      S.sent = Math.max(0, rows().length - 1);
+      LIVE = stateAt(scene(), settings.level, S.sent);
+      drawInstant(LIVE);
+      if (S.ix && S.ix.it.type === "tap" && !S.done[S.ix.it.id]) actorEls[S.ix.it.target] && actorEls[S.ix.it.target].classList.add("target");
+      renderText();
+    }
+  }
+
+  function applySettingsUI() {
+    document.documentElement.style.setProperty("--font-scale", String(settings.font));
+    $("btn-motion").setAttribute("aria-pressed", String(settings.reduce));
+    $("btn-sound").setAttribute("aria-pressed", String(settings.sound));
+  }
+
+  // ---------- routing ----------
+  function route() {
+    var m = /story=([^&]+)/.exec(location.hash);
+    var st = m && storyByFolder(decodeURIComponent(m[1]));
+    if (st) { if (!S || S.story !== st) openStory(st); }
+    else closeStory();
+  }
+
+  // ---------- events ----------
+  el.next.addEventListener("click", next);
+  el.prev.addEventListener("click", prev);
+  el.text.addEventListener("click", function () { if (S && S.phase === "read") next(); });
+  $("btn-back").addEventListener("click", function () { location.hash = ""; });
+  $("btn-list").addEventListener("click", function () { location.hash = ""; });
+  $("btn-again").addEventListener("click", function () { var st = S.story; openStory(st); });
+  el.retry.addEventListener("click", function () {
+    var ch = S.endingChoice;
+    if (!ch) return;
+    delete S.done[ch.ix];
+    S.endingChoice = null;
+    el.moral.hidden = true;
+    S.phase = "read";
+    enterScene(ch.scene, rows(sceneById(ch.scene)).length - 1, false);
+    setTimeout(finishScene, 0);
+  });
+  el.ixSkip.addEventListener("click", function () { continueAfterIx(true); });
+  el.ixContinue.addEventListener("click", function () { continueAfterIx(false); });
+  $("btn-font-up").addEventListener("click", function () { settings.font = Math.min(1.6, Math.round((settings.font + 0.1) * 10) / 10); saveSettings(); applySettingsUI(); });
+  $("btn-font-down").addEventListener("click", function () { settings.font = Math.max(0.8, Math.round((settings.font - 0.1) * 10) / 10); saveSettings(); applySettingsUI(); });
+  $("btn-motion").addEventListener("click", function () {
+    settings.reduce = !settings.reduce; saveSettings(); applySettingsUI();
+    if (S && LIVE) drawInstant(LIVE);
+  });
+  $("btn-sound").addEventListener("click", function () {
+    settings.sound = !settings.sound; saveSettings(); applySettingsUI();
+    if (!settings.sound && currentAudio) currentAudio.pause();
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (!S || el.readView.hidden) return;
+    var tag = (ev.target && ev.target.tagName) || "";
+    if (ev.key === "ArrowRight" || (ev.key === " " && tag !== "BUTTON")) { ev.preventDefault(); next(); }
+    if (ev.key === "ArrowLeft") { ev.preventDefault(); prev(); }
+  });
+  window.addEventListener("hashchange", route);
+  if (window.ResizeObserver) new ResizeObserver(relayout).observe(el.stage);
+  else window.addEventListener("resize", relayout);
+
+  // offline cache (only when served over http/https; file:// works offline already)
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+    navigator.serviceWorker.register("sw.js").catch(function () { /* ignore */ });
+  }
+
+  // debug/test hook (read-only view of state)
+  window.__reader = { state: function () { return S && { scene: S.sceneId, sent: S.sent, phase: S.phase, level: settings.level, ix: S.ix && S.ix.it.id, done: Object.keys(S.done) }; }, live: function () { return LIVE; } };
+
+  applySettingsUI();
+  renderList();
+  route();
+})();
