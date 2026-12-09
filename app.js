@@ -26,6 +26,135 @@
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   /* ------------------------------------------------------------
+     Illustrated story books
+     books/storybooks.js (built by tools/build_storybooks.py from stories/)
+     holds every story as scenes: a painted background, the characters in it,
+     and the text at four reading levels. Here each one becomes an e-book whose
+     pages are scenes, so the shelves, reader, progress and Reading Helper all
+     treat it like any other e-book.
+     ------------------------------------------------------------ */
+  const FABLES = "Aesop's Fables";
+  const SB_LEVELS = [
+    { key: "starter", label: "Starter", hint: "Very short sentences" },
+    { key: "easy", label: "Easy", hint: "Short sentences" },
+    { key: "middle1", label: "Medium", hint: "Longer sentences" },
+    { key: "middle2", label: "Challenge", hint: "Rich words and longer sentences" }
+  ];
+  const SB_EMOJI = { 1: "🐢", 2: "🐺", 3: "🐜", 4: "🦊", 5: "🦁", 6: "🌬️", 7: "🐶", 8: "🪿", 9: "🐦", 10: "🐭",
+    11: "🦊", 12: "🐑", 13: "🐱", 14: "🥛", 15: "🐺", 16: "🐶", 17: "🌳", 18: "🦊", 19: "🕊️" };
+  const SB_COLORS = ["#2f7a72", "#41518f", "#8a5a2b", "#a3542f", "#2f5d70", "#6a4fc9", "#3f7d4e", "#9a6b1f"];
+  const SB_MEDIA_CACHE = "amen-library-media-v1";
+
+  function sbPath(e, file) { return "stories/" + e.folder + "/design/" + file; }
+  function sbSceneHtml(e, sc) {
+    return '<span class="scene-box" style="--ar:' + sc.arNum.toFixed(4) + ';aspect-ratio:' + sc.ar + '">' +
+      '<img class="scene-bg" src="' + sbPath(e, sc.bg) + '" alt="" decoding="async">' +
+      sc.actors.map(function (a) {
+        return '<img class="scene-actor" src="' + sbPath(e, a.img) + '" alt="" decoding="async" style="left:' + (a.x * 100) + "%;top:" + (a.y * 100) +
+          "%;width:" + a.w + "%;height:" + a.h + '%">';
+      }).join("") + "</span>";
+  }
+  function adoptStorybooks() {
+    (A.STORYBOOKS || []).forEach(function (sb) {
+      if (A.EBOOKS.some(function (x) { return x.id === sb.id; })) return;
+      const n = parseInt(sb.no.slice(1), 10);
+      sb.scenes.forEach(function (sc) {
+        const m = String(sc.ar).split("/");
+        sc.arNum = Number(m[0]) / Number(m[1]);
+      });
+      const cast = (sb.cast || []).slice(0, 2);
+      const book = {
+        id: sb.id, folder: sb.folder, title: sb.title, author: "Aesop's Fables · " + sb.no,
+        level: FABLES, emoji: SB_EMOJI[n] || "📖", color: SB_COLORS[n % SB_COLORS.length],
+        cover: "books/covers/" + sb.id + ".webp", scenes: sb.scenes,
+        blurb: "An Aesop fable in four reading levels. Lesson: " + sb.moral,
+        moral: sb.moral,
+        summary: sb.scenes.map(function (sc) { return (sc.text.easy || sc.text.starter || [])[0]; }).filter(Boolean),
+        vocab: [],
+        words: (sb.words && (sb.words.easy || sb.words.starter)) || [],
+        askSuggestions: cast.map(function (a) { return "What does the " + a + " do?"; }),
+        quiz: []
+      };
+      let cache = null;
+      Object.defineProperty(book, "pages", {
+        enumerable: true,
+        get: function () {
+          const lv = sbReadLevel();
+          if (!cache || cache.lv !== lv) {
+            cache = {
+              lv: lv,
+              pages: book.scenes.map(function (sc) {
+                const lines = sc.text[lv] && sc.text[lv].length ? sc.text[lv] : (sc.text.easy || []);
+                return { scene: sc, alt: sc.alt, art: sbSceneHtml(book, sc), text: [lines.join(" ")] };
+              })
+            };
+          }
+          return cache.pages;
+        }
+      });
+      A.EBOOKS.push(book);
+    });
+  }
+  function sbDefaultLevel(grade) {
+    const g = normalizeGrade(grade);
+    if (g === "KG" || g === "P1") return "starter";
+    if (g === "P2" || g === "P3") return "easy";
+    if (g === "P4" || g === "P5") return "middle1";
+    if (g === "P6" || g === "P7") return "middle2";
+    return "easy";
+  }
+  function sbLevelStore() { return "amen.readlevel." + (S.student || "guest"); }
+  function sbReadLevel() {
+    let saved = null;
+    try { saved = localStorage.getItem(sbLevelStore()); } catch (err) { /* private mode */ }
+    if (saved && SB_LEVELS.some(function (l) { return l.key === saved; })) return saved;
+    const st = S.student ? studentById(S.student) : null;
+    return sbDefaultLevel(st ? st.grade : "");
+  }
+  function setReadLevel(key) {
+    if (!SB_LEVELS.some(function (l) { return l.key === key; })) return;
+    try { localStorage.setItem(sbLevelStore(), key); } catch (err) { /* private mode */ }
+    if (S.reader) {
+      const e = ebookById(S.reader.bookId);
+      $$("#readerOverlay .lv-btn").forEach(function (b) {
+        const on = b.getAttribute("data-level") === key;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+      if (e) { paintBase(e, S.reader.page, S.reader.size); }
+    }
+    render();
+  }
+  function sbUrls(e) {
+    const set = {};
+    e.scenes.forEach(function (sc) {
+      set[sbPath(e, sc.bg)] = 1;
+      sc.actors.forEach(function (a) { set[sbPath(e, a.img)] = 1; });
+    });
+    return Object.keys(set);
+  }
+  const PRELOADED = {};
+  function preloadScene(e, page) {
+    if (!e.scenes || page < 1 || page > e.scenes.length) return;
+    const sc = e.scenes[page - 1];
+    [sbPath(e, sc.bg)].concat(sc.actors.map(function (a) { return sbPath(e, a.img); })).forEach(function (u) {
+      if (PRELOADED[u]) return;
+      PRELOADED[u] = 1;
+      const im = new Image();
+      im.src = u;
+    });
+  }
+  // Keep a book's pictures on the device the first time it is opened, so it still reads with no internet.
+  function keepStoryOffline(e) {
+    if (!e.scenes || !("caches" in window)) return;
+    caches.open(SB_MEDIA_CACHE).then(function (cache) {
+      return Promise.all(sbUrls(e).map(function (u) {
+        return cache.match(u).then(function (hit) { return hit || cache.add(u).catch(function () {}); });
+      }));
+    }).catch(function () {});
+  }
+
+  /* ------------------------------------------------------------
      State
      ------------------------------------------------------------ */
   const S = {
@@ -340,7 +469,7 @@
     }
     const quizzes = await DB.all("quizzes");
     if (!quizzes.length) {
-      await DB.bulkPut("quizzes", A.EBOOKS.map(function (e) {
+      await DB.bulkPut("quizzes", A.EBOOKS.filter(function (e) { return e.quiz && e.quiz.length; }).map(function (e) {
         return { bookId: e.id, title: e.title, questions: e.quiz, source: "built-in", updatedAt: now };
       }));
     }
@@ -358,7 +487,7 @@
       return { id: e.id, title: e.title, author: e.author, category: e.level, copies: 0, type: "ebook", addedAt: now };
     }));
     const haveQuizzes = new Set((await DB.all("quizzes")).map(function (q) { return q.bookId; }));
-    await DB.bulkPut("quizzes", A.EBOOKS.filter(function (e) { return !haveQuizzes.has(e.id); }).map(function (e) {
+    await DB.bulkPut("quizzes", A.EBOOKS.filter(function (e) { return e.quiz && e.quiz.length && !haveQuizzes.has(e.id); }).map(function (e) {
       return { bookId: e.id, title: e.title, questions: e.quiz, source: "built-in", updatedAt: now };
     }));
   }
@@ -574,7 +703,7 @@
 
   // Each reading level has its own colour (see [data-level] in styles.css).
   function levelKey(cat) {
-    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref" })[cat] || "";
+    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable" })[cat] || "";
   }
   function levelAttr(cat) {
     const k = levelKey(cat);
@@ -599,7 +728,8 @@
     { cat: "KG–P2", n: 1, name: "First Readers", note: "KG – P2 · short sentences, big pictures" },
     { cat: "P3–P5", n: 2, name: "Growing Readers", note: "P3 – P5 · longer stories, new words" },
     { cat: "P6–P7", n: 3, name: "Confident Readers", note: "P6 – P7 · chapters and big ideas" },
-    { cat: "Reference", n: 0, name: "Reference", note: "Dictionaries, atlases and fact books" }
+    { cat: FABLES, n: 0, tag: "Illustrated", name: "Aesop's Fables", note: "Picture stories · four reading levels in every book" },
+    { cat: "Reference", n: 0, tag: "Look it up", name: "Reference", note: "Dictionaries, atlases and fact books" }
   ];
   const COVER_COLORS = ["#2f6f8f", "#8a4f7d", "#3f7d4e", "#b0563a", "#41518f", "#6a4fc9", "#2f7a72", "#9a6b1f", "#b23a5b"];
   const CAT_EMOJI = { "KG–P2": "🧸", "P3–P5": "🦁", "P6–P7": "🧭", "Reference": "🗺️" };
@@ -616,6 +746,10 @@
     for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
     return Math.abs(h);
   }
+  function coverImage(b) {
+    const e = b && isEbook(b) ? ebookById(b.id) : null;
+    return e && e.cover ? e.cover : "";
+  }
   function bookLook(b) {
     const e = b && isEbook(b) ? ebookById(b.id) : null;
     if (e) return { color: e.color, emoji: e.emoji, ebook: true };
@@ -623,6 +757,11 @@
   }
   function coverArt(b, size) {
     const look = bookLook(b);
+    const img = coverImage(b);
+    if (img) {
+      return '<span class="cover cover-img' + (size ? " cover-" + size : "") + '" style="--c:' + esc(look.color) + '" aria-hidden="true">' +
+        '<img src="' + esc(img) + '" alt="" loading="lazy" decoding="async"></span>';
+    }
     return '<span class="cover' + (size ? " cover-" + size : "") + (look.ebook ? "" : " cover-paper") +
       '" style="--c:' + esc(look.color) + '" aria-hidden="true">' +
       '<span class="cover-emoji">' + look.emoji + "</span>" +
@@ -700,7 +839,9 @@
   function flowList() {
     return A.EBOOKS.map(function (e, i) {
       return { b: bookById(e.id) || { id: e.id, title: e.title, author: e.author, category: e.level, type: "ebook" }, n: readCount(e.id), i: i };
-    }).sort(function (a, b) { return (b.n - a.n) || (a.i - b.i); }).map(function (x) { return x.b; });
+    }).sort(function (a, b) {
+      return (b.n - a.n) || ((coverImage(b.b) ? 1 : 0) - (coverImage(a.b) ? 1 : 0)) || (a.i - b.i);
+    }).map(function (x) { return x.b; });
   }
   function flowOffset(idx, cur, n) {
     let d = ((idx - cur) % n + n) % n;
@@ -854,7 +995,7 @@
       '<div class="level-grid">' + LEVELS.map(function (l) {
         const count = S.books.filter(function (b) { return b.category === l.cat; }).length;
         return '<button type="button" class="level-tile"' + levelAttr(l.cat) + ' data-action="browse" data-cat="' + esc(l.cat) + '">' +
-          '<span class="lt-num">' + (l.n ? "Level " + l.n : "Look it up") + "</span>" +
+          '<span class="lt-num">' + (l.n ? "Level " + l.n : l.tag) + "</span>" +
           '<span class="lt-name">' + esc(l.name) + "</span>" +
           '<span class="lt-note">' + esc(l.note) + "</span>" +
           '<span class="lt-count">' + count + " book" + (count === 1 ? "" : "s") + " →</span></button>";
@@ -863,7 +1004,8 @@
 
   function viewKidsHome() {
     const st = currentStudent();
-    const ebooks = S.books.filter(isEbook).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
+    const fables = S.books.filter(function (b) { return b.category === FABLES; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
+    const ebooks = S.books.filter(function (b) { return isEbook(b) && b.category !== FABLES; }).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
     const paper = paperBooks().slice().sort(function (a, b) {
       return ((copiesAvailable(b) > 0) - (copiesAvailable(a) > 0)) || byTitle(a, b);
     });
@@ -873,7 +1015,8 @@
       (st ? meStrip(st) : "") +
       pickFlowSection() +
       (forYou.length ? shelf("rowYou", "Picked for " + esc(st.grade || "your class"), "Books at " + levelBand(cat) + ", the right level for you.", forYou, 'data-cat="' + esc(cat) + '"') : "") +
-      shelf("rowRead", "Read now on this device", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
+      shelf("rowFables", "Aesop's Fables", "Picture stories with a lesson. Pick Starter, Easy, Medium or Challenge inside the book.", fables, 'data-cat="' + esc(FABLES) + '"') +
+      shelf("rowRead", "More stories to read now", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
       levelTiles() +
       shelf("rowPaper", "Borrow from our shelves", "Paper books in the school library. Tap a book to see if a copy is free.", paper, 'data-type="paper"');
   }
@@ -914,12 +1057,13 @@
         (mine ? "You have it" : "Borrow this book") + "</button>";
     }
     const facts = [
-      ["Reading level", l ? (l.n ? "Level " + l.n + " — " + esc(l.name) : esc(l.name)) : esc(b.category || "—")],
+      [l && l.tag ? "Collection" : "Reading level", l ? (l.n ? "Level " + l.n + " — " + esc(l.name) : esc(l.name)) : esc(b.category || "—")],
       ["Kind", e ? "E-book · " + e.pages.length + " pages" : "Paper book"],
+      e && e.scenes ? ["Reading levels", "Starter · Easy · Medium · Challenge"] : null,
       ["Read on this device", n + (n === 1 ? " time" : " times")],
       ["Quiz", quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " questions" : "Not yet"],
       ["Book ID", esc(b.id)]
-    ];
+    ].filter(Boolean);
     const body = '<div class="detail"' + levelAttr(b.category) + ">" +
       '<div class="detail-cover">' + coverArt(b, "lg") + '<div class="bk-band">' + levelBand(b.category) + "</div></div>" +
       '<div class="detail-info">' +
@@ -953,7 +1097,7 @@
     let rows = S.books.filter(function (b) { return libMatches(b, f); });
     if (f.libsort === "az") rows.sort(byTitle);
     else rows.sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
-    const cats = ["All"].concat(A.CATEGORIES);
+    const cats = ["All"].concat(LEVELS.map(function (l) { return l.cat; }));
     const types = [["all", "All books"], ["ebook", "Read on this device"], ["paper", "Paper books to borrow"]];
     const filtered = f.libcat !== "All" || f.libtype !== "all" || f.libavail || f.libq.trim();
     const aside = '<aside class="filters" aria-label="Filter books">' +
@@ -1119,6 +1263,8 @@
       if (p && p.lastPage) page = Math.min(Math.max(1, p.lastPage), e.pages.length);
     }
     S.reader = { bookId: bookId, page: page, size: S.size || "m" };
+    keepStoryOffline(e);
+    preloadScene(e, page);
     document.body.style.overflow = "hidden";
     renderReader();
   }
@@ -1527,8 +1673,11 @@
   /* ---- reader pieces: the shell is built once, the page is swapped inside it ---- */
   function readerPageInner(e, page) {
     const p = e.pages[page - 1] || e.pages[0];
+    preloadScene(e, page + 1);
     return '' +
-      '<div class="page-art" aria-hidden="true">' + p.art + "</div>" +
+      (p.scene
+        ? '<div class="page-art page-scene" role="img" aria-label="' + esc(p.alt || e.title) + '">' + p.art + "</div>"
+        : '<div class="page-art" aria-hidden="true">' + p.art + "</div>") +
       '<div class="page-num">Page ' + page + " of " + e.pages.length + " · " + esc(e.title) + "</div>" +
       '<h2 class="page-heading">' + pageHeading(e, page) + "</h2>" +
       '<div class="reader-text">' + p.text.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>";
@@ -1617,6 +1766,11 @@
             '<button type="button" class="font-btn' + (r.size === "m" ? " active" : "") + '" data-action="reader-size" data-size="m" title="Medium text">M</button>' +
             '<button type="button" class="font-btn' + (r.size === "l" ? " active" : "") + '" data-action="reader-size" data-size="l" title="Large text">L</button>' +
           "</div>" +
+          (e.scenes ? '<div class="reader-tools level-tools" role="group" aria-label="Reading level">' + SB_LEVELS.map(function (l) {
+            const on = l.key === sbReadLevel();
+            return '<button type="button" class="font-btn lv-btn' + (on ? " active" : "") + '" data-action="reader-level" data-level="' + l.key +
+              '" aria-pressed="' + on + '" title="' + esc(l.hint) + '">' + l.label + "</button>";
+          }).join("") + "</div>" : "") +
           '<button type="button" class="font-btn reader-full" id="readerFocusBtn" data-action="reader-focus" aria-pressed="false" title="Full screen" aria-label="Full screen">' + ICON_FULL + "</button>" +
           '<button type="button" class="reader-close" data-action="reader-close" aria-label="Close reader">Close ✕</button>' +
         "</div>" +
@@ -1704,7 +1858,8 @@
 
   const INDEX_CACHE = {};
   function buildIndex(ebook) {
-    if (INDEX_CACHE[ebook.id]) return INDEX_CACHE[ebook.id];
+    const cacheKey = ebook.id + (ebook.scenes ? ":" + sbReadLevel() : "");
+    if (INDEX_CACHE[cacheKey]) return INDEX_CACHE[cacheKey];
     const sentences = [];
     ebook.pages.forEach(function (page, pi) {
       page.text.forEach(function (paragraph) {
@@ -1723,7 +1878,7 @@
       s.prev = (i > 0 && sentences[i - 1].page === s.page) ? sentences[i - 1] : null;
     });
     const index = { sentences: sentences, df: df, N: sentences.length };
-    INDEX_CACHE[ebook.id] = index;
+    INDEX_CACHE[cacheKey] = index;
     return index;
   }
 
@@ -1867,9 +2022,10 @@
         '<button type="button" class="btn" data-action="open-reader" data-book="' + esc(e.id) + '">' + (last ? "Page " + next : "Read page 1") + "</button></div>" +
       "</div>" +
       '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🔤</span>Words to know</h3></div>' +
-        e.vocab.map(function (v) {
+        (e.vocab.length ? e.vocab.map(function (v) {
           return '<div class="vocab-card" style="margin-bottom:8px"><b>' + esc(v.word) + "</b><br><span class=\"small muted\">" + esc(v.meaning) + "</span></div>";
-        }).join("") +
+        }).join("") : '<div class="pill-list">' + (e.words || []).map(function (w) { return '<span class="chip blue">' + esc(w) + "</span>"; }).join("") + "</div>" +
+          '<p class="field-hint">Look for these words as you read.</p>') +
         '<div class="divider"></div>' +
         '<div class="section-label" style="margin-top:0">Ask the book</div>' +
         '<p class="small muted">Try a question like these:</p>' +
@@ -3392,6 +3548,7 @@
           renderReader(step === 0 ? 0 : step > 0 ? 1 : -1);
           break;
         }
+        case "reader-level": setReadLevel(ds.level); break;
         case "reader-size":
           S.size = ["s", "m", "l"].indexOf(ds.size) >= 0 ? ds.size : "m";
           localStorage.setItem("amen.fontsize", S.size);
@@ -3669,6 +3826,7 @@
   }
 
   async function init() {
+    adoptStorybooks();
     try {
       await DB.init();
       await ensureSeed();

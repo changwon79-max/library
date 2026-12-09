@@ -1,7 +1,9 @@
 /* Amen Christian School Library — service worker
    Caches only the app shell. It never opens, clears or upgrades
    IndexedDB, so saved library data survives every update. */
-const CACHE = "amen-library-shell-v1.1.0";
+const CACHE = "amen-library-shell-v1.2.0";
+// Story pictures live in their own cache so an app update does not throw them away.
+const MEDIA = "amen-library-media-v1";
 const ASSETS = [
   "./",
   "./index.html",
@@ -10,6 +12,26 @@ const ASSETS = [
   "./data.js",
   "./manifest.json",
   "./icon.svg",
+  "./books/storybooks.js",
+  "./books/covers/sb-a01.webp",
+  "./books/covers/sb-a02.webp",
+  "./books/covers/sb-a03.webp",
+  "./books/covers/sb-a04.webp",
+  "./books/covers/sb-a05.webp",
+  "./books/covers/sb-a06.webp",
+  "./books/covers/sb-a07.webp",
+  "./books/covers/sb-a08.webp",
+  "./books/covers/sb-a09.webp",
+  "./books/covers/sb-a10.webp",
+  "./books/covers/sb-a11.webp",
+  "./books/covers/sb-a12.webp",
+  "./books/covers/sb-a13.webp",
+  "./books/covers/sb-a14.webp",
+  "./books/covers/sb-a15.webp",
+  "./books/covers/sb-a16.webp",
+  "./books/covers/sb-a17.webp",
+  "./books/covers/sb-a18.webp",
+  "./books/covers/sb-a19.webp",
   "./fonts/fredoka-latin-500-normal.woff2",
   "./fonts/fredoka-latin-700-normal.woff2",
   "./fonts/andika-latin-400-normal.woff2",
@@ -29,7 +51,7 @@ self.addEventListener("activate", (event) => {
     caches.keys().then((keys) =>
       Promise.all(
         keys
-          .filter((key) => key.indexOf("amen-library-") === 0 && key !== CACHE)
+          .filter((key) => key.indexOf("amen-library-") === 0 && key !== CACHE && key !== MEDIA)
           .map((key) => caches.delete(key))
       )
     ).then(() => self.clients.claim())
@@ -56,13 +78,15 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  const isStoryMedia = url.pathname.indexOf("/stories/") >= 0 && /\.(webp|png|jpg|jpeg|svg)$/i.test(url.pathname);
+
   event.respondWith(
     caches.match(request).then((hit) => {
       if (hit) return hit;
       return fetch(request).then((response) => {
         if (response && response.status === 200 && response.type === "basic") {
           const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put(request, copy));
+          caches.open(isStoryMedia ? MEDIA : CACHE).then((cache) => cache.put(request, copy));
         }
         return response;
       }).catch(() => caches.match("./index.html"));

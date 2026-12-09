@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files, written in British English to match the school’s curriculum. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.1.0** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.2.0** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -29,6 +29,14 @@ The reader-facing side was redesigned in the style of online children's story li
 - **My Shelf** — borrowed books as cards with a friendly "back by" label that turns amber and red as the date nears.
 
 Teacher Desk keeps its quiet, flat look and every feature below is unchanged.
+
+## Illustrated story books (v1.2)
+
+The first 19 Aesop stories (A01–A19) from `stories/` are connected to the app as picture books. Each page is a painted scene with its characters and the text; the child picks a reading level inside the book (**Starter, Easy, Medium, Challenge**, shown as the guide's `starter`, `easy`, `middle1`, `middle2`). The first level offered follows the child's class (KG–P1 Starter, P2–P3 Easy, P4–P5 Medium, P6–P7 Challenge) and the child's last choice is remembered per student. The Reading Helper answers from the text of the chosen level. These books have no quizzes yet.
+
+- `tools/build_storybooks.py` reads `stories/<story>/manuscript.json`, `guide.md` and `design/*.webp` and writes `books/storybooks.js` and the covers in `books/covers/`. Re-run it (`python3 tools/build_storybooks.py`) after a story changes; to connect more stories, change the `1, 19` range inside the script. Nothing in `stories/` is modified.
+- The pictures are served straight from `stories/<story>/design/`. The first time a book is opened its pictures are saved on the device (cache `amen-library-media-v1`), so it reads offline afterwards; the covers are saved with the app.
+- Characters are placed from the positions in each story's `guide.md` (centre of the character at the given `[x, y]`), each scaled to fit inside 28 % × 40 % of the scene. This is the app's own rule, because the guide gives positions but no sizes.
 
 ## Features
 
