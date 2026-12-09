@@ -76,11 +76,11 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
 .btn.full svg { width: 22px; height: 22px; display: block; }
 :fullscreen body, body.is-full { background: var(--paper); }
 :fullscreen .reader-body { max-width: none; }
-:fullscreen .stage-wrap { width: min(100%, calc(64vh * 4 / 3)); }
+:fullscreen .stage-wrap { width: min(100%, calc(84vh * 4 / 3)); }
 
 /* ---------- reader ---------- */
-.reader-body { max-width: 1000px; margin: 0 auto; padding: 12px 16px 24px; display: grid; gap: 12px; }
-.stage-wrap { position: relative; width: min(100%, calc(58vh * 4 / 3)); margin: 0 auto; }
+.reader-body { max-width: 1240px; margin: 0 auto; padding: 12px 16px 24px; display: grid; gap: 12px; }
+.stage-wrap { position: relative; width: min(100%, calc(76vh * 4 / 3)); margin: 0 auto; }
 .stage {
   position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden;
   border-radius: 18px; background: #cfe8ff; user-select: none; -webkit-user-select: none;
@@ -111,7 +111,7 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
   background: #fff; color: var(--ink); border: 2px solid var(--ink); border-radius: 10px;
   padding: 2px 10px; font: 700 calc(1rem * var(--font-scale)) "Fredoka", sans-serif; white-space: nowrap;
 }
-.insets { position: absolute; left: 12px; bottom: 12px; display: flex; gap: 8px; pointer-events: none; }
+.insets { position: absolute; left: 12px; top: 12px; display: flex; gap: 8px; pointer-events: none; }
 .actor.inset {
   position: relative; transform: none; pointer-events: auto;
   background: rgba(255,255,255,.9); border: 3px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,.25); padding: 6px;
@@ -132,6 +132,11 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
 .text-panel {
   background: #fff; border: 2px solid var(--line); border-radius: 18px; padding: 14px 18px; min-height: 96px;
   font-size: calc(1.35rem * var(--font-scale)); line-height: 1.6; cursor: pointer;
+}
+/* Text sits on the picture (bottom strip), not below it. */
+.stage-wrap .text-panel {
+  position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 6;
+  background: rgba(255,255,255,.93); min-height: 0; padding: 10px 14px;
 }
 .sentence { margin: 0 0 6px; padding: 2px 6px; border-radius: 8px; color: var(--muted); }
 .sentence.current { background: var(--hl); color: var(--ink); }
