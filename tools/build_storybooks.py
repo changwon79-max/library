@@ -25,10 +25,12 @@ MAX_W, MAX_H = 0.28, 0.40          # an actor fits inside this share of the back
 COVER_W = 520
 
 def design_done(folder):
-    """A story is connected once its design stage is finished: design/design.md exists (the designer
-    writes it last, see stories/WORKLOG.md) and the pictures are there."""
+    """A story is on the app's shelf once the story reader (stories/reader/) can play it:
+    code/data.json exists (made by stories/reader/tools/convert.py) and the pictures are there.
+    Opening the book in the app opens stories/reader/ at that story (v1.4.0)."""
     design = os.path.join(STORIES, folder, "design")
-    return os.path.exists(os.path.join(design, "design.md")) and bool(glob.glob(os.path.join(design, "*.webp")))
+    return (os.path.exists(os.path.join(STORIES, folder, "code", "data.json"))
+            and bool(glob.glob(os.path.join(design, "*.webp"))))
 
 def folders(span=None):
     out = []
@@ -230,7 +232,7 @@ def main():
         best = max(scenes, key=lambda sc: (len(sc["actors"]), -scenes.index(sc)))
         cover = paint(design, guide[best["id"]], COVER_W)
         cover.save(os.path.join(COVERS, sid + ".webp"), "WEBP", quality=72, method=6)
-        books.append({"id": sid, "folder": d, "no": "A" + num, "title": story["title"], "moral": story["moral"], "cast": story.get("actors", []),
+        books.append({"id": sid, "folder": d, "reader": "stories/reader/index.html#story=" + d + "&from=app", "no": "A" + num, "title": story["title"], "moral": story["moral"], "cast": story.get("actors", []),
                       "words": story.get("targetWords", {}), "scenes": scenes})
     skipped = sum(sc.pop("_skipped", 0) for b in books for sc in b["scenes"])
     for b in books:

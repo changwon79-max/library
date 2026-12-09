@@ -87,7 +87,7 @@
       const book = {
         id: sb.id, folder: sb.folder, title: sb.title, author: "Aesop's Fables · " + sb.no,
         level: FABLES, emoji: SB_EMOJI[n] || "📖", color: SB_COLORS[n % SB_COLORS.length],
-        cover: "books/covers/" + sb.id + ".webp", scenes: sb.scenes,
+        cover: "books/covers/" + sb.id + ".webp", scenes: sb.scenes, reader: sb.reader || "",
         blurb: "An Aesop fable in four reading levels. Lesson: " + sb.moral,
         moral: sb.moral,
         summary: sb.scenes.map(function (sc) { return (sc.text.easy || sc.text.starter || [])[0]; }).filter(Boolean),
@@ -516,7 +516,11 @@
   }
 
   async function loadAll() {
-    S.books = (await DB.all("books")).sort(byTitle);
+    S.books = (await DB.all("books")).sort(byTitle).filter(function (b) {
+      // A story book whose story is not connected to the story reader yet stays off the shelves
+      // (its record is kept, so it comes back as soon as that story is connected).
+      return !(isEbook(b) && /^sb-/.test(String(b.id)) && !ebookById(b.id));
+    });
     S.students = (await DB.all("students")).sort(function (a, b) { return String(a.name).localeCompare(String(b.name)); });
     S.loans = await DB.all("loans");
     S.reading = await DB.all("reading");
@@ -1280,6 +1284,8 @@
   function openReader(bookId) {
     const e = ebookById(bookId);
     if (!e) { toast("That book is not on this device.", "bad"); return; }
+    // Illustrated story books open in the story reader (stories/reader/), not the in-app book reader.
+    if (e.reader) { location.href = e.reader; return; }
     let page = 1;
     if (S.student) {
       const p = progressFor(S.student, bookId);

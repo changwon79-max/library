@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files, written in British English to match the school’s curriculum. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.2.1** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.4.0** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -30,13 +30,13 @@ The reader-facing side was redesigned in the style of online children's story li
 
 Teacher Desk keeps its quiet, flat look and every feature below is unchanged.
 
-## Illustrated story books (v1.2)
+## Illustrated story books (v1.4: story reader)
 
-Every Aesop story in `stories/` whose design stage is finished (it has `design/design.md` and its pictures) is connected to the app as picture books. Each page is a painted scene with its characters and the text; the child picks a reading level inside the book (**Starter, Easy, Medium, Challenge**, shown as the guide's `starter`, `easy`, `middle1`, `middle2`). The first level offered follows the child's class (KG–P1 Starter, P2–P3 Easy, P4–P5 Medium, P6–P7 Challenge) and the child's last choice is remembered per student. The Reading Helper answers from the text of the chosen level. These books have no quizzes yet.
+Since v1.4.0 the app's Aesop shelf opens the **story reader** in `stories/reader/` (four reading levels, guide cues and camera, the guide's interactions, moral at the end, offline). The earlier in-app picture-book reader (v1.2–v1.3) is no longer used for these books.
 
-- `tools/build_storybooks.py` reads `stories/<story>/manuscript.json`, `guide.md` and `design/*.webp` and writes `books/storybooks.js` and the covers in `books/covers/`. Re-run it (`python3 tools/build_storybooks.py`) after a story changes; a story is picked up automatically once its `design/design.md` exists; a range can be forced with `python3 tools/build_storybooks.py 1 25`. Then commit the regenerated `books/` files. Nothing in `stories/` is modified.
-- The pictures are served straight from `stories/<story>/design/`. The first time a book is opened its pictures are saved on the device (cache `amen-library-media-v1`), so it reads offline afterwards; the covers are saved with the app.
-- Characters are placed from the positions in each story's `guide.md` (centre of the character at the given `[x, y]`), each scaled to fit inside 28 % × 40 % of the scene. This is the app's own rule, because the guide gives positions but no sizes.
+- A story is on the shelf once the story reader can play it, i.e. `stories/<story>/code/data.json` exists (made by `stories/reader/tools/convert.py`, see `stories/reader/README.md`). Then run `python3 tools/build_storybooks.py` (shelf entry + cover) and `python3 stories/reader/tools/build.py` (reader bundle).
+- Tapping *Read* on a story book goes to `stories/reader/index.html#story=<story>&from=app`; the reader's back button returns to the app.
+- Story books not yet connected are hidden from the shelves (their records stay on the device and come back when the story is connected).
 
 ## Features
 
@@ -98,4 +98,5 @@ To start with an empty library, use **Teacher Desk → Settings → Erase all da
 - All user-facing text is British English, matching the KG–P7 British curriculum: British spellings (`grey`, `harbour`, `kilometre`, `practise` as a verb), `class` rather than `grade`, `Mr Opio` without a full stop, and dates such as `3 Dec 2026`. Code identifiers and data keys (`color`, `grade`, `center`) are deliberately unchanged, so saved data and imports still work.
 
 ### v1.3 Story motion
+*(Replaced in v1.4.0: story books now open in the story reader, `stories/reader/`.)*
 Illustrated story books now play the guide's cues (actors walk in/out, move, change pose, camera pan/zoom, sound-effect chips) sentence by sentence. Tap a sentence to replay from it, tap a character to make it react, or press Replay. With reduced motion the final picture is shown still.

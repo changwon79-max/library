@@ -754,6 +754,7 @@
   function openStory(story) {
     S = { story: story, sceneId: firstScene(story), sent: 0, phase: "read", history: [], done: {}, rejoin: null, ix: null, endingChoice: null };
     el.title.textContent = story.title;
+    $("btn-back").setAttribute("aria-label", fromApp() ? "Back to the library" : "Back to stories");
     el.listView.hidden = true;
     el.readView.hidden = false;
     el.moral.hidden = true;
@@ -812,6 +813,12 @@
   }
 
   // ---------- routing ----------
+  // Opened from the library app (#story=<folder>&from=app): back and "All stories" return to the app.
+  function fromApp() { return /(?:^#|&)from=app(?:&|$)/.test(location.hash); }
+  function leave() {
+    if (fromApp()) location.href = "../../index.html";
+    else location.hash = "";
+  }
   function route() {
     var m = /story=([^&]+)/.exec(location.hash);
     var st = m && storyByFolder(decodeURIComponent(m[1]));
@@ -823,8 +830,8 @@
   el.next.addEventListener("click", next);
   el.prev.addEventListener("click", prev);
   el.text.addEventListener("click", function () { if (S && S.phase === "read") next(); });
-  $("btn-back").addEventListener("click", function () { location.hash = ""; });
-  $("btn-list").addEventListener("click", function () { location.hash = ""; });
+  $("btn-back").addEventListener("click", leave);
+  $("btn-list").addEventListener("click", leave);
   $("btn-again").addEventListener("click", function () { var st = S.story; openStory(st); });
   el.retry.addEventListener("click", function () {
     var ch = S.endingChoice;
