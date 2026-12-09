@@ -1296,6 +1296,7 @@
     preloadScene(e, page);
     document.body.style.overflow = "hidden";
     renderReader();
+    setReaderFocus(true);                        // books open full screen; the ⤢ button or Esc goes back
   }
 
   /* Turning a page — one sheet of paper lifting off the book.
