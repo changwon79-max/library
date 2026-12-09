@@ -758,6 +758,7 @@
     el.listView.hidden = true;
     el.readView.hidden = false;
     el.moral.hidden = true;
+    wantFull = true; enterFull();                 // works at once after a tap; otherwise on the next tap
     hideIx();
     renderLevels();
     enterScene(S.sceneId, 0, true);
@@ -770,6 +771,7 @@
     S = null; LIVE = null;
     el.readView.hidden = true;
     el.listView.hidden = false;
+    wantFull = false; leaveFull();
     document.title = "Story Reader";
   }
 
@@ -861,6 +863,36 @@
     if (ev.key === "ArrowRight" || (ev.key === " " && tag !== "BUTTON")) { ev.preventDefault(); next(); }
     if (ev.key === "ArrowLeft") { ev.preventDefault(); prev(); }
   });
+  // Full screen: a story opens full screen. A browser only allows it after a tap, so a story opened
+  // straight from a link goes full screen on the first tap or key; Esc (or the button) leaves it.
+  function fsEl() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+  function enterFull() {
+    var d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen;
+    if (!f || fsEl()) return;
+    try { var p = f.call(d); if (p && p.catch) p.catch(function () { /* not allowed here */ }); } catch (e) { /* ignore */ }
+  }
+  function leaveFull() {
+    var f = document.exitFullscreen || document.webkitExitFullscreen;
+    if (f && fsEl()) { try { f.call(document); } catch (e) { /* ignore */ } }
+  }
+  var wantFull = false;
+  function syncFull() {
+    var on = !!fsEl(), b = $("btn-full");
+    b.setAttribute("aria-pressed", String(on));
+    b.setAttribute("aria-label", on ? "Leave full screen" : "Full screen");
+    if (b.title !== undefined) b.title = b.getAttribute("aria-label");
+  }
+  $("btn-full").addEventListener("click", function (ev) {
+    ev.stopPropagation(); wantFull = false;
+    if (fsEl()) leaveFull(); else enterFull();
+  });
+  ["pointerdown", "keydown"].forEach(function (t) {
+    document.addEventListener(t, function () {
+      if (wantFull && S && !el.readView.hidden) { wantFull = false; enterFull(); }
+    }, true);
+  });
+  document.addEventListener("fullscreenchange", syncFull);
+  document.addEventListener("webkitfullscreenchange", syncFull);
   window.addEventListener("hashchange", route);
   if (window.ResizeObserver) new ResizeObserver(relayout).observe(el.stage);
   else window.addEventListener("resize", relayout);
