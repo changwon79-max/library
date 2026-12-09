@@ -33,7 +33,7 @@
     listView: $("list-view"), readView: $("read-view"), list: $("story-list"), empty: $("list-empty"),
     title: $("story-title"), levels: $("level-group"), stage: $("stage"), world: $("world"), bg: $("bg"),
     layers: { back: $("layer-back"), actors: $("layer-actors"), front: $("layer-front") },
-    fx: $("fx"), fade: $("scene-fade"), count: $("scene-count"), text: $("text-panel"),
+    fx: $("fx"), insets: $("insets"), fade: $("scene-fade"), count: $("scene-count"), text: $("text-panel"),
     ix: $("interaction"), ixPrompt: $("ix-prompt"), ixOptions: $("ix-options"), ixFeedback: $("ix-feedback"),
     ixSkip: $("ix-skip"), ixContinue: $("ix-continue"), moral: $("moral"), moralText: $("moral-text"),
     prev: $("btn-prev"), next: $("btn-next"), retry: $("btn-retry")
@@ -103,7 +103,10 @@
       meta.appendChild(badges);
       b.appendChild(img);
       b.appendChild(meta);
-      b.addEventListener("click", function () { location.hash = "#story=" + encodeURIComponent(st.folder); });
+      b.addEventListener("click", function () {
+        enterFull(); // choosing a book to read opens it full screen
+        location.hash = "#story=" + encodeURIComponent(st.folder);
+      });
       li.appendChild(b);
       el.list.appendChild(li);
     });
@@ -126,6 +129,11 @@
       if (c.do === "enter" && used[k]) entering[c.actor] = c.from || "fade";
     });
     sc.cast.forEach(function (c) {
+      if (!c.at) {
+        // no position in the guide: shown in the corner picture box once a cue uses it
+        st.actors[c.actor] = { x: null, y: null, inset: true, pose: c.pose, visible: false };
+        return;
+      }
       st.actors[c.actor] = { x: c.at[0], y: c.at[1], pose: c.pose, visible: !entering[c.actor], from: entering[c.actor], layer: c.layer };
     });
     return st;
@@ -135,7 +143,7 @@
 
   function focusPoint(st, actorId) {
     var a = st.actors[actorId];
-    if (!a) return null;
+    if (!a || a.inset) return null;
     var size = actorDef(actorId).size || 0.3;
     return [a.x, Math.max(0, a.y - size / 2)];
   }
@@ -164,7 +172,8 @@
     switch (cue.do) {
       case "enter": a.visible = true; break;
       case "exit": a.visible = false; break;
-      case "move": a.x = cue.to[0]; a.y = cue.to[1]; break;
+      case "move": a.x = cue.to[0]; a.y = cue.to[1]; a.inset = false; a.visible = true; break;
+      default: if (a.inset) a.visible = true;
     }
     if (cue.pose && actorDef(cue.actor).poses[cue.pose]) a.pose = cue.pose;
   }
@@ -222,6 +231,7 @@
 
   function buildActors(sc) {
     Object.keys(el.layers).forEach(function (k) { el.layers[k].innerHTML = ""; });
+    el.insets.innerHTML = "";
     actorEls = {};
     sc.cast.forEach(function (c) {
       var def = actorDef(c.actor);
@@ -234,8 +244,13 @@
       img.draggable = false;
       b.appendChild(img);
       b.addEventListener("click", function (ev) { ev.stopPropagation(); onActorTap(c.actor); });
-      var layer = c.layer || (def.kind === "prop" ? "front" : "actors");
-      (el.layers[layer] || el.layers.actors).appendChild(b);
+      if (!c.at) {
+        b.classList.add("inset");
+        el.insets.appendChild(b);
+      } else {
+        var layer = c.layer || (def.kind === "prop" ? "front" : "actors");
+        (el.layers[layer] || el.layers.actors).appendChild(b);
+      }
       actorEls[c.actor] = b;
     });
   }
@@ -252,6 +267,18 @@
   function placeActor(id, a, withTransition, ms) {
     var b = actorEls[id];
     if (!b) return;
+    if (a.inset) {
+      var box = Math.max(56, 0.24 * geo.H);
+      b.style.transition = withTransition ? "opacity " + ms + "ms ease" : "none";
+      b.style.width = box + "px";
+      b.style.height = box + "px";
+      b.style.opacity = a.visible ? "1" : "0";
+      b.classList.toggle("hidden", !a.visible);
+      b.hidden = !a.visible;
+      b.tabIndex = a.visible ? 0 : -1;
+      setPoseImg(id, a.pose);
+      return;
+    }
     var side = (actorDef(id).size || 0.3) * geo.Wh;
     b.style.transition = withTransition ? "left " + ms + "ms ease-in-out, top " + ms + "ms ease-in-out, opacity " + ms + "ms ease" : "none";
     b.style.width = side + "px";
@@ -328,6 +355,14 @@
       if (!a || !actorEls[id]) return;
       var changed = prev.x !== a.x || prev.y !== a.y || prev.visible !== a.visible || prev.pose !== a.pose;
       if (settings.reduce) { placeActor(id, a, false, 0); return; }
+      if (a.inset || prev.inset) {
+        placeActor(id, a, false, 0);
+        if (!prev.visible && a.visible) anim(actorEls[id], [{ opacity: 0 }, { opacity: 1 }], MS.enter);
+        else if (cue.do === "react") bounce(id, MS.react);
+        else if (prev.pose !== a.pose) anim(actorEls[id].firstChild, [{ opacity: 0.2 }, { opacity: 1 }], MS.pose);
+        else pulse(id, MS.pulse, 1.06);
+        return;
+      }
       switch (cue.do) {
         case "enter":
           if (!prev.visible) {
@@ -634,6 +669,8 @@
     el.ixSkip.hidden = false;
     if (it.type === "tap") {
       var b = actorEls[it.target];
+      var t = LIVE && LIVE.actors[it.target];
+      if (t && !t.visible) { t.visible = true; placeActor(it.target, t, false, 0); }
       if (b) b.classList.add("target");
     } else {
       (it.options || []).forEach(function (opt, i) {
@@ -713,7 +750,9 @@
     var ix = S.ix && S.ix.it;
     if (S.phase === "ix" && ix && ix.type === "tap" && ix.target === id && !S.done[ix.id]) {
       if (camBusy()) return;
-      var cue = { actor: id, do: ix.reaction.do || "react", pose: ix.reaction.pose };
+      var who = ix.reaction.actor && LIVE.actors[ix.reaction.actor] ? ix.reaction.actor : id;
+      if (who !== id && !LIVE.actors[who].visible) { LIVE.actors[who].visible = true; placeActor(who, LIVE.actors[who], false, 0); }
+      var cue = { actor: who, do: ix.reaction.do || "react", pose: ix.reaction.pose };
       var before = clone(LIVE);
       var tmp = { cues: { r: cue } };
       LIVE = runCues(tmp, ["r"], before);
@@ -758,7 +797,6 @@
     el.listView.hidden = true;
     el.readView.hidden = false;
     el.moral.hidden = true;
-    wantFull = true; enterFull();                 // works at once after a tap; otherwise on the next tap
     hideIx();
     renderLevels();
     enterScene(S.sceneId, 0, true);
@@ -771,7 +809,6 @@
     S = null; LIVE = null;
     el.readView.hidden = true;
     el.listView.hidden = false;
-    wantFull = false; leaveFull();
     document.title = "Story Reader";
   }
 
@@ -814,10 +851,54 @@
     $("btn-sound").setAttribute("aria-pressed", String(settings.sound));
   }
 
+  // ---------- full screen ----------
+  // Inside the library app the reader runs in a full-page frame; the app owns full screen there,
+  // so the button asks the app. Opened on its own, the reader uses the browser's full screen.
+  var embedded = window.parent !== window;
+  var appFull = false;
+  var ICON_FULL = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 4h6v2H6v4H4V4zm10 0h6v6h-2V6h-4V4zM4 14h2v4h4v2H4v-6zm14 0h2v6h-6v-2h4v-4z"/></svg>';
+  var ICON_EXIT = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 4h2v6H4V8h4V4zm6 0h2v4h4v2h-6V4zM4 14h6v6H8v-4H4v-2zm10 0h6v2h-4v4h-2v-6z"/></svg>';
+  function fsElement() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+  function fsSupported() {
+    return !!(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+  }
+  function isFull() { return embedded ? appFull : !!fsElement(); }
+  function enterFull() {
+    if (embedded) { window.parent.postMessage({ type: "story-reader", action: "fullscreen", on: true }, "*"); return; }
+    var d = document.documentElement;
+    var req = d.requestFullscreen || d.webkitRequestFullscreen;
+    if (req && !fsElement()) { try { var r = req.call(d); if (r && r.catch) r.catch(function () {}); } catch (e) { /* not allowed */ } }
+  }
+  function exitFull() {
+    if (embedded) { window.parent.postMessage({ type: "story-reader", action: "fullscreen", on: false }, "*"); return; }
+    var ex = document.exitFullscreen || document.webkitExitFullscreen;
+    if (ex && fsElement()) { try { var r = ex.call(document); if (r && r.catch) r.catch(function () {}); } catch (e) { /* ignore */ } }
+  }
+  function updateFullBtn() {
+    var b = $("btn-full");
+    var on = isFull();
+    b.hidden = !embedded && !fsSupported();
+    b.setAttribute("aria-pressed", String(on));
+    b.setAttribute("aria-label", on ? "Exit full screen" : "Full screen");
+    b.title = on ? "Exit full screen" : "Full screen";
+    b.innerHTML = on ? ICON_EXIT : ICON_FULL;
+  }
+  $("btn-full").addEventListener("click", function () { if (isFull()) exitFull(); else enterFull(); });
+  document.addEventListener("fullscreenchange", updateFullBtn);
+  document.addEventListener("webkitfullscreenchange", updateFullBtn);
+  window.addEventListener("message", function (ev) {
+    var m = ev.data;
+    if (!embedded || ev.source !== window.parent || !m || m.type !== "story-reader-app") return;
+    if (typeof m.full === "boolean") appFull = m.full;
+    updateFullBtn();
+    if (m.supported === false) $("btn-full").hidden = true;
+  });
+
   // ---------- routing ----------
   // Opened from the library app (#story=<folder>&from=app): back and "All stories" return to the app.
   function fromApp() { return /(?:^#|&)from=app(?:&|$)/.test(location.hash); }
   function leave() {
+    if (embedded) { window.parent.postMessage({ type: "story-reader", action: "close" }, "*"); return; }
     if (fromApp()) location.href = "../../index.html";
     else location.hash = "";
   }
@@ -863,36 +944,6 @@
     if (ev.key === "ArrowRight" || (ev.key === " " && tag !== "BUTTON")) { ev.preventDefault(); next(); }
     if (ev.key === "ArrowLeft") { ev.preventDefault(); prev(); }
   });
-  // Full screen: a story opens full screen. A browser only allows it after a tap, so a story opened
-  // straight from a link goes full screen on the first tap or key; Esc (or the button) leaves it.
-  function fsEl() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
-  function enterFull() {
-    var d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen;
-    if (!f || fsEl()) return;
-    try { var p = f.call(d); if (p && p.catch) p.catch(function () { /* not allowed here */ }); } catch (e) { /* ignore */ }
-  }
-  function leaveFull() {
-    var f = document.exitFullscreen || document.webkitExitFullscreen;
-    if (f && fsEl()) { try { f.call(document); } catch (e) { /* ignore */ } }
-  }
-  var wantFull = false;
-  function syncFull() {
-    var on = !!fsEl(), b = $("btn-full");
-    b.setAttribute("aria-pressed", String(on));
-    b.setAttribute("aria-label", on ? "Leave full screen" : "Full screen");
-    if (b.title !== undefined) b.title = b.getAttribute("aria-label");
-  }
-  $("btn-full").addEventListener("click", function (ev) {
-    ev.stopPropagation(); wantFull = false;
-    if (fsEl()) leaveFull(); else enterFull();
-  });
-  ["pointerdown", "keydown"].forEach(function (t) {
-    document.addEventListener(t, function () {
-      if (wantFull && S && !el.readView.hidden) { wantFull = false; enterFull(); }
-    }, true);
-  });
-  document.addEventListener("fullscreenchange", syncFull);
-  document.addEventListener("webkitfullscreenchange", syncFull);
   window.addEventListener("hashchange", route);
   if (window.ResizeObserver) new ResizeObserver(relayout).observe(el.stage);
   else window.addEventListener("resize", relayout);
@@ -906,6 +957,8 @@
   window.__reader = { state: function () { return S && { scene: S.sceneId, sent: S.sent, phase: S.phase, level: settings.level, ix: S.ix && S.ix.it.id, done: Object.keys(S.done) }; }, live: function () { return LIVE; } };
 
   applySettingsUI();
+  updateFullBtn();
+  if (embedded) window.parent.postMessage({ type: "story-reader", action: "ready" }, "*");
   renderList();
   route();
 })();

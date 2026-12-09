@@ -1281,11 +1281,69 @@
   /* ------------------------------------------------------------
      E-book reader
      ------------------------------------------------------------ */
+  /* Story reader (stories/reader/) in a full-page frame over the app.
+     Full screen is asked for straight away, inside the tap on "Read", because browsers only
+     allow it during a tap. Where the browser has no full screen (e.g. iPhone) the frame still
+     fills the whole window. The reader's own button toggles full screen through messages. */
+  function fsEl() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+  function fsCan() { return !!(document.fullscreenEnabled || document.webkitFullscreenEnabled); }
+  function fsEnter(node) {
+    const req = node.requestFullscreen || node.webkitRequestFullscreen;
+    if (!req || fsEl()) return;
+    try { const r = req.call(node); if (r && r.catch) r.catch(function () {}); } catch (err) { /* not allowed */ }
+  }
+  function fsExit() {
+    const ex = document.exitFullscreen || document.webkitExitFullscreen;
+    if (!ex || !fsEl()) return;
+    try { const r = ex.call(document); if (r && r.catch) r.catch(function () {}); } catch (err) { /* ignore */ }
+  }
+  function storyFrame() { return $("#storyReaderFrame"); }
+  function tellStoryReader() {
+    const f = storyFrame();
+    if (f && f.contentWindow) f.contentWindow.postMessage({ type: "story-reader-app", full: !!fsEl(), supported: fsCan() }, "*");
+  }
+  function openStoryReader(url) {
+    closeStoryReader();
+    const wrap = document.createElement("div");
+    wrap.id = "storyReaderWrap";
+    wrap.className = "story-reader-wrap";
+    wrap.setAttribute("role", "dialog");
+    wrap.setAttribute("aria-label", "Story reader");
+    const f = document.createElement("iframe");
+    f.id = "storyReaderFrame";
+    f.title = "Story reader";
+    f.setAttribute("allow", "fullscreen; autoplay");
+    f.setAttribute("allowfullscreen", "");
+    f.src = url;
+    wrap.appendChild(f);
+    document.body.appendChild(wrap);
+    document.body.style.overflow = "hidden";
+    fsEnter(wrap);
+    f.focus();
+  }
+  function closeStoryReader() {
+    const w = $("#storyReaderWrap");
+    if (!w) return;
+    if (fsEl()) fsExit();
+    w.remove();
+    document.body.style.overflow = "";
+  }
+  window.addEventListener("message", function (ev) {
+    const f = storyFrame();
+    const m = ev.data;
+    if (!f || ev.source !== f.contentWindow || !m || m.type !== "story-reader") return;
+    if (m.action === "close") closeStoryReader();
+    else if (m.action === "fullscreen") { if (m.on) fsEnter($("#storyReaderWrap")); else fsExit(); }
+    else if (m.action === "ready") tellStoryReader();
+  });
+  document.addEventListener("fullscreenchange", tellStoryReader);
+  document.addEventListener("webkitfullscreenchange", tellStoryReader);
+
   function openReader(bookId) {
     const e = ebookById(bookId);
     if (!e) { toast("That book is not on this device.", "bad"); return; }
-    // Illustrated story books open in the story reader (stories/reader/), not the in-app book reader.
-    if (e.reader) { location.href = e.reader; return; }
+    // Illustrated story books open in the story reader (stories/reader/), full screen.
+    if (e.reader) { openStoryReader(e.reader); return; }
     let page = 1;
     if (S.student) {
       const p = progressFor(S.student, bookId);

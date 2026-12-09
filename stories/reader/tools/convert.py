@@ -23,6 +23,7 @@ import sys
 LEVELS = ["starter", "easy", "middle1", "middle2"]
 LEVEL_LABEL = {"Starter": "starter", "Easy": "easy", "Int1": "middle1", "Int2": "middle2"}
 DEFAULT_SIZE = 0.3
+DEFAULT_PROP_SIZE = 0.18
 CUE_TYPES = ["enter", "exit", "move", "pose", "emphasise", "react", "fx", "idle"]
 
 
@@ -53,7 +54,7 @@ def parse_sheet(guide, heading):
             continue
         name = line[2:].split(" — ")[0].strip()
         pm = re.search(r"(?:포즈|상태): (.*)$", line)
-        poses = [p.strip() for p in pm.group(1).split(",")] if pm else []
+        poses = [p.strip() for p in re.split(r",|→", pm.group(1)) if p.strip()] if pm else []
         out[name] = poses
     return out
 
@@ -102,6 +103,11 @@ def parse_camera(spec, names):
             cue["from"] = float(sm.group(1))
             cue["to"] = float(sm.group(2))
             rest = rest.replace(sm.group(0), "").strip()
+        else:
+            one = re.search(r"(\d+(?:\.\d+)?)x\b", rest)
+            if one:
+                cue["to"] = float(one.group(1))
+                rest = rest.replace(one.group(0), "").strip()
         if rest:
             name, extra = match_actor(rest, names)
             if extra:
@@ -248,7 +254,8 @@ def parse_interactions(guide, names):
 def split_options(text):
     # options are comma separated; quoted options may contain commas
     if text.startswith("'"):
-        return [o for o in re.findall(r"'(.*?)'(?:,\s*|$)", text)]
+        # quoted options are kept exactly as written in the guide, quotes included
+        return ["'%s'" % o for o in re.findall(r"'(.*?)'(?:,\s*|$)", text)]
     return [o.strip() for o in text.split(",") if o.strip()]
 
 
@@ -282,7 +289,7 @@ def convert(folder, sizes):
                     errors.append("missing image " + f)
                 pd[p] = f
             actors[name.replace(" ", "-")] = {
-                "name": name, "kind": kind, "size": sizes.get(name, DEFAULT_SIZE), "poses": pd}
+                "name": name, "kind": kind, "size": sizes.get(name, DEFAULT_SIZE if kind == "character" else DEFAULT_PROP_SIZE), "poses": pd}
 
     def aid(name):
         return name.replace(" ", "-")
@@ -296,6 +303,7 @@ def convert(folder, sizes):
         errors.append("scene count: header %d, guide %d, manuscript %d" % (nscenes, len(gscenes), len(m["scenes"])))
 
     scenes = []
+    inset_notes = []
     for gs, ms in zip(gscenes, m["scenes"]):
         sid = gs["id"]
         if sid != ms["id"]:
@@ -315,7 +323,11 @@ def convert(folder, sizes):
             if "actor" in c:
                 need_pose(sid, c["actor"], c.get("pose"))
                 if not any(x["actor"] == aid(c["actor"]) for x in cast):
-                    errors.append("%s %s: actor %s not in 등장" % (sid, cid, c["actor"]))
+                    # used by a cue but has no position in 등장: the reader shows it in a small
+                    # picture box in the corner of the stage (no position is made up)
+                    first = c.get("pose") or (chars.get(c["actor"]) or props.get(c["actor"]) or [None])[0]
+                    cast.append({"actor": aid(c["actor"]), "pose": first, "at": None})
+                    inset_notes.append("%s: %s는 등장 좌표가 없음 → 연출(%s)에 나올 때 무대 구석 그림 칸에 보여 줌" % (sid, c["actor"], cid))
                 c["actor"] = aid(c["actor"])
             cues[cid] = c
         for kid, k in gs["cameraCues"].items():
@@ -371,7 +383,25 @@ def convert(folder, sizes):
             errors.append(it["id"] + ": afterScene not found")
         if it["type"] == "tap":
             it["target"] = aid(it["target"])
-            need_pose(it["id"], it["target"].replace("-", " ") if it["target"] not in actors else actors[it["target"]]["name"], it["reaction"]["pose"])
+            pose = it["reaction"]["pose"]
+            if pose not in actors[it["target"]]["poses"]:
+                # e.g. "Tap the grain to see the grasshopper eat" · 대상: grain · 반응: eat react:
+                # the reaction pose belongs to the actor named in the prompt
+                owners = [k for k, a in actors.items() if pose in a["poses"] and a["name"] in it["prompt"]]
+                if len(owners) == 1:
+                    it["reaction"]["actor"] = owners[0]
+                else:
+                    errors.append("%s: reaction pose %s not found for %s" % (it["id"], pose, it["target"]))
+    by_id = {s["id"]: s for s in scenes}
+    for it in interactions:
+        if it["type"] != "tap" or it["afterScene"] not in by_id:
+            continue
+        sc = by_id[it["afterScene"]]
+        for who in {it["target"], it["reaction"].get("actor", it["target"])}:
+            if not any(c["actor"] == who for c in sc["cast"]):
+                pose = it["reaction"]["pose"] if it["reaction"]["pose"] in actors[who]["poses"] else list(actors[who]["poses"])[0]
+                sc["cast"].append({"actor": who, "pose": pose, "at": None})
+                inset_notes.append("%s: 탭 대상 %s가 %s 등장에 없음 → 인터랙션 때 무대 구석 그림 칸에 보여 줌" % (it["id"], who, sc["id"]))
     if sum(1 for it in interactions if it["type"] == "predict") > 1:
         errors.append("more than one predict")
 
@@ -379,7 +409,7 @@ def convert(folder, sizes):
         raise ConvertError("\n".join(errors))
 
     # notes: things the guide leaves open; the reader handles them, nothing is invented
-    notes = []
+    notes = list(inset_notes)
     for sc in scenes:
         for cid, c in sc["cues"].items():
             if c.get("do") == "enter":

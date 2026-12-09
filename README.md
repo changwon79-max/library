@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files, written in British English to match the school’s curriculum. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.4.0** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.4.2** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -35,7 +35,7 @@ Teacher Desk keeps its quiet, flat look and every feature below is unchanged.
 Since v1.4.0 the app's Aesop shelf opens the **story reader** in `stories/reader/` (four reading levels, guide cues and camera, the guide's interactions, moral at the end, offline). The earlier in-app picture-book reader (v1.2–v1.3) is no longer used for these books.
 
 - A story is on the shelf once the story reader can play it, i.e. `stories/<story>/code/data.json` exists (made by `stories/reader/tools/convert.py`, see `stories/reader/README.md`). Then run `python3 tools/build_storybooks.py` (shelf entry + cover) and `python3 stories/reader/tools/build.py` (reader bundle).
-- Tapping *Read* on a story book goes to `stories/reader/index.html#story=<story>&from=app`; the reader's back button returns to the app.
+- Tapping *Read* on a story book opens `stories/reader/index.html#story=<story>&from=app` **full screen** in a full-page frame over the app (v1.4.2). The reader's top bar has a full-screen button that switches between full screen and normal screen; its back button closes the reader and returns to the app. Where a browser has no full-screen support (e.g. iPhone Safari) the frame still fills the whole window.
 - Story books not yet connected are hidden from the shelves (their records stay on the device and come back when the story is connected).
 
 ## Features
