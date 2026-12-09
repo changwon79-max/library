@@ -130,6 +130,10 @@ function computeState(story, scene, level, upToIdx) {
     }
     state.actors[c.actor] = { x: c.at[0], y: c.at[1], pose: c.pose, visible: !entering[c.actor], heading: c.heading || null };
   });
+  if (upToIdx < 0) {
+    // 편집기의 "장면 시작" 보기: 들어오는 배우도 시작 위치에 보이게 한다 (위치 조절이 목적이라, 읽기용 리더처럼 숨기지 않는다).
+    Object.keys(state.actors).forEach(function (id) { if (!state.actors[id].inset) state.actors[id].visible = true; });
+  }
   for (var i = 0; i <= upToIdx && i < rows.length; i++) {
     (rows[i].cues || []).forEach(function (k) { applyCueToState(state, scene.cues[k], story); });
   }
