@@ -443,15 +443,46 @@ def convert(folder, sizes):
     return data
 
 
+def keep_layout(data, old):
+    """Re-running the converter keeps layout tuned by hand in the old data.json
+    (actor size/facing, cast position/heading, move targets). --fresh drops it."""
+    for k, a in data["actors"].items():
+        o = old.get("actors", {}).get(k)
+        if o:
+            for f in ("size", "facing"):
+                if f in o:
+                    a[f] = o[f]
+    olds = {s["id"]: s for s in old.get("scenes", [])}
+    for sc in data["scenes"]:
+        o = olds.get(sc["id"])
+        if not o:
+            continue
+        ocast = {c["actor"]: c for c in o.get("cast", [])}
+        for c in sc["cast"]:
+            oc = ocast.get(c["actor"])
+            if oc and oc.get("at") and c.get("at"):
+                c["at"] = oc["at"]
+                if "heading" in oc:
+                    c["heading"] = oc["heading"]
+        for cid, cue in sc["cues"].items():
+            oc = o.get("cues", {}).get(cid)
+            if oc and cue.get("do") == "move" and oc.get("do") == "move" and oc.get("actor") == cue.get("actor"):
+                cue["to"] = oc["to"]
+
+
 def main(argv):
     if len(argv) < 2:
         print(__doc__)
         return 2
     folder = argv[1]
     sizes = {}
+    fresh = False
     i = 2
     while i < len(argv):
-        if argv[i] == "--size":
+        if argv[i] == "--fresh":
+            fresh = True
+            i += 1
+        elif argv[i] == "--size":
             k, v = argv[i + 1].rsplit("=", 1)
             sizes[k] = float(v)
             i += 2
@@ -463,6 +494,8 @@ def main(argv):
         print("FAILED " + folder + "\n" + str(e))
         return 1
     out = os.path.join(folder, "code", "data.json")
+    if os.path.exists(out) and not fresh:
+        keep_layout(data, json.load(open(out, encoding="utf-8")))
     with open(out, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
         f.write("\n")

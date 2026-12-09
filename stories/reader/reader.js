@@ -11,7 +11,7 @@
     { id: "middle1", label: "Intermediate 1", short: "Int 1" },
     { id: "middle2", label: "Intermediate 2", short: "Int 2" }
   ];
-  var MS = { enter: 900, exit: 900, move: 1200, pose: 300, react: 600, emphasise: 500, idle: 1500, fx: 1500, pulse: 400, sceneFade: 500, camera: 2000 };
+  var MS = { enter: 900, exit: 900, move: 1200, pose: 300, react: 600, emphasise: 500, idle: 1500, fx: 1500, pulse: 400, sceneFade: 600, sceneMove: 900, camera: 2000 };
   var MAX_SCALE = 1.5;
   var FEEDBACK = { good: "Well done!", again: "Try again!", near: "Nearly there!" };
   var audioSet = {};
@@ -117,6 +117,8 @@
   // ======================================================================
   function actorDef(id) { return S.story.actors[id]; }
 
+  // Each actor: x, y = where its FEET stand (fraction of the background), pose, visible,
+  // heading = the way it last moved ("left"/"right"), used to mirror the picture.
   function initialState(sc, lv) {
     var st = { actors: {}, cam: { scale: sc.camera.scale || 1, fx: sc.camera.focus[0], fy: sc.camera.focus[1] } };
     // An actor waits off stage only if this level actually links its enter cue.
@@ -131,10 +133,10 @@
     sc.cast.forEach(function (c) {
       if (!c.at) {
         // no position in the guide: shown in the corner picture box once a cue uses it
-        st.actors[c.actor] = { x: null, y: null, inset: true, pose: c.pose, visible: false };
+        st.actors[c.actor] = { x: null, y: null, inset: true, pose: c.pose, visible: false, heading: null };
         return;
       }
-      st.actors[c.actor] = { x: c.at[0], y: c.at[1], pose: c.pose, visible: !entering[c.actor], from: entering[c.actor], layer: c.layer };
+      st.actors[c.actor] = { x: c.at[0], y: c.at[1], pose: c.pose, visible: !entering[c.actor], heading: c.heading || null };
     });
     return st;
   }
@@ -148,11 +150,14 @@
     return [a.x, Math.max(0, a.y - size / 2)];
   }
 
+  var PAN_MIN_SCALE = 1.2; // a pan needs picture beyond the screen edge to travel over
+
   function applyCue(st, cue) {
     if (cue.camera) {
       var cam = st.cam;
       if (cue.camera === "pan") {
         var amt = cue.amount || 0;
+        cam.scale = Math.max(cam.scale, PAN_MIN_SCALE);
         if (cue.dir === "right") cam.fx += amt;
         if (cue.dir === "left") cam.fx -= amt;
         if (cue.dir === "down") cam.fy += amt;
@@ -170,9 +175,16 @@
     var a = cue.actor && st.actors[cue.actor];
     if (!a) return;
     switch (cue.do) {
-      case "enter": a.visible = true; break;
+      case "enter":
+        a.visible = true;
+        if (cue.from === "left") a.heading = "right";
+        else if (cue.from === "right") a.heading = "left";
+        break;
       case "exit": a.visible = false; break;
-      case "move": a.x = cue.to[0]; a.y = cue.to[1]; a.inset = false; a.visible = true; break;
+      case "move":
+        if (a.x !== null && cue.to[0] !== a.x) a.heading = cue.to[0] > a.x ? "right" : "left";
+        a.x = cue.to[0]; a.y = cue.to[1]; a.inset = false; a.visible = true;
+        break;
       default: if (a.inset) a.visible = true;
     }
     if (cue.pose && actorDef(cue.actor).poses[cue.pose]) a.pose = cue.pose;
@@ -229,47 +241,95 @@
   // ======================================================================
   function imgPath(file) { return "../" + S.story.folder + "/design/" + file; }
 
+  // Picture size: the height is fixed per actor (size × background height) whatever the pose;
+  // only the width follows the picture's own shape. The box's bottom centre sits on (x, y).
+  function aspect(id, pose) {
+    var file = actorDef(id).poses[pose];
+    var d = (S.story.dims || {})[file];
+    return d ? d[0] / d[1] : 1;
+  }
+  function boxOf(id, a) {
+    var h = (actorDef(id).size || 0.3) * geo.Wh;
+    var w = h * aspect(id, a.pose);
+    return { w: w, h: h, left: a.x * geo.Ww - w / 2, top: a.y * geo.Wh - h };
+  }
+  function mirrored(id, a) {
+    var facing = (actorDef(id).facing || {})[a.pose];
+    return !!(facing && a.heading && facing !== a.heading);
+  }
+  function actorImg(id) { return actorEls[id] && actorEls[id].querySelector("img"); }
+
+  function makeActor(id, inset) {
+    var def = actorDef(id);
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "actor";
+    b.setAttribute("aria-label", def.name);
+    b.dataset.actor = id;
+    var flip = document.createElement("span");
+    flip.className = "flip";
+    var breathe = document.createElement("span");
+    breathe.className = "breathe";
+    breathe.style.animationDelay = (-Math.random() * 2.6).toFixed(2) + "s";
+    var img = document.createElement("img");
+    img.draggable = false;
+    breathe.appendChild(img);
+    flip.appendChild(breathe);
+    b.appendChild(flip);
+    b.addEventListener("click", function (ev) {
+      ev.stopPropagation();
+      if (suppressClick) { suppressClick = false; return; }
+      onActorTap(id);
+    });
+    b.addEventListener("pointerdown", function (ev) { dragStart(id, ev); });
+    b.addEventListener("pointermove", dragMove);
+    b.addEventListener("pointerup", dragEnd);
+    b.addEventListener("pointercancel", dragEnd);
+    if (inset) b.classList.add("inset");
+    return b;
+  }
+
+  // Same actor in the next scene keeps its element, so it can walk/fade instead of jumping.
   function buildActors(sc) {
-    Object.keys(el.layers).forEach(function (k) { el.layers[k].innerHTML = ""; });
-    el.insets.innerHTML = "";
+    var old = actorEls;
     actorEls = {};
+    var keep = {};
     sc.cast.forEach(function (c) {
+      var inset = !c.at;
+      var b = old[c.actor];
+      if (!b || b.classList.contains("inset") !== inset) b = makeActor(c.actor, inset);
+      keep[c.actor] = true;
       var def = actorDef(c.actor);
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "actor";
-      b.setAttribute("aria-label", def.name);
-      b.dataset.actor = c.actor;
-      var img = document.createElement("img");
-      img.draggable = false;
-      b.appendChild(img);
-      b.addEventListener("click", function (ev) { ev.stopPropagation(); onActorTap(c.actor); });
-      if (!c.at) {
-        b.classList.add("inset");
-        el.insets.appendChild(b);
-      } else {
-        var layer = c.layer || (def.kind === "prop" ? "front" : "actors");
-        (el.layers[layer] || el.layers.actors).appendChild(b);
-      }
+      var parent = inset ? el.insets : (el.layers[c.layer || (def.kind === "prop" ? "front" : "actors")] || el.layers.actors);
+      if (b.parentNode !== parent) parent.appendChild(b);
       actorEls[c.actor] = b;
+    });
+    Object.keys(old).forEach(function (id) {
+      if (keep[id]) return;
+      var b = old[id];
+      if (!settings.reduce && b.style.opacity !== "0" && !b.classList.contains("inset")) {
+        b.style.transition = "opacity 500ms ease";
+        b.style.opacity = "0";
+        setTimeout(function () { b.remove(); }, 520);
+      } else b.remove();
     });
   }
 
   function setPoseImg(id, pose) {
-    var b = actorEls[id];
     var def = actorDef(id);
-    var img = b.firstChild;
+    var img = actorImg(id);
     var file = def.poses[pose];
     if (file && img.getAttribute("src") !== imgPath(file)) img.src = imgPath(file);
     img.alt = def.name + " (" + pose + ")";
   }
 
-  function placeActor(id, a, withTransition, ms) {
+  // ms > 0: glide there (position, size and opacity); ms = 0: jump.
+  function placeActor(id, a, ms) {
     var b = actorEls[id];
     if (!b) return;
     if (a.inset) {
       var box = Math.max(56, 0.24 * geo.H);
-      b.style.transition = withTransition ? "opacity " + ms + "ms ease" : "none";
+      b.style.transition = ms ? "opacity " + ms + "ms ease" : "none";
       b.style.width = box + "px";
       b.style.height = box + "px";
       b.style.opacity = a.visible ? "1" : "0";
@@ -279,21 +339,22 @@
       setPoseImg(id, a.pose);
       return;
     }
-    var side = (actorDef(id).size || 0.3) * geo.Wh;
-    b.style.transition = withTransition ? "left " + ms + "ms ease-in-out, top " + ms + "ms ease-in-out, opacity " + ms + "ms ease" : "none";
-    b.style.width = side + "px";
-    b.style.height = side + "px";
-    b.style.left = a.x * geo.Ww + "px";
-    b.style.top = a.y * geo.Wh + "px";
+    var bx = boxOf(id, a);
+    b.style.transition = ms ? ["left", "top", "width", "height"].map(function (p) { return p + " " + ms + "ms ease-in-out"; }).join(", ") + ", opacity " + Math.min(ms, 600) + "ms ease" : "none";
+    b.style.width = bx.w + "px";
+    b.style.height = bx.h + "px";
+    b.style.left = bx.left + "px";
+    b.style.top = bx.top + "px";
     b.style.opacity = a.visible ? "1" : "0";
     b.classList.toggle("hidden", !a.visible);
     b.tabIndex = a.visible ? 0 : -1;
+    b.firstChild.classList.toggle("mirrored", mirrored(id, a));
     setPoseImg(id, a.pose);
   }
 
   function drawInstant(st) {
     stopRunning();
-    Object.keys(st.actors).forEach(function (id) { placeActor(id, st.actors[id], false, 0); });
+    Object.keys(st.actors).forEach(function (id) { placeActor(id, st.actors[id], 0); });
     el.world.style.transition = "none";
     el.world.style.transform = camTransform(st.cam);
   }
@@ -317,14 +378,21 @@
   }
 
   function bounce(id, ms) {
-    anim(actorEls[id] && actorEls[id].firstChild, [
+    anim(actorImg(id), [
       { transform: "translateY(0)" }, { transform: "translateY(-10%)" }, { transform: "translateY(0)" }
     ], ms);
   }
   function pulse(id, ms, amount) {
-    anim(actorEls[id] && actorEls[id].firstChild, [
+    anim(actorImg(id), [
       { transform: "scale(1)" }, { transform: "scale(" + amount + ")" }, { transform: "scale(1)" }
-    ], ms);
+    ], ms, { transformOrigin: "50% 100%" });
+  }
+  // Walking/running: a small step bob while the actor glides.
+  function stepBob(id, ms) {
+    var n = Math.max(2, Math.round(ms / 300));
+    anim(actorImg(id), [
+      { transform: "translateY(0)" }, { transform: "translateY(-3%)" }, { transform: "translateY(0)" }
+    ], ms / n, { iterations: n });
   }
 
   function showFx(text) {
@@ -354,12 +422,12 @@
       var a = st.actors[id];
       if (!a || !actorEls[id]) return;
       var changed = prev.x !== a.x || prev.y !== a.y || prev.visible !== a.visible || prev.pose !== a.pose;
-      if (settings.reduce) { placeActor(id, a, false, 0); return; }
+      if (settings.reduce) { placeActor(id, a, 0); return; }
       if (a.inset || prev.inset) {
-        placeActor(id, a, false, 0);
+        placeActor(id, a, 0);
         if (!prev.visible && a.visible) anim(actorEls[id], [{ opacity: 0 }, { opacity: 1 }], MS.enter);
         else if (cue.do === "react") bounce(id, MS.react);
-        else if (prev.pose !== a.pose) anim(actorEls[id].firstChild, [{ opacity: 0.2 }, { opacity: 1 }], MS.pose);
+        else if (prev.pose !== a.pose) anim(actorImg(id), [{ opacity: 0.2 }, { opacity: 1 }], MS.pose);
         else pulse(id, MS.pulse, 1.06);
         return;
       }
@@ -367,52 +435,54 @@
         case "enter":
           if (!prev.visible) {
             var v = visibleLeft(st.cam);
-            var side = (actorDef(id).size || 0.3) * geo.Wh;
-            var start = { x: a.x, y: a.y, pose: a.pose, visible: true };
+            var bx = boxOf(id, a);
+            var start = { x: a.x, y: a.y, pose: a.pose, visible: true, heading: a.heading };
             var from = cue.from || "fade";
-            if (from === "left") start.x = (v.x0 - side) / geo.Ww;
-            if (from === "right") start.x = (v.x0 + v.w + side) / geo.Ww;
+            if (from === "left") start.x = (v.x0 - bx.w / 2 - 4) / geo.Ww;
+            if (from === "right") start.x = (v.x0 + v.w + bx.w / 2 + 4) / geo.Ww;
             if (from === "top") start.y = (v.y0 - 4) / geo.Wh;
-            placeActor(id, start, false, 0);
-            actorEls[id].style.opacity = (from === "fade" || from === "pop") ? "0" : "1";
+            placeActor(id, start, 0);
+            actorEls[id].style.opacity = (from === "left" || from === "right" || from === "top") ? "1" : "0";
             void actorEls[id].offsetWidth;
-            placeActor(id, a, true, MS.enter);
+            placeActor(id, a, MS.enter);
+            if (from === "left" || from === "right") stepBob(id, MS.enter);
             if (from === "pop") pulse(id, MS.enter, 1.12);
           } else pulse(id, MS.pulse, 1.06);
           break;
         case "exit":
           var v2 = visibleLeft(st.cam);
-          var side2 = (actorDef(id).size || 0.3) * geo.Wh;
+          var bx2 = boxOf(id, prev);
           var end = clone(prev);
-          if (cue.to === "left") end.x = (v2.x0 - side2) / geo.Ww;
-          else if (cue.to === "right") end.x = (v2.x0 + v2.w + side2) / geo.Ww;
-          end.visible = false;
-          placeActor(id, end, true, MS.exit);
-          timers.push(setTimeout(function () { placeActor(id, a, false, 0); }, MS.exit));
+          if (cue.to === "left") { end.x = (v2.x0 - bx2.w / 2 - 4) / geo.Ww; end.heading = "left"; }
+          else if (cue.to === "right") { end.x = (v2.x0 + v2.w + bx2.w / 2 + 4) / geo.Ww; end.heading = "right"; }
+          end.visible = cue.to === "left" || cue.to === "right";
+          placeActor(id, end, MS.exit);
+          if (end.visible) stepBob(id, MS.exit);
+          timers.push(setTimeout(function () { placeActor(id, a, 0); }, MS.exit));
           break;
         case "move":
-          if (changed) placeActor(id, a, true, MS.move);
+          if (changed) { placeActor(id, a, MS.move); if (prev.x !== a.x || prev.y !== a.y) stepBob(id, MS.move); }
           else pulse(id, MS.pulse, 1.06);
           break;
         case "pose":
-          placeActor(id, a, false, 0);
-          if (prev.pose !== a.pose) anim(actorEls[id].firstChild, [{ opacity: 0.2 }, { opacity: 1 }], MS.pose);
+          placeActor(id, a, 0);
+          if (prev.pose !== a.pose) anim(actorImg(id), [{ opacity: 0.2 }, { opacity: 1 }], MS.pose);
           else pulse(id, MS.pulse, 1.06);
           break;
         case "react":
-          placeActor(id, a, false, 0);
+          placeActor(id, a, 0);
           bounce(id, MS.react);
           break;
         case "emphasise":
-          placeActor(id, a, false, 0);
+          placeActor(id, a, 0);
           pulse(id, MS.emphasise, 1.15);
           break;
         case "idle":
-          placeActor(id, a, false, 0);
+          placeActor(id, a, 0);
           pulse(id, MS.idle, 1.03);
           break;
         default:
-          placeActor(id, a, false, 0);
+          placeActor(id, a, 0);
       }
     });
     camCues.forEach(function (cue) {
@@ -427,6 +497,7 @@
       if (cue.camera === "zoom-out" && typeof cue.from === "number" && cue.from > parseScale(fromT)) {
         var mid = clone(st.cam);
         mid.scale = Math.min(MAX_SCALE, cue.from);
+        if (cue.focus) { var fp = focusPoint(st, cue.focus); if (fp) { mid.fx = fp[0]; mid.fy = fp[1]; } }
         clampCam(mid);
         frames.push({ transform: camTransform(mid), offset: 0.4 });
       }
@@ -435,7 +506,7 @@
       el.world.style.transform = toT;
       anim(el.world, frames, ms);
       camBusyUntil = Math.max(camBusyUntil, Date.now() + ms);
-      timers.push(setTimeout(updateIxEnabled, ms + 20));
+      timers.push(setTimeout(function () { updateIxEnabled(); updateDraggable(); }, ms + 20));
     });
     updateIxEnabled();
     return st;
@@ -444,60 +515,154 @@
   function camBusy() { return Date.now() < camBusyUntil; }
 
   // ======================================================================
+  // After a page is read: drag the characters anywhere on the stage
+  // (that scene only; the next sentence or scene puts them back)
+  // ======================================================================
+  var drag = null;
+  var suppressClick = false;
+  function canDrag(id) {
+    if (!S || !LIVE || S.phase !== "read" || camBusy()) return false;
+    if (S.sent !== rows().length - 1) return false;
+    var a = LIVE.actors[id];
+    return !!(a && a.visible && !a.inset);
+  }
+  function updateDraggable() {
+    Object.keys(actorEls).forEach(function (id) { actorEls[id].classList.toggle("draggable", canDrag(id)); });
+  }
+  function dragStart(id, ev) {
+    if (!canDrag(id) || (ev.button !== undefined && ev.button !== 0)) return;
+    var a = LIVE.actors[id];
+    drag = { id: id, sx: ev.clientX, sy: ev.clientY, lx: ev.clientX, x0: a.x, y0: a.y, moved: false, pid: ev.pointerId };
+    try { actorEls[id].setPointerCapture(ev.pointerId); } catch (e) { /* ignore */ }
+  }
+  function dragMove(ev) {
+    if (!drag || ev.pointerId !== drag.pid) return;
+    var dx = ev.clientX - drag.sx, dy = ev.clientY - drag.sy;
+    if (!drag.moved) {
+      if (Math.abs(dx) + Math.abs(dy) < 6) return;
+      drag.moved = true;
+      stopRunning();
+      S.dragged = true;
+    }
+    ev.preventDefault();
+    var s = parseScale(el.world.style.transform);
+    var a = LIVE.actors[drag.id];
+    var v = visibleLeft(LIVE.cam);
+    var bx = boxOf(drag.id, a);
+    var nx = drag.x0 + dx / (geo.Ww * s), ny = drag.y0 + dy / (geo.Wh * s);
+    nx = Math.min((v.x0 + v.w - bx.w / 2) / geo.Ww, Math.max((v.x0 + bx.w / 2) / geo.Ww, nx));
+    ny = Math.min((v.y0 + v.h) / geo.Wh, Math.max((v.y0 + bx.h) / geo.Wh, ny));
+    if (Math.abs(ev.clientX - drag.lx) > 3) { a.heading = ev.clientX > drag.lx ? "right" : "left"; drag.lx = ev.clientX; }
+    a.x = nx; a.y = ny;
+    placeActor(drag.id, a, 0);
+  }
+  function dragEnd(ev) {
+    if (!drag || ev.pointerId !== drag.pid) return;
+    if (drag.moved) { suppressClick = true; setTimeout(function () { suppressClick = false; }, 400); }
+    drag = null;
+  }
+
+  // ======================================================================
   // Scene / sentence rendering
   // ======================================================================
-  function loadBg(sc, cb) {
+  function loadBg(sc, crossfade, cb) {
     var src = imgPath(sc.background);
     el.bg.alt = sc.alt || "";
     el.stage.setAttribute("aria-label", "Story picture: " + (sc.alt || ""));
-    if (el.bg.getAttribute("src") === src && bgSize[src]) { cb(); return; }
-    var probe = new Image();
-    probe.onload = function () {
-      bgSize[src] = { w: probe.naturalWidth, h: probe.naturalHeight };
+    function swap() {
+      var oldSrc = el.bg.getAttribute("src");
+      if (crossfade && oldSrc && oldSrc !== src && !settings.reduce) {
+        var old = el.bg.cloneNode(false);
+        old.removeAttribute("id");
+        old.className = "bg bg-old";
+        old.alt = "";
+        el.bg.parentNode.insertBefore(old, el.bg.nextSibling);
+        var fade = old.animate ? old.animate([{ opacity: 1 }, { opacity: 0 }], { duration: MS.sceneFade, easing: "ease-in-out", fill: "forwards" }) : null;
+        setTimeout(function () { old.remove(); }, MS.sceneFade + 30);
+        if (!fade) old.remove();
+      }
       el.bg.src = src;
       cb();
-    };
-    probe.onerror = function () { bgSize[src] = { w: 4, h: 3 }; el.bg.src = src; cb(); };
+    }
+    if (bgSize[src]) { swap(); return; }
+    var probe = new Image();
+    probe.onload = function () { bgSize[src] = { w: probe.naturalWidth, h: probe.naturalHeight }; swap(); };
+    probe.onerror = function () { bgSize[src] = { w: 4, h: 3 }; swap(); };
     probe.src = src;
   }
 
   function enterScene(id, sentIdx, animate) {
+    var from = LIVE ? clone(LIVE) : null;   // where everyone stood on the last page
     S.sceneId = id;
     var sc = scene();
     S.sent = Math.max(0, Math.min(sentIdx || 0, rows(sc).length - 1));
     camBusyUntil = 0;
-    loadBg(sc, function () {
+    loadBg(sc, animate, function () {
       if (S.sceneId !== id) return;
       measure();
       buildActors(sc);
-      if (animate && !settings.reduce) {
-        anim(el.fade, [{ opacity: 1 }, { opacity: 0 }], MS.sceneFade);
-      }
-      renderStep(animate);
+      renderStep(animate, animate ? from : null);
     });
   }
 
-  function renderStep(animate) {
+  // Scene start: same actors glide from where they stood, new ones fade in, camera eases.
+  function sceneTransition(before, from) {
+    stopRunning();
+    Object.keys(before.actors).forEach(function (id) {
+      var a = before.actors[id];
+      var was = from && from.actors[id];
+      var b = actorEls[id];
+      if (!b) return;
+      if (!a.visible) { placeActor(id, a, 0); return; }
+      if (was && was.visible && !was.inset && !a.inset && b.style.left) {
+        b.style.opacity = "1";
+        placeActor(id, a, MS.sceneMove);
+        if (was.x !== a.x) stepBob(id, MS.sceneMove);
+      } else {
+        placeActor(id, a, 0);
+        b.style.opacity = "0";
+        void b.offsetWidth;
+        b.style.transition = "opacity " + MS.sceneFade + "ms ease";
+        b.style.opacity = "1";
+      }
+    });
+    el.world.style.transition = "transform " + MS.sceneFade + "ms ease-in-out";
+    el.world.style.transform = camTransform(before.cam);
+  }
+
+  function renderStep(animate, fromScene) {
     var sc = scene();
     var r = rows(sc);
     if (S.sent > r.length - 1) S.sent = Math.max(0, r.length - 1);
-    if (animate && r.length) {
+    var dragged = S.dragged;
+    S.dragged = false;
+    if (animate && r.length && !settings.reduce) {
       var before = stateAt(sc, settings.level, S.sent - 1);
-      drawInstant(before);
-      LIVE = runCues(sc, r[S.sent].cues, before);
+      var cues = r[S.sent].cues;
+      LIVE = stateAt(sc, settings.level, S.sent);
+      if (fromScene || dragged) {
+        // glide into place first (new page, or characters dragged away), then play the cues
+        sceneTransition(before, fromScene || null);
+        var wait = fromScene ? MS.sceneMove : MS.sceneFade;
+        timers.push(setTimeout(function () { runCues(sc, cues, before); updateDraggable(); }, wait));
+      } else {
+        drawInstant(before);
+        runCues(sc, cues, before);
+      }
     } else {
       LIVE = stateAt(sc, settings.level, S.sent);
       drawInstant(LIVE);
     }
     renderText();
     renderNav();
+    updateDraggable();
     if (animate) playAudio();
   }
 
   function relayout() {
     if (!S || !LIVE || el.readView.hidden) return;
     measure();
-    Object.keys(LIVE.actors).forEach(function (id) { placeActor(id, LIVE.actors[id], false, 0); });
+    Object.keys(LIVE.actors).forEach(function (id) { placeActor(id, LIVE.actors[id], 0); });
     clampCam(LIVE.cam);
     el.world.style.transition = "none";
     el.world.style.transform = camTransform(LIVE.cam);
@@ -551,6 +716,7 @@
     el.prev.disabled = atStart && S.phase === "read";
     el.next.disabled = S.phase !== "read";
     el.next.hidden = S.phase === "moral";
+    updateDraggable();
   }
 
   function playAudio() {
@@ -670,7 +836,7 @@
     if (it.type === "tap") {
       var b = actorEls[it.target];
       var t = LIVE && LIVE.actors[it.target];
-      if (t && !t.visible) { t.visible = true; placeActor(it.target, t, false, 0); }
+      if (t && !t.visible) { t.visible = true; placeActor(it.target, t, 0); }
       if (b) b.classList.add("target");
     } else {
       (it.options || []).forEach(function (opt, i) {
@@ -751,7 +917,7 @@
     if (S.phase === "ix" && ix && ix.type === "tap" && ix.target === id && !S.done[ix.id]) {
       if (camBusy()) return;
       var who = ix.reaction.actor && LIVE.actors[ix.reaction.actor] ? ix.reaction.actor : id;
-      if (who !== id && !LIVE.actors[who].visible) { LIVE.actors[who].visible = true; placeActor(who, LIVE.actors[who], false, 0); }
+      if (who !== id && !LIVE.actors[who].visible) { LIVE.actors[who].visible = true; placeActor(who, LIVE.actors[who], 0); }
       var cue = { actor: who, do: ix.reaction.do || "react", pose: ix.reaction.pose };
       var before = clone(LIVE);
       var tmp = { cues: { r: cue } };
@@ -849,6 +1015,7 @@
     document.documentElement.style.setProperty("--font-scale", String(settings.font));
     $("btn-motion").setAttribute("aria-pressed", String(settings.reduce));
     $("btn-sound").setAttribute("aria-pressed", String(settings.sound));
+    document.body.classList.toggle("reduce-motion", !!settings.reduce);
   }
 
   // ---------- full screen ----------

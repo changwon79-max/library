@@ -18,6 +18,8 @@ import hashlib
 import json
 import os
 
+from PIL import Image
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 READER = os.path.dirname(HERE)
 STORIES = os.path.dirname(READER)
@@ -42,10 +44,14 @@ def main():
                 for r in rows:
                     if os.path.exists(os.path.join(STORIES, folder, "audio", r["audio"])):
                         audio.append("%s/%s" % (folder, r["audio"]))
+        dims = {}
         for f in sorted(used):
             if not os.path.exists(os.path.join(design, f)):
                 raise SystemExit("missing %s/design/%s" % (folder, f))
             files.append("../%s/design/%s" % (folder, f))
+            with Image.open(os.path.join(design, f)) as im:
+                dims[f] = list(im.size)
+        data["dims"] = dims  # picture sizes, so the reader keeps each actor's height fixed across poses
         stories.append(data)
     for a in audio:
         files.append("../" + a.replace("/", "/audio/", 1))
