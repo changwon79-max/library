@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연출 조절 — 스토리북 편집</title>
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<header class="topbar">
+  <h1>연출 조절</h1>
+  <label class="story-pick">이야기
+    <select id="storySelect" aria-label="이야기 선택">
+      <option value="">불러오는 중…</option>
+    </select>
+  </label>
+  <div class="level-group" role="group" aria-label="수준 선택" id="levelGroup">
+    <button type="button" class="btn level-btn" data-level="starter">스타터</button>
+    <button type="button" class="btn level-btn" data-level="easy">쉬움</button>
+    <button type="button" class="btn level-btn" data-level="middle1">중간 1</button>
+    <button type="button" class="btn level-btn" data-level="middle2">중간 2</button>
+  </div>
+  <div class="tools">
+    <button type="button" class="btn" id="resetBtn">원래대로</button>
+    <button type="button" class="btn primary" id="saveBtn" disabled>저장하기</button>
+  </div>
+</header>
+
+<p class="load-msg" id="loadMsg" role="status">이야기를 불러오는 중…</p>
+
+<main class="layout">
+  <section class="stage-col" aria-label="무대">
+    <div class="stage-wrap">
+      <div class="stage" id="stage">
+        <div class="world" id="world">
+          <img class="bg" id="bgImg" alt="">
+          <div class="layer" id="actorLayer"></div>
+        </div>
+        <div class="drag-tag" id="dragTag" hidden></div>
+        <div class="fx-badge" id="fxBadge" hidden></div>
+        <div class="text-strip" id="textStrip"></div>
+      </div>
+    </div>
+    <p class="stage-status" id="stageStatus"></p>
+    <div class="scene-nav" id="sceneNav" role="group" aria-label="장면 선택"></div>
+    <ol class="sentence-nav" id="sentenceNav" aria-label="문장 선택"></ol>
+    <div class="preview-controls">
+      <button type="button" class="btn primary" id="previewBtn">미리보기</button>
+      <button type="button" class="btn" id="restartBtn">처음으로</button>
+    </div>
+  </section>
+
+  <aside class="panel" aria-label="조절판">
+    <section aria-labelledby="cueTitle">
+      <h2 id="cueTitle">문장 연출</h2>
+      <p class="panel-note" id="cueContext">문장을 선택하면 그 문장의 연출이 여기에 나와요.</p>
+      <div id="cueList"></div>
+    </section>
+
+    <section aria-labelledby="castTitle">
+      <h2 id="castTitle">장면 출연</h2>
+      <div id="castList"></div>
+    </section>
+
+    <section aria-labelledby="sizeTitle">
+      <h2 id="sizeTitle">캐릭터 크기</h2>
+      <div id="sizeList"></div>
+    </section>
+
+    <section aria-labelledby="changeTitle">
+      <h2 id="changeTitle">바뀐 내용 <span id="changeCount">(0)</span></h2>
+      <ul id="changeList" class="change-list"></ul>
+      <p class="panel-note" id="saveNote" hidden></p>
+      <p class="panel-note">저장하면 바뀐 data.json 파일이 내려받아져요. 책에 바로 반영하려면 그 파일을 레포에 커밋해야 해요.</p>
+    </section>
+  </aside>
+</main>
+
+<script src="editor.js"></script>
+</body>
+</html>
