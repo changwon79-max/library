@@ -46,13 +46,34 @@
   const SB_MEDIA_CACHE = "amen-library-media-v1";
 
   function sbPath(e, file) { return "stories/" + e.folder + "/design/" + file; }
-  function sbSceneHtml(e, sc) {
-    return '<span class="scene-box" style="--ar:' + sc.arNum.toFixed(4) + ';aspect-ratio:' + sc.ar + '">' +
-      '<img class="scene-bg" src="' + sbPath(e, sc.bg) + '" alt="" decoding="async">' +
-      sc.actors.map(function (a) {
-        return '<img class="scene-actor" src="' + sbPath(e, a.img) + '" alt="" decoding="async" style="left:' + (a.x * 100) + "%;top:" + (a.y * 100) +
-          "%;width:" + a.w + "%;height:" + a.h + '%">';
-      }).join("") + "</span>";
+  /* A scene is drawn as a start state (actors that will walk in are still hidden)
+     and the player then runs the guide's cues. Still contexts (the paper that is
+     turning, reduced motion) show the final state instead. */
+  function sbFinalState(sc) {
+    const st = {};
+    sc.cast.forEach(function (a) { st[a.id] = { x: a.x, y: a.y, pose: a.pose, on: true }; });
+    Object.keys(sc.cues).forEach(function (k) {
+      const c = sc.cues[k];
+      if (!c.a || !st[c.a]) return;
+      if (c.t === "enter") st[c.a].on = true;
+      if (c.t === "exit") st[c.a].on = false;
+      if (c.t === "move") { st[c.a].x = c.x; st[c.a].y = c.y; if (c.pose && sc.cast.some(function (z) { return z.id === c.a && z.poses[c.pose]; })) st[c.a].pose = c.pose; }
+    });
+    return st;
+  }
+  function sbSceneHtml(e, sc, mode) {
+    const still = mode === "final";
+    const fin = still ? sbFinalState(sc) : null;
+    const hasEnter = {};
+    Object.keys(sc.cues).forEach(function (k) { if (sc.cues[k].t === "enter") hasEnter[sc.cues[k].a] = 1; });
+    return '<span class="scene-box" data-scene="' + esc(sc.id) + '" style="--ar:' + sc.arNum.toFixed(4) + ';aspect-ratio:' + sc.ar + '">' +
+      '<span class="cam"><img class="scene-bg" src="' + sbPath(e, sc.bg) + '" alt="" decoding="async">' +
+      sc.cast.map(function (a) {
+        const f = still ? fin[a.id] : { x: a.x, y: a.y, pose: a.pose, on: !hasEnter[a.id] };
+        const p = a.poses[f.pose] || a.poses[a.pose] || a.poses[Object.keys(a.poses)[0]];
+        return '<img class="scene-actor' + (f.on ? "" : " is-off") + '" data-actor="' + esc(a.id) + '" src="' + sbPath(e, p.img) + '" alt="" decoding="async" draggable="false" style="left:' +
+          (f.x * 100) + "%;top:" + (f.y * 100) + "%;width:" + p.w + "%;height:" + p.h + '%">';
+      }).join("") + '</span><span class="fx-chip" aria-hidden="true"></span></span>';
   }
   function adoptStorybooks() {
     (A.STORYBOOKS || []).forEach(function (sb) {
@@ -85,7 +106,7 @@
               lv: lv,
               pages: book.scenes.map(function (sc) {
                 const lines = sc.text[lv] && sc.text[lv].length ? sc.text[lv] : (sc.text.easy || []);
-                return { scene: sc, alt: sc.alt, art: sbSceneHtml(book, sc), text: [lines.join(" ")] };
+                return { scene: sc, alt: sc.alt, art: sbSceneHtml(book, sc, "start"), artFinal: sbSceneHtml(book, sc, "final"), lines: lines, links: (sc.links && sc.links[lv]) || [], text: [lines.join(" ")] };
               })
             };
           }
@@ -129,7 +150,7 @@
     const set = {};
     e.scenes.forEach(function (sc) {
       set[sbPath(e, sc.bg)] = 1;
-      sc.actors.forEach(function (a) { set[sbPath(e, a.img)] = 1; });
+      sc.cast.forEach(function (a) { Object.keys(a.poses).forEach(function (k) { set[sbPath(e, a.poses[k].img)] = 1; }); });
     });
     return Object.keys(set);
   }
@@ -137,7 +158,9 @@
   function preloadScene(e, page) {
     if (!e.scenes || page < 1 || page > e.scenes.length) return;
     const sc = e.scenes[page - 1];
-    [sbPath(e, sc.bg)].concat(sc.actors.map(function (a) { return sbPath(e, a.img); })).forEach(function (u) {
+    const urls = [sbPath(e, sc.bg)];
+    sc.cast.forEach(function (a) { Object.keys(a.poses).forEach(function (k) { urls.push(sbPath(e, a.poses[k].img)); }); });
+    urls.forEach(function (u) {
       if (PRELOADED[u]) return;
       PRELOADED[u] = 1;
       const im = new Image();
@@ -1297,6 +1320,140 @@
   let flipRaf = 0;                                       // its animation frame
   let readerShown = { bookId: null, page: 0, size: "" };  // what .reader-page holds right now
 
+  /* ---- scene player: plays the guide's cues sentence by sentence ---- */
+  let scenePlay = null;
+  const WORD_MS = 330;
+  function stopScene() {
+    if (scenePlay) { scenePlay.timers.forEach(clearTimeout); scenePlay = null; }
+  }
+  function scenePose(root, sc, id, pose) {
+    const a = sc.cast.filter(function (z) { return z.id === id; })[0];
+    const el = root.querySelector('[data-actor="' + id + '"]');
+    if (!a || !el || !pose || !a.poses[pose]) return;
+    const p = a.poses[pose];
+    const url = sbPath(scenePlay.e, p.img);
+    if (el.getAttribute("src") !== url) el.setAttribute("src", url);
+    el.style.width = p.w + "%"; el.style.height = p.h + "%";
+  }
+  function sceneBump(el, cls) {
+    if (!el) return;
+    el.classList.remove("bump", "wiggle");
+    void el.offsetWidth;
+    el.classList.add(cls);
+    window.setTimeout(function () { el.classList.remove(cls); }, 900);
+  }
+  function runCue(ctx, c, quick) {
+    const root = ctx.root, sc = ctx.sc;
+    const el = c.a ? root.querySelector('[data-actor="' + c.a + '"]') : null;
+    const ms = quick ? 0 : 1100;
+    const move = function (x, y) {
+      el.style.transition = ms ? "left " + ms + "ms ease-in-out, top " + ms + "ms ease-in-out, opacity .3s" : "none";
+      el.style.left = (x * 100) + "%"; el.style.top = (y * 100) + "%";
+    };
+    const cam = root.querySelector(".cam");
+    if (c.t === "enter" && el) {
+      const a = sc.cast.filter(function (z) { return z.id === c.a; })[0];
+      scenePose(root, sc, c.a, c.pose);
+      if (quick) { el.classList.remove("is-off"); return; }
+      const off = { left: [-0.25, a.y], right: [1.25, a.y], top: [a.x, -0.3], bottom: [a.x, 1.3] }[c.from] || [a.x, a.y];
+      el.style.transition = "none"; el.style.left = (off[0] * 100) + "%"; el.style.top = (off[1] * 100) + "%";
+      el.classList.remove("is-off"); void el.offsetWidth;
+      move(a.x, a.y);
+    } else if (c.t === "exit" && el) {
+      const cur = { x: parseFloat(el.style.left) / 100, y: parseFloat(el.style.top) / 100 };
+      const t = { left: [-0.3, cur.y], right: [1.3, cur.y], top: [cur.x, -0.4], bottom: [cur.x, 1.4] }[c.to] || [cur.x, cur.y];
+      if (quick) { el.classList.add("is-off"); return; }
+      move(t[0], t[1]);
+      ctx.timers.push(setTimeout(function () { el.classList.add("is-off"); }, ms));
+    } else if (c.t === "move" && el) {
+      if (c.pose) scenePose(root, sc, c.a, c.pose);
+      move(c.x, c.y);
+    } else if ((c.t === "pose" || c.t === "idle") && el) {
+      scenePose(root, sc, c.a, c.pose);
+    } else if ((c.t === "emphasise" || c.t === "react") && el) {
+      if (c.pose) scenePose(root, sc, c.a, c.pose);
+      if (!quick) sceneBump(el, c.t === "react" ? "wiggle" : "bump");
+    } else if (c.t === "fx" && !quick) {
+      const chip = root.querySelector(".fx-chip");
+      if (chip) {
+        chip.textContent = "♪ " + c.text;
+        chip.classList.remove("show"); void chip.offsetWidth; chip.classList.add("show");
+        ctx.timers.push(setTimeout(function () { chip.classList.remove("show"); }, 2600));
+      }
+    } else if (c.t === "cam" && cam) {
+      const box = root.querySelector(".scene-box");
+      const a = c.a ? sc.cast.filter(function (z) { return z.id === c.a; })[0] : null;
+      let tx = 50, ty = 50, scale = 1, dur = quick ? 0 : (c.ms || 1800);
+      if (c.kind === "zoom-in" || c.kind === "focus") { scale = Math.min(1.5, c.to || 1.3); }
+      if (c.kind === "zoom-out") { scale = 1; }
+      if (a && scale > 1) { tx = a.x * 100; ty = a.y * 100; }
+      if (c.kind === "pan") {
+        scale = 1.25; dur = quick ? 0 : 2400;
+        const d = (c.d || 0.3) * 0.5;
+        tx = c.dir === "left" ? 50 - d * 100 : c.dir === "right" ? 50 + d * 100 : 50;
+        ty = c.dir === "up" ? 50 - d * 100 : c.dir === "down" ? 50 + d * 100 : 50;
+        tx = Math.max(50 * (1 - 1 / scale) * 0 + 10, Math.min(90, tx));
+      }
+      cam.style.transition = dur ? "transform " + dur + "ms ease-in-out" : "none";
+      cam.style.transformOrigin = tx + "% " + ty + "%";
+      cam.style.transform = "scale(" + scale + ")";
+      if (box) box.classList.toggle("zoomed", scale > 1);
+    }
+  }
+  function sceneReset(ctx) {
+    const root = ctx.root, sc = ctx.sc;
+    const hasEnter = {};
+    Object.keys(sc.cues).forEach(function (k) { if (sc.cues[k].t === "enter") hasEnter[sc.cues[k].a] = 1; });
+    sc.cast.forEach(function (a) {
+      const el = root.querySelector('[data-actor="' + a.id + '"]');
+      if (!el) return;
+      el.style.transition = "none"; el.style.left = (a.x * 100) + "%"; el.style.top = (a.y * 100) + "%";
+      el.classList.toggle("is-off", !!hasEnter[a.id]);
+      scenePose(root, sc, a.id, a.pose);
+    });
+    const cam = root.querySelector(".cam");
+    if (cam) { cam.style.transition = "none"; cam.style.transform = ""; }
+  }
+  function sentenceMs(text) { return Math.max(2200, String(text).split(/\s+/).length * WORD_MS + 600); }
+  function playFrom(ctx, from) {
+    ctx.timers.forEach(clearTimeout); ctx.timers.length = 0;
+    sceneReset(ctx);
+    ctx.sents.forEach(function (s) { s.classList.remove("on"); });
+    // earlier sentences land at once, then the chosen one plays on
+    for (let i = 0; i < from; i++) (ctx.links[i] || []).forEach(function (id) { if (ctx.sc.cues[id]) runCue(ctx, ctx.sc.cues[id], true); });
+    let t = 250;
+    for (let i = from; i < ctx.sents.length; i++) {
+      (function (i, at) {
+        ctx.timers.push(setTimeout(function () {
+          ctx.sents.forEach(function (s, j) { s.classList.toggle("on", j === i); });
+          (ctx.links[i] || []).forEach(function (id) { if (ctx.sc.cues[id]) runCue(ctx, ctx.sc.cues[id], false); });
+        }, at));
+      })(i, t);
+      t += sentenceMs(ctx.lines[i]);
+    }
+    ctx.timers.push(setTimeout(function () { ctx.sents.forEach(function (s) { s.classList.remove("on"); }); }, t));
+  }
+  function startScene(e, page) {
+    stopScene();
+    if (prefersStill() || !e.scenes) return;
+    const p = e.pages[page - 1];
+    const page$ = $("#readerPage");
+    if (!p || !p.scene || !page$) return;
+    const root = page$.querySelector(".scene-box");
+    if (!root) return;
+    const ctx = { e: e, sc: p.scene, root: root, lines: p.lines, links: p.links, timers: [], sents: Array.prototype.slice.call(page$.querySelectorAll(".sent")) };
+    scenePlay = ctx;
+    playFrom(ctx, 0);
+  }
+  function sceneClick(target) {
+    if (!scenePlay) return false;
+    const sent = target.closest && target.closest(".sent");
+    if (sent) { playFrom(scenePlay, parseInt(sent.getAttribute("data-sent"), 10) || 0); return true; }
+    const actor = target.closest && target.closest(".scene-actor");
+    if (actor) { sceneBump(actor, "wiggle"); return true; }
+    return false;
+  }
+
   function prefersStill() {
     return !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   }
@@ -1312,6 +1469,7 @@
     const body = $("#readerBody");
     if (body) body.scrollTop = 0;      // a new page starts at its top
     readerShown = { bookId: e.id, page: page, size: size };
+    startScene(e, page);
   }
 
   function buildSheet(e, page, size) {
@@ -1319,7 +1477,7 @@
     el.className = "reader-sheet";
     el.setAttribute("aria-hidden", "true");
     el.innerHTML =
-      '<div class="reader-page size-' + size + ' flip-front">' + readerPageInner(e, page) + "</div>" +
+      '<div class="reader-page size-' + size + ' flip-front">' + readerPageInner(e, page, true) + "</div>" +
       '<div class="reader-page size-' + size + ' flip-back"></div>';
     return el;
   }
@@ -1439,6 +1597,7 @@
     const e = ebookById(S.reader.bookId);
     if (!e) return;
     landFlip();                                  // a second tap lands the turn already in the air
+    stopScene();
     const from = Math.min(Math.max(1, S.reader.page), e.pages.length);
     const to = Math.min(Math.max(1, from + delta), e.pages.length);
     if (to === from) { nudgeReader(delta); return; }
@@ -1566,6 +1725,7 @@
   }
 
   function closeReader() {
+    stopScene();
     removeFlip();
     leaveNativeFullscreen();
     readerShown = { bookId: null, page: 0, size: "" };
@@ -1671,16 +1831,20 @@
   }
 
   /* ---- reader pieces: the shell is built once, the page is swapped inside it ---- */
-  function readerPageInner(e, page) {
+  function readerPageInner(e, page, still) {
     const p = e.pages[page - 1] || e.pages[0];
     preloadScene(e, page + 1);
+    const sentences = p.lines && !still;
     return '' +
       (p.scene
-        ? '<div class="page-art page-scene" role="img" aria-label="' + esc(p.alt || e.title) + '">' + p.art + "</div>"
+        ? '<div class="page-art page-scene" role="img" aria-label="' + esc(p.alt || e.title) + '">' + (still || prefersStill() ? p.artFinal : p.art) + "</div>" +
+          (still || prefersStill() || !Object.keys(p.scene.cues).length ? "" : '<button type="button" class="replay-btn" data-action="scene-replay">↻ Replay</button>')
         : '<div class="page-art" aria-hidden="true">' + p.art + "</div>") +
       '<div class="page-num">Page ' + page + " of " + e.pages.length + " · " + esc(e.title) + "</div>" +
       '<h2 class="page-heading">' + pageHeading(e, page) + "</h2>" +
-      '<div class="reader-text">' + p.text.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div>";
+      '<div class="reader-text">' + (sentences
+        ? "<p>" + p.lines.map(function (t, i) { return '<span class="sent" data-sent="' + i + '">' + esc(t) + "</span>"; }).join(" ") + "</p>"
+        : p.text.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("")) + "</div>";
   }
 
   function readerSubText(e, page, pRecord) {
@@ -3466,6 +3630,7 @@
     const el = event.target.closest ? event.target.closest("[data-action]") : null;
     if (!el) {
       if (event.target.classList && event.target.classList.contains("modal-backdrop")) closeModal();
+      else if (sceneClick(event.target)) event.stopPropagation();
       return;
     }
     const action = el.getAttribute("data-action");
@@ -3549,6 +3714,7 @@
           break;
         }
         case "reader-level": setReadLevel(ds.level); break;
+        case "scene-replay": if (scenePlay) playFrom(scenePlay, 0); break;
         case "reader-size":
           S.size = ["s", "m", "l"].indexOf(ds.size) >= 0 ? ds.size : "m";
           localStorage.setItem("amen.fontsize", S.size);

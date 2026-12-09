@@ -61,8 +61,71 @@ def parse_guide(path):
                 if a:
                     actors.append({"name": a.group(1).strip(), "pose": a.group(2),
                                    "x": float(a.group(3)), "y": float(a.group(4))})
-        scenes[sid] = {"title": title, "bg": bg.group(1) if bg else "bg-01", "actors": actors}
+        cue_lines = re.findall(r"(?m)^  - (c\d+): (.+)$", block)
+        cam = re.search(r"- 카메라: (.+)", block)
+        scenes[sid] = {"title": title, "bg": bg.group(1) if bg else "bg-01", "actors": actors,
+                       "cue_lines": cue_lines, "cam_line": cam.group(1) if cam else "", "links": parse_links(block)}
     return scenes
+
+def split_cue_target(text, names):
+    """'country mouse eat' -> ('country mouse', 'eat'); the actor is the longest known name the text starts with."""
+    for n in sorted(names, key=len, reverse=True):
+        if text == n or text.startswith(n + " "):
+            return n, text[len(n):].strip()
+    return None, text
+
+def parse_cue(text, names):
+    """One '연출' line of the guide -> a cue dict, or None for something we cannot play (reported by the caller)."""
+    text = text.strip()
+    m = re.match(r"enter (.+?) from (left|right|top|bottom|fade|pop), pose (\S+)$", text)
+    if m:
+        return {"t": "enter", "a": m.group(1), "from": m.group(2), "pose": m.group(3)}
+    m = re.match(r"move (.+?) to \[([\d.]+), ?([\d.]+)\], pose (\S+)$", text)
+    if m:
+        return {"t": "move", "a": m.group(1), "x": float(m.group(2)), "y": float(m.group(3)), "pose": m.group(4)}
+    m = re.match(r"exit (.+?) to (left|right|top|bottom|fade)$", text)
+    if m:
+        return {"t": "exit", "a": m.group(1), "to": m.group(2)}
+    m = re.match(r"fx (.+)$", text)
+    if m:
+        return {"t": "fx", "text": m.group(1).strip()}
+    m = re.match(r"(pose|react|emphasise|idle) (.+)$", text)
+    if m:
+        a, rest = split_cue_target(m.group(2), names)
+        if a is None:
+            return {"t": m.group(1), "a": None, "pose": m.group(2).split()[-1] if m.group(2).split() else ""}
+        return {"t": m.group(1), "a": a, "pose": rest}
+    return None
+
+def parse_camera(text):
+    m = re.match(r"(k\d+) (zoom-in|zoom-out) (.+?) ([\d.]+)x → ([\d.]+)x (\d+)ms$", text.strip())
+    if m:
+        return m.group(1), {"t": "cam", "kind": m.group(2), "a": m.group(3), "from": float(m.group(4)), "to": float(m.group(5)), "ms": int(m.group(6))}
+    m = re.match(r"(k\d+) pan (right|left|up|down) ([\d.]+)$", text.strip())
+    if m:
+        return m.group(1), {"t": "cam", "kind": "pan", "dir": m.group(2), "d": float(m.group(3))}
+    m = re.match(r"(k\d+) focus (.+)$", text.strip())
+    if m:
+        return m.group(1), {"t": "cam", "kind": "focus", "a": m.group(2)}
+    return None, None
+
+def parse_links(block):
+    """Which cues each sentence of each reading level fires (guide: 문장 / Starter·Easy·Int2 연결)."""
+    links = {}
+    int1 = {}
+    for m in re.finditer(r'(?m)^\s+(\d+)\. ".*" — (.+)$', block):
+        int1[int(m.group(1))] = [c.strip() for c in m.group(2).split(",")]
+    links["middle1"] = [int1[i] for i in sorted(int1)]
+    for key, label in (("starter", "Starter"), ("easy", "Easy"), ("middle2", "Int2")):
+        m = re.search(r"- " + label + r" 연결: (.+)", block)
+        row = {}
+        if m:
+            for part in m.group(1).split("·"):
+                q = re.match(r"\s*(\d+)→(.+)$", part)
+                if q:
+                    row[int(q.group(1))] = [c.strip() for c in q.group(2).split(",")]
+        links[key] = [row[i] for i in sorted(row)]
+    return links
 
 def actor_file(name, pose):
     return name.replace(" ", "-") + "_" + pose + ".webp"
@@ -109,19 +172,58 @@ def main():
                 problems.append(f"{d} {sc['id']}: not in guide.md"); continue
             if not os.path.exists(os.path.join(design, g["bg"] + ".webp")):
                 problems.append(f"{d} {sc['id']}: missing {g['bg']}.webp")
-            actors = []
+            names = [a["name"] for a in g["actors"]]
+            # cues (c1, c2 ...) and camera moves (k1 ...)
+            cues = {}
+            for cid, line in g["cue_lines"]:
+                c = parse_cue(line, names)
+                if c is None:
+                    problems.append(f"{d} {sc['id']} {cid}: cannot read cue '{line}'"); continue
+                cues[cid] = c
+            if g["cam_line"]:
+                for part in g["cam_line"].split(";"):
+                    kid, kc = parse_camera(part)
+                    if kc:
+                        cues[kid] = kc
+                    elif part.strip():
+                        problems.append(f"{d} {sc['id']}: cannot read camera '{part.strip()}'")
+            # who is on stage and every pose picture each one needs here
+            wanted = {a["name"]: {a["pose"]} for a in g["actors"]}
+            for c in cues.values():
+                if c.get("a") in wanted and c.get("pose"):
+                    wanted[c["a"]].add(c["pose"])
+            cast = []
             for a in g["actors"]:
-                fn = actor_file(a["name"], a["pose"])
-                if not os.path.exists(os.path.join(design, fn)):
-                    problems.append(f"{d} {sc['id']}: missing {fn}"); continue
-                wp, hp, bw, bh = fit_percent(design, g["bg"], fn)
-                actors.append({"img": fn, "x": a["x"], "y": a["y"], "w": wp, "h": hp, "name": a["name"]})
+                poses = {}
+                for pose in sorted(wanted[a["name"]]):
+                    fn = actor_file(a["name"], pose)
+                    if not os.path.exists(os.path.join(design, fn)):
+                        if pose == a["pose"]:
+                            problems.append(f"{d} {sc['id']}: missing {fn}")
+                        continue                      # a pose with no picture: the player keeps the picture it has
+                    wp, hp, bw, bh = fit_percent(design, g["bg"], fn)
+                    poses[pose] = {"img": fn, "w": wp, "h": hp}
+                if a["pose"] in poses:
+                    cast.append({"id": a["name"], "x": a["x"], "y": a["y"], "pose": a["pose"], "poses": poses})
+            ids = {c["id"] for c in cast}
+            skipped = sum(1 for c in cues.values() if c.get("a") and c["a"] not in ids)
+            cues = {k: c for k, c in cues.items() if not c.get("a") or c["a"] in ids}
+            # sentences -> cues, per reading level (the guide numbers sentences from 1)
+            links = {}
             for lv in LEVELS:
+                n = len(sc["sentences"].get(lv, []))
+                row = [[x for x in l if x in cues] for l in g["links"].get(lv, [])]
+                if len(row) != n:
+                    problems.append(f"{d} {sc['id']} {lv}: {n} sentences but {len(row)} cue links")
+                    row = (row + [[] for _ in range(n)])[:n]
+                links[lv] = row
                 if not sc["sentences"].get(lv):
                     problems.append(f"{d} {sc['id']}: no {lv} sentences")
             bw, bh = Image.open(os.path.join(design, g["bg"] + ".webp")).size
             scenes.append({"id": sc["id"], "title": g["title"], "bg": g["bg"] + ".webp", "ar": f"{bw}/{bh}", "alt": sc.get("background", ""),
-                           "actors": actors, "text": {lv: sc["sentences"].get(lv, []) for lv in LEVELS}})
+                           "cast": cast, "cues": cues, "links": links,
+                           "text": {lv: sc["sentences"].get(lv, []) for lv in LEVELS}, "_skipped": skipped,
+                           "actors": [{"name": c["id"], "pose": c["pose"], "x": c["x"], "y": c["y"]} for c in cast]})
         num = re.match(r"a(\d\d)", d).group(1)
         sid = "sb-a" + num
         # the cover is the scene with the most characters in it (the earliest one if several tie)
@@ -130,6 +232,10 @@ def main():
         cover.save(os.path.join(COVERS, sid + ".webp"), "WEBP", quality=72, method=6)
         books.append({"id": sid, "folder": d, "no": "A" + num, "title": story["title"], "moral": story["moral"], "cast": story.get("actors", []),
                       "words": story.get("targetWords", {}), "scenes": scenes})
+    skipped = sum(sc.pop("_skipped", 0) for b in books for sc in b["scenes"])
+    for b in books:
+        for sc in b["scenes"]:
+            sc.pop("actors", None)
     with open(OUT_JS, "w", encoding="utf-8") as f:
         f.write("/* Generated by tools/build_storybooks.py from stories/ — do not edit by hand. */\n")
         f.write("window.AMEN = window.AMEN || {};\nAMEN.STORYBOOKS = ")
@@ -138,6 +244,7 @@ def main():
     print(len(books), "storybooks;", sum(len(b["scenes"]) for b in books), "scenes;", os.path.getsize(OUT_JS) // 1024, "KB js")
     for p in problems:
         print("PROBLEM:", p)
+    print("cues for things that have no picture (left out):", skipped)
     print("problems:", len(problems))
 
 if __name__ == "__main__":

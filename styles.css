@@ -1028,7 +1028,8 @@ body.mode-teacher .app-foot { background: transparent; }
   border-radius: 16px; background: #cfe6ff; box-shadow: 0 2px 10px rgba(23, 37, 84, .22);
 }
 .scene-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-.scene-actor { position: absolute; transform: translate(-50%, -50%); object-fit: contain; filter: drop-shadow(0 6px 6px rgba(0, 0, 0, .28)); }
+.cam { position: absolute; inset: 0; display: block; will-change: transform; }
+.scene-actor { position: absolute; cursor: pointer; transform: translate(-50%, -50%); object-fit: contain; filter: drop-shadow(0 6px 6px rgba(0, 0, 0, .28)); }
 .page-scene ~ .page-heading { display: none; }
 .reader-overlay.is-focus .scene-box { width: min(100%, calc(56vh * var(--ar, 1.5))); }
 .level-tools { gap: 4px; }
@@ -1037,3 +1038,17 @@ body.mode-teacher .app-foot { background: transparent; }
   .scene-box { width: min(100%, calc(42vh * var(--ar, 1.5))); }
   .lv-btn { padding: 0 9px; font-size: .78rem; }
 }
+
+/* Story motion */
+.scene-actor.is-off { opacity: 0; pointer-events: none; }
+.scene-actor.bump { animation: sc-bump .8s ease; }
+.scene-actor.wiggle { animation: sc-wiggle .7s ease; }
+@keyframes sc-bump { 0%,100% { transform: translate(-50%,-50%) scale(1); } 40% { transform: translate(-50%,-56%) scale(1.12); } }
+@keyframes sc-wiggle { 0%,100% { transform: translate(-50%,-50%) rotate(0); } 25% { transform: translate(-50%,-52%) rotate(-6deg); } 75% { transform: translate(-50%,-52%) rotate(6deg); } }
+.fx-chip { position: absolute; left: 50%; top: 10px; transform: translate(-50%, -8px); z-index: 3; padding: 5px 14px; border-radius: 999px;
+  background: rgba(255,255,255,.92); color: var(--navy); font: 700 .85rem/1.2 inherit; opacity: 0; transition: opacity .3s, transform .3s; pointer-events: none; }
+.fx-chip.show { opacity: 1; transform: translate(-50%, 0); }
+.replay-btn { display: block; margin: -8px auto 12px; padding: 5px 14px; border: 0; border-radius: 999px; background: #eef0ff; color: #4a3fb5; font: 700 .85rem/1.2 inherit; cursor: pointer; }
+.sent { border-radius: 6px; cursor: pointer; transition: background .25s; }
+.sent.on { background: #fff1a8; box-shadow: 0 0 0 3px #fff1a8; }
+@media (prefers-reduced-motion: reduce) { .scene-actor, .cam { transition: none !important; animation: none !important; } }
