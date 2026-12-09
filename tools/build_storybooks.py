@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Build the app's storybook data from the stories/ work area.
 
-Reads, for each story folder given (default: A01-A19):
+Reads, for each Aesop story whose design stage is finished (design/design.md and the
+pictures exist), or for a range given as two numbers, e.g.  python3 tools/build_storybooks.py 1 19:
   stories/<folder>/manuscript.json   -> title, moral, sentences per reading level
   stories/<folder>/guide.md          -> which background and which actors (pose, position) each scene uses
   stories/<folder>/design/*.webp     -> the pictures
@@ -23,11 +24,23 @@ LEVELS = ["starter", "easy", "middle1", "middle2"]
 MAX_W, MAX_H = 0.28, 0.40          # an actor fits inside this share of the background (width, height)
 COVER_W = 520
 
-def folders(prefix_range):
+def design_done(folder):
+    """A story is connected once its design stage is finished: design/design.md exists (the designer
+    writes it last, see stories/WORKLOG.md) and the pictures are there."""
+    design = os.path.join(STORIES, folder, "design")
+    return os.path.exists(os.path.join(design, "design.md")) and bool(glob.glob(os.path.join(design, "*.webp")))
+
+def folders(span=None):
     out = []
     for d in sorted(os.listdir(STORIES)):
         m = re.match(r"a(\d\d)-", d)
-        if m and prefix_range[0] <= int(m.group(1)) <= prefix_range[1]:
+        if not m:
+            continue
+        n = int(m.group(1))
+        if span:
+            if span[0] <= n <= span[1]:
+                out.append(d)
+        elif design_done(d):
             out.append(d)
     return out
 
@@ -82,12 +95,10 @@ def paint(design_dir, scene, size_w):
     return bg.convert("RGB")
 
 def main():
-    lo, hi = 1, 19
-    if len(sys.argv) == 3:
-        lo, hi = int(sys.argv[1]), int(sys.argv[2])
+    span = (int(sys.argv[1]), int(sys.argv[2])) if len(sys.argv) == 3 else None
     books, problems = [], []
     os.makedirs(COVERS, exist_ok=True)
-    for d in folders((lo, hi)):
+    for d in folders(span):
         story = json.load(open(os.path.join(STORIES, d, "manuscript.json"), encoding="utf-8"))["story"]
         guide = parse_guide(os.path.join(STORIES, d, "guide.md"))
         design = os.path.join(STORIES, d, "design")
