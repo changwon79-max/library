@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Amen Christian School Library</title>
   <meta name="description" content="Offline-first school library: books, borrowing, reading logs, challenges, quizzes, e-books and a reading helper. Data stays on this device.">
-  <meta name="theme-color" content="#172554">
+  <meta name="theme-color" content="#ffffff">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.svg">
@@ -18,10 +18,10 @@
 
   <header class="topbar">
     <div class="brand">
-      <div class="brand-mark" aria-hidden="true">📚</div>
+      <img class="brand-mark" src="icon.svg" alt="" width="48" height="48">
       <div class="brand-text">
         <h1>Amen Christian School <span>Library</span></h1>
-        <p class="version-line" id="versionLine" title="App version, books and students on this device">v1.0.8 · 0 books · 0 students</p>
+        <p class="version-line" id="versionLine" title="App version, books and students on this device">v1.1.0 · 0 books · 0 students</p>
       </div>
     </div>
     <div class="top-actions">
@@ -43,9 +43,13 @@
   </main>
 
   <footer class="app-foot">
-    <span>Amen Christian School Library · works offline</span>
-    <span class="foot-dot" aria-hidden="true">·</span>
-    <span>Your data stays on this device until a teacher exports it.</span>
+    <div class="foot-inner">
+      <div class="foot-brand">
+        <img src="icon.svg" alt="" width="36" height="36">
+        <div><b>Amen Christian School Library</b><span>Stories for KG – P7 · works offline</span></div>
+      </div>
+      <p class="foot-note">Your reading records stay on this device until a teacher exports them.</p>
+    </div>
   </footer>
 
   <div id="modalRoot"></div>

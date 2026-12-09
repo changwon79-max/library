@@ -30,7 +30,7 @@
      ------------------------------------------------------------ */
   const S = {
     mode: "kids",          // "kids" | "teacher"
-    tab: "ebooks",
+    tab: "home",
     student: null,         // admission_no of the child using this device
     size: "m",             // reader font size: s | m | l
     books: [],
@@ -43,7 +43,8 @@
     reports: [],
     progress: {},          // id -> { id, student, bookId, lastPage, read, readAt }
     meta: {},
-    filters: { libq: "", libcat: "All", bookq: "", sq: "", quizq: "", trackerBook: "", trendLevel: "All" },
+    filters: { libq: "", libcat: "All", bookq: "", sq: "", quizq: "", trackerBook: "", trendLevel: "All", libtype: "all", libavail: false, libsort: "popular" },
+    flow: 0,               // which story the “Pick your next story” carousel shows
     tutor: { bookId: null, tab: "guide", chat: [], practice: null },
     reader: null,
     loanStudent: null,
@@ -281,48 +282,6 @@
     });
     return n;
   }
-  const TREND_COLORS = ["#3f9e58", "#5b8dd9", "#e26d9c", "#e08a3c", "#7a5fd0", "#2f7a72"];
-  function trendingBooks(level) {
-    const list = A.EBOOKS.filter(function (e) { return !level || level === "All" || e.level === level; });
-    return list.map(function (e, i) { return { e: e, n: readCount(e.id), i: i }; })
-      .sort(function (a, b) { return (b.n - a.n) || (a.i - b.i); });
-  }
-  function trendCard(item, rank) {
-    const e = item.e;
-    const p = S.student ? progressFor(S.student, e.id) : null;
-    return '<article class="trend-card">' +
-      '<div class="trend-rank" style="color:' + TREND_COLORS[(rank - 1) % TREND_COLORS.length] + '" aria-hidden="true">' + rank + "</div>" +
-      '<div class="trend-cover" style="background:' + esc(e.color) + '" aria-hidden="true">' + e.emoji + "</div>" +
-      '<div class="trend-body">' +
-        '<div class="book-meta">' + categoryChip(e.level) +
-          (p && p.read ? '<span class="chip warn">Read ✓</span>' : "") + "</div>" +
-        '<div class="book-title">' + esc(e.title) + "</div>" +
-        '<div class="small muted">' + esc(e.author) + "</div>" +
-        '<div class="small">📖 ' + item.n + (item.n === 1 ? " read" : " reads") + "</div>" +
-        '<div class="book-actions"><button type="button" class="btn btn-sm" data-action="open-reader" data-book="' + esc(e.id) + '">Read</button>' +
-        (quizFor(e.id) ? '<button type="button" class="btn btn-sm btn-ghost" data-action="take-quiz" data-book="' + esc(e.id) + '">Quiz</button>' : "") + "</div>" +
-      "</div></article>";
-  }
-  function trendingSection() {
-    const level = S.filters.trendLevel || "All";
-    const list = trendingBooks(level);
-    const opts = ["All", "KG–P2", "P3–P5", "P6–P7"].map(function (lv) {
-      return '<option value="' + lv + '"' + (lv === level ? " selected" : "") + ">" + (lv === "All" ? "All levels" : lv) + "</option>";
-    }).join("");
-    return '' +
-      '<section class="trend" aria-label="Trending stories">' +
-        '<div class="trend-head">' +
-          '<h3 class="trend-title">Trending Stories</h3>' +
-          '<div class="trend-controls">' +
-            '<label class="trend-level">Level <select data-change="trend-level" aria-label="Filter trending books by level">' + opts + "</select></label>" +
-            '<button type="button" class="btn btn-sm btn-icon" data-action="trend-prev" aria-label="Previous trending books">‹</button>' +
-            '<button type="button" class="btn btn-sm btn-icon" data-action="trend-next" aria-label="Next trending books">›</button>' +
-          "</div></div>" +
-        (list.length
-          ? '<div class="trend-row" id="trendRow">' + list.map(function (item, i) { return trendCard(item, i + 1); }).join("") + "</div>"
-          : '<p class="muted">No books at this level yet.</p>') +
-      "</section>";
-  }
   function challengeProgress(student, challenge) {
     const w = challengeWindow(challenge);
     return booksFinishedBy(student, w.start, w.end).size;
@@ -426,12 +385,11 @@
      Header, tabs and router
      ------------------------------------------------------------ */
   const KIDS_NAV = [
-    ["ebooks", "Books", "📖"],
-    ["home", "Home", "🏠"],
+    ["home", "Discover", "🏠"],
+    ["library", "Browse", "🔎"],
     ["shelf", "My Shelf", "🎒"],
     ["challenges", "Challenges", "🏅"],
-    ["tutor", "Reading Helper", "🤖"],
-    ["library", "Library", "📚"]
+    ["tutor", "Reading Helper", "🦉"]
   ];
   const TEACHER_NAV = [
     ["dashboard", "Dashboard", "📊"],
@@ -538,7 +496,6 @@
       case "library": return viewKidsLibrary();
       case "shelf": return viewKidsShelf();
       case "challenges": return viewKidsChallenges();
-      case "ebooks": return viewKidsEbooks();
       case "tutor": return viewKidsTutor();
       default: return viewKidsHome();
     }
@@ -546,27 +503,6 @@
   /* ------------------------------------------------------------
      Student picker + shared bits
      ------------------------------------------------------------ */
-  function welcomePanel() {
-    const list = S.students.slice(0, 12).map(function (s) {
-      return '<button type="button" class="btn btn-subtle" data-action="pick-student" data-student="' + esc(s.admission_no) + '">' +
-        esc(s.name) + ' <span class="small muted">· ' + esc(s.grade || "") + "</span></button>";
-    }).join("");
-    return '' +
-      '<section class="hero">' +
-        '<h2>Welcome to our library! 📚</h2>' +
-        '<p>Read books, borrow paper books, collect badges and ask the Reading Helper about any story.</p>' +
-        '<div class="hero-actions">' +
-          '<button type="button" class="btn btn-gold" data-action="open-student-picker">Choose your name</button>' +
-          '<button type="button" class="btn btn-ghost" data-action="toggle-mode">I am a teacher</button>' +
-        "</div>" +
-      "</section>" +
-      (S.students.length
-        ? '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🧑‍🎓</span>Who is reading today?</h3></div>' +
-          '<div class="row">' + list + "</div>" +
-          '<p class="field-hint mt">No name here? Ask your teacher to add you in the Teacher Desk.</p></div>'
-        : '<div class="empty"><span class="empty-icon">🧑‍🎓</span>No students yet. A teacher can add students in <b>Teacher Desk → Students</b>, or import a CSV file.</div>');
-  }
-
   function studentPrompt(message) {
     return '<div class="empty"><span class="empty-icon">👋</span>' + esc(message || "Choose your name first.") +
       '<div class="mt"><button type="button" class="btn" data-action="open-student-picker">Choose student</button></div></div>';
@@ -654,113 +590,405 @@
   }
 
   /* ------------------------------------------------------------
-     Kids — Home
+     Covers, level bands and book cards (story-library style)
+     Every book gets a painted cover: e-books use their own colour and
+     picture, paper books get a colour from their ID and their title
+     printed on the front, so the shelf looks like a real shelf.
      ------------------------------------------------------------ */
-  function viewKidsHome() {
-    const st = currentStudent();
-    if (!st) return welcomePanel();
-    const no = st.admission_no;
-    const myLoans = activeLoans().filter(function (l) { return l.student === no; });
-    const overdue = myLoans.filter(isOverdue);
-    const finished = booksFinishedBy(no, null, null).size;
-    const today = isoToday();
-    const activeChallenges = S.challenges.filter(function (c) { return inRange(today, c.start, c.end) && challengeAppliesTo(st, c); });
-    const ch = activeChallenges[0];
-    const chProg = ch ? Math.min(challengeProgress(no, ch), ch.goal) : 0;
-    const chPct = ch ? Math.min(100, Math.round(chProg / ch.goal * 100)) : 0;
+  const LEVELS = [
+    { cat: "KG–P2", n: 1, name: "First Readers", note: "KG – P2 · short sentences, big pictures" },
+    { cat: "P3–P5", n: 2, name: "Growing Readers", note: "P3 – P5 · longer stories, new words" },
+    { cat: "P6–P7", n: 3, name: "Confident Readers", note: "P6 – P7 · chapters and big ideas" },
+    { cat: "Reference", n: 0, name: "Reference", note: "Dictionaries, atlases and fact books" }
+  ];
+  const COVER_COLORS = ["#2f6f8f", "#8a4f7d", "#3f7d4e", "#b0563a", "#41518f", "#6a4fc9", "#2f7a72", "#9a6b1f", "#b23a5b"];
+  const CAT_EMOJI = { "KG–P2": "🧸", "P3–P5": "🦁", "P6–P7": "🧭", "Reference": "🗺️" };
 
-    let continueBook = null;
-    Object.keys(S.progress).forEach(function (k) {
-      const p = S.progress[k];
-      if (p.student === no && !p.read && p.lastPage > 0 && !continueBook) continueBook = p;
-    });
-    const ebook = continueBook ? ebookById(continueBook.bookId) : null;
-
-    const cat = categoryForGrade(st.grade);
-    let picks = S.books.filter(function (b) { return !cat || b.category === cat; });
-    if (picks.length < 3) picks = S.books.slice();
-    picks = picks.slice(0, 3);
-
-    return '' +
-      '<section class="hero">' +
-        "<h2>Hello, " + esc(st.name.split(" ")[0]) + "! 👋</h2>" +
-        "<p>" + (overdue.length
-          ? "You have " + overdue.length + " overdue book" + (overdue.length > 1 ? "s" : "") + ". Please bring it back to the library."
-          : "What would you like to read today? You can read a book, borrow a paper book, or ask the Reading Helper.") + "</p>" +
-        '<div class="hero-actions">' +
-          '<button type="button" class="btn btn-gold" data-action="go" data-tab="ebooks">Read a book</button>' +
-          '<button type="button" class="btn btn-ghost" data-action="go" data-tab="library">Find a book</button>' +
-        "</div>" +
-      "</section>" +
-      '<div class="stat-grid">' +
-        '<div class="stat"><div class="stat-label">Books finished</div><div class="stat-value">' + finished + "</div></div>" +
-        '<div class="stat"><div class="stat-label">Books at home</div><div class="stat-value">' + myLoans.length + "</div></div>" +
-        '<div class="stat' + (overdue.length ? " warn" : "") + '"><div class="stat-label">Overdue</div><div class="stat-value">' + overdue.length + "</div></div>" +
-        '<div class="stat"><div class="stat-label">Challenge</div><div class="stat-value">' + (ch ? chProg + "<small>/" + ch.goal + "</small>" : "—") + "</div></div>" +
-      "</div>" +
-      (continueBook && ebook
-        ? '<div class="panel"><div class="row-between"><div><div class="section-label" style="margin:0 0 4px">Continue reading</div>' +
-          '<div class="panel-title">' + ebook.emoji + " " + esc(ebook.title) + "</div>" +
-          '<p class="small muted" style="margin:4px 0 0">You stopped on page ' + continueBook.lastPage + " of " + ebook.pages.length + "</p></div>" +
-          '<button type="button" class="btn" data-action="open-reader" data-book="' + esc(ebook.id) + '">Keep reading</button></div></div>'
-        : "") +
-      (ch
-        ? '<div class="panel mt"><div class="row-between"><h1 class="panel-title"><span class="emoji">🏅</span>' + esc(ch.title) + "</h1>" +
-          '<span class="chip ' + (chProg >= ch.goal ? "warn" : "") + '">' + (chProg >= ch.goal ? esc(ch.badge || "Badge earned") : chProg + " / " + ch.goal + " books") + "</span></div>" +
-          '<div class="progress"><div class="progress-bar' + (chProg >= ch.goal ? " gold" : "") + '" style="width:' + chPct + '%"></div></div>' +
-          '<p class="field-hint mt">' + esc(ch.note || "") + " Ends " + fmtDate(ch.end) + ".</p></div>"
-        : "") +
-      '<div class="section-label">Books for you</div>' +
-      '<div class="grid grid-3">' + picks.map(kidBookCard).join("") + "</div>";
+  function levelInfo(cat) { return LEVELS.find(function (l) { return l.cat === cat; }) || null; }
+  function levelBand(cat) {
+    const l = levelInfo(cat);
+    if (!l) return esc(cat || "");
+    return l.n ? "Level " + l.n + " · " + esc(cat) : esc(l.name);
   }
-
-  function kidBookCard(b) {
-    const e = isEbook(b) ? ebookById(b.id) : null;
+  function hashStr(s) {
+    let h = 0;
+    s = String(s);
+    for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
+    return Math.abs(h);
+  }
+  function bookLook(b) {
+    const e = b && isEbook(b) ? ebookById(b.id) : null;
+    if (e) return { color: e.color, emoji: e.emoji, ebook: true };
+    return { color: COVER_COLORS[hashStr(b.id) % COVER_COLORS.length], emoji: CAT_EMOJI[b.category] || "📕", ebook: false };
+  }
+  function coverArt(b, size) {
+    const look = bookLook(b);
+    return '<span class="cover' + (size ? " cover-" + size : "") + (look.ebook ? "" : " cover-paper") +
+      '" style="--c:' + esc(look.color) + '" aria-hidden="true">' +
+      '<span class="cover-emoji">' + look.emoji + "</span>" +
+      (look.ebook ? "" : '<span class="cover-title">' + esc(b.title) + "</span>") +
+      "</span>";
+  }
+  function daysUntil(iso) {
+    const a = new Date(isoToday() + "T00:00:00");
+    const b = new Date(iso + "T00:00:00");
+    return Math.round((b - a) / 86400000);
+  }
+  function dueText(due) {
+    const late = daysLate(due);
+    if (late) return late + " day" + (late > 1 ? "s" : "") + " late";
+    const d = daysUntil(due);
+    return d <= 0 ? "due today" : d === 1 ? "due tomorrow" : "in " + d + " days";
+  }
+  function myLoanOf(bookId) {
+    if (!S.student) return null;
+    return activeLoans(bookId).find(function (l) { return l.student === S.student; }) || null;
+  }
+  function bookStatus(b) {
+    if (isEbook(b)) {
+      const p = S.student ? progressFor(S.student, b.id) : null;
+      if (p && p.read) return { cls: "done", text: "Read ✓" };
+      if (p && p.lastPage) return { cls: "going", text: "Page " + p.lastPage };
+      return { cls: "online", text: "Read now" };
+    }
+    if (myLoanOf(b.id)) return { cls: "mine", text: "With you" };
     const avail = copiesAvailable(b);
-    const quiz = quizFor(b.id);
-    const p = S.student ? progressFor(S.student, b.id) : null;
-    return '<article class="book-card"' + levelAttr(b.category) + ">" +
-      '<div class="book-top">' +
-        '<div class="book-cover">' + (e ? e.emoji : "📕") + "</div>" +
-        "<div><div class=\"book-title\">" + esc(b.title) + '</div><div class="book-author">' + esc(b.author || "—") + "</div>" +
-          '<div class="book-meta">' + categoryChip(b.category) +
-          (!isEbook(b) ? '<span class="chip ' + (avail > 0 ? "ok" : "bad") + '">' + (avail > 0 ? "Available " + avail + "/" + b.copies : "All out") + "</span>" : "") +
-          (p && p.read ? '<span class="chip warn">Read ✓</span>' : "") +
-          "</div></div></div>" +
-      '<div class="book-actions">' +
-        (isEbook(b) ? '<button type="button" class="btn btn-sm" data-action="open-reader" data-book="' + esc(b.id) + '">Read</button>' : "") +
-        (!isEbook(b) ? '<button type="button" class="btn btn-sm" data-action="borrow" data-book="' + esc(b.id) + '"' + (avail <= 0 ? " disabled" : "") + ">Borrow</button>" : "") +
-        (quiz ? '<button type="button" class="btn btn-sm btn-ghost" data-action="take-quiz" data-book="' + esc(b.id) + '">Quiz</button>' : "") +
-      "</div></article>";
+    return avail > 0 ? { cls: "in", text: avail + " on shelf" } : { cls: "out", text: "All out" };
+  }
+  function readPercent(b) {
+    if (!isEbook(b) || !S.student) return null;
+    const e = ebookById(b.id);
+    const p = progressFor(S.student, b.id);
+    if (!e || !p || !(p.lastPage || p.read)) return null;
+    return p.read ? 100 : Math.max(4, Math.round((p.lastPage - 1) / e.pages.length * 100));
+  }
+  function bookCard(b) {
+    const n = readCount(b.id);
+    const st = bookStatus(b);
+    const pct = readPercent(b);
+    return '<article class="bk"' + levelAttr(b.category) + ">" +
+      coverArt(b) +
+      '<div class="bk-band">' + levelBand(b.category) + "</div>" +
+      '<div class="bk-body">' +
+        '<h4 class="bk-title"><button type="button" class="bk-link" data-action="open-book" data-book="' + esc(b.id) + '">' + esc(b.title) + "</button></h4>" +
+        '<div class="bk-author">' + esc(b.author || "—") + "</div>" +
+        '<div class="bk-foot"><span class="bk-reads" title="Times read on this device">📖 ' + n + "</span>" +
+          '<span class="bk-status s-' + st.cls + '">' + st.text + "</span></div>" +
+      "</div>" +
+      (pct != null ? '<div class="card-progress" title="Reading progress"><span style="width:' + pct + '%"></span></div>' : "") +
+      "</article>";
+  }
+  function shelf(id, title, sub, books, seeAll) {
+    if (!books.length) return "";
+    return '<section class="shelf" aria-labelledby="' + id + 'H">' +
+      '<div class="shelf-head"><div><h3 class="shelf-title" id="' + id + 'H">' + title + "</h3>" +
+        (sub ? '<p class="shelf-sub">' + sub + "</p>" : "") + "</div>" +
+        '<div class="shelf-ctrl">' +
+          (seeAll ? '<button type="button" class="link-btn" data-action="browse" ' + seeAll + ">See all →</button>" : "") +
+          '<button type="button" class="round-btn" data-action="shelf-scroll" data-row="' + id + '" data-dir="-1" aria-label="Scroll left">‹</button>' +
+          '<button type="button" class="round-btn" data-action="shelf-scroll" data-row="' + id + '" data-dir="1" aria-label="Scroll right">›</button>' +
+        "</div></div>" +
+      '<div class="shelf-row" id="' + id + '">' + books.map(bookCard).join("") + "</div>" +
+      "</section>";
   }
 
   /* ------------------------------------------------------------
-     Kids — Library
+     “Pick your next story!” — a cover-flow carousel of e-books.
+     The cards stay in the page and only change position, so moving
+     left or right is a smooth slide rather than a re-draw.
      ------------------------------------------------------------ */
-  function viewKidsLibrary() {
-    const q = S.filters.libq.trim().toLowerCase();
-    const cat = S.filters.libcat;
-    const rows = S.books.filter(function (b) {
-      if (cat !== "All" && b.category !== cat) return false;
-      if (!q) return true;
-      return String(b.title).toLowerCase().indexOf(q) >= 0 ||
-        String(b.author || "").toLowerCase().indexOf(q) >= 0 ||
-        String(b.id).toLowerCase().indexOf(q) >= 0;
-    });
-    const cats = ["All"].concat(A.CATEGORIES);
-    return '' +
-      '<div class="page-head"><div><h2 class="page-title">Library</h2>' +
-        '<p class="page-sub">' + S.books.length + " titles · " + paperBooks().length + " on the shelves · " + A.EBOOKS.length + " e-books</p></div>" +
-        '<div class="page-head-actions"><button type="button" class="btn btn-ghost" data-action="go" data-tab="ebooks">Books</button></div></div>' +
-      '<div class="toolbar">' +
-        '<div class="search-box"><input type="search" id="libq" value="' + esc(S.filters.libq) + '" placeholder="Search title, author or book ID" autocomplete="off"></div>' +
-        '<div class="filter-chips">' + cats.map(function (c) {
-          return '<button type="button" class="filter-chip' + (c === cat ? " active" : "") + '"' + levelAttr(c) + ' data-action="lib-cat" data-cat="' + esc(c) + '">' + esc(c) + "</button>";
-        }).join("") + "</div>" +
+  function flowList() {
+    return A.EBOOKS.map(function (e, i) {
+      return { b: bookById(e.id) || { id: e.id, title: e.title, author: e.author, category: e.level, type: "ebook" }, n: readCount(e.id), i: i };
+    }).sort(function (a, b) { return (b.n - a.n) || (a.i - b.i); }).map(function (x) { return x.b; });
+  }
+  function flowOffset(idx, cur, n) {
+    let d = ((idx - cur) % n + n) % n;
+    if (d > n / 2) d -= n;
+    return d;
+  }
+  function flowInfo(b) {
+    const e = ebookById(b.id);
+    const p = S.student ? progressFor(S.student, b.id) : null;
+    return '<h3 class="flow-name">' + esc(b.title) + "</h3>" +
+      '<p class="flow-blurb">' + esc(e ? e.blurb : "") + "</p>" +
+      '<div class="flow-actions">' +
+        '<button type="button" class="btn" data-action="open-reader" data-book="' + esc(b.id) + '">' + (p && p.lastPage && !p.read ? "Keep reading" : "Read this story") + "</button>" +
+        '<button type="button" class="btn btn-ghost" data-action="open-book" data-book="' + esc(b.id) + '">About the book</button>' +
+      "</div>";
+  }
+  function pickFlowSection() {
+    const list = flowList();
+    const n = list.length;
+    if (!n) return "";
+    const cur = ((S.flow || 0) % n + n) % n;
+    return '<section class="flow-wrap" aria-labelledby="flowH">' +
+      '<h3 class="flow-head" id="flowH">Pick your next story!</h3>' +
+      '<div class="flow" id="flow" data-count="' + n + '">' +
+        '<button type="button" class="flow-arrow prev" data-action="flow-step" data-dir="-1" aria-label="Previous story">‹</button>' +
+        list.map(function (b, idx) {
+          const d = flowOffset(idx, cur, n);
+          return '<button type="button" class="flow-card" data-action="flow-card" data-i="' + idx + '" data-book="' + esc(b.id) + '" data-pos="' + Math.max(-3, Math.min(3, d)) + '"' +
+            levelAttr(b.category) + ' aria-label="' + esc(b.title) + '"' + (d === 0 ? "" : ' tabindex="-1"') + ">" +
+            coverArt(b) +
+            '<span class="bk-band">' + levelBand(b.category) + "</span>" +
+            '<span class="flow-card-body"><span class="bk-title">' + esc(b.title) + '</span><span class="bk-author">' + esc(b.author || "") + "</span>" +
+              '<span class="bk-foot"><span class="bk-reads">📖 ' + readCount(b.id) + '</span><span class="bk-status s-' + bookStatus(b).cls + '">' + bookStatus(b).text + "</span></span></span>" +
+          "</button>";
+        }).join("") +
+        '<button type="button" class="flow-arrow next" data-action="flow-step" data-dir="1" aria-label="Next story">›</button>' +
       "</div>" +
-      (rows.length
-        ? '<div class="grid grid-3">' + rows.map(kidBookCard).join("") + "</div>"
-        : emptyState("🔍", "No books match that search. Try another word or ask your teacher."));
+      '<div class="flow-info" id="flowInfo" aria-live="polite">' + flowInfo(list[cur]) + "</div>" +
+      "</section>";
+  }
+  function flowMove(to) {
+    const list = flowList();
+    const n = list.length;
+    if (!n) return;
+    S.flow = ((to % n) + n) % n;
+    const box = document.getElementById("flow");
+    if (!box) { render(); return; }
+    $$(".flow-card", box).forEach(function (el) {
+      const d = flowOffset(Number(el.getAttribute("data-i")), S.flow, n);
+      el.setAttribute("data-pos", String(Math.max(-3, Math.min(3, d))));
+      if (d === 0) el.removeAttribute("tabindex"); else el.setAttribute("tabindex", "-1");
+    });
+    const info = document.getElementById("flowInfo");
+    if (info) info.innerHTML = flowInfo(list[S.flow]);
+  }
+
+  /* ------------------------------------------------------------
+     Kids — Discover (home)
+     ------------------------------------------------------------ */
+  function heroSection(st) {
+    const fanBooks = flowList().slice(0, 3);
+    const fan = '<div class="hero-fan" aria-hidden="true">' + fanBooks.map(function (b, k) {
+      return '<div class="fan fan-' + k + '">' + coverArt(b, "lg") + "</div>";
+    }).join("") + "</div>";
+    const search = '<form class="hero-search" data-form="search" role="search">' +
+      '<input type="search" name="q" placeholder="Search for a story, author or book ID" aria-label="Search books" autocomplete="off">' +
+      '<button type="submit" class="btn btn-gold">Search</button></form>';
+    if (!st) {
+      return '<section class="sw-hero">' +
+        '<div class="hero-copy">' +
+          '<p class="eyebrow">Amen Christian School Library</p>' +
+          "<h2>A story for every reader.</h2>" +
+          "<p>Read e-books right here, borrow paper books from our shelves, take quizzes and collect reading badges.</p>" +
+          search +
+          '<div class="hero-actions">' +
+            '<button type="button" class="btn btn-light" data-action="open-student-picker">👋 Choose your name</button>' +
+            '<button type="button" class="link-btn light" data-action="toggle-mode">I am a teacher →</button>' +
+          "</div>" +
+        "</div>" + fan + "</section>";
+    }
+    const no = st.admission_no;
+    const finished = booksFinishedBy(no, null, null).size;
+    const atHome = activeLoans().filter(function (l) { return l.student === no; }).length;
+    return '<section class="sw-hero">' +
+      '<div class="hero-copy">' +
+        '<p class="eyebrow">' + esc(st.grade || "") + " · " + esc(no) + "</p>" +
+        "<h2>Hello, " + esc(st.name.split(" ")[0]) + "! 👋</h2>" +
+        "<p>What would you like to read today?</p>" +
+        search +
+        '<div class="hero-stats">' +
+          '<span class="hstat"><b>' + finished + "</b> book" + (finished === 1 ? "" : "s") + " finished</span>" +
+          '<button type="button" class="hstat" data-action="go" data-tab="shelf"><b>' + atHome + "</b> at home with you</button>" +
+          '<button type="button" class="hstat" data-action="go" data-tab="challenges"><b>' + S.scores.filter(function (s) { return s.student === no; }).length + "</b> quiz" + (S.scores.filter(function (s) { return s.student === no; }).length === 1 ? "" : "zes") + " taken</button>" +
+        "</div>" +
+      "</div>" + fan + "</section>";
+  }
+
+  function meStrip(st) {
+    const no = st.admission_no;
+    const myLoans = activeLoans().filter(function (l) { return l.student === no; });
+    const overdue = myLoans.filter(isOverdue);
+    const today = isoToday();
+    const ch = S.challenges.filter(function (c) { return inRange(today, c.start, c.end) && challengeAppliesTo(st, c); })[0];
+
+    let cont = null;
+    Object.keys(S.progress).forEach(function (k) {
+      const p = S.progress[k];
+      if (p.student === no && !p.read && p.lastPage > 0 && ebookById(p.bookId)) {
+        if (!cont || String(p.updatedAt || "") > String(cont.updatedAt || "")) cont = p;
+      }
+    });
+
+    let out = "";
+    if (overdue.length) {
+      const b = bookById(overdue[0].bookId);
+      out += '<div class="notice bad me-alert"><span aria-hidden="true">⏰</span><div><b>Please bring back “' + esc(b ? b.title : overdue[0].bookId) + "”.</b> It is " +
+        dueText(overdue[0].dueAt) + (overdue.length > 1 ? ", and you have " + (overdue.length - 1) + " more late book" + (overdue.length > 2 ? "s" : "") : "") + ".</div></div>";
+    }
+    const contCard = cont
+      ? (function () {
+          const b = bookById(cont.bookId);
+          const e = ebookById(cont.bookId);
+          const pct = Math.max(4, Math.round((cont.lastPage - 1) / e.pages.length * 100));
+          return '<article class="me-card">' + coverArt(b, "sm") +
+            '<div class="me-body"><div class="me-label">Continue reading</div><div class="me-title">' + esc(e.title) + "</div>" +
+            '<div class="small muted">Page ' + cont.lastPage + " of " + e.pages.length + "</div>" +
+            '<div class="card-progress inline"><span style="width:' + pct + '%"></span></div>' +
+            '<button type="button" class="btn btn-sm" data-action="open-reader" data-book="' + esc(e.id) + '">Keep reading</button></div></article>';
+        })()
+      : "";
+    const chCard = ch
+      ? (function () {
+          const prog = Math.min(challengeProgress(no, ch), ch.goal);
+          const pct = Math.min(100, Math.round(prog / Math.max(1, ch.goal) * 100));
+          const done = prog >= ch.goal;
+          return '<article class="me-card challenge' + (done ? " done" : "") + '"><div class="me-badge" aria-hidden="true">' + (done ? "🏆" : "🏅") + "</div>" +
+            '<div class="me-body"><div class="me-label">Reading challenge</div><div class="me-title">' + esc(ch.title) + "</div>" +
+            '<div class="small muted">' + (done ? esc(ch.badge || "Badge earned") + " — well done!" : prog + " of " + ch.goal + " books · ends " + fmtDate(ch.end)) + "</div>" +
+            '<div class="card-progress inline gold"><span style="width:' + Math.max(4, pct) + '%"></span></div>' +
+            '<button type="button" class="btn btn-sm btn-ghost" data-action="go" data-tab="challenges">See my badges</button></div></article>';
+        })()
+      : "";
+    if (contCard || chCard) out += '<div class="me-strip">' + contCard + chCard + "</div>";
+    return out;
+  }
+
+  function levelTiles() {
+    return '<section class="levels" aria-labelledby="levelsH">' +
+      '<div class="shelf-head"><div><h3 class="shelf-title" id="levelsH">Find your reading level</h3>' +
+      '<p class="shelf-sub">Start where reading feels comfortable, then climb up.</p></div></div>' +
+      '<div class="level-grid">' + LEVELS.map(function (l) {
+        const count = S.books.filter(function (b) { return b.category === l.cat; }).length;
+        return '<button type="button" class="level-tile"' + levelAttr(l.cat) + ' data-action="browse" data-cat="' + esc(l.cat) + '">' +
+          '<span class="lt-num">' + (l.n ? "Level " + l.n : "Look it up") + "</span>" +
+          '<span class="lt-name">' + esc(l.name) + "</span>" +
+          '<span class="lt-note">' + esc(l.note) + "</span>" +
+          '<span class="lt-count">' + count + " book" + (count === 1 ? "" : "s") + " →</span></button>";
+      }).join("") + "</div></section>";
+  }
+
+  function viewKidsHome() {
+    const st = currentStudent();
+    const ebooks = S.books.filter(isEbook).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
+    const paper = paperBooks().slice().sort(function (a, b) {
+      return ((copiesAvailable(b) > 0) - (copiesAvailable(a) > 0)) || byTitle(a, b);
+    });
+    const cat = st ? categoryForGrade(st.grade) : "";
+    const forYou = cat ? S.books.filter(function (b) { return b.category === cat; }).sort(byTitle) : [];
+    return heroSection(st) +
+      (st ? meStrip(st) : "") +
+      pickFlowSection() +
+      (forYou.length ? shelf("rowYou", "Picked for " + esc(st.grade || "your class"), "Books at " + levelBand(cat) + ", the right level for you.", forYou, 'data-cat="' + esc(cat) + '"') : "") +
+      shelf("rowRead", "Read now on this device", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
+      levelTiles() +
+      shelf("rowPaper", "Borrow from our shelves", "Paper books in the school library. Tap a book to see if a copy is free.", paper, 'data-type="paper"');
+  }
+
+  /* ------------------------------------------------------------
+     Book page (opens over any list)
+     ------------------------------------------------------------ */
+  function openBookDetail(id) {
+    const b = bookById(id);
+    if (!b) { toast("That book is not on this device.", "bad"); return; }
+    const e = isEbook(b) ? ebookById(b.id) : null;
+    const quiz = quizFor(b.id);
+    const n = readCount(b.id);
+    const l = levelInfo(b.category);
+    let status = "";
+    let main = "";
+    if (e) {
+      const p = S.student ? progressFor(S.student, b.id) : null;
+      status = p && p.read
+        ? '<div class="notice ok"><span aria-hidden="true">🌟</span><div>You have read this book. Well done! Try the quiz to show what you remember.</div></div>'
+        : p && p.lastPage
+          ? '<div class="notice blue"><span aria-hidden="true">🔖</span><div>You stopped on page ' + p.lastPage + " of " + e.pages.length + ". Carry on where you left off.</div></div>"
+          : '<div class="notice blue"><span aria-hidden="true">📱</span><div>This is an e-book. It opens straight away on this device — no need to borrow it.</div></div>';
+      main = '<button type="button" class="btn" data-action="open-reader" data-book="' + esc(b.id) + '">' + (p && p.lastPage && !p.read ? "Keep reading" : "Read now") + "</button>";
+    } else {
+      const mine = myLoanOf(b.id);
+      const avail = copiesAvailable(b);
+      const total = Number(b.copies) || 0;
+      let dots = "";
+      for (let i = 0; i < Math.min(total, 12); i++) dots += '<span class="copy-dot' + (i < avail ? " in" : "") + '"></span>';
+      status = mine
+        ? '<div class="notice ok"><span aria-hidden="true">🎒</span><div>This book is with you. Please bring it back by <b>' + fmtDate(mine.dueAt) + "</b> (" + dueText(mine.dueAt) + ").</div></div>"
+        : avail > 0
+          ? '<div class="avail"><span class="copy-dots" aria-hidden="true">' + dots + "</span><div><b>" + avail + " of " + total + "</b> cop" + (total === 1 ? "y is" : "ies are") +
+            " on the shelf. You can borrow it for " + A.LOAN_DAYS + " days.</div></div>"
+          : '<div class="notice"><span aria-hidden="true">⏳</span><div>All ' + total + " cop" + (total === 1 ? "y is" : "ies are") + " borrowed right now. Ask your teacher when one comes back.</div></div>";
+      main = '<button type="button" class="btn" data-action="detail-borrow" data-book="' + esc(b.id) + '"' + (mine || avail <= 0 ? " disabled" : "") + ">" +
+        (mine ? "You have it" : "Borrow this book") + "</button>";
+    }
+    const facts = [
+      ["Reading level", l ? (l.n ? "Level " + l.n + " — " + esc(l.name) : esc(l.name)) : esc(b.category || "—")],
+      ["Kind", e ? "E-book · " + e.pages.length + " pages" : "Paper book"],
+      ["Read on this device", n + (n === 1 ? " time" : " times")],
+      ["Quiz", quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " questions" : "Not yet"],
+      ["Book ID", esc(b.id)]
+    ];
+    const body = '<div class="detail"' + levelAttr(b.category) + ">" +
+      '<div class="detail-cover">' + coverArt(b, "lg") + '<div class="bk-band">' + levelBand(b.category) + "</div></div>" +
+      '<div class="detail-info">' +
+        (e ? '<p class="detail-blurb">' + esc(e.blurb) + "</p>" : "") +
+        '<dl class="facts">' + facts.map(function (f) { return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + "</dl>" +
+        status +
+      "</div></div>";
+    const footer =
+      (quiz ? '<button type="button" class="btn btn-ghost" data-action="take-quiz" data-book="' + esc(b.id) + '">Take the quiz</button>' : "") +
+      (e ? '<button type="button" class="btn btn-ghost" data-action="ask-helper" data-book="' + esc(b.id) + '">Ask the Reading Helper</button>' : "") +
+      main;
+    openModal({ title: b.title, sub: "by " + esc(b.author || "—"), body: body, footer: footer, wide: true });
+  }
+
+  /* ------------------------------------------------------------
+     Kids — Browse (all books, with filters)
+     ------------------------------------------------------------ */
+  function libMatches(b, f, skip) {
+    const q = f.libq.trim().toLowerCase();
+    if (skip !== "cat" && f.libcat !== "All" && b.category !== f.libcat) return false;
+    if (skip !== "type" && f.libtype === "ebook" && !isEbook(b)) return false;
+    if (skip !== "type" && f.libtype === "paper" && isEbook(b)) return false;
+    if (f.libavail && !isEbook(b) && copiesAvailable(b) <= 0) return false;
+    if (!q) return true;
+    return String(b.title).toLowerCase().indexOf(q) >= 0 ||
+      String(b.author || "").toLowerCase().indexOf(q) >= 0 ||
+      String(b.id).toLowerCase().indexOf(q) >= 0;
+  }
+  function viewKidsLibrary() {
+    const f = S.filters;
+    let rows = S.books.filter(function (b) { return libMatches(b, f); });
+    if (f.libsort === "az") rows.sort(byTitle);
+    else rows.sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
+    const cats = ["All"].concat(A.CATEGORIES);
+    const types = [["all", "All books"], ["ebook", "Read on this device"], ["paper", "Paper books to borrow"]];
+    const filtered = f.libcat !== "All" || f.libtype !== "all" || f.libavail || f.libq.trim();
+    const aside = '<aside class="filters" aria-label="Filter books">' +
+      '<div class="f-group"><div class="f-title">Reading level</div>' + cats.map(function (c) {
+        const count = S.books.filter(function (b) { return libMatches(b, f, "cat") && (c === "All" || b.category === c); }).length;
+        const on = c === f.libcat;
+        return '<button type="button" class="f-opt' + (on ? " active" : "") + '"' + levelAttr(c) + ' data-action="lib-cat" data-cat="' + esc(c) + '" aria-pressed="' + on + '">' +
+          '<span class="f-dot" aria-hidden="true"></span><span class="f-label">' + (c === "All" ? "All levels" : levelBand(c)) + '</span><span class="f-count">' + count + "</span></button>";
+      }).join("") + "</div>" +
+      '<div class="f-group"><div class="f-title">Kind of book</div>' + types.map(function (t) {
+        const count = S.books.filter(function (b) { return libMatches(b, f, "type") && (t[0] === "all" || (t[0] === "ebook") === isEbook(b)); }).length;
+        const on = t[0] === f.libtype;
+        return '<button type="button" class="f-opt' + (on ? " active" : "") + '" data-action="lib-type" data-type="' + t[0] + '" aria-pressed="' + on + '">' +
+          '<span class="f-label">' + t[1] + '</span><span class="f-count">' + count + "</span></button>";
+      }).join("") + "</div>" +
+      '<div class="f-group"><label class="checkline f-check"><input type="checkbox" data-change="lib-avail"' + (f.libavail ? " checked" : "") + "> Only books I can get now</label></div>" +
+      (filtered ? '<button type="button" class="link-btn" data-action="lib-clear">Clear all filters</button>' : "") +
+      "</aside>";
+    return '' +
+      '<div class="page-head"><div><h2 class="page-title">Browse books</h2>' +
+        '<p class="page-sub">' + S.books.length + " titles · " + A.EBOOKS.length + " e-books to read here · " + paperBooks().length + " paper books to borrow</p></div></div>" +
+      '<div class="browse">' + aside +
+        '<div class="browse-main">' +
+          '<div class="toolbar">' +
+            '<div class="search-box"><input type="search" id="libq" value="' + esc(f.libq) + '" placeholder="Search title, author or book ID" autocomplete="off" aria-label="Search books"></div>' +
+            '<label class="sort-box"><span>Sort</span><select data-change="lib-sort" aria-label="Sort books">' +
+              '<option value="popular"' + (f.libsort !== "az" ? " selected" : "") + ">Most read</option>" +
+              '<option value="az"' + (f.libsort === "az" ? " selected" : "") + ">Title A–Z</option></select></label>" +
+          "</div>" +
+          '<p class="result-count">' + rows.length + " book" + (rows.length === 1 ? "" : "s") + (filtered ? " found" : "") + "</p>" +
+          (rows.length
+            ? '<div class="bk-grid">' + rows.map(bookCard).join("") + "</div>"
+            : emptyState("🔍", "No books match. Try another word, or clear the filters.", '<button type="button" class="btn btn-ghost" data-action="lib-clear">Clear filters</button>')) +
+        "</div>" +
+      "</div>";
   }
 
   /* ------------------------------------------------------------
@@ -791,7 +1019,7 @@
     return '' +
       '<div class="page-head"><div><h2 class="page-title">My Shelf</h2>' +
         '<p class="page-sub">' + esc(st.name) + " · " + esc(st.admission_no) + " · " + esc(st.grade || "") + "</p></div>" +
-        '<div class="page-head-actions"><button type="button" class="btn" data-action="go" data-tab="library">Borrow another book</button></div></div>' +
+        '<div class="page-head-actions"><button type="button" class="btn" data-action="browse" data-type="paper">Borrow another book</button></div></div>' +
       '<div class="grid grid-4" style="margin-bottom:18px">' +
         '<div class="stat"><div class="stat-label">On loan</div><div class="stat-value">' + current.length + "</div></div>" +
         '<div class="stat"><div class="stat-label">Finished books</div><div class="stat-value">' + booksFinishedBy(no, null, null).size + "</div></div>" +
@@ -800,16 +1028,17 @@
       "</div>" +
       '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">🎒</span>Books with me now</h3></div>' +
         (current.length
-          ? '<div class="table-wrap"><table><thead><tr><th>Book</th><th>Borrowed</th><th>Due back</th><th>Status</th><th></th></tr></thead><tbody>' +
-            current.map(function (l) {
+          ? '<div class="loan-grid">' + current.map(function (l) {
               const b = bookById(l.bookId);
               const late = daysLate(l.dueAt);
-              return "<tr><td><div class=\"cell-title\">" + esc(b ? b.title : l.bookId) + '</div><div class="cell-sub">' + esc(l.bookId) + "</div></td>" +
-                "<td>" + fmtDate(l.borrowedAt) + "</td><td>" + fmtDate(l.dueAt) + "</td>" +
-                '<td><span class="chip ' + (late ? "bad" : "ok") + '">' + (late ? late + " day" + (late > 1 ? "s" : "") + " late" : "On time") + "</span></td>" +
-                '<td class="num small muted">Give it back to the librarian</td></tr>';
-            }).join("") + "</tbody></table></div>"
-          : emptyState("🎒", "No books with you right now. Borrow one from the Library!")) +
+              return '<article class="loan-card' + (late ? " late" : "") + '">' + (b ? coverArt(b, "sm") : "") +
+                '<div class="loan-body"><div class="me-title">' + esc(b ? b.title : l.bookId) + "</div>" +
+                '<div class="small muted">Borrowed ' + fmtDate(l.borrowedAt) + " · " + esc(l.bookId) + "</div>" +
+                '<div class="due-pill ' + (late ? "bad" : daysUntil(l.dueAt) <= 2 ? "warn" : "ok") + '">' +
+                  (late ? "⏰ " + dueText(l.dueAt) + " — please bring it back" : "📅 Back by " + fmtDate(l.dueAt) + " · " + dueText(l.dueAt)) + "</div>" +
+                '<div class="tiny muted">Give it to the librarian to return it.</div></div></article>';
+            }).join("") + "</div>"
+          : emptyState("🎒", "No books with you right now.", '<button type="button" class="btn btn-ghost" data-action="browse" data-type="paper">Find a book to borrow</button>')) +
       "</div>" +
       '<div class="split mt">' +
         '<div class="panel"><div class="panel-head"><h3 class="panel-title"><span class="emoji">✍️</span>Add to my reading log</h3></div>' +
@@ -876,36 +1105,6 @@
       (active.length ? '<div class="grid grid-3">' + active.map(function (c) { return card(c, false); }).join("") + "</div>"
         : emptyState("🎯", "No challenge is running right now. Your teacher can start one in Teacher Desk → Challenges.")) +
       (past.length ? '<div class="section-label">Finished challenges</div><div class="grid grid-3">' + past.map(function (c) { return card(c, true); }).join("") + "</div>" : "");
-  }
-
-  /* ------------------------------------------------------------
-     Kids — E-books
-     ------------------------------------------------------------ */
-  function viewKidsEbooks() {
-    return '' +
-      '<div class="page-head"><div><h2 class="page-title">Books</h2>' +
-        '<p class="page-sub">' + A.EBOOKS.length + " original stories for KG–P7. They work without internet and remember your page.</p></div></div>" +
-      trendingSection() +
-      '<div class="grid grid-3">' + A.EBOOKS.map(function (e) {
-        const p = S.student ? progressFor(S.student, e.id) : null;
-        const pageNo = p && p.lastPage ? p.lastPage : 1;
-        const pct = p && p.read ? 100 : Math.round((pageNo - 1) / e.pages.length * 100);
-        const quiz = quizFor(e.id);
-        return '<article class="ebook-card"' + levelAttr(e.level) + ">" +
-          '<div class="ebook-art" aria-hidden="true">' + e.emoji + "</div>" +
-          '<div class="ebook-body">' +
-            '<div class="book-meta" style="margin:0">' + categoryChip(e.level) +
-              (p && p.read ? '<span class="chip warn">Read ✓</span>' : p && p.lastPage ? '<span class="chip blue">Page ' + pageNo + "</span>" : "") + "</div>" +
-            '<div class="book-title">' + esc(e.title) + "</div>" +
-            '<p class="small muted" style="margin:0">' + esc(e.blurb) + "</p>" +
-            '<div class="ebook-read-bar" title="Reading progress"><span style="width:' + pct + '%"></span></div>' +
-            '<div class="book-actions">' +
-              '<button type="button" class="btn btn-sm" data-action="open-reader" data-book="' + esc(e.id) + '">' + (p && p.lastPage ? "Continue" : "Read") + "</button>" +
-              (quiz ? '<button type="button" class="btn btn-sm btn-ghost" data-action="take-quiz" data-book="' + esc(e.id) + '">Quiz</button>' : "") +
-            "</div>" +
-            '<p class="tiny muted" style="margin:0">' + e.pages.length + " pages · " + e.quiz.length + " quiz questions</p>" +
-          "</div></article>";
-      }).join("") + "</div>";
   }
 
   /* ------------------------------------------------------------
@@ -3144,14 +3343,42 @@
         case "next-go-books":
           closeModal();
           closeReader();
-          go("ebooks");
+          go("library");
           break;
         case "open-student-picker": openStudentPicker(); break;
         case "pick-student": await pickStudent(ds.student); break;
         case "lib-cat": S.filters.libcat = ds.cat; render(); break;
+        case "lib-type": S.filters.libtype = ds.type || "all"; render(); break;
+        case "lib-clear":
+          S.filters.libcat = "All"; S.filters.libtype = "all"; S.filters.libavail = false; S.filters.libq = "";
+          render();
+          break;
+        case "browse":
+          closeModal();
+          S.filters.libcat = ds.cat || "All"; S.filters.libtype = ds.type || "all"; S.filters.libavail = false; S.filters.libq = "";
+          if (S.tab === "library") render({ resetScroll: true }); else go("library");
+          break;
+        case "open-book": openBookDetail(ds.book); break;
+        case "detail-borrow": closeModal(); await borrowBook(ds.book); break;
+        case "ask-helper":
+          if (ebookById(ds.book)) { S.tutor.bookId = ds.book; S.tutor.chat = []; S.tutor.practice = null; }
+          closeModal();
+          go("tutor");
+          break;
+        case "shelf-scroll": {
+          const row = document.getElementById(ds.row);
+          if (row) row.scrollBy({ left: Number(ds.dir) * Math.max(240, row.clientWidth * 0.8), behavior: prefersStill() ? "auto" : "smooth" });
+          break;
+        }
+        case "flow-step": flowMove((S.flow || 0) + Number(ds.dir)); break;
+        case "flow-card": {
+          const i = Number(ds.i);
+          if (i === S.flow) openBookDetail(ds.book); else flowMove(i);
+          break;
+        }
         case "borrow": await borrowBook(ds.book); break;
         case "return-loan": await returnLoan(ds.loan); break;
-        case "open-reader": openReader(ds.book); break;
+        case "open-reader": closeModal(); openReader(ds.book); break;
         case "reader-close": closeReader(); render(); break;
         case "reader-focus": setReaderFocus(!isReaderFocus()); break;
         case "reader-prev": await readerTurn(-1); break;
@@ -3183,7 +3410,7 @@
           });
           break;
         }
-        case "take-quiz": await takeQuiz(ds.book); break;
+        case "take-quiz": closeModal(); await takeQuiz(ds.book); break;
         case "quiz-answer": await quizAnswer(Number(ds.i)); break;
         case "quiz-next": await quizNext(); break;
         case "quiz-close": closeQuiz(); break;
@@ -3296,6 +3523,12 @@
     const kind = form.getAttribute("data-form");
     const fd = new FormData(form);
     try {
+      if (kind === "search") {
+        S.filters.libq = String(fd.get("q") || "").trim();
+        S.filters.libcat = "All"; S.filters.libtype = "all"; S.filters.libavail = false;
+        go("library");
+        return;
+      }
       if (kind === "reading-log") {
         await requireStudent(async function (studentNo) {
           const bookId = String(fd.get("bookId") || "");
@@ -3408,6 +3641,12 @@
     } else if (el.getAttribute("data-change") === "tracker-book") {
       S.filters.trackerBook = el.value;
       render();
+    } else if (el.getAttribute("data-change") === "lib-sort") {
+      S.filters.libsort = el.value === "az" ? "az" : "popular";
+      render();
+    } else if (el.getAttribute("data-change") === "lib-avail") {
+      S.filters.libavail = !!el.checked;
+      render();
     } else if (el.getAttribute("data-change") === "trend-level") {
       S.filters.trendLevel = el.value;
       render();
@@ -3444,7 +3683,7 @@
     if (savedStudent && studentById(savedStudent)) S.student = savedStudent;
     const savedMode = localStorage.getItem("amen.mode");
     S.mode = savedMode === "teacher" ? "teacher" : "kids";
-    S.tab = S.mode === "teacher" ? "dashboard" : "ebooks";
+    S.tab = S.mode === "teacher" ? "dashboard" : "home";
     S.size = localStorage.getItem("amen.fontsize") || "m";
     if (S.size !== "s" && S.size !== "m" && S.size !== "l") S.size = "m";
     document.addEventListener("click", handleClick);

@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files, written in British English to match the school’s curriculum. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.0.8** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.1.0** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -18,6 +18,17 @@ An offline-first library web app for Amen Christian School (KG–P7 learners), b
 | `manifest.json`, `icon.svg` | Installable PWA metadata and icon |
 
 Data is stored in IndexedDB under the database name `amen-library-db` (stores: books, students, loans, reading, challenges, quizzes, scores, reports, progress, meta). The app works after the first load with no internet. Saved data is not cleared by a service-worker update.
+
+## Look and feel (v1.1)
+
+The reader-facing side was redesigned in the style of online children's story libraries: a warm paper background, a clean white header with underline tabs, painted book covers with a coloured **reading-level band** (Level 1 KG–P2 sunflower, Level 2 P3–P5 mango, Level 3 P6–P7 grape, Reference pink), and four tabs for children: **Discover**, **Browse**, **My Shelf**, **Challenges** (plus the Reading Helper).
+
+- **Discover** — hero with a search box, continue-reading and challenge cards, a *Pick your next story!* cover-flow carousel, shelves for the child's own level, e-books and paper books, and level tiles.
+- **Browse** — all books with a filter sidebar (level, e-book or paper, only books available now), sort and search.
+- **Book page** — tapping any book opens its page: cover, level, copies left on the shelf, due date if the child has it, and the Read / Borrow / Quiz / Ask the Reading Helper buttons.
+- **My Shelf** — borrowed books as cards with a friendly "back by" label that turns amber and red as the date nears.
+
+Teacher Desk keeps its quiet, flat look and every feature below is unchanged.
 
 ## Features
 
