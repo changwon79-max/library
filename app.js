@@ -1086,7 +1086,7 @@
     const facts = [
       [l && l.tag ? "Collection" : "Reading level", l ? (l.n ? "Level " + l.n + " — " + esc(l.name) : esc(l.name)) : esc(b.category || "—")],
       ["Kind", e ? "E-book · " + e.pages.length + " pages" : "Paper book"],
-      e && e.scenes ? ["Reading levels", "Starter · Easy · Medium · Challenge"] : null,
+      e && e.scenes ? ["Reading levels", e.reader ? "Starter · Easy · Intermediate 1 · Intermediate 2" : "Starter · Easy · Medium · Challenge"] : null,
       ["Read on this device", n + (n === 1 ? " time" : " times")],
       ["Quiz", quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " questions" : "Not yet"],
       ["Book ID", esc(b.id)]
@@ -1095,6 +1095,7 @@
       '<div class="detail-cover">' + coverArt(b, "lg") + '<div class="bk-band">' + levelBand(b.category) + "</div></div>" +
       '<div class="detail-info">' +
         (e ? '<p class="detail-blurb">' + esc(e.blurb) + "</p>" : "") +
+        (e && e.reader ? storyChoicesHtml() : "") +
         '<dl class="facts">' + facts.map(function (f) { return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + "</dl>" +
         status +
       "</div></div>";
@@ -1302,7 +1303,29 @@
     const f = storyFrame();
     if (f && f.contentWindow) f.contentWindow.postMessage({ type: "story-reader-app", full: !!fsEl(), supported: fsCan() }, "*");
   }
+  /* Story book page: the child picks the reading level and whether to do the quiz before
+     reading. The choice is kept in the story reader's own settings (same device). */
+  const SR_LEVELS = [["starter", "Starter"], ["easy", "Easy"], ["middle1", "Intermediate 1"], ["middle2", "Intermediate 2"]];
+  function srSettings() { try { return JSON.parse(localStorage.getItem("storyReaderSettings") || "{}") || {}; } catch (err) { return {}; } }
+  function srSave(k, v) { const s = srSettings(); s[k] = v; try { localStorage.setItem("storyReaderSettings", JSON.stringify(s)); } catch (err) { /* ignore */ } }
+  function storyChoicesHtml() {
+    const s = srSettings();
+    const lv = s.level || "starter", quiz = !!s.quiz;
+    return '<div class="sr-choose">' +
+      '<h4 class="sr-h">Choose your reading level</h4><div class="sr-group" role="radiogroup" aria-label="Reading level">' +
+      SR_LEVELS.map(function (l) { return '<button type="button" class="sr-chip" role="radio" aria-checked="' + (l[0] === lv) + '" data-action="sr-level" data-level="' + l[0] + '">' + l[1] + "</button>"; }).join("") +
+      '</div><h4 class="sr-h">How do you want to read?</h4><div class="sr-group" role="radiogroup" aria-label="Reading mode">' +
+      '<button type="button" class="sr-chip" role="radio" aria-checked="' + !quiz + '" data-action="sr-quiz" data-quiz="0">Just read</button>' +
+      '<button type="button" class="sr-chip" role="radio" aria-checked="' + quiz + '" data-action="sr-quiz" data-quiz="1">Read and do the quiz</button>' +
+      "</div></div>";
+  }
+  function srPick(attr, val, key, store) {
+    srSave(key, store);
+    document.querySelectorAll('[data-action="sr-' + attr + '"]').forEach(function (b) { b.setAttribute("aria-checked", String(b.dataset[attr] === val)); });
+  }
   function openStoryReader(url) {
+    const s = srSettings();
+    url += "&level=" + encodeURIComponent(s.level || "starter") + "&quiz=" + (s.quiz ? 1 : 0);
     closeStoryReader();
     const wrap = document.createElement("div");
     wrap.id = "storyReaderWrap";
@@ -3765,6 +3788,8 @@
         case "borrow": await borrowBook(ds.book); break;
         case "return-loan": await returnLoan(ds.loan); break;
         case "open-reader": closeModal(); openReader(ds.book); break;
+        case "sr-level": srPick("level", ds.level, "level", ds.level); break;
+        case "sr-quiz": srPick("quiz", ds.quiz, "quiz", ds.quiz === "1"); break;
         case "reader-close": closeReader(); render(); break;
         case "reader-focus": setReaderFocus(!isReaderFocus()); break;
         case "reader-prev": await readerTurn(-1); break;

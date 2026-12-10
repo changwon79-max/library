@@ -1056,3 +1056,10 @@ body.mode-teacher .app-foot { background: transparent; }
 /* Story reader (v1.4): stories/reader/ in a full-page frame over the app */
 .story-reader-wrap { position: fixed; inset: 0; z-index: 1000; background: #fffaf0; }
 .story-reader-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+/* Story book page: reading level + quiz choice (v1.5) */
+.sr-choose { margin: 8px 0 14px; }
+.sr-h { margin: 10px 0 8px; font-size: 1rem; }
+.sr-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.sr-chip { min-height: 48px; padding: 0 16px; border-radius: 999px; border: 2px solid #2f5bd3; background: #fff; color: #2f5bd3; font: inherit; font-weight: 700; cursor: pointer; }
+.sr-chip[aria-checked="true"] { background: #2f5bd3; color: #fff; }

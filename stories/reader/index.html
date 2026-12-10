@@ -20,13 +20,35 @@
   </main>
 </section>
 
+<!-- Book intro: choose the reading level (and quiz) before reading -->
+<section id="intro-view" class="view" hidden aria-labelledby="intro-title">
+  <header class="topbar">
+    <button id="intro-back" class="btn icon" type="button" aria-label="Back to stories">&#8592;</button>
+    <h1 id="intro-title"></h1>
+  </header>
+  <main class="intro">
+    <img id="intro-cover" class="intro-cover" alt="">
+    <div class="intro-info">
+      <h2 class="intro-h">Choose your reading level</h2>
+      <div class="choice-group" role="radiogroup" aria-label="Reading level" id="intro-levels"></div>
+      <h2 class="intro-h">How do you want to read?</h2>
+      <div class="choice-group" role="radiogroup" aria-label="Reading mode" id="intro-quiz">
+        <button type="button" class="btn choice" role="radio" data-quiz="0">Just read</button>
+        <button type="button" class="btn choice" role="radio" data-quiz="1">Read and do the quiz</button>
+      </div>
+      <button id="intro-read" class="btn primary big" type="button">Read now</button>
+    </div>
+  </main>
+</section>
+
 <!-- Reader -->
 <section id="read-view" class="view" hidden aria-labelledby="story-title">
-  <header class="topbar reader-bar">
+  <button id="bar-tab" class="bar-tab" type="button" aria-label="Show menu">&#9776;</button>
+  <header class="topbar reader-bar" id="reader-bar">
     <button id="btn-back" class="btn icon" type="button" aria-label="Back to stories">&#8592;</button>
     <h1 id="story-title"></h1>
     <div class="tools">
-      <div class="level-group" role="radiogroup" aria-label="Reading level" id="level-group"></div>
+      <span id="level-badge" class="level-badge"></span>
       <button id="btn-font-down" class="btn icon" type="button" aria-label="Smaller text">A&#8722;</button>
       <button id="btn-font-up" class="btn icon" type="button" aria-label="Bigger text">A+</button>
       <button id="btn-motion" class="btn toggle" type="button" aria-pressed="false">Less motion</button>
@@ -53,7 +75,8 @@
       <p id="scene-count" class="scene-count" aria-live="polite"></p>
     </div>
 
-    <div id="interaction" class="interaction" hidden role="dialog" aria-modal="false" aria-labelledby="ix-prompt">
+    <div id="popup-backdrop" class="popup-backdrop" hidden></div>
+    <div id="interaction" class="interaction popup" hidden role="dialog" aria-modal="false" aria-labelledby="ix-prompt">
       <p id="ix-prompt" class="ix-prompt"></p>
       <div id="ix-options" class="ix-options"></div>
       <p id="ix-feedback" class="ix-feedback" aria-live="assertive"></p>
@@ -63,7 +86,7 @@
       </div>
     </div>
 
-    <div id="moral" class="moral" hidden role="dialog" aria-labelledby="moral-title">
+    <div id="moral" class="moral popup" hidden role="dialog" aria-labelledby="moral-title">
       <h2 id="moral-title">The moral of the story</h2>
       <p id="moral-text" class="moral-text"></p>
       <div class="ix-actions">

@@ -103,10 +103,7 @@
       meta.appendChild(badges);
       b.appendChild(img);
       b.appendChild(meta);
-      b.addEventListener("click", function () {
-        enterFull(); // choosing a book to read opens it full screen
-        location.hash = "#story=" + encodeURIComponent(st.folder);
-      });
+      b.addEventListener("click", function () { location.hash = "#intro=" + encodeURIComponent(st.folder); });
       li.appendChild(b);
       el.list.appendChild(li);
     });
@@ -780,7 +777,7 @@
     if (!S) return;
     if (S.phase === "ix" || S.phase === "moral") {
       hideIx();
-      el.moral.hidden = true;
+      el.moral.hidden = true; $("popup-backdrop").hidden = true;
       S.phase = "read";
       renderStep(false);
       return;
@@ -838,6 +835,7 @@
     el.moralText.textContent = S.story.moral;
     el.retry.hidden = !S.endingChoice;
     el.moral.hidden = false;
+    $("popup-backdrop").hidden = false;
     renderText();
     renderNav();
     el.moral.setAttribute("tabindex", "-1");
@@ -848,7 +846,10 @@
   // Interactions (guide.md only; all skippable; praise-first feedback)
   // ======================================================================
   function hideIx() {
+    clearTimeout(autoNext);
     el.ix.hidden = true;
+    el.ix.classList.remove("tap");
+    $("popup-backdrop").hidden = !!el.moral.hidden;
     Object.keys(actorEls).forEach(function (k) { actorEls[k].classList.remove("target"); });
     S && (S.ix = null);
   }
@@ -867,6 +868,8 @@
     S.phase = "ix";
     S.ix = { it: it, tries: 0 };
     el.ix.hidden = false;
+    el.ix.classList.toggle("tap", it.type === "tap");
+    $("popup-backdrop").hidden = it.type === "tap";
     el.ixPrompt.textContent = it.prompt || "";
     el.ixOptions.innerHTML = "";
     el.ixFeedback.textContent = "";
@@ -908,12 +911,18 @@
     }
   }
 
+  // Solved: show the praise for a moment, then carry on by itself (Next still works at once).
+  var AUTO_NEXT_MS = 1600;
+  var autoNext = null;
   function finishIx(jump) {
     S.done[S.ix.it.id] = true;
     el.ixSkip.hidden = true;
     el.ixContinue.hidden = false;
     S.ix.jump = jump || null;
     el.ixContinue.focus({ preventScroll: true });
+    var ix = S.ix;
+    clearTimeout(autoNext);
+    autoNext = setTimeout(function () { if (S && S.ix === ix) continueAfterIx(false); }, AUTO_NEXT_MS);
   }
 
   function onOption(i, btn) {
@@ -1001,7 +1010,7 @@
     $("btn-back").setAttribute("aria-label", fromApp() ? "Back to the library" : "Back to stories");
     el.listView.hidden = true;
     el.readView.hidden = false;
-    el.moral.hidden = true;
+    el.moral.hidden = true; $("popup-backdrop").hidden = true;
     hideIx();
     renderLevels();
     enterScene(S.sceneId, 0, true);
@@ -1017,7 +1026,11 @@
     document.title = "Story Reader";
   }
 
+  function levelLabel(id) { for (var i = 0; i < LEVELS.length; i++) if (LEVELS[i].id === id) return LEVELS[i].label; return id; }
   function renderLevels() {
+    var badge = $("level-badge");
+    if (badge) badge.textContent = levelLabel(settings.level);
+    if (!el.levels) return;
     el.levels.innerHTML = "";
     LEVELS.forEach(function (lv) {
       var b = document.createElement("button");
@@ -1107,30 +1120,106 @@
   // Opened from the library app (#story=<folder>&from=app): back and "All stories" return to the app.
   function fromApp() { return /(?:^#|&)from=app(?:&|$)/.test(location.hash); }
   function leave() {
+    if (!embedded && !fromApp() && S) { location.hash = "#intro=" + encodeURIComponent(S.story.folder); return; }
     if (embedded) { window.parent.postMessage({ type: "story-reader", action: "close" }, "*"); return; }
     if (fromApp()) location.href = "../../index.html";
     else location.hash = "";
   }
+  // Link options: #story=<folder>&level=easy&quiz=1 (the library app's book page sets them).
+  function hashParam(k) { var m = new RegExp("(?:^#|&)" + k + "=([^&]*)").exec(location.hash); return m ? decodeURIComponent(m[1]) : null; }
+  function applyLinkOptions() {
+    var lv = hashParam("level"), q = hashParam("quiz");
+    var changed = false;
+    if (lv && LEVELS.some(function (l) { return l.id === lv; }) && settings.level !== lv) { settings.level = lv; changed = true; }
+    if (q === "0" || q === "1") { if (settings.quiz !== (q === "1")) { settings.quiz = q === "1"; changed = true; } }
+    if (changed) { saveSettings(); applySettingsUI(); }
+  }
   function route() {
+    applyLinkOptions();
+    var intro = hashParam("intro");
+    var ist = intro && storyByFolder(intro);
+    if (ist) { closeStory(); showIntro(ist); return; }
+    $("intro-view").hidden = true;
     var m = /story=([^&]+)/.exec(location.hash);
     var st = m && storyByFolder(decodeURIComponent(m[1]));
-    if (st) { if (!S || S.story !== st) openStory(st); }
+    if (st) { if (!S || S.story !== st) openStory(st); else renderLevels(); }
     else closeStory();
   }
+
+  // ---------- book intro: choose the level (and quiz) first ----------
+  var introStory = null;
+  function showIntro(st) {
+    introStory = st;
+    el.listView.hidden = true;
+    $("intro-view").hidden = false;
+    $("intro-title").textContent = st.title;
+    var cover = $("intro-cover");
+    cover.src = "../" + st.folder + "/design/" + st.scenes[0].background;
+    cover.alt = st.scenes[0].alt || "";
+    var g = $("intro-levels");
+    g.innerHTML = "";
+    LEVELS.forEach(function (lv) {
+      var has = st.scenes.some(function (s) { return (s.sentences[lv.id] || []).length; });
+      if (!has) return;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "btn choice";
+      b.setAttribute("role", "radio");
+      b.textContent = lv.label;
+      b.dataset.level = lv.id;
+      b.addEventListener("click", function () { settings.level = lv.id; saveSettings(); syncIntro(); });
+      g.appendChild(b);
+    });
+    syncIntro();
+    document.title = st.title + " — Story Reader";
+  }
+  function syncIntro() {
+    $("intro-levels").querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-checked", String(b.dataset.level === settings.level)); });
+    $("intro-quiz").querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-checked", String((b.dataset.quiz === "1") === settings.quiz)); });
+  }
+  $("intro-quiz").querySelectorAll("button").forEach(function (b) {
+    b.addEventListener("click", function () { settings.quiz = b.dataset.quiz === "1"; saveSettings(); applySettingsUI(); syncIntro(); });
+  });
+  $("intro-back").addEventListener("click", function () { location.hash = ""; });
+  $("intro-read").addEventListener("click", function () {
+    if (!introStory) return;
+    enterFull(); // choosing a book to read opens it full screen
+    location.hash = "#story=" + encodeURIComponent(introStory.folder);
+  });
+
+  // ---------- top menu: hidden; shows when the pointer goes to the top or the ☰ tab is tapped ----------
+  var barHide = null;
+  function showBar(ms) {
+    var bar = $("reader-bar");
+    bar.classList.add("show");
+    clearTimeout(barHide);
+    if (ms) barHide = setTimeout(hideBar, ms);
+  }
+  function hideBar() {
+    var bar = $("reader-bar");
+    if (bar.matches(":hover") || bar.contains(document.activeElement)) { barHide = setTimeout(hideBar, 800); return; }
+    bar.classList.remove("show");
+  }
+  document.addEventListener("mousemove", function (ev) {
+    if (el.readView.hidden) return;
+    if (ev.clientY < 56) showBar(0);
+    else if ($("reader-bar").classList.contains("show") && ev.clientY > $("reader-bar").offsetHeight + 24) { clearTimeout(barHide); barHide = setTimeout(hideBar, 600); }
+  });
+  $("bar-tab").addEventListener("click", function () { showBar(4000); });
 
   // ---------- events ----------
   el.next.addEventListener("click", next);
   el.prev.addEventListener("click", prev);
   el.text.addEventListener("click", function () { if (S && S.phase === "read") next(); });
   $("btn-back").addEventListener("click", leave);
-  $("btn-list").addEventListener("click", leave);
+  $("btn-list").addEventListener("click", function () { if (embedded || fromApp()) leave(); else location.hash = ""; });
   $("btn-again").addEventListener("click", function () { var st = S.story; openStory(st); });
   el.retry.addEventListener("click", function () {
     var ch = S.endingChoice;
     if (!ch) return;
     delete S.done[ch.ix];
     S.endingChoice = null;
-    el.moral.hidden = true;
+    el.moral.hidden = true; $("popup-backdrop").hidden = true;
     S.phase = "read";
     enterScene(ch.scene, rows(sceneById(ch.scene)).length - 1, false);
     setTimeout(finishScene, 0);
