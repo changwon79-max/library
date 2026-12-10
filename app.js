@@ -1315,17 +1315,18 @@
   function srSave(k, v) { const s = srSettings(); s[k] = v; try { localStorage.setItem("storyReaderSettings", JSON.stringify(s)); } catch (err) { /* ignore */ } }
   // Story book page (v1.5.1): cover + short blurb, one line of facts, then the two choices.
   function storyDetailBody(b, e, l, n, quiz, status) {
-    const meta = [
-      l ? esc(l.name) : esc(b.category || ""),
-      e.pages.length + " pages",
-      "Read " + n + (n === 1 ? " time" : " times"),
-      quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " quiz questions" : ""
-    ].filter(Boolean).join(" · ");
+    const facts = [
+      ["Collection", l ? esc(l.name) : esc(b.category || "—")],
+      ["Kind", "E-book · " + e.pages.length + " pages"],
+      ["Read on this device", n + (n === 1 ? " time" : " times")],
+      ["Quiz", quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " questions" : "Not yet"],
+      ["Book ID", esc(b.id)]
+    ];
     return '<div class="detail sb-detail"' + levelAttr(b.category) + ">" +
       '<div class="detail-cover">' + coverArt(b, "lg") + '<div class="bk-band">' + levelBand(b.category) + "</div></div>" +
       '<div class="detail-info">' +
         '<p class="sb-blurb">' + esc(e.blurb) + "</p>" +
-        '<p class="sb-meta">' + meta + "</p>" +
+        '<dl class="facts sb-facts">' + facts.map(function (f) { return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + "</dl>" +
         storyChoicesHtml() +
         status +
       "</div></div>";
