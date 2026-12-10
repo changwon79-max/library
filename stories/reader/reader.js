@@ -850,9 +850,14 @@
     S && (S.ix = null);
   }
 
+  var ixRecheck = null;
   function updateIxEnabled() {
     var busy = camBusy();
     el.ixOptions.querySelectorAll("button").forEach(function (b) { if (!b.dataset.locked) b.disabled = busy; });
+    // re-check when the camera stops, even if other timers were cleared meanwhile
+    if (busy && !ixRecheck) {
+      ixRecheck = setTimeout(function () { ixRecheck = null; updateIxEnabled(); updateDraggable(); }, camBusyUntil - Date.now() + 30);
+    }
   }
 
   function showIx(it) {
