@@ -280,13 +280,16 @@ def convert(folder, sizes):
         return "%s_%s.webp" % (name.replace(" ", "-"), pose)
 
     actors = {}
+    missing_notes = []
     for kind, sheet in (("character", chars), ("prop", props)):
         for name, poses in sheet.items():
             pd = {}
             for p in poses:
                 f = fname(name, p)
                 if f not in files:
-                    errors.append("missing image " + f)
+                    # a state in the sheet with no picture: the reader keeps the picture it has
+                    missing_notes.append("%s %s: 그림 %s 없음 → 이 포즈가 나오는 cue에서는 앞 포즈 그림을 그대로 둠" % (name, p, f))
+                    continue
                 pd[p] = f
             actors[name.replace(" ", "-")] = {
                 "name": name, "kind": kind, "size": sizes.get(name, DEFAULT_SIZE if kind == "character" else DEFAULT_PROP_SIZE), "poses": pd}
@@ -295,7 +298,8 @@ def convert(folder, sizes):
         return name.replace(" ", "-")
 
     def need_pose(sid, name, pose):
-        if pose and pose not in actors[aid(name)]["poses"]:
+        sheet_poses = (chars.get(name) or props.get(name) or chars.get(name.replace("-", " ")) or props.get(name.replace("-", " ")) or [])
+        if pose and pose not in actors[aid(name)]["poses"] and pose not in sheet_poses:
             errors.append("%s: pose %s/%s not in sheet" % (sid, name, pose))
 
     gscenes = parse_scenes(guide, names)
@@ -387,7 +391,8 @@ def convert(folder, sizes):
             if pose not in actors[it["target"]]["poses"]:
                 # e.g. "Tap the grain to see the grasshopper eat" · 대상: grain · 반응: eat react:
                 # the reaction pose belongs to the actor named in the prompt
-                owners = [k for k, a in actors.items() if pose in a["poses"] and a["name"] in it["prompt"]]
+                owners = [k for k, a in actors.items() if pose in a["poses"]
+                          and (a["name"] in it["prompt"] or a["name"].rstrip("s") in it["prompt"])]
                 if len(owners) == 1:
                     it["reaction"]["actor"] = owners[0]
                 else:
@@ -409,7 +414,7 @@ def convert(folder, sizes):
         raise ConvertError("\n".join(errors))
 
     # notes: things the guide leaves open; the reader handles them, nothing is invented
-    notes = list(inset_notes)
+    notes = list(missing_notes) + list(inset_notes)
     for sc in scenes:
         for cid, c in sc["cues"].items():
             if c.get("do") == "enter":

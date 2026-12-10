@@ -30,6 +30,7 @@
 
 ## 최근 기록 (최신순)
 
+- 2026-12-10 13:24 (EAT) — Claude — A19 — 완료 (깃허브 푸시). `code/data.json` 변환(guide 그대로) + 배치(발 위치·크기·보는 방향) 조정, 리더 4수준 끝까지 읽기·인터랙션 검수 통과. 앱 책장에 연결됨.
 - 2026-12-10 08:20 (EAT) — Claude — 앱 책 소개 페이지 — 완료 (깃허브 푸시). v1.5.3: 이야기책 소개 페이지에 기존 책 정보(Collection·Kind·Read on this device·Quiz·Book ID)를 작은 글씨 한 줄로 다시 넣고, 수준·읽기 방식 버튼 크기를 줄임.
 - 2026-12-10 08:10 (EAT) — Claude — 리더 (전편) — 완료 (깃허브 푸시). 읽는 화면 상단 메뉴의 난이도를 드롭다운으로 선택 (Starter/Easy/Intermediate 1/Intermediate 2, 그 이야기에 있는 수준만). 가이드 §5.6 반영.
 - 2026-12-10 08:00 (EAT) — Claude — 탈무드 책장 (B01) — 완료 (깃허브 푸시). 앱 v1.5.2: 이솝 책장 아래에 'Talmud Stories' 책장 새로 만듦(호박색). `tools/build_storybooks.py`가 a(이솝)·b(탈무드) 폴더를 모두 읽음 → B01 The Ugly Bowl이 앱 책장·책 소개 페이지·리더로 연결됨. 앞으로 b02 이후 탈무드 이야기도 code/data.json이 생기면 이 책장에 자동으로 올라감.
