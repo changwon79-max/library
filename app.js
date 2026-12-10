@@ -1066,7 +1066,7 @@
         ? '<div class="notice ok"><span aria-hidden="true">🌟</span><div>You have read this book. Well done! Try the quiz to show what you remember.</div></div>'
         : p && p.lastPage
           ? '<div class="notice blue"><span aria-hidden="true">🔖</span><div>You stopped on page ' + p.lastPage + " of " + e.pages.length + ". Carry on where you left off.</div></div>"
-          : '<div class="notice blue"><span aria-hidden="true">📱</span><div>This is an e-book. It opens straight away on this device — no need to borrow it.</div></div>';
+          : "";
       main = '<button type="button" class="btn" data-action="open-reader" data-book="' + esc(b.id) + '">' + (p && p.lastPage && !p.read ? "Keep reading" : "Read now") + "</button>";
     } else {
       const mine = myLoanOf(b.id);
@@ -1091,7 +1091,7 @@
       ["Quiz", quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " questions" : "Not yet"],
       ["Book ID", esc(b.id)]
     ].filter(Boolean);
-    const body = '<div class="detail"' + levelAttr(b.category) + ">" +
+    const body = e && e.reader ? storyDetailBody(b, e, l, n, quiz, status) : '<div class="detail"' + levelAttr(b.category) + ">" +
       '<div class="detail-cover">' + coverArt(b, "lg") + '<div class="bk-band">' + levelBand(b.category) + "</div></div>" +
       '<div class="detail-info">' +
         (e ? '<p class="detail-blurb">' + esc(e.blurb) + "</p>" : "") +
@@ -1308,16 +1308,33 @@
   const SR_LEVELS = [["starter", "Starter"], ["easy", "Easy"], ["middle1", "Intermediate 1"], ["middle2", "Intermediate 2"]];
   function srSettings() { try { return JSON.parse(localStorage.getItem("storyReaderSettings") || "{}") || {}; } catch (err) { return {}; } }
   function srSave(k, v) { const s = srSettings(); s[k] = v; try { localStorage.setItem("storyReaderSettings", JSON.stringify(s)); } catch (err) { /* ignore */ } }
+  // Story book page (v1.5.1): cover + short blurb, one line of facts, then the two choices.
+  function storyDetailBody(b, e, l, n, quiz, status) {
+    const meta = [
+      l ? esc(l.name) : esc(b.category || ""),
+      e.pages.length + " pages",
+      "Read " + n + (n === 1 ? " time" : " times"),
+      quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " quiz questions" : ""
+    ].filter(Boolean).join(" · ");
+    return '<div class="detail sb-detail"' + levelAttr(b.category) + ">" +
+      '<div class="detail-cover">' + coverArt(b, "lg") + '<div class="bk-band">' + levelBand(b.category) + "</div></div>" +
+      '<div class="detail-info">' +
+        '<p class="sb-blurb">' + esc(e.blurb) + "</p>" +
+        '<p class="sb-meta">' + meta + "</p>" +
+        storyChoicesHtml() +
+        status +
+      "</div></div>";
+  }
   function storyChoicesHtml() {
     const s = srSettings();
     const lv = s.level || "starter", quiz = !!s.quiz;
     return '<div class="sr-choose">' +
-      '<h4 class="sr-h">Choose your reading level</h4><div class="sr-group" role="radiogroup" aria-label="Reading level">' +
+      '<div class="sr-row"><span class="sr-h" id="srLvH">Reading level</span><div class="sr-group" role="radiogroup" aria-labelledby="srLvH">' +
       SR_LEVELS.map(function (l) { return '<button type="button" class="sr-chip" role="radio" aria-checked="' + (l[0] === lv) + '" data-action="sr-level" data-level="' + l[0] + '">' + l[1] + "</button>"; }).join("") +
-      '</div><h4 class="sr-h">How do you want to read?</h4><div class="sr-group" role="radiogroup" aria-label="Reading mode">' +
+      '</div></div><div class="sr-row"><span class="sr-h" id="srModeH">How to read</span><div class="sr-group" role="radiogroup" aria-labelledby="srModeH">' +
       '<button type="button" class="sr-chip" role="radio" aria-checked="' + !quiz + '" data-action="sr-quiz" data-quiz="0">Just read</button>' +
-      '<button type="button" class="sr-chip" role="radio" aria-checked="' + quiz + '" data-action="sr-quiz" data-quiz="1">Read and do the quiz</button>' +
-      "</div></div>";
+      '<button type="button" class="sr-chip" role="radio" aria-checked="' + quiz + '" data-action="sr-quiz" data-quiz="1">Read + quiz</button>' +
+      "</div></div></div>";
   }
   function srPick(attr, val, key, store) {
     srSave(key, store);
