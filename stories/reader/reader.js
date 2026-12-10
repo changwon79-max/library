@@ -325,7 +325,8 @@
     sc.cast.forEach(function (c) {
       var inset = !c.at;
       var b = old[c.actor];
-      if (!b || b.classList.contains("inset") !== inset) b = makeActor(c.actor, inset);
+      if (b && b.classList.contains("inset") !== inset) { b.remove(); b = null; }
+      if (!b) b = makeActor(c.actor, inset);
       keep[c.actor] = true;
       var def = actorDef(c.actor);
       var parent = inset ? el.insets : (el.layers[c.layer || (def.kind === "prop" ? "front" : "actors")] || el.layers.actors);
