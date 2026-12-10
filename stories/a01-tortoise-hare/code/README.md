@@ -28,5 +28,5 @@
   - s3 자는 hare [0.72,0.86] (나무 아래 땅) / s4 tortoise [0.22,0.92]→[0.45,0.85] (트랙), 자는 hare [0.19,0.7] (트랙 옆 풀밭), crowd [0.74,0.44] (뒤쪽)
   - s5 hare [0.64,0.64]→[0.5,0.88], tortoise win [0.3,0.9] (결승선), crowd [0.76,0.44] / s6 tortoise [0.52,0.84], hare [0.32,0.8] (거북이 쪽을 봄), crowd [0.7,0.58]
 - 보는 방향: hare idle·boast·sleep = left, run = right / tortoise idle·walk = left (startled, win, crowd는 정면).
-- 카메라 cue는 guide 연결대로만 나옴: s1 줌인 = Int1 3문장, s2 팬 = Easy·Int1·Int2 1문장, s5 줌아웃 = Int1·Int2 3문장. **Starter에는 guide에 카메라 연결이 없음.**
+- 카메라 cue는 guide 연결대로만 나옴: s1 줌인 = Int1 3문장, s2 팬 = Easy·Int1·Int2 1문장, s5 줌아웃 = Int1·Int2 3문장. Starter 등 연결이 없는 수준에서는 리더가 가장 가까운 문장에 붙임 (2026-12-10): 모든 수준에서 s1 줌인·s2 팬·s5 줌아웃이 보임.
 - 자는 토끼는 '높이 고정' 규칙 때문에 서 있는 토끼와 높이가 같아서 가로로 큼 (서 있을 때보다 커 보일 수 있음).

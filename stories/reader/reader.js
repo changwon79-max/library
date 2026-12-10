@@ -143,6 +143,37 @@
 
   function clone(st) { return JSON.parse(JSON.stringify(st)); }
 
+  // Cue ids for sentence i at level lv. A camera cue that the guide links in some level but
+  // not in this one is added to the nearest sentence here (same relative place in the scene,
+  // taken from the level that links it, Intermediate 1 first). Nothing else is added.
+  var camLinkCache = {};
+  function cueKeys(sc, lv, i) {
+    var key = S.story.folder + "|" + sc.id + "|" + lv;
+    var extra = camLinkCache[key];
+    if (!extra) {
+      extra = {};
+      var mine = rows(sc, lv);
+      var linked = {};
+      mine.forEach(function (r) { r.cues.forEach(function (k) { linked[k] = true; }); });
+      var order = ["middle1", "middle2", "easy", "starter"];
+      Object.keys(sc.cues).forEach(function (k) {
+        if (!sc.cues[k].camera || linked[k] || !mine.length) return;
+        for (var o = 0; o < order.length; o++) {
+          var ref = rows(sc, order[o]);
+          for (var j = 0; j < ref.length; j++) {
+            if (ref[j].cues.indexOf(k) < 0) continue;
+            var at = ref.length > 1 ? Math.round(j * (mine.length - 1) / (ref.length - 1)) : 0;
+            (extra[at] = extra[at] || []).push(k);
+            return;
+          }
+        }
+      });
+      camLinkCache[key] = extra;
+    }
+    var base = (rows(sc, lv)[i] || { cues: [] }).cues;
+    return extra[i] ? base.concat(extra[i]) : base;
+  }
+
   function focusPoint(st, actorId) {
     var a = st.actors[actorId];
     if (!a || a.inset) return null;
@@ -195,7 +226,7 @@
     clampCam(st.cam);
     var r = rows(sc, lv);
     for (var i = 0; i <= idx && i < r.length; i++) {
-      r[i].cues.forEach(function (k) { applyCue(st, sc.cues[k]); });
+      cueKeys(sc, lv, i).forEach(function (k) { applyCue(st, sc.cues[k]); });
     }
     return st;
   }
@@ -638,7 +669,7 @@
     S.dragged = false;
     if (animate && r.length && !settings.reduce) {
       var before = stateAt(sc, settings.level, S.sent - 1);
-      var cues = r[S.sent].cues;
+      var cues = cueKeys(sc, settings.level, S.sent);
       LIVE = stateAt(sc, settings.level, S.sent);
       if (fromScene || dragged) {
         // glide into place first (new page, or characters dragged away), then play the cues
