@@ -878,7 +878,9 @@
     if (it.type === "tap") {
       var b = actorEls[it.target];
       var t = LIVE && LIVE.actors[it.target];
-      if (t && !t.visible) { t.visible = true; placeActor(it.target, t, 0); }
+      // the target must be on stage to be tapped (e.g. it just left): show it, and stop any
+      // pending exit animation from hiding it again
+      if (t && !t.visible) { t.visible = true; drawInstant(LIVE); }
       if (b) b.classList.add("target");
     } else {
       (it.options || []).forEach(function (opt, i) {
