@@ -1028,8 +1028,23 @@
 
   function levelLabel(id) { for (var i = 0; i < LEVELS.length; i++) if (LEVELS[i].id === id) return LEVELS[i].label; return id; }
   function renderLevels() {
-    var badge = $("level-badge");
-    if (badge) badge.textContent = levelLabel(settings.level);
+    var sel = $("level-select");
+    if (sel) {
+      if (!sel.options.length) {
+        LEVELS.forEach(function (lv) {
+          var o = document.createElement("option");
+          o.value = lv.id;
+          o.textContent = lv.label;
+          sel.appendChild(o);
+        });
+        sel.addEventListener("change", function () { setLevel(sel.value); sel.blur(); });
+      }
+      // only the levels this story has
+      Array.prototype.forEach.call(sel.options, function (o) {
+        o.hidden = o.disabled = !!(S && !S.story.scenes.some(function (s) { return (s.sentences[o.value] || []).length; }));
+      });
+      sel.value = settings.level;
+    }
     if (!el.levels) return;
     el.levels.innerHTML = "";
     LEVELS.forEach(function (lv) {

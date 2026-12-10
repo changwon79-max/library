@@ -180,7 +180,14 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
   min-width: 64px; min-height: 48px; border: 2px solid var(--accent); border-top: 0; border-radius: 0 0 14px 14px;
   background: rgba(255,255,255,.92); color: var(--accent); font-size: 1.3rem; cursor: pointer;
 }
-.level-badge { font: 700 .95rem "Fredoka", sans-serif; color: var(--accent); padding: 0 6px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.level-select select {
+  min-height: 48px; padding: 0 36px 0 14px; border: 2px solid var(--accent); border-radius: 14px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231d6fb8' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center / 12px 8px;
+  color: var(--accent); font: 700 1rem "Fredoka", system-ui, sans-serif; cursor: pointer;
+  -webkit-appearance: none; appearance: none;
+}
+.level-select select:focus-visible { outline: 4px solid #f59e0b; outline-offset: 2px; }
 #read-view .reader-body { padding-top: 8px; padding-bottom: 8px; gap: 8px; }
 
 /* ---------- pop-ups (quiz, moral) ---------- */
