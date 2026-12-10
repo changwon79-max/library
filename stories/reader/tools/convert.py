@@ -445,7 +445,7 @@ def convert(folder, sizes):
 
 def keep_layout(data, old):
     """Re-running the converter keeps layout tuned by hand in the old data.json
-    (actor size/facing, cast position/heading, move targets). --fresh drops it."""
+    (actor size/facing, cast position/heading/layer, move targets). --fresh drops it."""
     for k, a in data["actors"].items():
         o = old.get("actors", {}).get(k)
         if o:
@@ -464,6 +464,8 @@ def keep_layout(data, old):
                 c["at"] = oc["at"]
                 if "heading" in oc:
                     c["heading"] = oc["heading"]
+                if "layer" in oc:
+                    c["layer"] = oc["layer"]
         for cid, cue in sc["cues"].items():
             oc = o.get("cues", {}).get(cid)
             if oc and cue.get("do") == "move" and oc.get("do") == "move" and oc.get("actor") == cue.get("actor"):
