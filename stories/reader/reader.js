@@ -18,7 +18,7 @@
   (B.audio || []).forEach(function (a) { audioSet[a] = true; });
 
   // ---------- settings (light per-viewer convenience) ----------
-  var settings = { level: "starter", font: 1, reduce: false, sound: true };
+  var settings = { level: "starter", font: 1, reduce: false, sound: true, quiz: false };
   try {
     settings.reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var saved = JSON.parse(localStorage.getItem("storyReaderSettings") || "null");
@@ -715,7 +715,8 @@
     el.text.innerHTML = "";
     if (S.phase === "moral") { el.text.hidden = true; return; }
     el.text.hidden = false;
-    for (var i = 0; i <= S.sent && i < r.length; i++) {
+    // Subtitle style: one sentence at a time (one sentence = one audio file, Guide §6)
+    for (var i = S.sent; i <= S.sent && i < r.length; i++) {
       var p = document.createElement("p");
       p.className = "sentence" + (i === S.sent ? " current" : "");
       if (i === S.sent) p.setAttribute("aria-current", "true");
@@ -794,7 +795,9 @@
     }
   }
 
+  // Quiz off ("read only", the default): no interactions; branches follow the main path.
   function pendingIx() {
+    if (!settings.quiz) return [];
     return (S.story.interactions || []).filter(function (it) {
       return it.afterScene === S.sceneId && !S.done[it.id];
     });
@@ -1051,6 +1054,9 @@
     document.documentElement.style.setProperty("--font-scale", String(settings.font));
     $("btn-motion").setAttribute("aria-pressed", String(settings.reduce));
     $("btn-sound").setAttribute("aria-pressed", String(settings.sound));
+    var q = $("btn-quiz");
+    q.setAttribute("aria-pressed", String(settings.quiz));
+    q.title = settings.quiz ? "Quiz on: questions appear while reading" : "Quiz off: just read the story";
     document.body.classList.toggle("reduce-motion", !!settings.reduce);
   }
 
@@ -1136,6 +1142,10 @@
   $("btn-motion").addEventListener("click", function () {
     settings.reduce = !settings.reduce; saveSettings(); applySettingsUI();
     if (S && LIVE) drawInstant(LIVE);
+  });
+  $("btn-quiz").addEventListener("click", function () {
+    settings.quiz = !settings.quiz; saveSettings(); applySettingsUI();
+    if (!settings.quiz && S && S.phase === "ix") continueAfterIx(true);
   });
   $("btn-sound").addEventListener("click", function () {
     settings.sound = !settings.sound; saveSettings(); applySettingsUI();
