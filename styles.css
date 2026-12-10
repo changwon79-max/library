@@ -48,6 +48,7 @@
 [data-level="up"]  { --lv: #6c5ce7; --lv-soft: #ecebff; --lv-ink: #ffffff; }   /* Level 3 · P6–P7 grape */
 [data-level="ref"] { --lv: #ff8db5; --lv-soft: #ffe6f0; --lv-ink: #1f2547; }   /* Reference bubblegum */
 [data-level="fable"] { --lv: #2cc9b5; --lv-soft: #daf6f1; --lv-ink: #1f2547; } /* Aesop's Fables teal */
+[data-level="talmud"] { --lv: #c9922c; --lv-soft: #f8ecd4; --lv-ink: #3b2a10; } /* Talmud Stories amber */
 
 /* Teacher Desk: flat, quiet, system fonts. */
 body.mode-teacher {

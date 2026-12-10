@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files, written in British English to match the school’s curriculum. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.5.1** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.5.2** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -38,6 +38,7 @@ Since v1.4.0 the app's Aesop shelf opens the **story reader** in `stories/reader
 - Tapping *Read* on a story book opens `stories/reader/index.html#story=<story>&from=app` **full screen** in a full-page frame over the app (v1.4.2). The reader's top bar has a full-screen button that switches between full screen and normal screen; its back button closes the reader and returns to the app. Where a browser has no full-screen support (e.g. iPhone Safari) the frame still fills the whole window.
 - v1.5.0: the story book page lets the child choose the **reading level** (Starter, Easy, Intermediate 1, Intermediate 2) and **Just read / Read and do the quiz** before tapping *Read now*; the choice is passed to the reader. In the reader the picture is bigger, the top menu stays hidden until the pointer goes to the top of the screen (or the ☰ tab is tapped), quiz questions appear as pop-ups and move on by themselves once answered.
 - v1.5.1: tidier story book page — short blurb, one line of facts, and the level / reading-mode choice in one compact panel; the "no need to borrow it" e-book note is removed.
+- v1.5.2: new **Talmud Stories** shelf (amber) under Aesop's Fables. `tools/build_storybooks.py` now takes `stories/aNN-…` (Aesop) and `stories/bNN-…` (Talmud) folders; B01 *The Ugly Bowl* is the first Talmud book.
 - Story books not yet connected are hidden from the shelves (their records stay on the device and come back when the story is connected).
 
 ## Features

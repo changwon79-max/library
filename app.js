@@ -34,6 +34,7 @@
      treat it like any other e-book.
      ------------------------------------------------------------ */
   const FABLES = "Aesop's Fables";
+  const TALMUD = "Talmud Stories";
   const SB_LEVELS = [
     { key: "starter", label: "Starter", hint: "Very short sentences" },
     { key: "easy", label: "Easy", hint: "Short sentences" },
@@ -84,11 +85,12 @@
         sc.arNum = Number(m[0]) / Number(m[1]);
       });
       const cast = (sb.cast || []).slice(0, 2);
+      const talmud = sb.collection === "talmud" || sb.no.charAt(0) === "B";
       const book = {
-        id: sb.id, folder: sb.folder, title: sb.title, author: "Aesop's Fables · " + sb.no,
-        level: FABLES, emoji: SB_EMOJI[n] || "📖", color: SB_COLORS[n % SB_COLORS.length],
+        id: sb.id, folder: sb.folder, title: sb.title, author: (talmud ? TALMUD : FABLES) + " · " + sb.no,
+        level: talmud ? TALMUD : FABLES, emoji: talmud ? "📜" : (SB_EMOJI[n] || "📖"), color: SB_COLORS[(n + (talmud ? 4 : 0)) % SB_COLORS.length],
         cover: "books/covers/" + sb.id + ".webp", scenes: sb.scenes, reader: sb.reader || "",
-        blurb: "An Aesop fable in four reading levels. Lesson: " + sb.moral,
+        blurb: (talmud ? "A Talmud story in four reading levels. Lesson: " : "An Aesop fable in four reading levels. Lesson: ") + sb.moral,
         moral: sb.moral,
         summary: sb.scenes.map(function (sc) { return (sc.text.easy || sc.text.starter || [])[0]; }).filter(Boolean),
         vocab: [],
@@ -730,7 +732,7 @@
 
   // Each reading level has its own colour (see [data-level] in styles.css).
   function levelKey(cat) {
-    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable" })[cat] || "";
+    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud" })[cat] || "";
   }
   function levelAttr(cat) {
     const k = levelKey(cat);
@@ -756,6 +758,7 @@
     { cat: "P3–P5", n: 2, name: "Growing Readers", note: "P3 – P5 · longer stories, new words" },
     { cat: "P6–P7", n: 3, name: "Confident Readers", note: "P6 – P7 · chapters and big ideas" },
     { cat: FABLES, n: 0, tag: "Illustrated", name: "Aesop's Fables", note: "Picture stories · four reading levels in every book" },
+    { cat: TALMUD, n: 0, tag: "Illustrated", name: "Talmud Stories", note: "Wisdom stories · four reading levels in every book" },
     { cat: "Reference", n: 0, tag: "Look it up", name: "Reference", note: "Dictionaries, atlases and fact books" }
   ];
   const COVER_COLORS = ["#2f6f8f", "#8a4f7d", "#3f7d4e", "#b0563a", "#41518f", "#6a4fc9", "#2f7a72", "#9a6b1f", "#b23a5b"];
@@ -1032,7 +1035,8 @@
   function viewKidsHome() {
     const st = currentStudent();
     const fables = S.books.filter(function (b) { return b.category === FABLES; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
-    const ebooks = S.books.filter(function (b) { return isEbook(b) && b.category !== FABLES; }).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
+    const talmud = S.books.filter(function (b) { return b.category === TALMUD; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
+    const ebooks = S.books.filter(function (b) { return isEbook(b) && b.category !== FABLES && b.category !== TALMUD; }).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
     const paper = paperBooks().slice().sort(function (a, b) {
       return ((copiesAvailable(b) > 0) - (copiesAvailable(a) > 0)) || byTitle(a, b);
     });
@@ -1042,7 +1046,8 @@
       (st ? meStrip(st) : "") +
       pickFlowSection() +
       (forYou.length ? shelf("rowYou", "Picked for " + esc(st.grade || "your class"), "Books at " + levelBand(cat) + ", the right level for you.", forYou, 'data-cat="' + esc(cat) + '"') : "") +
-      shelf("rowFables", "Aesop's Fables", "Picture stories with a lesson. Pick Starter, Easy, Medium or Challenge inside the book.", fables, 'data-cat="' + esc(FABLES) + '"') +
+      shelf("rowFables", "Aesop's Fables", "Picture stories with a lesson. Choose your reading level on the book page.", fables, 'data-cat="' + esc(FABLES) + '"') +
+      (talmud.length ? shelf("rowTalmud", "Talmud Stories", "Wisdom stories from the Talmud. Choose your reading level on the book page.", talmud, 'data-cat="' + esc(TALMUD) + '"') : "") +
       shelf("rowRead", "More stories to read now", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
       levelTiles() +
       shelf("rowPaper", "Borrow from our shelves", "Paper books in the school library. Tap a book to see if a copy is free.", paper, 'data-type="paper"');

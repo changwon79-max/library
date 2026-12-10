@@ -35,10 +35,10 @@ def design_done(folder):
 def folders(span=None):
     out = []
     for d in sorted(os.listdir(STORIES)):
-        m = re.match(r"a(\d\d)-", d)
+        m = re.match(r"([ab])(\d\d)-", d)   # a = Aesop's Fables, b = Talmud stories
         if not m:
             continue
-        n = int(m.group(1))
+        n = int(m.group(2))
         if span:
             if span[0] <= n <= span[1]:
                 out.append(d)
@@ -226,13 +226,14 @@ def main():
                            "cast": cast, "cues": cues, "links": links,
                            "text": {lv: sc["sentences"].get(lv, []) for lv in LEVELS}, "_skipped": skipped,
                            "actors": [{"name": c["id"], "pose": c["pose"], "x": c["x"], "y": c["y"]} for c in cast]})
-        num = re.match(r"a(\d\d)", d).group(1)
-        sid = "sb-a" + num
+        mm = re.match(r"([ab])(\d\d)", d)
+        letter, num = mm.group(1), mm.group(2)
+        sid = "sb-" + letter + num
         # the cover is the scene with the most characters in it (the earliest one if several tie)
         best = max(scenes, key=lambda sc: (len(sc["actors"]), -scenes.index(sc)))
         cover = paint(design, guide[best["id"]], COVER_W)
         cover.save(os.path.join(COVERS, sid + ".webp"), "WEBP", quality=72, method=6)
-        books.append({"id": sid, "folder": d, "reader": "stories/reader/index.html#story=" + d + "&from=app", "no": "A" + num, "title": story["title"], "moral": story["moral"], "cast": story.get("actors", []),
+        books.append({"id": sid, "folder": d, "reader": "stories/reader/index.html#story=" + d + "&from=app", "no": letter.upper() + num, "collection": "talmud" if letter == "b" else "aesop", "title": story["title"], "moral": story["moral"], "cast": story.get("actors", []),
                       "words": story.get("targetWords", {}), "scenes": scenes})
     skipped = sum(sc.pop("_skipped", 0) for b in books for sc in b["scenes"])
     for b in books:
