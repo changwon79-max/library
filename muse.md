@@ -99,6 +99,7 @@
 - 2026-12-11 — B18 디자인 완료. 이미지 22장(배경 3, fox 11, farmer 2, 핵심 사물 6) + `design.md`를 `stories/b18-fox-and-the-vineyard/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B19부터 한 편씩 이어갈게요.
 - 2026-12-11 — B19 디자인 완료. 이미지 22장(배경 6, man 6, friends 8, king 2) + `design.md`를 `stories/b19-three-friends/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B20부터 한 편씩 이어갈게요.
 - 2026-12-11 — B20 디자인 완료. 이미지 18장(배경 4, worker 6, master 3, donkey 1, 핵심 사물 4) + `design.md`를 `stories/b20-reward-for-work/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B21부터 한 편씩 이어갈게요.
+- 2026-12-11 — B21 디자인 완료. 이미지 17장(배경 3, deer 8, hunter 3, 핵심 사물 3) + `design.md`를 `stories/b21-legs-and-horns/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B22부터 한 편씩 이어갈게요.
 
 ## MU의 답변
 
