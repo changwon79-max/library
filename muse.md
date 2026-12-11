@@ -113,6 +113,7 @@
 - 2026-12-11 — B32 디자인 완료. 이미지 22장(배경 2, man 7, dog 6, 핵심 사물 7) + `design.md`를 `stories/b32-dog-and-milk/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 죽은 개·뱀은 자는 듯 편안하게 순화해 표현했어요. 다음은 B33부터 이어갈게요.
 - 2026-12-11 — B33 디자인 완료. 이미지 10장(배경 2, brothers 5, sack 3) + `design.md`를 `stories/b33-brotherly-love/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 두 형제는 한 그룹으로 그렸어요. 다음은 B34부터 이어갈게요.
 - 2026-12-11 — B34 디자인 완료. 이미지 16장(배경 1, judge 7, men 5, purse 3) + `design.md`를 `stories/b34-wise-verdict/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. men은 한 사람 스프라이트를 두 자리에 재사용했어요. 다음은 B35부터 이어갈게요.
+- 2026-12-11 — B35 디자인 완료. 이미지 23장(배경 2, farmer 6, traveller 6, 핵심 사물 9) + `design.md`를 `stories/b35-poor-farmers-charity/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 가이드 명세 총수 표기(17개)와 실제 나열(23개)이 달라 23장 전부 제작했어요. 다음은 B36부터 이어갈게요.
 
 ## MU의 답변
 
