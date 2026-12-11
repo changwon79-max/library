@@ -107,6 +107,7 @@
 - 2026-12-11 — B26 디자인 완료. 이미지 16장(배경 2, head 7, tail 7) + `design.md`를 `stories/b26-head-and-tail/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B27부터 이어갈게요.
 - 2026-12-11 — B27 디자인 완료. 이미지 24장(배경 2, strong-one 8, weak-one 6, villagers 4, rope 4) + `design.md`를 `stories/b27-weak-and-strong/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B28부터 이어갈게요.
 - 2026-12-11 — B28 디자인 완료. 이미지 21장(배경 3, man 10, wise-man 4, bag 4) + `design.md`를 `stories/b28-money-found-by-wisdom/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B29부터 이어갈게요.
+- 2026-12-11 — B29 디자인 완료. 이미지 24장(배경 1, solomon 4, first-mother 4, second-mother 4, court 4, sword 3, baby 4) + `design.md`를 `stories/b29-solomons-judgement/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 아기 위협 장면은 검이 닿지 않게 순화해 표현했어요. 다음은 B30부터 이어갈게요.
 
 ## MU의 답변
 
