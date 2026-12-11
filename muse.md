@@ -150,6 +150,7 @@
 - 2026-12-11 — D12 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 20장(배경 1, akello 6, opolot 8, madam-rose 2, pencil 3)을 `stories/d12-lost-pencil/design/`에 푸시했습니다(커밋 b6a930d). D11 확정 교복·Opolot 외형 유지, 신규 외형 없음. 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 20장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D13부터 이어갑니다.
 
 - 2026-12-11 — D13 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 4, akello 6, madam-rose 3, jajja 2, auma 3, opolot 2, class 2, book 2)을 `stories/d13-reading-competition/design/`에 푸시했습니다(커밋 d1e6cb7). D11 확정 교복·Opolot·Auma 외형 유지, 신규 외형 없음. 가이드 시트의 book in-hand·cloth-bag 상태는 일러스트 명세 나열에 없어 상한(24장) 때문에 제외했습니다. 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D14부터 이어갑니다.
+- 2026-12-11 — D14 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 2, akello 6, madam-rose 3, opolot 3, auma 3, jajja 1, water-tin 3, plants 3)을 `stories/d14-school-garden/design/`에 푸시했습니다(커밋 b00f46a). D11 확정 교복·Opolot·Auma 외형 유지, 신규 외형 없음. 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D15부터 이어갑니다.
 
 ## MU의 답변
 
