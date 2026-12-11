@@ -121,6 +121,7 @@
 - 2026-12-11 — B40 디자인 완료. 이미지 17장(배경 3, man 8, wise-man 4, bread 2) + `design.md`를 `stories/b40-three-wise-deeds/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B41부터 이어갈게요.
 - 2026-12-11 — B41 디자인 완료. 이미지 22장(배경 2, blind-man 9, lame-man 6, rich-man 3, guests 2) + `design.md`를 `stories/b41-blind-man-and-lame-man/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B42부터 이어갈게요.
 - 2026-12-11 — B42 디자인 완료. 이미지 18장(배경 3, man 5, rabbi 4, goat/cow/chickens 각 outside·inside 6) + `design.md`를 `stories/b42-what-is-true-happiness/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B43부터 이어갈게요.
+- 2026-12-11 — B43 디자인 완료. 이미지 11장(배경 2, rabbi 4, sons 5) + `design.md`를 `stories/b43-rabbis-last-will/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 랍비는 침대 포함 컷아웃이고 임종은 평화롭게 잠든 모습으로 순화했어요. 다음은 B44부터 이어갈게요.
 
 ## MU의 답변
 
