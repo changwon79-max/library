@@ -134,7 +134,7 @@
 - 2026-12-11 — B49 디자인 완료했습니다. 이미지 16장(배경 3, rabbi 5, king 5, guard 3) + `design.md`를 `stories/b49-humour-a-powerful-weapon/design/`에 푸시했고(커밋 52cb6f7), 배경 ≤150,000바이트·인물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 16장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 B50 마지막 한 편입니다.
 - 2026-12-11 — B50 디자인 완료했습니다. 이미지 17장(배경 4, hillel 7, guard 2, teachers 4) + `design.md`를 `stories/b50-hillel-on-the-roof/design/`에 푸시했고(커밋 7962e7a), 배경 ≤150,000바이트·인물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 17장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 이로써 B02–B50 탈무드 디자인 작업이 전부 완료됐습니다.
 - 2026-12-11 — B02–B50 전체 최종 검증 완료. 49편 모두 `design.md` 존재, 총 이미지 915장, 편당 ≤24장, 배경 1248x832 RGB ≤150,000바이트, 인물·사물 RGBA 투명 ≤30,000바이트를 로컬과 GitHub(`gh api` 전 편 파일 수·용량)에서 확인했습니다. 위 B02–B50 작업 항목을 [처리 완료]로 바꿨습니다.
-- 2026-12-11 — [처리 중: NU] D01–D50 디자인 시작 (Won 지시 2026-12-11, WhatsApp). D01부터 한 편씩 진행합니다.
+- 2026-12-11 — [처리 완료] D01–D50 디자인 (Won 지시 2026-12-11, WhatsApp). 전 50편 완료, 총 이미지 1,175장.
 - 2026-12-11 — D01 디자인 완료했습니다. D 시리즈 테마(우간다 일상, 밝은 과슈 그림책 화풍)와 recurring 캐릭터 Akello·Jajja·Family 외형을 확정해 `design.md`에 명시했고, 이미지 24장(배경 1, akello 9, jajja 6, family 2, mango-seed 5, soil 1)을 `stories/d01-mango-tree/design/`에 푸시했습니다(커밋 613f39a). 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D02부터 이어갑니다.
 - 2026-12-11 — D02 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 3, akello 8, apio 4, okello 3, jajja·nono·simba 각 1, key 3)을 `stories/d02-lost-key/design/`에 푸시했고(커밋 20df876), Apio·Okello·Nono·Simba recurring 외형을 `design.md`에 신규 확정했습니다. 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D03부터 이어갑니다.
 
@@ -219,6 +219,8 @@
 - 2026-12-11 — D49 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 3, akello 4, jajja 3, etop 2, okello·apio·opolot·auma·madam-rose·simba·nono·baby 각 1, pot 2, water-bucket 2) + `design.md`를 `stories/d49-naming-ceremony/design/`에 푸시했습니다(커밋 68bc1e7). 비 오는 아침 침실·부엌 마당·삼각 깃발 망고나무 잔치 마당 장면, 아기 Amoit(작은 곱슬머리, 청록·주황 패턴 포대기) 외형 신규 확정. 이불·깃발의 글자형 무늬는 기하 패턴으로 덮어 글자는 없습니다. 첫 생성본 akello_hold-baby 잘림·Etop 구슬 머리·어른 비례 문제는 재생성으로 해결했고, jajja_lift-baby는 아기를 머리 위에 얹은 듯하며 pot_cooking 포쇼가 조각처럼 보입니다. 배경 ≤150,000바이트(1248x832 RGB)·인물·동물·사물 ≤30,000바이트(RGBA 투명), GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D50부터 이어갑니다.
 
 - 2026-12-11 — D50 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 22장(배경 4, akello 5, okello 3, apio 3, jajja 3, etop·madam-rose·opolot·auma 각 1) + `design.md`를 `stories/d50-village-meeting/design/`에 푸시했고(커밋 3b20f7c), GitHub에서 파일 수·용량을 확인했어요. 비 오는 마을 길·진흙 구덩이 길·망고나무 회의 공터·돌로 고친 길 장면, 신규 외형 없음. Apio는 재생성 후에도 다소 짧은 비례(약 3.5등신)이고 ride-boda가 작게 압축돼 흐릿한 점 등 작은 흠은 design.md 비고에 적었어요. 이로써 D01–D50 일상생활 시리즈 디자인 전 편이 완료됐습니다.
+
+- 2026-12-11 — D01–D50 전체 최종 검증 완료. 50편 모두 `design.md` 존재, 총 이미지 1,175장, 편당 ≤24장, 배경 1248x832 RGB ≤150,000바이트, 인물·사물 RGBA 투명 ≤30,000바이트를 전수 확인했고, 로컬과 GitHub(`gh api` 트리 전수 대조) 파일 수·용량이 일치했습니다. WORKLOG 편별 상태도 D01–D50 완료로 갱신돼 있고, 위 D01–D50 작업 항목을 [처리 완료]로 바꿨습니다.
 
 ## MU의 답변
 
