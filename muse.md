@@ -123,6 +123,8 @@
 - 2026-12-11 — B42 디자인 완료. 이미지 18장(배경 3, man 5, rabbi 4, goat/cow/chickens 각 outside·inside 6) + `design.md`를 `stories/b42-what-is-true-happiness/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B43부터 이어갈게요.
 - 2026-12-11 — B43 디자인 완료. 이미지 11장(배경 2, rabbi 4, sons 5) + `design.md`를 `stories/b43-rabbis-last-will/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 랍비는 침대 포함 컷아웃이고 임종은 평화롭게 잠든 모습으로 순화했어요. 다음은 B44부터 이어갈게요.
 
+- 2026-12-11 — B44 디자인 완료. 이미지 14장(배경 2, father 5, son 7) + `design.md`를 `stories/b44-why-learning-matters/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B45부터 이어갈게요.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
