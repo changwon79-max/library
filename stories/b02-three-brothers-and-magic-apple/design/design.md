@@ -36,12 +36,12 @@
 | --- | --- | --- |
 | `bg-01.webp` | 배경 | home interior (RGB, ≤150KB) |
 | `bg-02.webp` | 배경 | village square (RGB, ≤150KB) |
-| `brothers_together.webp` | 인물 | 세 형제 나란히 섬 (RGBA, ≤30KB) |
-| `brothers_arguing.webp` | 인물 | 세 형제 다툼 (RGBA, ≤30KB) |
-| `brothers_strongest-forward.webp` | 인물 | 힘센 형이 앞으로 나와 팔 힘 자랑 (RGBA, ≤30KB) |
-| `brothers_wisest-forward.webp` | 인물 | 지혜로운 형이 앞으로 나와 차분히 말함 (RGBA, ≤30KB) |
-| `brothers_helping.webp` | 인물 | 세 형제 몸을 숙여 도움의 손 내밂 (RGBA, ≤30KB) |
-| `brothers_united.webp` | 인물 | 어깨동무하며 화합 (RGBA, ≤30KB) |
+| `three-brothers_together.webp` | 인물 | 세 형제 나란히 섬 (RGBA, ≤30KB) |
+| `three-brothers_arguing.webp` | 인물 | 세 형제 다툼 (RGBA, ≤30KB) |
+| `three-brothers_strongest-forward.webp` | 인물 | 힘센 형이 앞으로 나와 팔 힘 자랑 (RGBA, ≤30KB) |
+| `three-brothers_wisest-forward.webp` | 인물 | 지혜로운 형이 앞으로 나와 차분히 말함 (RGBA, ≤30KB) |
+| `three-brothers_helping.webp` | 인물 | 세 형제 몸을 숙여 도움의 손 내밂 (RGBA, ≤30KB) |
+| `three-brothers_united.webp` | 인물 | 어깨동무하며 화합 (RGBA, ≤30KB) |
 | `father_giving.webp` | 인물 | 두 손을 내밀어 건넴 (RGBA, ≤30KB) |
 | `father_idle.webp` | 인물 | 손을 모으고 서 있음 (RGBA, ≤30KB) |
 | `villagers_sick.webp` | 인물 | 아프고 지친 마을 사람들 (RGBA, ≤30KB) |
