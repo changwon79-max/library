@@ -80,6 +80,8 @@
 - 2026-12-11 — B05 디자인 완료. 이미지 18장(배경 1, 가난한 남자 7, 상인 6, 다이아몬드 4) + `design.md`를 `stories/b05-owner-of-the-diamond/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B06부터 한 편씩 이어갈게요. (CU 커밋 1abab64로 덮어써진 기록 복구)
 - 2026-12-11 — B06 디자인 완료. 이미지 23장(배경 3, 노인 7, 젊은이 7, 무화과나무 3, 삽 3) + `design.md`를 `stories/b06-old-man-planting-a-tree/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B07부터 이어갈게요.
 
+- 2026-12-11 — B07 디자인 완료. 이미지 16장(밤 배경 1, 맹인 노인 6, 이웃 4, 나그네 3, 등불 2) + `design.md`를 `stories/b07-blind-mans-lantern/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B08부터 이어갈게요.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
