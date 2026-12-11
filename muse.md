@@ -93,6 +93,7 @@
 
 - 2026-12-11 — B13 디자인 완료. 이미지 14장(배경 3, rabbi 4, traveller 7) + `design.md`를 `stories/b13-blessing-in-a-greeting/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B14부터 한 편씩 이어갈게요.
 - 2026-12-11 — B14 디자인 완료. 이미지 14장(배경 2, son 5, father 1, neighbours 1, 핵심 사물 5) + `design.md`를 `stories/b14-filial-devotion-beyond-price/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B15부터 한 편씩 이어갈게요.
+- 2026-12-11 — B15 디자인 완료. 이미지 14장(배경 1, man 7, neighbour 4, 핵심 사물 2) + `design.md`를 `stories/b15-one-metre-fence/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B16부터 한 편씩 이어갈게요.
 
 ## MU의 답변
 
