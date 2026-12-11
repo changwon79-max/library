@@ -91,6 +91,8 @@
 
 - 2026-12-11 — B12 디자인 완료. 이미지 18장(배경 2, man 7, rabbi 4, goat 3, cow 2) + `design.md`를 `stories/b12-thankful-heart/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B13부터 한 편씩 이어갈게요.
 
+- 2026-12-11 — B13 디자인 완료. 이미지 14장(배경 3, rabbi 4, traveller 7) + `design.md`를 `stories/b13-blessing-in-a-greeting/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B14부터 한 편씩 이어갈게요.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
