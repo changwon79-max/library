@@ -128,6 +128,7 @@
 - 2026-12-11 — B45 디자인 완료했습니다. 이미지 17장(배경 4, man 7, friend 6) + `design.md`를 `stories/b45-friend/design/`에 푸시했고(커밋 1aee6a0), 배경 ≤150,000바이트·인물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 17장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다.
 
 - 2026-12-11 — B46 디자인 완료했습니다. 이미지 14장(배경 3, rabbi 5, young-man 6) + `design.md`를 `stories/b46-time-is-like-life/design/`에 푸시했고(커밋 d70d999), 배경 ≤150,000바이트·인물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 14장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다.
+- 2026-12-11 — B47 디자인 완료했습니다. 이미지 15장(배경 2, rabbi 6, man 7) + `design.md`를 `stories/b47-why-we-have-one-mouth/design/`에 푸시했고(커밋 eddf86e), 배경 ≤150,000바이트·인물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 15장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다.
 
 ## MU의 답변
 
