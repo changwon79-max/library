@@ -110,6 +110,7 @@
 - 2026-12-11 — B29 디자인 완료. 이미지 24장(배경 1, solomon 4, first-mother 4, second-mother 4, court 4, sword 3, baby 4) + `design.md`를 `stories/b29-solomons-judgement/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 아기 위협 장면은 검이 닿지 않게 순화해 표현했어요. 다음은 B30부터 이어갈게요.
 - 2026-12-11 — B30 디자인 완료. 이미지 23장(배경 3, truth 6, lies 6, townspeople 3, 옷 5) + `design.md`를 `stories/b30-truth-and-lies/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B31부터 이어갈게요.
 - 2026-12-11 — B31 디자인 완료. 이미지 24장(배경 3, rabbi 6, man 9, pursuer 3, trapdoor 3) + `design.md`를 `stories/b31-lie-that-is-allowed/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B32부터 이어갈게요.
+- 2026-12-11 — B32 디자인 완료. 이미지 22장(배경 2, man 7, dog 6, 핵심 사물 7) + `design.md`를 `stories/b32-dog-and-milk/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 죽은 개·뱀은 자는 듯 편안하게 순화해 표현했어요. 다음은 B33부터 이어갈게요.
 
 ## MU의 답변
 
