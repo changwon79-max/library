@@ -168,6 +168,8 @@
 
 - 2026-12-11 — D23 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 1, akello 5, opolot 3, auma 3, jajja 3, nono(염소) 3, simba(개) 2, mango 4) + `design.md`를 `stories/d23-shared-mango/design/`에 푸시했습니다(커밋 5ac1dbc). 친구·놀이 구간(D23–D32) 시작 편으로 집 마당 장면이라 전원 평상복(Opolot·Auma 머리 모양은 D11 확정 유지), 신규 외형 없음. mango_cut은 정확히 세 조각입니다. 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D24부터 이어갑니다.
 
+- 2026-12-11 — D24 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 1, akello 6, opolot 7, simba(개) 3, toy-car 3, wheel 2, stick 1, string 1) + `design.md`를 `stories/d24-broken-toy/design/`에 푸시했습니다(커밋 68aa7e1). 집 마당 장면이라 전원 평상복(Opolot 머리 모양은 D11 확정 유지), 신규 외형 없음. 가이드 사물 시트의 wheel attached·stick found·string in-bag은 명세 나열에 없어 상한 때문에 제외했습니다. 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D25부터 이어갑니다.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
