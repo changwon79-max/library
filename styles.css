@@ -49,6 +49,8 @@
 [data-level="ref"] { --lv: #ff8db5; --lv-soft: #ffe6f0; --lv-ink: #1f2547; }   /* Reference bubblegum */
 [data-level="fable"] { --lv: #2cc9b5; --lv-soft: #daf6f1; --lv-ink: #1f2547; } /* Aesop's Fables teal */
 [data-level="talmud"] { --lv: #c9922c; --lv-soft: #f8ecd4; --lv-ink: #3b2a10; } /* Talmud Stories amber */
+[data-level="african"] { --lv: #c4532f; --lv-soft: #f9e1d8; --lv-ink: #ffffff; } /* African Folk Tales red earth */
+[data-level="everyday"] { --lv: #5aa63a; --lv-soft: #e3f3da; --lv-ink: #ffffff; } /* Everyday Stories leaf green */
 
 /* Teacher Desk: flat, quiet, system fonts. */
 body.mode-teacher {

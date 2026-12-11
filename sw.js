@@ -1,7 +1,7 @@
 /* Amen Christian School Library — service worker
    Caches only the app shell. It never opens, clears or upgrades
    IndexedDB, so saved library data survives every update. */
-const CACHE = "amen-library-shell-v1.5.4";
+const CACHE = "amen-library-shell-v1.5.5";
 // Story pictures live in their own cache so an app update does not throw them away.
 const MEDIA = "amen-library-media-v1";
 const ASSETS = [

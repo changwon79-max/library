@@ -2,7 +2,7 @@
 
 An offline-first library web app for Amen Christian School (KG–P7 learners), built as plain static files, written in British English to match the school’s curriculum. No server, no account, no external AI service — the whole library lives on the device.
 
-**Version 1.5.4** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
+**Version 1.5.5** · 6 original books and quizzes built in · App version, book count and student count are always visible in the header.
 
 **Live site:** https://changwon79-max.github.io/library/
 
@@ -40,6 +40,7 @@ Since v1.4.0 the app's Aesop shelf opens the **story reader** in `stories/reader
 - v1.5.1: tidier story book page — short blurb, one line of facts, and the level / reading-mode choice in one compact panel; the "no need to borrow it" e-book note is removed.
 - v1.5.3: the story book page shows the usual book facts again (collection, kind, reads, quiz, book ID) in one compact row; the level / reading-mode buttons are smaller.
 - v1.5.4: all 50 Aesop (A01–A50) and 50 Talmud (B01–B50) story books are in the reader; the app cache name changes so devices that already had the app pick up the new book list.
+- v1.5.5: new "Everyday Stories" shelf (D01–D50, Akello's life in Soroti, green) — and an "African Folk Tales" shelf ready for the C stories (red earth); each shelf appears once its books are built.
 - v1.5.2: new **Talmud Stories** shelf (amber) under Aesop's Fables. `tools/build_storybooks.py` now takes `stories/aNN-…` (Aesop) and `stories/bNN-…` (Talmud) folders; B01 *The Ugly Bowl* is the first Talmud book.
 - Story books not yet connected are hidden from the shelves (their records stay on the device and come back when the story is connected).
 

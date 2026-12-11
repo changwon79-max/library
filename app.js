@@ -35,6 +35,16 @@
      ------------------------------------------------------------ */
   const FABLES = "Aesop's Fables";
   const TALMUD = "Talmud Stories";
+  const AFRICAN = "African Folk Tales";
+  const EVERYDAY = "Everyday Stories";
+  // story-book collections (stories/a.., b.., c.., d.. folders)
+  const SB_SETS = {
+    aesop: { cat: FABLES, emoji: "", shift: 0, blurb: "An Aesop fable in four reading levels. Lesson: " },
+    talmud: { cat: TALMUD, emoji: "📜", shift: 4, blurb: "A Talmud story in four reading levels. Lesson: " },
+    african: { cat: AFRICAN, emoji: "🥁", shift: 2, blurb: "An African folk tale in four reading levels. Lesson: " },
+    everyday: { cat: EVERYDAY, emoji: "🏡", shift: 6, blurb: "A story from Akello's everyday life, in four reading levels. Lesson: " }
+  };
+  const SB_CATS = [FABLES, TALMUD, AFRICAN, EVERYDAY];
   const SB_LEVELS = [
     { key: "starter", label: "Starter", hint: "Very short sentences" },
     { key: "easy", label: "Easy", hint: "Short sentences" },
@@ -85,12 +95,12 @@
         sc.arNum = Number(m[0]) / Number(m[1]);
       });
       const cast = (sb.cast || []).slice(0, 2);
-      const talmud = sb.collection === "talmud" || sb.no.charAt(0) === "B";
+      const set = SB_SETS[sb.collection] || SB_SETS[({ A: "aesop", B: "talmud", C: "african", D: "everyday" })[sb.no.charAt(0)]] || SB_SETS.aesop;
       const book = {
-        id: sb.id, folder: sb.folder, title: sb.title, author: (talmud ? TALMUD : FABLES) + " · " + sb.no,
-        level: talmud ? TALMUD : FABLES, emoji: talmud ? "📜" : (SB_EMOJI[n] || "📖"), color: SB_COLORS[(n + (talmud ? 4 : 0)) % SB_COLORS.length],
+        id: sb.id, folder: sb.folder, title: sb.title, author: set.cat + " · " + sb.no,
+        level: set.cat, emoji: set.emoji || SB_EMOJI[n] || "📖", color: SB_COLORS[(n + set.shift) % SB_COLORS.length],
         cover: "books/covers/" + sb.id + ".webp", scenes: sb.scenes, reader: sb.reader || "",
-        blurb: (talmud ? "A Talmud story in four reading levels. Lesson: " : "An Aesop fable in four reading levels. Lesson: ") + sb.moral,
+        blurb: set.blurb + sb.moral,
         moral: sb.moral,
         summary: sb.scenes.map(function (sc) { return (sc.text.easy || sc.text.starter || [])[0]; }).filter(Boolean),
         vocab: [],
@@ -732,7 +742,7 @@
 
   // Each reading level has its own colour (see [data-level] in styles.css).
   function levelKey(cat) {
-    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud" })[cat] || "";
+    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud", "African Folk Tales": "african", "Everyday Stories": "everyday" })[cat] || "";
   }
   function levelAttr(cat) {
     const k = levelKey(cat);
@@ -759,6 +769,8 @@
     { cat: "P6–P7", n: 3, name: "Confident Readers", note: "P6 – P7 · chapters and big ideas" },
     { cat: FABLES, n: 0, tag: "Illustrated", name: "Aesop's Fables", note: "Picture stories · four reading levels in every book" },
     { cat: TALMUD, n: 0, tag: "Illustrated", name: "Talmud Stories", note: "Wisdom stories · four reading levels in every book" },
+    { cat: AFRICAN, n: 0, tag: "Illustrated", name: "African Folk Tales", note: "Tales from Africa · four reading levels in every book" },
+    { cat: EVERYDAY, n: 0, tag: "Illustrated", name: "Everyday Stories", note: "Akello's life in Soroti · four reading levels in every book" },
     { cat: "Reference", n: 0, tag: "Look it up", name: "Reference", note: "Dictionaries, atlases and fact books" }
   ];
   const COVER_COLORS = ["#2f6f8f", "#8a4f7d", "#3f7d4e", "#b0563a", "#41518f", "#6a4fc9", "#2f7a72", "#9a6b1f", "#b23a5b"];
@@ -1036,7 +1048,9 @@
     const st = currentStudent();
     const fables = S.books.filter(function (b) { return b.category === FABLES; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const talmud = S.books.filter(function (b) { return b.category === TALMUD; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
-    const ebooks = S.books.filter(function (b) { return isEbook(b) && b.category !== FABLES && b.category !== TALMUD; }).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
+    const african = S.books.filter(function (b) { return b.category === AFRICAN; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
+    const everyday = S.books.filter(function (b) { return b.category === EVERYDAY; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
+    const ebooks = S.books.filter(function (b) { return isEbook(b) && SB_CATS.indexOf(b.category) < 0; }).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
     const paper = paperBooks().slice().sort(function (a, b) {
       return ((copiesAvailable(b) > 0) - (copiesAvailable(a) > 0)) || byTitle(a, b);
     });
@@ -1048,6 +1062,8 @@
       (forYou.length ? shelf("rowYou", "Picked for " + esc(st.grade || "your class"), "Books at " + levelBand(cat) + ", the right level for you.", forYou, 'data-cat="' + esc(cat) + '"') : "") +
       shelf("rowFables", "Aesop's Fables", "Picture stories with a lesson. Choose your reading level on the book page.", fables, 'data-cat="' + esc(FABLES) + '"') +
       (talmud.length ? shelf("rowTalmud", "Talmud Stories", "Wisdom stories from the Talmud. Choose your reading level on the book page.", talmud, 'data-cat="' + esc(TALMUD) + '"') : "") +
+      (african.length ? shelf("rowAfrican", "African Folk Tales", "Folk tales from across Africa. Choose your reading level on the book page.", african, 'data-cat="' + esc(AFRICAN) + '"') : "") +
+      (everyday.length ? shelf("rowEveryday", "Everyday Stories", "Akello's days at home and school in Soroti. Choose your reading level on the book page.", everyday, 'data-cat="' + esc(EVERYDAY) + '"') : "") +
       shelf("rowRead", "More stories to read now", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
       levelTiles() +
       shelf("rowPaper", "Borrow from our shelves", "Paper books in the school library. Tap a book to see if a copy is free.", paper, 'data-type="paper"');

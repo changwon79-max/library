@@ -248,6 +248,16 @@ def parse_interactions(guide, names):
             if not rm:
                 raise ConvertError(iid + ": bad reaction")
             it["reaction"] = {"do": "react", "pose": rm.group(1)}
+        elif itype == "choose-path":
+            # e.g. D50 "선택지: Listen to Akello, Keep talking · 합류: s5" — no separate branch scenes,
+            # so every option goes on to the rejoin scene (Guide §8 options [{label, goto}], rejoinAt)
+            it["level"] = 3
+            opts = split_options(fields.get("선택지", ""))
+            join = fields.get("합류", "").strip()
+            if len(opts) < 2 or not join:
+                raise ConvertError(iid + ": choose-path needs options and 합류")
+            it["options"] = [{"label": o, "goto": join} for o in opts]
+            it["rejoinAt"] = join
         else:
             raise ConvertError(iid + ": interaction type not supported yet: " + itype)
         out.append(it)
@@ -416,8 +426,15 @@ def convert(folder, sizes):
                           and (a["name"] in it["prompt"] or a["name"].rstrip("s") in it["prompt"])]
                 if len(owners) == 1:
                     it["reaction"]["actor"] = owners[0]
+                elif not actors[it["target"]]["poses"]:
+                    pass  # handled below: the target has no picture at all
                 else:
-                    errors.append("%s: reaction pose %s not found for %s" % (it["id"], pose, it["target"]))
+                    # no picture for the reaction pose: the reader keeps the current picture and plays the react bounce
+                    inset_notes.append("%s: 반응 포즈 그림 %s_%s.webp 없음 → 탭하면 지금 그림 그대로 반응(통통 튐)만" % (it["id"], actors[it["target"]]["name"], pose))
+    for it in [it for it in interactions if it["type"] == "tap" and not actors[it["target"]]["poses"]]:
+        # nothing to tap: design/ has no picture of the target (e.g. D07 pencil, drawn inside other pictures)
+        interactions.remove(it)
+        inset_notes.append("%s: 탭 대상 %s 그림이 design/에 하나도 없음 → 탭할 것이 없어 이 인터랙션은 리더에서 뺌" % (it["id"], actors[it["target"]]["name"]))
     by_id = {s["id"]: s for s in scenes}
     for it in interactions:
         if it["type"] != "tap" or it["afterScene"] not in by_id:
