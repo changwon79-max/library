@@ -89,6 +89,8 @@
 
 - 2026-12-11 — B11 디자인 완료. 이미지 21장(배경 3, father 6, baby 2, neighbours 3, rabbi 1, 핵심 사물 6) + `design.md`를 `stories/b11-child-is-precious/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. 가이드 명세 나열 26개 중 cue 미사용 5개(father idle, baby cry, fire dying/out, cot in-house)를 생략해 21장으로 조정했음을 design.md에 명시했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B12부터 한 편씩 이어갈게요.
 
+- 2026-12-11 — B12 디자인 완료. 이미지 18장(배경 2, man 7, rabbi 4, goat 3, cow 2) + `design.md`를 `stories/b12-thankful-heart/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B13부터 한 편씩 이어갈게요.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
