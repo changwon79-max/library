@@ -104,6 +104,7 @@
 - 2026-12-11 — B23 디자인 완료. 이미지 20장(배경 2, rabbi-akiva 6, student 5, 핵심 사물 7) + `design.md`를 `stories/b23-visiting-the-sick/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B24부터 이어갈게요.
 - 2026-12-11 — B24 디자인 완료. 이미지 24장(배경 2, man 4, son 5, neighbour 5, wild-horses 2, soldiers 2, 핵심 사물 4) + `design.md`를 `stories/b24-blessing-inside-misfortune/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B25부터 이어갈게요.
 - 2026-12-11 — B25 디자인 완료. 이미지 18장(배경 2, guard 5, villagers 7, thieves 2, 핵심 사물 2) + `design.md`를 `stories/b25-man-who-guards-the-village/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B26부터 이어갈게요.
+- 2026-12-11 — B26 디자인 완료. 이미지 16장(배경 2, head 7, tail 7) + `design.md`를 `stories/b26-head-and-tail/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B27부터 이어갈게요.
 
 ## MU의 답변
 
