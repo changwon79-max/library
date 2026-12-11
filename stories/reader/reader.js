@@ -859,9 +859,27 @@
   function updateIxEnabled() {
     var busy = camBusy();
     el.ixOptions.querySelectorAll("button").forEach(function (b) { if (!b.dataset.locked) b.disabled = busy; });
+    if (!busy) tapTargetInView();
     // re-check when the camera stops, even if other timers were cleared meanwhile
     if (busy && !ixRecheck) {
       ixRecheck = setTimeout(function () { ixRecheck = null; updateIxEnabled(); updateDraggable(); }, camBusyUntil - Date.now() + 30);
+    }
+  }
+
+  // a tap target must be in view: if the camera (a pan or zoom) left it mostly outside the
+  // frame, move the camera to it once the camera has stopped
+  function tapTargetInView() {
+    var it = S && S.phase === "ix" && S.ix && S.ix.it;
+    if (!it || it.type !== "tap") return;
+    var b = actorEls[it.target], t = LIVE && LIVE.actors[it.target];
+    if (!b || !t || t.x == null) return;
+    var r = b.getBoundingClientRect(), f = el.stage.getBoundingClientRect();
+    var cw = Math.min(r.right, f.right) - Math.max(r.left, f.left);
+    if (r.width > 0 && cw < r.width * 0.6) {
+      LIVE.cam.fx = t.x; LIVE.cam.fy = Math.min(LIVE.cam.fy, t.y);
+      clampCam(LIVE.cam);
+      el.world.style.transition = settings.reduce ? "none" : "transform " + MS.sceneMove + "ms ease";
+      el.world.style.transform = camTransform(LIVE.cam);
     }
   }
 
