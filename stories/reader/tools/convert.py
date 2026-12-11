@@ -230,6 +230,9 @@ def parse_interactions(guide, names):
                 raise ConvertError(iid + ": options missing")
             it["options"] = opts
             ans = fields.get("정답")
+            if ans not in opts and ans in regroup_options(opts):
+                opts = regroup_options(opts)
+                it["options"] = opts
             if ans not in opts:
                 raise ConvertError(iid + ": answer '%s' not in options" % ans)
             it["answer"] = opts.index(ans)
@@ -256,7 +259,22 @@ def split_options(text):
     if text.startswith("'"):
         # quoted options are kept exactly as written in the guide, quotes included
         return ["'%s'" % o for o in re.findall(r"'(.*?)'(?:,\s*|$)", text)]
+    if " / " in text:
+        # options that contain commas are separated with " / " (e.g. B48)
+        return [o.strip() for o in text.split(" / ") if o.strip()]
     return [o.strip() for o in text.split(",") if o.strip()]
+
+
+def regroup_options(opts):
+    # options written with inner commas and no quotes (e.g. B47 "Two ears, one mouth, One ear, two mouths"):
+    # a new option starts at a piece beginning with a capital letter
+    out = []
+    for o in opts:
+        if out and o[:1].islower():
+            out[-1] += ", " + o
+        else:
+            out.append(o)
+    return out
 
 
 def convert(folder, sizes):
