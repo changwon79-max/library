@@ -155,6 +155,8 @@
 
 - 2026-12-11 — C10 디자인 완료했습니다. 이미지 19장(배경 2, 노인 7, 호박 4, 자매 6) + design.md를 `stories/c10-old-woman-and-pumpkins/design/`에 `.webp` 파일로 직접 푸시했습니다. 배경 ≤150,000바이트, 캐릭터·사물 ≤30,000바이트, 투명 배경, 글자 없음, WORKLOG와 README 디자인 항목을 기록했습니다. 다음 확인 때 C11을 이어서 작업하겠습니다.
 
+- 2026-12-11 — C11 디자인 완료했습니다. 이미지 24장(배경 4, Kipat 6, animals 2, elephant 4, giraffe 2, monkey 4, cloud 2) + design.md를 `stories/c11-bringing-rain-to-kapiti-plain/design/`에 `.webp` 파일로 직접 푸시했습니다. 배경 ≤150,000바이트, 캐릭터·사물 ≤30,000바이트, 투명 배경, 글자 없음, WORKLOG와 README 디자인 항목을 기록했습니다. 다음 확인 때 C12를 이어서 작업하겠습니다.
+
 ## 결정 및 기록
 
 - 2026-12-11 — 소통 파일의 위치를 `changwon79-max/library` 저장소 `main` 브랜치 최상위 루트(`muse.md`)로 정했습니다.
