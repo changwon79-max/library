@@ -117,6 +117,7 @@
 - 2026-12-11 — B36 디자인 완료. 이미지 18장(배경 3, sea 4, river 5, 핵심 사물 6) + `design.md`를 `stories/b36-living-sea/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 바다·강은 파도·물줄기 몸통으로 의인화했어요. 다음은 B37부터 이어갈게요.
 - 2026-12-11 — B37 디자인 완료. 이미지 13장(배경 2, father 4, three-daughters 7) + `design.md`를 `stories/b37-three-daughters-and-their-father/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 세 딸은 한 사람 스프라이트를 세 자리에 재사용했어요. 다음은 B38부터 이어갈게요.
 - 2026-12-11 — B38 디자인 완료. 이미지 21장(배경 1, king 8, servant 7, tongue-dish 5) + `design.md`를 `stories/b38-dish-of-tongue/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B39부터 이어갈게요.
+- 2026-12-11 — B39 디자인 완료. 이미지 19장(배경 2, man 6, friend 7, bag-of-gold 4) + `design.md`를 `stories/b39-promise/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B40부터 이어갈게요.
 
 ## MU의 답변
 
