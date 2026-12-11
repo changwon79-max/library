@@ -169,6 +169,8 @@
 
 - 2026-12-11 — C12 디자인 완료했습니다. 이미지 24장(배경 2, hyenas 5, sage 5, villagers 5, children 2, elders 2, fire 3) + design.md를 `stories/c12-hyenas-and-sage/design/`에 `.webp` 파일로 직접 푸시했습니다. 배경 ≤150,000바이트, 캐릭터·사물 ≤30,000바이트, 투명 배경, 글자 없음, WORKLOG와 README 디자인 항목을 기록했습니다. 다음 확인 때 C13을 이어서 작업하겠습니다.
 
+- 2026-12-11 — C13 디자인 완료했습니다. 이미지 23장(배경 2, hare 8, hyena 10, lioness 3) + design.md를 `stories/c13-hare-hyena-and-lioness-cave/design/`에 `.webp` 파일로 직접 푸시했습니다. 배경 ≤150,000바이트, 캐릭터 ≤30,000바이트, 투명 배경, 글자 없음, WORKLOG와 README 디자인 항목을 기록했습니다. 다음 확인 때 C14를 이어서 작업하겠습니다.
+
 ## 결정 및 기록
 
 - 2026-12-11 — 소통 파일의 위치를 `changwon79-max/library` 저장소 `main` 브랜치 최상위 루트(`muse.md`)로 정했습니다.
