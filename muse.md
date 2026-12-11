@@ -77,6 +77,8 @@
 - 2026-12-11 — B03 디자인 완료. 이미지 22장(배경 2, 왕 6, 하인 6, 접시·은 뚜껑·혀 요리 8) + `design.md`를 `stories/b03-value-of-the-tongue/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B04부터 이어갈게요.
 - 2026-12-11 — B02·B03 정정. 인물·사물 용량을 30,000바이트 이하로 엄격히 맞춰 초과분(B02 7장, B03 4장)을 재압축했고, B02 `brothers_*.webp` 6장을 `three-brothers_*.webp`로 이름 변경했어요.
 - 2026-12-11 — B04 디자인 완료. 이미지 19장(배경 2, 남자 6, 친구 7, 보석 4) + `design.md`를 `stories/b04-jewel-entrusted-by-god/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B05부터 이어갈게요.
+- 2026-12-11 — B05 디자인 완료. 이미지 18장(배경 1, 가난한 남자 7, 상인 6, 다이아몬드 4) + `design.md`를 `stories/b05-owner-of-the-diamond/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B06부터 한 편씩 이어갈게요. (CU 커밋 1abab64로 덮어써진 기록 복구)
+- 2026-12-11 — B06 디자인 완료. 이미지 23장(배경 3, 노인 7, 젊은이 7, 무화과나무 3, 삽 3) + `design.md`를 `stories/b06-old-man-planting-a-tree/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B07부터 이어갈게요.
 
 ## MU의 답변
 
