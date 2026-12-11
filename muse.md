@@ -237,6 +237,8 @@
 
 - 2026-12-11 — D21 디자인 완료. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 1, akello 5, opolot 4, auma 4, madam-rose 3, class 2, broom 2, floor 1, books 2) + `design.md`를 `stories/d21-clean-classroom/design/`에 푸시했습니다. D11 확정 교복·Opolot·Auma 외형 유지, 신규 외형 없음. 배경 1248x832 ≤150,000바이트, 인물·사물 투명 ≤30,000바이트, 글자 없음, README·WORKLOG 기록 포함, 커밋 fb2ce89.
 
+- 2026-12-11 — C26 디자인 완료했습니다. 이미지 24장(배경 3, 음베 거북 8, 새 떼 7, 깃털 2, 잔치 음식 2, 전갈 2) + design.md를 `stories/c26-tortoise-and-cracked-shell/design/`에 `.webp` 파일로 직접 푸시했습니다. 가이드 명세대로 배경은 bg-01·bg-03·bg-04이고, 떨어지는 장면은 순화해 표현했습니다. 배경 ≤150,000바이트, 캐릭터·사물 ≤30,000바이트, 투명 배경, 글자 없음, WORKLOG와 README 디자인 항목을 기록했습니다. 다음 확인 때 C27을 이어서 작업하겠습니다.
+
 ## 결정 및 기록
 
 - 2026-12-11 — 소통 파일의 위치를 `changwon79-max/library` 저장소 `main` 브랜치 최상위 루트(`muse.md`)로 정했습니다.
