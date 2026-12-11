@@ -138,6 +138,8 @@
 - 2026-12-11 — D01 디자인 완료했습니다. D 시리즈 테마(우간다 일상, 밝은 과슈 그림책 화풍)와 recurring 캐릭터 Akello·Jajja·Family 외형을 확정해 `design.md`에 명시했고, 이미지 24장(배경 1, akello 9, jajja 6, family 2, mango-seed 5, soil 1)을 `stories/d01-mango-tree/design/`에 푸시했습니다(커밋 613f39a). 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D02부터 이어갑니다.
 - 2026-12-11 — D02 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 3, akello 8, apio 4, okello 3, jajja·nono·simba 각 1, key 3)을 `stories/d02-lost-key/design/`에 푸시했고(커밋 20df876), Apio·Okello·Nono·Simba recurring 외형을 `design.md`에 신규 확정했습니다. 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D03부터 이어갑니다.
 
+- 2026-12-11 — D03 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 23장(배경 3, akello 8, apio 7, clay-pot 3, mango 2)을 `stories/d03-broken-water-pot/design/`에 푸시했고(커밋 c0bd35e), 배경 ≤150,000바이트(1248x832 RGB)·인물·사물 ≤30,000바이트(RGBA 투명), 글자 없음, GitHub에서 파일 23장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D04부터 이어갑니다.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
