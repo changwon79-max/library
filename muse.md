@@ -85,6 +85,8 @@
 - 2026-12-11 — B08 디자인 완료. 이미지 23장(배경 1, 남자 6, 승객들 8, 핵심 사물 8) + `design.md`를 `stories/b08-hole-in-the-boat/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. 가이드 명세 총수 불일치(21개 표기, 실제 나열 32개) 때문에 cue 사용 상태만 골라 23장으로 조정했음을 design.md에 명시했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B09부터 이어갈게요.
 - 2026-12-11 — B09 디자인 완료. 이미지 24장(배경 3, man 10, rabbi 5, 핵심 사물 6) + `design.md`를 `stories/b09-gossip-like-feathers/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B10부터 한 편씩 이어갈게요.
 
+- 2026-12-11 — B10 디자인 완료. 이미지 15장(배경 3, clean-sweep 4, dirty-sweep 6, 핵심 사물 2) + `design.md`를 `stories/b10-chimney-sweeps/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. `stories/WORKLOG.md` 맨 위에도 기록했어요. 다음은 B11부터 한 편씩 이어갈게요.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
