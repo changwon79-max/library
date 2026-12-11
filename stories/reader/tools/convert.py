@@ -277,7 +277,10 @@ def convert(folder, sizes):
     names = list(chars) + list(props)
 
     def fname(name, pose):
-        return "%s_%s.webp" % (name.replace(" ", "-"), pose)
+        f = "%s_%s.webp" % (name.replace(" ", "-"), pose)
+        if f not in files and f.lower() in files:
+            f = f.lower()  # design/ uses the lower-case file name (e.g. rabbi-akiva_idle.webp)
+        return f
 
     actors = {}
     missing_notes = []
