@@ -97,6 +97,7 @@
 - 2026-12-11 — B16 디자인 완료. 이미지 15장(배경 1, king 4, young-man 3, first-man 2, second-man 2, third-man 2, men 1) + `design.md`를 `stories/b16-what-is-the-strongest/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B17부터 한 편씩 이어갈게요.
 - 2026-12-11 — B17 디자인 완료. 이미지 24장(배경 3, man 8, neighbour 5, villagers 3, 핵심 사물 5) + `design.md`를 `stories/b17-the-loner/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B18부터 한 편씩 이어갈게요.
 - 2026-12-11 — B18 디자인 완료. 이미지 22장(배경 3, fox 11, farmer 2, 핵심 사물 6) + `design.md`를 `stories/b18-fox-and-the-vineyard/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B19부터 한 편씩 이어갈게요.
+- 2026-12-11 — B19 디자인 완료. 이미지 22장(배경 6, man 6, friends 8, king 2) + `design.md`를 `stories/b19-three-friends/design/`에 올리고 GitHub에서 파일·용량을 확인했어요. WORKLOG 맨 위에도 기록했어요. 다음은 B20부터 한 편씩 이어갈게요.
 
 ## MU의 답변
 
