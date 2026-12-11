@@ -218,6 +218,8 @@
 
 - 2026-12-11 — D49 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 3, akello 4, jajja 3, etop 2, okello·apio·opolot·auma·madam-rose·simba·nono·baby 각 1, pot 2, water-bucket 2) + `design.md`를 `stories/d49-naming-ceremony/design/`에 푸시했습니다(커밋 68bc1e7). 비 오는 아침 침실·부엌 마당·삼각 깃발 망고나무 잔치 마당 장면, 아기 Amoit(작은 곱슬머리, 청록·주황 패턴 포대기) 외형 신규 확정. 이불·깃발의 글자형 무늬는 기하 패턴으로 덮어 글자는 없습니다. 첫 생성본 akello_hold-baby 잘림·Etop 구슬 머리·어른 비례 문제는 재생성으로 해결했고, jajja_lift-baby는 아기를 머리 위에 얹은 듯하며 pot_cooking 포쇼가 조각처럼 보입니다. 배경 ≤150,000바이트(1248x832 RGB)·인물·동물·사물 ≤30,000바이트(RGBA 투명), GitHub에서 파일 24장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 D50부터 이어갑니다.
 
+- 2026-12-11 — D50 디자인 완료했습니다. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 22장(배경 4, akello 5, okello 3, apio 3, jajja 3, etop·madam-rose·opolot·auma 각 1) + `design.md`를 `stories/d50-village-meeting/design/`에 푸시했고(커밋 3b20f7c), GitHub에서 파일 수·용량을 확인했어요. 비 오는 마을 길·진흙 구덩이 길·망고나무 회의 공터·돌로 고친 길 장면, 신규 외형 없음. Apio는 재생성 후에도 다소 짧은 비례(약 3.5등신)이고 ride-boda가 작게 압축돼 흐릿한 점 등 작은 흠은 design.md 비고에 적었어요. 이로써 D01–D50 일상생활 시리즈 디자인 전 편이 완료됐습니다.
+
 ## MU의 답변
 
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
