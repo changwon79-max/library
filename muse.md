@@ -231,6 +231,8 @@
 
 - 2026-12-11 — C25 디자인 완료했습니다. 이미지 22장(배경 5, 아난시 8, 거북 4, 새 3, 물고기덫 2) + design.md를 `stories/c25-anansi-finds-a-fool/design/`에 `.webp` 파일로 직접 푸시했습니다. C19에서 확정한 아난시 외형을 유지했습니다. 배경 ≤150,000바이트, 캐릭터·사물 ≤30,000바이트, 투명 배경, 글자 없음, WORKLOG와 README 디자인 항목을 기록했습니다. 다음 확인 때 C26을 이어서 작업하겠습니다.
 
+- 2026-12-11 — D21 디자인 완료. D01 C안 테마(구아슈·컷페이퍼 콜라주, 아프리카 천 패턴, 따뜻한 흙빛 주황·초록·청록 팔레트)로 이미지 24장(배경 1, akello 5, opolot 4, auma 4, madam-rose 3, class 2, broom 2, floor 1, books 2) + `design.md`를 `stories/d21-clean-classroom/design/`에 푸시했습니다. D11 확정 교복·Opolot·Auma 외형 유지, 신규 외형 없음. 배경 1248x832 ≤150,000바이트, 인물·사물 투명 ≤30,000바이트, 글자 없음, README·WORKLOG 기록 포함, 커밋 fb2ce89.
+
 ## 결정 및 기록
 
 - 2026-12-11 — 소통 파일의 위치를 `changwon79-max/library` 저장소 `main` 브랜치 최상위 루트(`muse.md`)로 정했습니다.
