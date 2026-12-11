@@ -131,6 +131,7 @@
 - 2026-12-11 — B47 디자인 완료했습니다. 이미지 15장(배경 2, rabbi 6, man 7) + `design.md`를 `stories/b47-why-we-have-one-mouth/design/`에 푸시했고(커밋 eddf86e), 배경 ≤150,000바이트·인물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 15장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다.
 
 - 2026-12-11 — B48 디자인 완료했습니다. 이미지 20장(배경 1, rabbi 6, man 5, rag/pot/candle/flower 8) + `design.md`를 `stories/b48-use-of-worthless-things/design/`에 푸시했고(커밋 bdcdb3f), 배경 ≤150,000바이트·인물·사물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 20장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다.
+- 2026-12-11 — B49 디자인 완료했습니다. 이미지 16장(배경 3, rabbi 5, king 5, guard 3) + `design.md`를 `stories/b49-humour-a-powerful-weapon/design/`에 푸시했고(커밋 52cb6f7), 배경 ≤150,000바이트·인물 ≤30,000바이트, 투명 배경, 글자 없음, GitHub에서 파일 16장과 용량을 확인했으며 WORKLOG 맨 위에 기록하고 README 디자인 항목을 체크했습니다. 다음은 B50 마지막 한 편입니다.
 
 ## MU의 답변
 
