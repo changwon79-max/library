@@ -18,7 +18,7 @@
   (B.audio || []).forEach(function (a) { audioSet[a] = true; });
 
   // ---------- settings (light per-viewer convenience) ----------
-  var settings = { level: "starter", font: 1, reduce: false, sound: true, quiz: false };
+  var settings = { level: "starter", font: 1, reduce: false, sound: true, quiz: false, speed: 1 };
   try {
     settings.reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var saved = JSON.parse(localStorage.getItem("storyReaderSettings") || "null");
@@ -757,6 +757,7 @@
     var key = S.story.folder + "/" + row.audio;
     if (!audioSet[key]) return; // no recording yet: text only
     var audio = currentAudio = new Audio("../" + S.story.folder + "/audio/" + row.audio);
+    audio.playbackRate = settings.speed || 1;
     var p = audio.play();
     if (p && p.catch) p.catch(function (err) {
       // Phones block sound until the first tap. Start this sentence on that tap instead of staying silent.
@@ -1115,6 +1116,8 @@
     document.documentElement.style.setProperty("--font-scale", String(settings.font));
     $("btn-motion").setAttribute("aria-pressed", String(settings.reduce));
     $("btn-sound").setAttribute("aria-pressed", String(settings.sound));
+    $("speed-select").value = String(settings.speed || 1);
+    if (currentAudio) currentAudio.playbackRate = settings.speed || 1;
     var q = $("btn-quiz");
     q.setAttribute("aria-pressed", String(settings.quiz));
     q.title = settings.quiz ? "Quiz on: questions appear while reading" : "Quiz off: just read the story";
@@ -1283,6 +1286,9 @@
   $("btn-quiz").addEventListener("click", function () {
     settings.quiz = !settings.quiz; saveSettings(); applySettingsUI();
     if (!settings.quiz && S && S.phase === "ix") continueAfterIx(true);
+  });
+  $("speed-select").addEventListener("change", function () {
+    settings.speed = parseFloat(this.value) || 1; saveSettings(); applySettingsUI();
   });
   $("btn-sound").addEventListener("click", function () {
     settings.sound = !settings.sound; saveSettings(); applySettingsUI();
