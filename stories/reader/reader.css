@@ -76,13 +76,13 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
 .btn.full svg { width: 22px; height: 22px; display: block; }
 :fullscreen body, body.is-full { background: var(--paper); }
 :fullscreen .reader-body { max-width: none; }
-:fullscreen .stage-wrap { width: min(100%, calc((100vh - 104px) * 4 / 3)); }
+:fullscreen .stage-wrap { width: min(calc(100% - 150px), calc((100vh - 44px) * 4 / 3)); }
 
 /* ---------- reader ---------- */
 .reader-body { max-width: 1240px; margin: 0 auto; padding: 12px 16px 24px; display: grid; gap: 12px; }
 /* Bigger picture: the top menu is hidden, so the stage takes the window height
    minus the page line and the Back/Next row. */
-.stage-wrap { position: relative; width: min(100%, calc((100vh - 104px) * 4 / 3)); margin: 0 auto; }
+.stage-wrap { position: relative; width: min(calc(100% - 150px), calc((100vh - 44px) * 4 / 3)); margin: 0 auto; }
 .stage {
   position: relative; width: 100%; aspect-ratio: 4 / 3; overflow: hidden;
   border-radius: 18px; background: #cfe8ff; user-select: none; -webkit-user-select: none;
@@ -188,7 +188,7 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
   -webkit-appearance: none; appearance: none;
 }
 .level-select select:focus-visible { outline: 4px solid #f59e0b; outline-offset: 2px; }
-#read-view .reader-body { padding-top: 8px; padding-bottom: 8px; gap: 8px; }
+#read-view .reader-body { max-width: none; padding-top: 8px; padding-bottom: 4px; gap: 2px; }
 
 /* ---------- pop-ups (quiz, moral) ---------- */
 .popup-backdrop { position: fixed; inset: 0; background: rgba(15,23,42,.45); z-index: 45; }
@@ -238,19 +238,19 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
 /* ---------- page turning: a triangle on each side of the picture ---------- */
 .stage-box { position: relative; }
 .side {
-  position: absolute; top: 50%; z-index: 30; width: 52px; height: 76px; margin-top: -38px; padding: 0; border: 0;
+  position: absolute; top: 50%; z-index: 30; width: 40px; height: 130px; margin-top: -65px; padding: 0; border: 0;
   background: #1a6fb8; opacity: .92; cursor: pointer; filter: drop-shadow(0 2px 4px rgba(0,0,0,.35));
   -webkit-tap-highlight-color: transparent;
 }
-.side-prev { left: -64px; clip-path: polygon(100% 0, 0 50%, 100% 100%); }
-.side-next { right: -64px; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.side-prev { left: -52px; clip-path: polygon(100% 0, 0 50%, 100% 100%); }
+.side-next { right: -52px; clip-path: polygon(0 0, 100% 50%, 0 100%); }
 .side:hover:not(:disabled) { opacity: 1; background: #145a98; }
 .side:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
 .side:disabled { opacity: .25; cursor: default; }
 .side[hidden] { display: none; }
 /* No room beside the picture (phones, small windows): the triangles sit on its edges. */
 @media (max-width: 960px), (max-height: 620px) {
-  .side { width: 44px; height: 68px; margin-top: -34px; background: rgba(26, 111, 184, .82); }
+  .side { width: 30px; height: 104px; margin-top: -52px; background: rgba(26, 111, 184, .82); }
   .side-prev { left: 4px; }
   .side-next { right: 4px; }
 }
