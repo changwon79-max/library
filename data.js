@@ -4,7 +4,7 @@
    ============================================================ */
 window.AMEN = window.AMEN || {};
 
-AMEN.APP_VERSION = "1.5.5";
+AMEN.APP_VERSION = "1.5.6";
 AMEN.SCHOOL = "Amen Christian School";
 AMEN.CATEGORIES = ["KG–P2", "P3–P5", "P6–P7", "Reference"];
 AMEN.LOAN_DAYS = 14;
