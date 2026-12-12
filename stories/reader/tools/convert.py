@@ -287,6 +287,10 @@ def regroup_options(opts):
     return out
 
 
+def norm_name(text):
+    return re.sub(r"[-_ '\u2019]", "", text).lower()
+
+
 def convert(folder, sizes):
     folder = folder.rstrip("/")
     m = json.load(open(os.path.join(folder, "manuscript.json"), encoding="utf-8"))["story"]
@@ -308,6 +312,19 @@ def convert(folder, sizes):
         f = "%s_%s.webp" % (name.replace(" ", "-"), pose)
         if f not in files and f.lower() in files:
             f = f.lower()  # design/ uses the lower-case file name (e.g. rabbi-akiva_idle.webp)
+        if f not in files:
+            # same name written differently: case, apostrophes, "-" / "_" / spaces
+            # (physician's-son -> physicians-son_*, magical-tree -> magical_tree_*)
+            for drop in ("", "the", "num"):  # king-of-the-snakes -> king-of-snakes_*
+                base = name
+                if drop == "the":
+                    base = name.replace("-the-", "-").replace(" the ", " ")
+                elif drop == "num":  # five-girls -> girls_*
+                    base = re.sub(r"^(one|two|three|four|five|six|seven|eight|nine|ten)[- ]", "", name)
+                want = norm_name(base + pose)
+                for real in files:
+                    if real.endswith(".webp") and norm_name(real[:-5]) == want:
+                        return real
         return f
 
     actors = {}
