@@ -1,0 +1,2067 @@
+{
+ "id": "e26-jesus-healing-a-sick-girl",
+ "title": "Jesus Healing a Sick Girl",
+ "moral": "You can read this story in the Bible: Luke 8:40–42, 49–56.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "jesus_k1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.54,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "crowd_k1": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.432,
+   "poses": {
+    "idle": "cut-1-crowd.webp"
+   }
+  },
+  "boat_k1": {
+   "name": "Boat",
+   "kind": "prop",
+   "size": 0.178,
+   "poses": {
+    "idle": "cut-1-boat.webp"
+   }
+  },
+  "jesus_k2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.509,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "jairus_k2": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.759,
+   "poses": {
+    "idle": "cut-2-jairus.webp"
+   }
+  },
+  "crowd_k2": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.22,
+   "poses": {
+    "idle": "cut-2-crowd.webp"
+   }
+  },
+  "jesus_k3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.73,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "jairus_k3": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.642,
+   "poses": {
+    "idle": "cut-3-jairus.webp"
+   }
+  },
+  "messenger1_k3": {
+   "name": "Messenger",
+   "kind": "character",
+   "size": 0.372,
+   "poses": {
+    "idle": "cut-3-messenger1.webp"
+   }
+  },
+  "messenger2_k3": {
+   "name": "Messenger",
+   "kind": "character",
+   "size": 0.373,
+   "poses": {
+    "idle": "cut-3-messenger2.webp"
+   }
+  },
+  "crowd1_k3": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.108,
+   "poses": {
+    "idle": "cut-3-crowd1.webp"
+   }
+  },
+  "crowd2_k3": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.168,
+   "poses": {
+    "idle": "cut-3-crowd2.webp"
+   }
+  },
+  "jesus_k4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.522,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "mourner1_k4": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.508,
+   "poses": {
+    "idle": "cut-4-mourner1.webp"
+   }
+  },
+  "mourner2_k4": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.487,
+   "poses": {
+    "idle": "cut-4-mourner2.webp"
+   }
+  },
+  "mourner3_k4": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.459,
+   "poses": {
+    "idle": "cut-4-mourner3.webp"
+   }
+  },
+  "mourner4_k4": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.543,
+   "poses": {
+    "idle": "cut-4-mourner4.webp"
+   }
+  },
+  "mourner5_k4": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.465,
+   "poses": {
+    "idle": "cut-4-mourner5.webp"
+   }
+  },
+  "jesus_k5": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.944,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "mother_k5": {
+   "name": "Mother",
+   "kind": "character",
+   "size": 0.469,
+   "poses": {
+    "idle": "cut-5-mother.webp"
+   }
+  },
+  "girl_bed_k5": {
+   "name": "Girl bed",
+   "kind": "character",
+   "size": 0.643,
+   "poses": {
+    "idle": "cut-5-girl-bed.webp"
+   }
+  },
+  "jairus_k5": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.484,
+   "poses": {
+    "idle": "cut-5-jairus.webp"
+   }
+  },
+  "girl_bed_k6": {
+   "name": "Girl bed",
+   "kind": "character",
+   "size": 0.68,
+   "poses": {
+    "idle": "cut-6-girl-bed.webp"
+   }
+  },
+  "jesus_k6": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.718,
+   "poses": {
+    "idle": "cut-6-jesus.webp"
+   }
+  },
+  "jairus_k6": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.663,
+   "poses": {
+    "idle": "cut-6-jairus.webp"
+   }
+  },
+  "mother_k6": {
+   "name": "Mother",
+   "kind": "character",
+   "size": 0.659,
+   "poses": {
+    "idle": "cut-6-mother.webp"
+   }
+  },
+  "girl_k7": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.341,
+   "poses": {
+    "idle": "cut-7-girl.webp"
+   }
+  },
+  "jairus_k7": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.54,
+   "poses": {
+    "idle": "cut-7-jairus.webp"
+   }
+  },
+  "mother_k7": {
+   "name": "Mother",
+   "kind": "character",
+   "size": 0.616,
+   "poses": {
+    "idle": "cut-7-mother.webp"
+   }
+  },
+  "neighbours_k7": {
+   "name": "Neighbours",
+   "kind": "character",
+   "size": 0.166,
+   "poses": {
+    "idle": "cut-7-neighbours.webp"
+   }
+  },
+  "jesus_e1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.54,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "crowd_e1": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.432,
+   "poses": {
+    "idle": "cut-1-crowd.webp"
+   }
+  },
+  "boat_e1": {
+   "name": "Boat",
+   "kind": "prop",
+   "size": 0.178,
+   "poses": {
+    "idle": "cut-1-boat.webp"
+   }
+  },
+  "jesus_e2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.73,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "jairus_e2": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.642,
+   "poses": {
+    "idle": "cut-3-jairus.webp"
+   }
+  },
+  "messenger1_e2": {
+   "name": "Messenger",
+   "kind": "character",
+   "size": 0.372,
+   "poses": {
+    "idle": "cut-3-messenger1.webp"
+   }
+  },
+  "messenger2_e2": {
+   "name": "Messenger",
+   "kind": "character",
+   "size": 0.373,
+   "poses": {
+    "idle": "cut-3-messenger2.webp"
+   }
+  },
+  "crowd1_e2": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.108,
+   "poses": {
+    "idle": "cut-3-crowd1.webp"
+   }
+  },
+  "crowd2_e2": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.168,
+   "poses": {
+    "idle": "cut-3-crowd2.webp"
+   }
+  },
+  "jesus_e3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.522,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "mourner1_e3": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.508,
+   "poses": {
+    "idle": "cut-4-mourner1.webp"
+   }
+  },
+  "mourner2_e3": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.487,
+   "poses": {
+    "idle": "cut-4-mourner2.webp"
+   }
+  },
+  "mourner3_e3": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.459,
+   "poses": {
+    "idle": "cut-4-mourner3.webp"
+   }
+  },
+  "mourner4_e3": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.543,
+   "poses": {
+    "idle": "cut-4-mourner4.webp"
+   }
+  },
+  "mourner5_e3": {
+   "name": "Mourner",
+   "kind": "character",
+   "size": 0.465,
+   "poses": {
+    "idle": "cut-4-mourner5.webp"
+   }
+  },
+  "jesus_e4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.944,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "mother_e4": {
+   "name": "Mother",
+   "kind": "character",
+   "size": 0.469,
+   "poses": {
+    "idle": "cut-5-mother.webp"
+   }
+  },
+  "girl_bed_e4": {
+   "name": "Girl bed",
+   "kind": "character",
+   "size": 0.643,
+   "poses": {
+    "idle": "cut-5-girl-bed.webp"
+   }
+  },
+  "jairus_e4": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.484,
+   "poses": {
+    "idle": "cut-5-jairus.webp"
+   }
+  },
+  "girl_e5": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.341,
+   "poses": {
+    "idle": "cut-7-girl.webp"
+   }
+  },
+  "jairus_e5": {
+   "name": "Jairus",
+   "kind": "character",
+   "size": 0.54,
+   "poses": {
+    "idle": "cut-7-jairus.webp"
+   }
+  },
+  "mother_e5": {
+   "name": "Mother",
+   "kind": "character",
+   "size": 0.616,
+   "poses": {
+    "idle": "cut-7-mother.webp"
+   }
+  },
+  "neighbours_e5": {
+   "name": "Neighbours",
+   "kind": "character",
+   "size": 0.166,
+   "poses": {
+    "idle": "cut-7-neighbours.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Jesus came to the lake by boat.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k1",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.82
+     ]
+    },
+    {
+     "actor": "crowd_k1",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.716
+     ]
+    },
+    {
+     "actor": "boat_k1",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.779
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "boat_k1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "crowd_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "crowd_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus came to the lake by boat.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s01.mp3"
+     },
+     {
+      "text": "A big crowd was there.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s02.mp3"
+     },
+     {
+      "text": "They were glad to see Him.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "A man named Jairus came to Jesus.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "at": [
+      0.595,
+      0.754
+     ]
+    },
+    {
+     "actor": "jairus_k2",
+     "pose": "idle",
+     "at": [
+      0.265,
+      0.97
+     ]
+    },
+    {
+     "actor": "crowd_k2",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.485
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jairus_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "jesus_k2",
+     "to": [
+      0.595,
+      0.754
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A man named Jairus came to Jesus.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s04.mp3"
+     },
+     {
+      "text": "His little girl was very sick.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s05.mp3"
+     },
+     {
+      "text": "She was twelve years old.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s06.mp3"
+     },
+     {
+      "text": "She was his only child.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s07.mp3"
+     },
+     {
+      "text": "\"Please come to my house,\" he said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s08.mp3"
+     },
+     {
+      "text": "\"Please make her well.\"",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s09.mp3"
+     },
+     {
+      "text": "Jesus went with him.",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s10.mp3"
+     },
+     {
+      "text": "Many people went with them too.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s11.mp3"
+     },
+     {
+      "text": "They all walked to Jairus' house.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "On the way, some men came with sad news.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.915
+     ]
+    },
+    {
+     "actor": "jairus_k3",
+     "pose": "idle",
+     "at": [
+      0.475,
+      0.97
+     ]
+    },
+    {
+     "actor": "messenger1_k3",
+     "pose": "idle",
+     "at": [
+      0.115,
+      0.716
+     ]
+    },
+    {
+     "actor": "messenger2_k3",
+     "pose": "idle",
+     "at": [
+      0.275,
+      0.687
+     ]
+    },
+    {
+     "actor": "crowd1_k3",
+     "pose": "idle",
+     "at": [
+      0.575,
+      0.404
+     ]
+    },
+    {
+     "actor": "crowd2_k3",
+     "pose": "idle",
+     "at": [
+      0.9,
+      0.514
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "On the way, some men came with sad news.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s13.mp3"
+     },
+     {
+      "text": "\"Your girl is dead,\" they said.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s14.mp3"
+     },
+     {
+      "text": "\"Do not trouble Jesus now.\"",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s15.mp3"
+     },
+     {
+      "text": "But Jesus said, \"Do not be afraid. Just believe.\"",
+      "cues": [
+       "c2",
+       "k3"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "At the house, many people were crying.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k4",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.761
+     ]
+    },
+    {
+     "actor": "mourner1_k4",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.884
+     ]
+    },
+    {
+     "actor": "mourner2_k4",
+     "pose": "idle",
+     "at": [
+      0.255,
+      0.854
+     ]
+    },
+    {
+     "actor": "mourner3_k4",
+     "pose": "idle",
+     "at": [
+      0.355,
+      0.839
+     ]
+    },
+    {
+     "actor": "mourner4_k4",
+     "pose": "idle",
+     "at": [
+      0.465,
+      0.862
+     ]
+    },
+    {
+     "actor": "mourner5_k4",
+     "pose": "idle",
+     "at": [
+      0.575,
+      0.822
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "mourner1_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "At the house, many people were crying.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s17.mp3"
+     },
+     {
+      "text": "Jesus said, \"She is not dead. She is only sleeping.\"",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s18.mp3"
+     },
+     {
+      "text": "The people laughed at Him.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Jesus went into the room.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k5",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.962
+     ]
+    },
+    {
+     "actor": "mother_k5",
+     "pose": "idle",
+     "at": [
+      0.685,
+      0.745
+     ]
+    },
+    {
+     "actor": "girl_bed_k5",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.97
+     ]
+    },
+    {
+     "actor": "jairus_k5",
+     "pose": "idle",
+     "at": [
+      0.875,
+      0.792
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "girl_bed_k5",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "girl_bed_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mother_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus went into the room.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s20.mp3"
+     },
+     {
+      "text": "He took the little girl by the hand.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s21.mp3"
+     },
+     {
+      "text": "\"Little girl, get up!\"",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s22.mp3"
+     },
+     {
+      "text": "He said.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s23.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "At once, the girl sat up!",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "girl_bed_k6",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.97
+     ]
+    },
+    {
+     "actor": "jesus_k6",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.909
+     ]
+    },
+    {
+     "actor": "jairus_k6",
+     "pose": "idle",
+     "at": [
+      0.705,
+      0.941
+     ]
+    },
+    {
+     "actor": "mother_k6",
+     "pose": "idle",
+     "at": [
+      0.865,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "girl_bed_k6",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "mother_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "girl_bed_k6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "At once, the girl sat up!",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s24.mp3"
+     },
+     {
+      "text": "She was alive and well.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s25.mp3"
+     },
+     {
+      "text": "Her mother and father were so glad.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s26.mp3"
+     },
+     {
+      "text": "They could not believe their eyes.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s27.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "Jesus said, \"Give her something to eat.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "girl_k7",
+     "pose": "idle",
+     "at": [
+      0.26,
+      0.791
+     ]
+    },
+    {
+     "actor": "jairus_k7",
+     "pose": "idle",
+     "at": [
+      0.515,
+      0.79
+     ]
+    },
+    {
+     "actor": "mother_k7",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.858
+     ]
+    },
+    {
+     "actor": "neighbours_k7",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.583
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "girl_k7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "girl_k7",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus said, \"Give her something to eat.\"",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s28.mp3"
+     },
+     {
+      "text": "The girl ate some grapes.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s29.mp3"
+     },
+     {
+      "text": "She was well again.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s30.mp3"
+     },
+     {
+      "text": "Jesus had made her well.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s31.mp3"
+     },
+     {
+      "text": "Everyone in the house was full of joy.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s32.mp3"
+     },
+     {
+      "text": "They told all their friends what Jesus had done.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s33.mp3"
+     },
+     {
+      "text": "What a happy day!",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_starter_s34.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "One day Jesus came back to the shore by boat, and a great crowd was waiting for Him.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.82
+     ]
+    },
+    {
+     "actor": "crowd_e1",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.716
+     ]
+    },
+    {
+     "actor": "boat_e1",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.779
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "crowd_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "boat_e1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "move",
+     "actor": "jesus_e1",
+     "to": [
+      0.51,
+      0.82
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "crowd_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day Jesus came back to the shore by boat, and a great crowd was waiting for Him.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s01.mp3"
+     },
+     {
+      "text": "They were so glad to see Him.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s02.mp3"
+     },
+     {
+      "text": "Then a man named Jairus came and fell at Jesus' feet.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s03.mp3"
+     },
+     {
+      "text": "Jairus was a leader in the town, and his only daughter was very sick.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s04.mp3"
+     },
+     {
+      "text": "She was twelve years old, and she was dying.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s05.mp3"
+     },
+     {
+      "text": "She was his only child, and he loved her very much.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s06.mp3"
+     },
+     {
+      "text": "\"Please come to my house,\" he begged.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s07.mp3"
+     },
+     {
+      "text": "\"Please lay your hands on her and make her well.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s08.mp3"
+     },
+     {
+      "text": "So Jesus went with him.",
+      "cues": [
+       "c4",
+       "c5"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s09.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-3.webp",
+   "alt": "On the way, the crowd pressed close around Jesus.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.915
+     ]
+    },
+    {
+     "actor": "jairus_e2",
+     "pose": "idle",
+     "at": [
+      0.475,
+      0.97
+     ]
+    },
+    {
+     "actor": "messenger1_e2",
+     "pose": "idle",
+     "at": [
+      0.115,
+      0.716
+     ]
+    },
+    {
+     "actor": "messenger2_e2",
+     "pose": "idle",
+     "at": [
+      0.275,
+      0.687
+     ]
+    },
+    {
+     "actor": "crowd1_e2",
+     "pose": "idle",
+     "at": [
+      0.575,
+      0.404
+     ]
+    },
+    {
+     "actor": "crowd2_e2",
+     "pose": "idle",
+     "at": [
+      0.9,
+      0.514
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "crowd1_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "crowd2_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "jairus_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "On the way, the crowd pressed close around Jesus.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s10.mp3"
+     },
+     {
+      "text": "Then some men came from Jairus' house with sad news.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s11.mp3"
+     },
+     {
+      "text": "\"Your daughter is dead,\" they said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s12.mp3"
+     },
+     {
+      "text": "\"Do not trouble the Teacher any more.\"",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s13.mp3"
+     },
+     {
+      "text": "But Jesus heard them, and He said to Jairus, \"Do not be afraid. Just believe, and she will be made well.\"",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s14.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-4.webp",
+   "alt": "When they came to the house, many people were crying loudly.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.761
+     ]
+    },
+    {
+     "actor": "mourner1_e3",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.884
+     ]
+    },
+    {
+     "actor": "mourner2_e3",
+     "pose": "idle",
+     "at": [
+      0.255,
+      0.854
+     ]
+    },
+    {
+     "actor": "mourner3_e3",
+     "pose": "idle",
+     "at": [
+      0.355,
+      0.839
+     ]
+    },
+    {
+     "actor": "mourner4_e3",
+     "pose": "idle",
+     "at": [
+      0.465,
+      0.862
+     ]
+    },
+    {
+     "actor": "mourner5_e3",
+     "pose": "idle",
+     "at": [
+      0.575,
+      0.822
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "When they came to the house, many people were crying loudly.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s15.mp3"
+     },
+     {
+      "text": "Jesus said, \"Why are you crying? She is not dead. She is only sleeping.\"",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s16.mp3"
+     },
+     {
+      "text": "The people laughed at Him, because they knew she was dead.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-5.webp",
+   "alt": "Jesus went into the room with the girl's mother and father, and with Peter, James, and John.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.962
+     ]
+    },
+    {
+     "actor": "mother_e4",
+     "pose": "idle",
+     "at": [
+      0.685,
+      0.745
+     ]
+    },
+    {
+     "actor": "girl_bed_e4",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.97
+     ]
+    },
+    {
+     "actor": "jairus_e4",
+     "pose": "idle",
+     "at": [
+      0.875,
+      0.792
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "mother_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "girl_bed_e4",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "mother_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "mother_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Jesus went into the room with the girl's mother and father, and with Peter, James, and John.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s18.mp3"
+     },
+     {
+      "text": "He took the little girl by the hand and said, \"Little girl, I say to you, get up!\"",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s19.mp3"
+     },
+     {
+      "text": "At once she sat up!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s20.mp3"
+     },
+     {
+      "text": "She was alive and well.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s21.mp3"
+     },
+     {
+      "text": "Her mother and father were so amazed that they could hardly speak.",
+      "cues": [
+       "c4",
+       "k3"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-7.webp",
+   "alt": "Then Jesus said, \"Give her something to eat.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "girl_e5",
+     "pose": "idle",
+     "at": [
+      0.26,
+      0.791
+     ]
+    },
+    {
+     "actor": "jairus_e5",
+     "pose": "idle",
+     "at": [
+      0.515,
+      0.79
+     ]
+    },
+    {
+     "actor": "mother_e5",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.858
+     ]
+    },
+    {
+     "actor": "neighbours_e5",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.583
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "girl_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jairus_e5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "girl_e5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Jesus said, \"Give her something to eat.\"",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s23.mp3"
+     },
+     {
+      "text": "The girl ate some grapes, and everyone was full of joy.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s24.mp3"
+     },
+     {
+      "text": "Jesus had made her well again.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s25.mp3"
+     },
+     {
+      "text": "Jesus told them not to tell everyone what had happened.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s26.mp3"
+     },
+     {
+      "text": "But the news spread through the whole town, and everyone heard what Jesus had done.",
+      "cues": [],
+      "audio": "e26-jesus-healing-a-sick-girl_middle1_s27.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Who asked Jesus to heal his daughter?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Peter",
+    "Jairus",
+    "John",
+    "James"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What happened on the way to the house?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Jesus got tired",
+    "A woman was healed",
+    "It started to rain",
+    "Jesus prayed"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k5",
+   "prompt": "What did Jesus say to the girl?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Sleep well",
+    "Little girl, get up!",
+    "Be quiet",
+    "Go home"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e1",
+   "prompt": "Who asked Jesus to heal his daughter?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Peter",
+    "Jairus",
+    "John",
+    "James"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What happened on the way to the house?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Jesus got tired",
+    "A woman was healed",
+    "It started to rain",
+    "Jesus prayed"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What did Jesus say to the girl?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Sleep well",
+    "Little girl, get up!",
+    "Be quiet",
+    "Go home"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Luke 8:40–42, 49–56",
+ "testament": "new"
+}

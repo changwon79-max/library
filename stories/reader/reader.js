@@ -60,9 +60,19 @@
   }
   function scene() { return sceneById(S.sceneId); }
   function rows(sc, lv) { return ((sc || scene()).sentences[lv || settings.level]) || []; }
-  function linearScenes() { return S.story.scenes.filter(function (s) { return !s.branch && !s.ending; }); }
+  // A scene may exist for some reading levels only (the Bible stories have a different set of pages per level).
+  function hasRows(sc, lv) { return ((sc.sentences || {})[lv || settings.level] || []).length > 0; }
+  function levelFor(story, lv) {
+    var ids = LEVELS.map(function (l) { return l.id; });
+    var have = ids.filter(function (id) { return story.scenes.some(function (sc) { return hasRows(sc, id); }); });
+    if (!have.length || have.indexOf(lv) >= 0) return lv;
+    var at = ids.indexOf(lv);
+    have.sort(function (a, b) { return Math.abs(ids.indexOf(a) - at) - Math.abs(ids.indexOf(b) - at) || ids.indexOf(a) - ids.indexOf(b); });
+    return have[0];
+  }
+  function linearScenes() { return S.story.scenes.filter(function (s) { return !s.branch && !s.ending && hasRows(s); }); }
   function firstScene(story) {
-    for (var i = 0; i < story.scenes.length; i++) if (!story.scenes[i].branch && !story.scenes[i].ending) return story.scenes[i].id;
+    for (var i = 0; i < story.scenes.length; i++) if (!story.scenes[i].branch && !story.scenes[i].ending && hasRows(story.scenes[i])) return story.scenes[i].id;
     return story.scenes[0].id;
   }
 
@@ -827,7 +837,7 @@
     if (sc.branch && S.rejoin) { var r = S.rejoin; S.rejoin = null; return r; }
     var list = S.story.scenes;
     for (var i = list.indexOf(sc) + 1; i < list.length; i++) {
-      if (!list[i].branch && !list[i].ending) return list[i].id;
+      if (!list[i].branch && !list[i].ending && hasRows(list[i])) return list[i].id;
     }
     return null;
   }
@@ -1038,6 +1048,7 @@
   // Open / close story
   // ======================================================================
   function openStory(story) {
+    settings.level = levelFor(story, settings.level);
     S = { story: story, sceneId: firstScene(story), sent: 0, phase: "read", history: [], done: {}, rejoin: null, ix: null, endingChoice: null };
     el.title.textContent = story.title;
     keepStoryOffline(story);
@@ -1097,10 +1108,22 @@
 
   function setLevel(lv) {
     if (settings.level === lv) return;
+    var oldLinear = S ? linearScenes() : [];
     settings.level = lv;
     saveSettings();
     renderLevels();
     if (!S) return;
+    if (!hasRows(scene())) {
+      // this page does not exist at the new level: go to the page in the same place in the story
+      var now = linearScenes();
+      var at = oldLinear.map(function (x) { return x.id; }).indexOf(S.sceneId);
+      var target = now[Math.min(now.length - 1, Math.round(Math.max(0, at) * (now.length - 1) / Math.max(1, oldLinear.length - 1)))];
+      hideIx(); el.moral.hidden = true; $("popup-backdrop").hidden = true;
+      S.phase = "read"; S.rejoin = null;
+      S.history = now.slice(0, Math.max(0, now.indexOf(target))).map(function (x) { return { id: x.id, rejoin: null }; });
+      if (target) enterScene(target.id, 0, false);
+      return;
+    }
     if (S.phase === "read") {
       renderStep(false);
     } else {
@@ -1203,6 +1226,7 @@
     introStory = st;
     el.listView.hidden = true;
     $("intro-view").hidden = false;
+    settings.level = levelFor(st, settings.level);
     $("intro-title").textContent = st.title;
     var cover = $("intro-cover");
     cover.src = "../" + st.folder + "/design/" + st.scenes[0].background;

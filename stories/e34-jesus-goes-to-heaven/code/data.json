@@ -1,0 +1,2181 @@
+{
+ "id": "e34-jesus-goes-to-heaven",
+ "title": "Jesus Goes to Heaven",
+ "moral": "You can read this story in the Bible: Matthew 28:18–20; Acts 1:4–12.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "jesus_k1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.607,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "mary_k1": {
+   "name": "Mary",
+   "kind": "character",
+   "size": 0.178,
+   "poses": {
+    "idle": "cut-1-mary.webp"
+   }
+  },
+  "man_purple_k1": {
+   "name": "Man purple",
+   "kind": "character",
+   "size": 0.275,
+   "poses": {
+    "idle": "cut-1-man-purple.webp"
+   }
+  },
+  "woman_orange_k1": {
+   "name": "Woman orange",
+   "kind": "character",
+   "size": 0.171,
+   "poses": {
+    "idle": "cut-1-woman-orange.webp"
+   }
+  },
+  "man_green_k1": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.333,
+   "poses": {
+    "idle": "cut-1-man-green.webp"
+   }
+  },
+  "man_maroon_k1": {
+   "name": "Man maroon",
+   "kind": "character",
+   "size": 0.335,
+   "poses": {
+    "idle": "cut-1-man-maroon.webp"
+   }
+  },
+  "jesus_k2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.673,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "dove_k2": {
+   "name": "Dove",
+   "kind": "character",
+   "size": 0.221,
+   "poses": {
+    "idle": "cut-2-dove.webp"
+   }
+  },
+  "friend_blue_k2": {
+   "name": "Friend blue",
+   "kind": "character",
+   "size": 0.305,
+   "poses": {
+    "idle": "cut-2-friend-blue.webp"
+   }
+  },
+  "friend_purple_k2": {
+   "name": "Friend purple",
+   "kind": "character",
+   "size": 0.27,
+   "poses": {
+    "idle": "cut-2-friend-purple.webp"
+   }
+  },
+  "friend_green_k2": {
+   "name": "Friend green",
+   "kind": "character",
+   "size": 0.249,
+   "poses": {
+    "idle": "cut-2-friend-green.webp"
+   }
+  },
+  "friend_orange_k2": {
+   "name": "Friend orange",
+   "kind": "character",
+   "size": 0.273,
+   "poses": {
+    "idle": "cut-2-friend-orange.webp"
+   }
+  },
+  "friend_bluedress_k2": {
+   "name": "Friend bluedress",
+   "kind": "character",
+   "size": 0.286,
+   "poses": {
+    "idle": "cut-2-friend-bluedress.webp"
+   }
+  },
+  "jesus_k3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.42,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "friend_blue_k3": {
+   "name": "Friend blue",
+   "kind": "character",
+   "size": 0.271,
+   "poses": {
+    "idle": "cut-3-friend-blue.webp"
+   }
+  },
+  "friend_red_k3": {
+   "name": "Friend red",
+   "kind": "character",
+   "size": 0.283,
+   "poses": {
+    "idle": "cut-3-friend-red.webp"
+   }
+  },
+  "friend_green_k3": {
+   "name": "Friend green",
+   "kind": "character",
+   "size": 0.25,
+   "poses": {
+    "idle": "cut-3-friend-green.webp"
+   }
+  },
+  "friend_purple_k3": {
+   "name": "Friend purple",
+   "kind": "character",
+   "size": 0.166,
+   "poses": {
+    "idle": "cut-3-friend-purple.webp"
+   }
+  },
+  "friend_yellow_k3": {
+   "name": "Friend yellow",
+   "kind": "character",
+   "size": 0.218,
+   "poses": {
+    "idle": "cut-3-friend-yellow.webp"
+   }
+  },
+  "manwhite_brown_k4": {
+   "name": "Manwhite brown",
+   "kind": "character",
+   "size": 0.754,
+   "poses": {
+    "idle": "cut-4-manwhite-brown.webp"
+   }
+  },
+  "manwhite_dark_k4": {
+   "name": "Manwhite dark",
+   "kind": "character",
+   "size": 0.575,
+   "poses": {
+    "idle": "cut-4-manwhite-dark.webp"
+   }
+  },
+  "girl_blue_k4": {
+   "name": "Girl blue",
+   "kind": "character",
+   "size": 0.406,
+   "poses": {
+    "idle": "cut-4-girl-blue.webp"
+   }
+  },
+  "boy_purple_k4": {
+   "name": "Boy purple",
+   "kind": "character",
+   "size": 0.346,
+   "poses": {
+    "idle": "cut-4-boy-purple.webp"
+   }
+  },
+  "girl_orange_k4": {
+   "name": "Girl orange",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-4-girl-orange.webp"
+   }
+  },
+  "girl_yellow_k4": {
+   "name": "Girl yellow",
+   "kind": "character",
+   "size": 0.375,
+   "poses": {
+    "idle": "cut-4-girl-yellow.webp"
+   }
+  },
+  "boy_teal_k4": {
+   "name": "Boy teal",
+   "kind": "character",
+   "size": 0.328,
+   "poses": {
+    "idle": "cut-4-boy-teal.webp"
+   }
+  },
+  "mary_k5": {
+   "name": "Mary",
+   "kind": "character",
+   "size": 0.577,
+   "poses": {
+    "idle": "cut-5-mary.webp"
+   }
+  },
+  "youngman_k5": {
+   "name": "Youngman",
+   "kind": "character",
+   "size": 0.513,
+   "poses": {
+    "idle": "cut-5-youngman.webp"
+   }
+  },
+  "woman_k5": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.448,
+   "poses": {
+    "idle": "cut-5-woman.webp"
+   }
+  },
+  "peter_k5": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.677,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "girl_blue_k6": {
+   "name": "Girl blue",
+   "kind": "character",
+   "size": 0.554,
+   "poses": {
+    "idle": "cut-6-girl-blue.webp"
+   }
+  },
+  "man_gold_k6": {
+   "name": "Man gold",
+   "kind": "character",
+   "size": 0.411,
+   "poses": {
+    "idle": "cut-6-man-gold.webp"
+   }
+  },
+  "girl_orange_k6": {
+   "name": "Girl orange",
+   "kind": "character",
+   "size": 0.486,
+   "poses": {
+    "idle": "cut-6-girl-orange.webp"
+   }
+  },
+  "woman_purple_k6": {
+   "name": "Woman purple",
+   "kind": "character",
+   "size": 0.541,
+   "poses": {
+    "idle": "cut-6-woman-purple.webp"
+   }
+  },
+  "man_green_k6": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.605,
+   "poses": {
+    "idle": "cut-6-man-green.webp"
+   }
+  },
+  "cut_flame_k6": {
+   "name": "Cut flame",
+   "kind": "prop",
+   "size": 0.129,
+   "poses": {
+    "idle": "cut-flame.webp"
+   }
+  },
+  "jesus_e1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.607,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "mary_e1": {
+   "name": "Mary",
+   "kind": "character",
+   "size": 0.178,
+   "poses": {
+    "idle": "cut-1-mary.webp"
+   }
+  },
+  "man_purple_e1": {
+   "name": "Man purple",
+   "kind": "character",
+   "size": 0.275,
+   "poses": {
+    "idle": "cut-1-man-purple.webp"
+   }
+  },
+  "woman_orange_e1": {
+   "name": "Woman orange",
+   "kind": "character",
+   "size": 0.171,
+   "poses": {
+    "idle": "cut-1-woman-orange.webp"
+   }
+  },
+  "man_green_e1": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.333,
+   "poses": {
+    "idle": "cut-1-man-green.webp"
+   }
+  },
+  "man_maroon_e1": {
+   "name": "Man maroon",
+   "kind": "character",
+   "size": 0.335,
+   "poses": {
+    "idle": "cut-1-man-maroon.webp"
+   }
+  },
+  "jesus_e2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.673,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "dove_e2": {
+   "name": "Dove",
+   "kind": "character",
+   "size": 0.221,
+   "poses": {
+    "idle": "cut-2-dove.webp"
+   }
+  },
+  "friend_blue_e2": {
+   "name": "Friend blue",
+   "kind": "character",
+   "size": 0.305,
+   "poses": {
+    "idle": "cut-2-friend-blue.webp"
+   }
+  },
+  "friend_purple_e2": {
+   "name": "Friend purple",
+   "kind": "character",
+   "size": 0.27,
+   "poses": {
+    "idle": "cut-2-friend-purple.webp"
+   }
+  },
+  "friend_green_e2": {
+   "name": "Friend green",
+   "kind": "character",
+   "size": 0.249,
+   "poses": {
+    "idle": "cut-2-friend-green.webp"
+   }
+  },
+  "friend_orange_e2": {
+   "name": "Friend orange",
+   "kind": "character",
+   "size": 0.273,
+   "poses": {
+    "idle": "cut-2-friend-orange.webp"
+   }
+  },
+  "friend_bluedress_e2": {
+   "name": "Friend bluedress",
+   "kind": "character",
+   "size": 0.286,
+   "poses": {
+    "idle": "cut-2-friend-bluedress.webp"
+   }
+  },
+  "jesus_e3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.42,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "friend_blue_e3": {
+   "name": "Friend blue",
+   "kind": "character",
+   "size": 0.271,
+   "poses": {
+    "idle": "cut-3-friend-blue.webp"
+   }
+  },
+  "friend_red_e3": {
+   "name": "Friend red",
+   "kind": "character",
+   "size": 0.283,
+   "poses": {
+    "idle": "cut-3-friend-red.webp"
+   }
+  },
+  "friend_green_e3": {
+   "name": "Friend green",
+   "kind": "character",
+   "size": 0.25,
+   "poses": {
+    "idle": "cut-3-friend-green.webp"
+   }
+  },
+  "friend_purple_e3": {
+   "name": "Friend purple",
+   "kind": "character",
+   "size": 0.166,
+   "poses": {
+    "idle": "cut-3-friend-purple.webp"
+   }
+  },
+  "friend_yellow_e3": {
+   "name": "Friend yellow",
+   "kind": "character",
+   "size": 0.218,
+   "poses": {
+    "idle": "cut-3-friend-yellow.webp"
+   }
+  },
+  "manwhite_brown_e4": {
+   "name": "Manwhite brown",
+   "kind": "character",
+   "size": 0.754,
+   "poses": {
+    "idle": "cut-4-manwhite-brown.webp"
+   }
+  },
+  "manwhite_dark_e4": {
+   "name": "Manwhite dark",
+   "kind": "character",
+   "size": 0.575,
+   "poses": {
+    "idle": "cut-4-manwhite-dark.webp"
+   }
+  },
+  "girl_blue_e4": {
+   "name": "Girl blue",
+   "kind": "character",
+   "size": 0.406,
+   "poses": {
+    "idle": "cut-4-girl-blue.webp"
+   }
+  },
+  "boy_purple_e4": {
+   "name": "Boy purple",
+   "kind": "character",
+   "size": 0.346,
+   "poses": {
+    "idle": "cut-4-boy-purple.webp"
+   }
+  },
+  "girl_orange_e4": {
+   "name": "Girl orange",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-4-girl-orange.webp"
+   }
+  },
+  "girl_yellow_e4": {
+   "name": "Girl yellow",
+   "kind": "character",
+   "size": 0.375,
+   "poses": {
+    "idle": "cut-4-girl-yellow.webp"
+   }
+  },
+  "boy_teal_e4": {
+   "name": "Boy teal",
+   "kind": "character",
+   "size": 0.328,
+   "poses": {
+    "idle": "cut-4-boy-teal.webp"
+   }
+  },
+  "mary_e5": {
+   "name": "Mary",
+   "kind": "character",
+   "size": 0.577,
+   "poses": {
+    "idle": "cut-5-mary.webp"
+   }
+  },
+  "youngman_e5": {
+   "name": "Youngman",
+   "kind": "character",
+   "size": 0.513,
+   "poses": {
+    "idle": "cut-5-youngman.webp"
+   }
+  },
+  "woman_e5": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.448,
+   "poses": {
+    "idle": "cut-5-woman.webp"
+   }
+  },
+  "peter_e5": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.677,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "girl_blue_e6": {
+   "name": "Girl blue",
+   "kind": "character",
+   "size": 0.554,
+   "poses": {
+    "idle": "cut-6-girl-blue.webp"
+   }
+  },
+  "man_gold_e6": {
+   "name": "Man gold",
+   "kind": "character",
+   "size": 0.411,
+   "poses": {
+    "idle": "cut-6-man-gold.webp"
+   }
+  },
+  "girl_orange_e6": {
+   "name": "Girl orange",
+   "kind": "character",
+   "size": 0.486,
+   "poses": {
+    "idle": "cut-6-girl-orange.webp"
+   }
+  },
+  "woman_purple_e6": {
+   "name": "Woman purple",
+   "kind": "character",
+   "size": 0.541,
+   "poses": {
+    "idle": "cut-6-woman-purple.webp"
+   }
+  },
+  "man_green_e6": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.605,
+   "poses": {
+    "idle": "cut-6-man-green.webp"
+   }
+  },
+  "cut_flame_e6": {
+   "name": "Cut flame",
+   "kind": "prop",
+   "size": 0.129,
+   "poses": {
+    "idle": "cut-flame.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "After Jesus rose from the dead, He met His friends on a hill.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k1",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.824
+     ]
+    },
+    {
+     "actor": "mary_k1",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.709
+     ]
+    },
+    {
+     "actor": "man_purple_k1",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.758
+     ]
+    },
+    {
+     "actor": "woman_orange_k1",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.716
+     ]
+    },
+    {
+     "actor": "man_green_k1",
+     "pose": "idle",
+     "at": [
+      0.73,
+      0.807
+     ]
+    },
+    {
+     "actor": "man_maroon_k1",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.848
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mary_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "After Jesus rose from the dead, He met His friends on a hill.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s01.mp3"
+     },
+     {
+      "text": "He was with them for forty days.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s02.mp3"
+     },
+     {
+      "text": "He taught them many things about God's kingdom.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s03.mp3"
+     },
+     {
+      "text": "He said, \"Go and tell everyone about Me. Tell them in every land.\"",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Then Jesus said, \"Wait in Jerusalem. God will send you a gift. He will send the Holy Spirit. The Holy Spirit will help you and give you powe",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.887
+     ]
+    },
+    {
+     "actor": "dove_k2",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.261
+     ]
+    },
+    {
+     "actor": "friend_blue_k2",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.782
+     ]
+    },
+    {
+     "actor": "friend_purple_k2",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.765
+     ]
+    },
+    {
+     "actor": "friend_green_k2",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.754
+     ]
+    },
+    {
+     "actor": "friend_orange_k2",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.776
+     ]
+    },
+    {
+     "actor": "friend_bluedress_k2",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.813
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then Jesus said, \"Wait in Jerusalem. God will send you a gift. He will send the Holy Spirit. The Holy Spirit will help you and give you power.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s05.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Jesus lifted up His hands and blessed His friends.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.51
+     ]
+    },
+    {
+     "actor": "friend_blue_k3",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.925
+     ]
+    },
+    {
+     "actor": "friend_red_k3",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.931
+     ]
+    },
+    {
+     "actor": "friend_green_k3",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.925
+     ]
+    },
+    {
+     "actor": "friend_purple_k3",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.873
+     ]
+    },
+    {
+     "actor": "friend_yellow_k3",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.859
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "friend_blue_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "friend_red_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "friend_green_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "friend_purple_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "friend_yellow_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "friend_blue_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "move",
+     "actor": "friend_blue_k3",
+     "to": [
+      0.38,
+      0.925
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "friend_red_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "move",
+     "actor": "friend_red_k3",
+     "to": [
+      0.47,
+      0.931
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c11": {
+     "do": "react",
+     "actor": "friend_green_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c12": {
+     "do": "move",
+     "actor": "friend_green_k3",
+     "to": [
+      0.58,
+      0.925
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c13": {
+     "do": "react",
+     "actor": "friend_purple_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c14": {
+     "do": "move",
+     "actor": "friend_purple_k3",
+     "to": [
+      0.53,
+      0.873
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c15": {
+     "do": "react",
+     "actor": "friend_yellow_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c16": {
+     "do": "move",
+     "actor": "friend_yellow_k3",
+     "to": [
+      0.62,
+      0.859
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus lifted up His hands and blessed His friends.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6",
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s06.mp3"
+     },
+     {
+      "text": "Then He went up into the sky.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s07.mp3"
+     },
+     {
+      "text": "A bright cloud took Him up.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s08.mp3"
+     },
+     {
+      "text": "His friends watched Him go.",
+      "cues": [
+       "c7",
+       "c8",
+       "c9",
+       "c10",
+       "c11",
+       "c12",
+       "c13",
+       "c14",
+       "c15",
+       "c16"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s09.mp3"
+     },
+     {
+      "text": "He went to be with God the Father.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Two men in white stood beside them.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "manwhite_brown_k4",
+     "pose": "idle",
+     "at": [
+      0.64,
+      0.917
+     ]
+    },
+    {
+     "actor": "manwhite_dark_k4",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.818
+     ]
+    },
+    {
+     "actor": "girl_blue_k4",
+     "pose": "idle",
+     "at": [
+      0.155,
+      0.97
+     ]
+    },
+    {
+     "actor": "boy_purple_k4",
+     "pose": "idle",
+     "at": [
+      0.235,
+      0.903
+     ]
+    },
+    {
+     "actor": "girl_orange_k4",
+     "pose": "idle",
+     "at": [
+      0.335,
+      0.934
+     ]
+    },
+    {
+     "actor": "girl_yellow_k4",
+     "pose": "idle",
+     "at": [
+      0.425,
+      0.887
+     ]
+    },
+    {
+     "actor": "boy_teal_k4",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.834
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "manwhite_dark_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Two men in white stood beside them.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s11.mp3"
+     },
+     {
+      "text": "They said, \"Why are you looking up at the sky? Jesus will come back in the same way. He went up, and He will come down again.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "So the friends went back to Jerusalem.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mary_k5",
+     "pose": "idle",
+     "at": [
+      0.215,
+      0.949
+     ]
+    },
+    {
+     "actor": "youngman_k5",
+     "pose": "idle",
+     "at": [
+      0.415,
+      0.946
+     ]
+    },
+    {
+     "actor": "woman_k5",
+     "pose": "idle",
+     "at": [
+      0.615,
+      0.954
+     ]
+    },
+    {
+     "actor": "peter_k5",
+     "pose": "idle",
+     "at": [
+      0.805,
+      0.949
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "youngman_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "mary_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "So the friends went back to Jerusalem.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s13.mp3"
+     },
+     {
+      "text": "They waited together.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s14.mp3"
+     },
+     {
+      "text": "They prayed together.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s15.mp3"
+     },
+     {
+      "text": "They waited for God's gift.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Then the Holy Spirit came!",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "girl_blue_k6",
+     "pose": "idle",
+     "at": [
+      0.205,
+      0.97
+     ]
+    },
+    {
+     "actor": "man_gold_k6",
+     "pose": "idle",
+     "at": [
+      0.365,
+      0.855
+     ]
+    },
+    {
+     "actor": "girl_orange_k6",
+     "pose": "idle",
+     "at": [
+      0.485,
+      0.963
+     ]
+    },
+    {
+     "actor": "woman_purple_k6",
+     "pose": "idle",
+     "at": [
+      0.625,
+      0.96
+     ]
+    },
+    {
+     "actor": "man_green_k6",
+     "pose": "idle",
+     "at": [
+      0.745,
+      0.97
+     ]
+    },
+    {
+     "actor": "cut_flame_k6",
+     "pose": "idle",
+     "at": [
+      0.235,
+      0.514
+     ]
+    },
+    {
+     "actor": "cut_flame_k6",
+     "pose": "idle",
+     "at": [
+      0.365,
+      0.464
+     ]
+    },
+    {
+     "actor": "cut_flame_k6",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.534
+     ]
+    },
+    {
+     "actor": "cut_flame_k6",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.504
+     ]
+    },
+    {
+     "actor": "cut_flame_k6",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.484
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "girl_blue_k6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then the Holy Spirit came!",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s17.mp3"
+     },
+     {
+      "text": "He came like a strong wind and a bright light.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s18.mp3"
+     },
+     {
+      "text": "The friends were full of joy and power.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_starter_s19.mp3"
+     },
+     {
+      "text": "They were not afraid now.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s20.mp3"
+     },
+     {
+      "text": "Now they could tell the whole world about Jesus!",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_starter_s21.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "After Jesus rose from the dead, He met His disciples on a hillside and taught them for many days.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.824
+     ]
+    },
+    {
+     "actor": "mary_e1",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.709
+     ]
+    },
+    {
+     "actor": "man_purple_e1",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.758
+     ]
+    },
+    {
+     "actor": "woman_orange_e1",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.716
+     ]
+    },
+    {
+     "actor": "man_green_e1",
+     "pose": "idle",
+     "at": [
+      0.73,
+      0.807
+     ]
+    },
+    {
+     "actor": "man_maroon_e1",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.848
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mary_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "After Jesus rose from the dead, He met His disciples on a hillside and taught them for many days.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s01.mp3"
+     },
+     {
+      "text": "He said to them, \"Go and make disciples of all nations. Tell everyone about Me, and teach them all that I have taught you. And remember, I am with you always, even to the end of the world.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s02.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Then Jesus said, \"Do not leave Jerusalem yet. Wait for the gift my Father has promised. In a few days, the Holy Spirit will come to you, and",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.887
+     ]
+    },
+    {
+     "actor": "dove_e2",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.261
+     ]
+    },
+    {
+     "actor": "friend_blue_e2",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.782
+     ]
+    },
+    {
+     "actor": "friend_purple_e2",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.765
+     ]
+    },
+    {
+     "actor": "friend_green_e2",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.754
+     ]
+    },
+    {
+     "actor": "friend_orange_e2",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.776
+     ]
+    },
+    {
+     "actor": "friend_bluedress_e2",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.813
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Jesus said, \"Do not leave Jerusalem yet. Wait for the gift my Father has promised. In a few days, the Holy Spirit will come to you, and He will give you power to tell people about Me, in Jerusalem, and in every land, to the very ends of the earth.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then Jesus lifted up His hands and blessed them.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.51
+     ]
+    },
+    {
+     "actor": "friend_blue_e3",
+     "pose": "idle",
+     "at": [
+      0.29,
+      0.925
+     ]
+    },
+    {
+     "actor": "friend_red_e3",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.931
+     ]
+    },
+    {
+     "actor": "friend_green_e3",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.925
+     ]
+    },
+    {
+     "actor": "friend_purple_e3",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.873
+     ]
+    },
+    {
+     "actor": "friend_yellow_e3",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.859
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Jesus lifted up His hands and blessed them.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s04.mp3"
+     },
+     {
+      "text": "As He blessed them, He was taken up into heaven.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s05.mp3"
+     },
+     {
+      "text": "A bright cloud hid Him from their sight, and He went to be with God the Father.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "The disciples stood looking up at the sky.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "manwhite_brown_e4",
+     "pose": "idle",
+     "at": [
+      0.64,
+      0.917
+     ]
+    },
+    {
+     "actor": "manwhite_dark_e4",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.818
+     ]
+    },
+    {
+     "actor": "girl_blue_e4",
+     "pose": "idle",
+     "at": [
+      0.155,
+      0.97
+     ]
+    },
+    {
+     "actor": "boy_purple_e4",
+     "pose": "idle",
+     "at": [
+      0.235,
+      0.903
+     ]
+    },
+    {
+     "actor": "girl_orange_e4",
+     "pose": "idle",
+     "at": [
+      0.335,
+      0.934
+     ]
+    },
+    {
+     "actor": "girl_yellow_e4",
+     "pose": "idle",
+     "at": [
+      0.425,
+      0.887
+     ]
+    },
+    {
+     "actor": "boy_teal_e4",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.834
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "manwhite_dark_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The disciples stood looking up at the sky.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s07.mp3"
+     },
+     {
+      "text": "Then two men in white stood beside them and said, \"Why do you stand here looking into the sky? This same Jesus will come back in the same way you have seen Him go into heaven.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "So the disciples went back to Jerusalem, full of joy.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mary_e5",
+     "pose": "idle",
+     "at": [
+      0.215,
+      0.949
+     ]
+    },
+    {
+     "actor": "youngman_e5",
+     "pose": "idle",
+     "at": [
+      0.415,
+      0.946
+     ]
+    },
+    {
+     "actor": "woman_e5",
+     "pose": "idle",
+     "at": [
+      0.615,
+      0.954
+     ]
+    },
+    {
+     "actor": "peter_e5",
+     "pose": "idle",
+     "at": [
+      0.805,
+      0.949
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "mary_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "youngman_e5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "mary_e5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "So the disciples went back to Jerusalem, full of joy.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s09.mp3"
+     },
+     {
+      "text": "They waited together in one room, and they prayed together, day after day, waiting for God's promised gift.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s10.mp3"
+     },
+     {
+      "text": "Mary, the mother of Jesus, was with them too.",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s11.mp3"
+     },
+     {
+      "text": "They waited with hope in their hearts.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Then the Holy Spirit came!",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "girl_blue_e6",
+     "pose": "idle",
+     "at": [
+      0.205,
+      0.97
+     ]
+    },
+    {
+     "actor": "man_gold_e6",
+     "pose": "idle",
+     "at": [
+      0.365,
+      0.855
+     ]
+    },
+    {
+     "actor": "girl_orange_e6",
+     "pose": "idle",
+     "at": [
+      0.485,
+      0.963
+     ]
+    },
+    {
+     "actor": "woman_purple_e6",
+     "pose": "idle",
+     "at": [
+      0.625,
+      0.96
+     ]
+    },
+    {
+     "actor": "man_green_e6",
+     "pose": "idle",
+     "at": [
+      0.745,
+      0.97
+     ]
+    },
+    {
+     "actor": "cut_flame_e6",
+     "pose": "idle",
+     "at": [
+      0.235,
+      0.514
+     ]
+    },
+    {
+     "actor": "cut_flame_e6",
+     "pose": "idle",
+     "at": [
+      0.365,
+      0.464
+     ]
+    },
+    {
+     "actor": "cut_flame_e6",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.534
+     ]
+    },
+    {
+     "actor": "cut_flame_e6",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.504
+     ]
+    },
+    {
+     "actor": "cut_flame_e6",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.484
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "girl_blue_e6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then the Holy Spirit came!",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s13.mp3"
+     },
+     {
+      "text": "He came with a sound like a strong wind, and a bright light shone over them all.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s14.mp3"
+     },
+     {
+      "text": "The friends were filled with joy and power, and they were ready to tell the whole world the good news about Jesus.",
+      "cues": [],
+      "audio": "e34-jesus-goes-to-heaven_middle1_s15.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Where did Jesus meet His friends?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "On a hill",
+    "In a boat",
+    "In a cave",
+    "In a garden"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "How did Jesus go up?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A bright cloud took Him up",
+    "He walked away",
+    "He rode a horse",
+    "He swam away"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did the men in white promise?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Jesus will come back",
+    "Jesus will stay",
+    "The friends will fly",
+    "The cloud will stay"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "Where did Jesus meet His friends?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "On a hill",
+    "In a boat",
+    "In a cave",
+    "In a garden"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "How did Jesus go up?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A bright cloud took Him up",
+    "He walked away",
+    "He rode a horse",
+    "He swam away"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What did the men in white promise?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Jesus will come back",
+    "Jesus will stay",
+    "The friends will fly",
+    "The cloud will stay"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Matthew 28:18–20; Acts 1:4–12",
+ "testament": "new"
+}

@@ -1,0 +1,2196 @@
+{
+ "id": "e38-peter-and-cornelius",
+ "title": "Peter and Cornelius",
+ "moral": "You can read this story in the Bible: Acts 10:1–48.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "cornelius_k1": {
+   "name": "Cornelius",
+   "kind": "character",
+   "size": 0.641,
+   "poses": {
+    "idle": "cut-1-cornelius.webp"
+   }
+  },
+  "wife_k1": {
+   "name": "Wife",
+   "kind": "character",
+   "size": 0.49,
+   "poses": {
+    "idle": "cut-1-wife.webp"
+   }
+  },
+  "girl_k1": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.3,
+   "poses": {
+    "idle": "cut-1-girl.webp"
+   }
+  },
+  "boy_k1": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.344,
+   "poses": {
+    "idle": "cut-1-boy.webp"
+   }
+  },
+  "basket_k1": {
+   "name": "Basket",
+   "kind": "prop",
+   "size": 0.162,
+   "poses": {
+    "idle": "cut-1-basket.webp"
+   }
+  },
+  "angel_k2": {
+   "name": "Angel",
+   "kind": "character",
+   "size": 0.669,
+   "poses": {
+    "idle": "cut-2-angel.webp"
+   }
+  },
+  "cornelius_k2": {
+   "name": "Cornelius",
+   "kind": "character",
+   "size": 0.64,
+   "poses": {
+    "idle": "cut-2-cornelius.webp"
+   }
+  },
+  "peter_k3": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.638,
+   "poses": {
+    "idle": "cut-3-peter.webp"
+   }
+  },
+  "sheet_k3": {
+   "name": "Sheet",
+   "kind": "character",
+   "size": 0.734,
+   "poses": {
+    "idle": "cut-3-sheet.webp"
+   }
+  },
+  "bird_k3": {
+   "name": "Bird",
+   "kind": "character",
+   "size": 0.072,
+   "poses": {
+    "idle": "cut-3-bird.webp"
+   }
+  },
+  "peter_k4": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.645,
+   "poses": {
+    "idle": "cut-4-peter.webp"
+   }
+  },
+  "sheet_k4": {
+   "name": "Sheet",
+   "kind": "character",
+   "size": 0.538,
+   "poses": {
+    "idle": "cut-4-sheet.webp"
+   }
+  },
+  "peter_k5": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.535,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "soldier_k5": {
+   "name": "Soldier",
+   "kind": "character",
+   "size": 0.585,
+   "poses": {
+    "idle": "cut-5-soldier.webp"
+   }
+  },
+  "man1_k5": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.553,
+   "poses": {
+    "idle": "cut-5-man1.webp"
+   }
+  },
+  "man2_k5": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.684,
+   "poses": {
+    "idle": "cut-5-man2.webp"
+   }
+  },
+  "peter_k6": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.652,
+   "poses": {
+    "idle": "cut-6-peter.webp"
+   }
+  },
+  "oldwoman_k6": {
+   "name": "Oldwoman",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-6-oldwoman.webp"
+   }
+  },
+  "man_k6": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.484,
+   "poses": {
+    "idle": "cut-6-man.webp"
+   }
+  },
+  "woman_purple_k6": {
+   "name": "Woman purple",
+   "kind": "character",
+   "size": 0.353,
+   "poses": {
+    "idle": "cut-6-woman-purple.webp"
+   }
+  },
+  "girl_green_k6": {
+   "name": "Girl green",
+   "kind": "character",
+   "size": 0.206,
+   "poses": {
+    "idle": "cut-6-girl-green.webp"
+   }
+  },
+  "girl_yellow_k6": {
+   "name": "Girl yellow",
+   "kind": "character",
+   "size": 0.354,
+   "poses": {
+    "idle": "cut-6-girl-yellow.webp"
+   }
+  },
+  "boy_k6": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.262,
+   "poses": {
+    "idle": "cut-6-boy.webp"
+   }
+  },
+  "cornelius_k6": {
+   "name": "Cornelius",
+   "kind": "character",
+   "size": 0.524,
+   "poses": {
+    "idle": "cut-6-cornelius.webp"
+   }
+  },
+  "woman_yellow_k6": {
+   "name": "Woman yellow",
+   "kind": "character",
+   "size": 0.469,
+   "poses": {
+    "idle": "cut-6-woman-yellow.webp"
+   }
+  },
+  "oldman_k6": {
+   "name": "Oldman",
+   "kind": "character",
+   "size": 0.313,
+   "poses": {
+    "idle": "cut-6-oldman.webp"
+   }
+  },
+  "peter_k7": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.741,
+   "poses": {
+    "idle": "cut-7-peter.webp"
+   }
+  },
+  "cornelius_k7": {
+   "name": "Cornelius",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-7-cornelius.webp"
+   }
+  },
+  "girl_k7": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.341,
+   "poses": {
+    "idle": "cut-7-girl.webp"
+   }
+  },
+  "woman_k7": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.488,
+   "poses": {
+    "idle": "cut-7-woman.webp"
+   }
+  },
+  "oldman_k7": {
+   "name": "Oldman",
+   "kind": "character",
+   "size": 0.356,
+   "poses": {
+    "idle": "cut-7-oldman.webp"
+   }
+  },
+  "girl2_k7": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.35,
+   "poses": {
+    "idle": "cut-7-girl2.webp"
+   }
+  },
+  "boy_k7": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.509,
+   "poses": {
+    "idle": "cut-7-boy.webp"
+   }
+  },
+  "boy2_k7": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.358,
+   "poses": {
+    "idle": "cut-7-boy2.webp"
+   }
+  },
+  "cornelius_e1": {
+   "name": "Cornelius",
+   "kind": "character",
+   "size": 0.641,
+   "poses": {
+    "idle": "cut-1-cornelius.webp"
+   }
+  },
+  "wife_e1": {
+   "name": "Wife",
+   "kind": "character",
+   "size": 0.49,
+   "poses": {
+    "idle": "cut-1-wife.webp"
+   }
+  },
+  "girl_e1": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.3,
+   "poses": {
+    "idle": "cut-1-girl.webp"
+   }
+  },
+  "boy_e1": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.344,
+   "poses": {
+    "idle": "cut-1-boy.webp"
+   }
+  },
+  "basket_e1": {
+   "name": "Basket",
+   "kind": "prop",
+   "size": 0.162,
+   "poses": {
+    "idle": "cut-1-basket.webp"
+   }
+  },
+  "angel_e2": {
+   "name": "Angel",
+   "kind": "character",
+   "size": 0.669,
+   "poses": {
+    "idle": "cut-2-angel.webp"
+   }
+  },
+  "cornelius_e2": {
+   "name": "Cornelius",
+   "kind": "character",
+   "size": 0.64,
+   "poses": {
+    "idle": "cut-2-cornelius.webp"
+   }
+  },
+  "peter_e3": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.638,
+   "poses": {
+    "idle": "cut-3-peter.webp"
+   }
+  },
+  "sheet_e3": {
+   "name": "Sheet",
+   "kind": "character",
+   "size": 0.734,
+   "poses": {
+    "idle": "cut-3-sheet.webp"
+   }
+  },
+  "bird_e3": {
+   "name": "Bird",
+   "kind": "character",
+   "size": 0.072,
+   "poses": {
+    "idle": "cut-3-bird.webp"
+   }
+  },
+  "peter_e4": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.645,
+   "poses": {
+    "idle": "cut-4-peter.webp"
+   }
+  },
+  "sheet_e4": {
+   "name": "Sheet",
+   "kind": "character",
+   "size": 0.538,
+   "poses": {
+    "idle": "cut-4-sheet.webp"
+   }
+  },
+  "peter_e5": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.535,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "soldier_e5": {
+   "name": "Soldier",
+   "kind": "character",
+   "size": 0.585,
+   "poses": {
+    "idle": "cut-5-soldier.webp"
+   }
+  },
+  "man1_e5": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.553,
+   "poses": {
+    "idle": "cut-5-man1.webp"
+   }
+  },
+  "man2_e5": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.684,
+   "poses": {
+    "idle": "cut-5-man2.webp"
+   }
+  },
+  "peter_e6": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.652,
+   "poses": {
+    "idle": "cut-6-peter.webp"
+   }
+  },
+  "oldwoman_e6": {
+   "name": "Oldwoman",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-6-oldwoman.webp"
+   }
+  },
+  "man_e6": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.484,
+   "poses": {
+    "idle": "cut-6-man.webp"
+   }
+  },
+  "woman_purple_e6": {
+   "name": "Woman purple",
+   "kind": "character",
+   "size": 0.353,
+   "poses": {
+    "idle": "cut-6-woman-purple.webp"
+   }
+  },
+  "girl_green_e6": {
+   "name": "Girl green",
+   "kind": "character",
+   "size": 0.206,
+   "poses": {
+    "idle": "cut-6-girl-green.webp"
+   }
+  },
+  "girl_yellow_e6": {
+   "name": "Girl yellow",
+   "kind": "character",
+   "size": 0.354,
+   "poses": {
+    "idle": "cut-6-girl-yellow.webp"
+   }
+  },
+  "boy_e6": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.262,
+   "poses": {
+    "idle": "cut-6-boy.webp"
+   }
+  },
+  "cornelius_e6": {
+   "name": "Cornelius",
+   "kind": "character",
+   "size": 0.524,
+   "poses": {
+    "idle": "cut-6-cornelius.webp"
+   }
+  },
+  "woman_yellow_e6": {
+   "name": "Woman yellow",
+   "kind": "character",
+   "size": 0.469,
+   "poses": {
+    "idle": "cut-6-woman-yellow.webp"
+   }
+  },
+  "oldman_e6": {
+   "name": "Oldman",
+   "kind": "character",
+   "size": 0.313,
+   "poses": {
+    "idle": "cut-6-oldman.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "There was a man named Cornelius.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "cornelius_k1",
+     "pose": "idle",
+     "at": [
+      0.33,
+      0.87
+     ]
+    },
+    {
+     "actor": "wife_k1",
+     "pose": "idle",
+     "at": [
+      0.54,
+      0.825
+     ]
+    },
+    {
+     "actor": "girl_k1",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.82
+     ]
+    },
+    {
+     "actor": "boy_k1",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.872
+     ]
+    },
+    {
+     "actor": "basket_k1",
+     "pose": "idle",
+     "at": [
+      0.135,
+      0.951
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "cornelius_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "wife_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "cornelius_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "There was a man named Cornelius.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s01.mp3"
+     },
+     {
+      "text": "He lived by the sea.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s02.mp3"
+     },
+     {
+      "text": "He was a kind man.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s03.mp3"
+     },
+     {
+      "text": "He prayed to God every day.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s04.mp3"
+     },
+     {
+      "text": "He gave money to poor people.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s05.mp3"
+     },
+     {
+      "text": "His whole family prayed too.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "One day an angel came to Cornelius.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "angel_k2",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.765
+     ]
+    },
+    {
+     "actor": "cornelius_k2",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "angel_k2",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "cornelius_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "angel_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "cornelius_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One day an angel came to Cornelius.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s07.mp3"
+     },
+     {
+      "text": "\"God has heard your prayers,\" the angel said.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s08.mp3"
+     },
+     {
+      "text": "\"Send men to Joppa. Bring back a man named Peter.\"",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s09.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "At the same time, Peter was praying on a roof.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k3",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.97
+     ]
+    },
+    {
+     "actor": "sheet_k3",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.537
+     ]
+    },
+    {
+     "actor": "bird_k3",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.796
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "peter_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "sheet_k3",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "peter_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "At the same time, Peter was praying on a roof.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s10.mp3"
+     },
+     {
+      "text": "He was hungry.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s11.mp3"
+     },
+     {
+      "text": "Then Peter saw a vision.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s12.mp3"
+     },
+     {
+      "text": "A big sheet came down from heaven.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s13.mp3"
+     },
+     {
+      "text": "It was full of animals!",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s14.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "A voice said, \"Peter, get up. Eat.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k4",
+     "pose": "idle",
+     "at": [
+      0.74,
+      0.952
+     ]
+    },
+    {
+     "actor": "sheet_k4",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.589
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "peter_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "sheet_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A voice said, \"Peter, get up. Eat.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s15.mp3"
+     },
+     {
+      "text": "Peter said, \"No, Lord! These animals are not clean.\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s16.mp3"
+     },
+     {
+      "text": "But the voice said, \"Do not call unclean what God has made clean.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s17.mp3"
+     },
+     {
+      "text": "This happened three times.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s18.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Then the men from Cornelius came to the door.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k5",
+     "pose": "idle",
+     "at": [
+      0.26,
+      0.748
+     ]
+    },
+    {
+     "actor": "soldier_k5",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.893
+     ]
+    },
+    {
+     "actor": "man1_k5",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.906
+     ]
+    },
+    {
+     "actor": "man2_k5",
+     "pose": "idle",
+     "at": [
+      0.87,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "man1_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "man2_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "peter_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "peter_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "man1_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then the men from Cornelius came to the door.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s19.mp3"
+     },
+     {
+      "text": "Peter went with them.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s20.mp3"
+     },
+     {
+      "text": "He went to Cornelius' house.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s21.mp3"
+     },
+     {
+      "text": "Many people were waiting there.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Peter told them about Jesus.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k6",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.866
+     ]
+    },
+    {
+     "actor": "oldwoman_k6",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.674
+     ]
+    },
+    {
+     "actor": "man_k6",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.652
+     ]
+    },
+    {
+     "actor": "woman_purple_k6",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.617
+     ]
+    },
+    {
+     "actor": "girl_green_k6",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.543
+     ]
+    },
+    {
+     "actor": "girl_yellow_k6",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.847
+     ]
+    },
+    {
+     "actor": "boy_k6",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.831
+     ]
+    },
+    {
+     "actor": "cornelius_k6",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.922
+     ]
+    },
+    {
+     "actor": "woman_yellow_k6",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.944
+     ]
+    },
+    {
+     "actor": "oldman_k6",
+     "pose": "idle",
+     "at": [
+      0.91,
+      0.836
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "peter_k6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Peter told them about Jesus.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s23.mp3"
+     },
+     {
+      "text": "He said, \"God loves all people. He loves people from every land.\"",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s24.mp3"
+     },
+     {
+      "text": "The Holy Spirit came to them all!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s25.mp3"
+     },
+     {
+      "text": "They were so happy!",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "Then Peter baptized them in water.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k7",
+     "pose": "idle",
+     "at": [
+      0.26,
+      0.87
+     ]
+    },
+    {
+     "actor": "cornelius_k7",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.874
+     ]
+    },
+    {
+     "actor": "girl_k7",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.71
+     ]
+    },
+    {
+     "actor": "woman_k7",
+     "pose": "idle",
+     "at": [
+      0.73,
+      0.724
+     ]
+    },
+    {
+     "actor": "oldman_k7",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.628
+     ]
+    },
+    {
+     "actor": "girl2_k7",
+     "pose": "idle",
+     "at": [
+      0.95,
+      0.665
+     ]
+    },
+    {
+     "actor": "boy_k7",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.824
+     ]
+    },
+    {
+     "actor": "boy2_k7",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.789
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_k7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "peter_k7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "peter_k7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "peter_k7",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then Peter baptized them in water.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s27.mp3"
+     },
+     {
+      "text": "God showed Peter that He loves everyone.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s28.mp3"
+     },
+     {
+      "text": "Peter was happy too.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s29.mp3"
+     },
+     {
+      "text": "God had shown him something new.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_starter_s30.mp3"
+     },
+     {
+      "text": "He loves you, and He loves me.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e38-peter-and-cornelius_starter_s31.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "There was a man named Cornelius who lived by the sea in a town called Caesarea.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "cornelius_e1",
+     "pose": "idle",
+     "at": [
+      0.33,
+      0.87
+     ]
+    },
+    {
+     "actor": "wife_e1",
+     "pose": "idle",
+     "at": [
+      0.54,
+      0.825
+     ]
+    },
+    {
+     "actor": "girl_e1",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.82
+     ]
+    },
+    {
+     "actor": "boy_e1",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.872
+     ]
+    },
+    {
+     "actor": "basket_e1",
+     "pose": "idle",
+     "at": [
+      0.135,
+      0.951
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "cornelius_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "wife_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "cornelius_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "There was a man named Cornelius who lived by the sea in a town called Caesarea.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s01.mp3"
+     },
+     {
+      "text": "He was a kind man who prayed to God every day, and his whole family prayed to God too.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s02.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "One afternoon an angel of God came to Cornelius in a vision.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "angel_e2",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.765
+     ]
+    },
+    {
+     "actor": "cornelius_e2",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "angel_e2",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "cornelius_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "angel_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "cornelius_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "cornelius_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "cornelius_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One afternoon an angel of God came to Cornelius in a vision.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s03.mp3"
+     },
+     {
+      "text": "\"Cornelius,\" the angel said, \"God has heard your prayers. Send men to Joppa and bring back a man named Peter. He will tell you what you must do.\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s04.mp3"
+     },
+     {
+      "text": "So Cornelius sent three of his men to find Peter.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s05.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "At the same time, Peter was praying on the flat roof of a house in Joppa.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_e3",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.97
+     ]
+    },
+    {
+     "actor": "sheet_e3",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.537
+     ]
+    },
+    {
+     "actor": "bird_e3",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.796
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "sheet_e3",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "peter_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "At the same time, Peter was praying on the flat roof of a house in Joppa.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s06.mp3"
+     },
+     {
+      "text": "He was hungry, and as he prayed, he saw a vision.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s07.mp3"
+     },
+     {
+      "text": "A great sheet came down from heaven, and it was full of all kinds of animals.",
+      "cues": [
+       "c2",
+       "k3"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "A voice said, \"Peter, get up. Kill and eat.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_e4",
+     "pose": "idle",
+     "at": [
+      0.74,
+      0.952
+     ]
+    },
+    {
+     "actor": "sheet_e4",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.589
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "peter_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "sheet_e4",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "sheet_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "A voice said, \"Peter, get up. Kill and eat.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s09.mp3"
+     },
+     {
+      "text": "But Peter said, \"No, Lord! I have never eaten anything unclean.\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s10.mp3"
+     },
+     {
+      "text": "The voice said, \"Do not call unclean what God has made clean.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s11.mp3"
+     },
+     {
+      "text": "This happened three times, and then the sheet was taken back up to heaven.",
+      "cues": [
+       "c3",
+       "k3"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Just then the men from Cornelius arrived at the door.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_e5",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.748
+     ]
+    },
+    {
+     "actor": "soldier_e5",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.893
+     ]
+    },
+    {
+     "actor": "man1_e5",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.906
+     ]
+    },
+    {
+     "actor": "man2_e5",
+     "pose": "idle",
+     "at": [
+      0.87,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "man1_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "man2_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "peter_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "peter_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "move",
+     "actor": "peter_e5",
+     "to": [
+      0.35,
+      0.748
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "peter_e5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "man1_e5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Just then the men from Cornelius arrived at the door.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s13.mp3"
+     },
+     {
+      "text": "The Holy Spirit said to Peter, \"Go with them. Do not be afraid, for I have sent them.\"",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s14.mp3"
+     },
+     {
+      "text": "So Peter went with them to Cornelius' house, and many people were waiting there to hear him.",
+      "cues": [
+       "c4",
+       "c5"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Peter told them about Jesus, how He died on the cross and rose again.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_e6",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.866
+     ]
+    },
+    {
+     "actor": "oldwoman_e6",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.674
+     ]
+    },
+    {
+     "actor": "man_e6",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.652
+     ]
+    },
+    {
+     "actor": "woman_purple_e6",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.617
+     ]
+    },
+    {
+     "actor": "girl_green_e6",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.543
+     ]
+    },
+    {
+     "actor": "girl_yellow_e6",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.847
+     ]
+    },
+    {
+     "actor": "boy_e6",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.831
+     ]
+    },
+    {
+     "actor": "cornelius_e6",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.922
+     ]
+    },
+    {
+     "actor": "woman_yellow_e6",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.944
+     ]
+    },
+    {
+     "actor": "oldman_e6",
+     "pose": "idle",
+     "at": [
+      0.91,
+      0.836
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_e6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "peter_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "peter_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "peter_e6",
+     "to": [
+      0.31,
+      0.866
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "peter_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "peter_e6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Peter told them about Jesus, how He died on the cross and rose again.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s16.mp3"
+     },
+     {
+      "text": "\"Now I know,\" Peter said, \"that God loves all people, from every nation. He accepts anyone who fears Him and does what is right.\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s17.mp3"
+     },
+     {
+      "text": "While Peter was still speaking, the Holy Spirit came to them all!",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s18.mp3"
+     },
+     {
+      "text": "They were filled with joy and began to praise God.",
+      "cues": [],
+      "audio": "e38-peter-and-cornelius_middle1_s19.mp3"
+     },
+     {
+      "text": "Then Peter baptized them in water, and they became part of God's family.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e38-peter-and-cornelius_middle1_s20.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Who did the angel tell Cornelius to send for?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Peter",
+    "Paul",
+    "John",
+    "James"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did Peter see in his vision?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A big sheet full of animals",
+    "A bright star",
+    "A burning bush",
+    "A river"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k5",
+   "prompt": "What did God show Peter?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "God loves people from every land",
+    "God loves only one land",
+    "Peter should stay home",
+    "Cornelius was wrong"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "Who did the angel tell Cornelius to send for?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Peter",
+    "Paul",
+    "John",
+    "James"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "What did Peter see in his vision?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A big sheet full of animals",
+    "A bright star",
+    "A burning bush",
+    "A river"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What did God show Peter?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "God loves people from every land",
+    "God loves only one land",
+    "Peter should stay home",
+    "Cornelius was wrong"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Acts 10:1–48",
+ "testament": "new"
+}

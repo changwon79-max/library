@@ -37,14 +37,16 @@
   const TALMUD = "Talmud Stories";
   const AFRICAN = "African Folk Tales";
   const EVERYDAY = "Everyday Stories";
+  const BIBLE = "Bible Stories";
   // story-book collections (stories/a.., b.., c.., d.. folders)
   const SB_SETS = {
     aesop: { cat: FABLES, emoji: "", shift: 0, blurb: "An Aesop fable in four reading levels. Lesson: " },
     talmud: { cat: TALMUD, emoji: "📜", shift: 4, blurb: "A Talmud story in four reading levels. Lesson: " },
     african: { cat: AFRICAN, emoji: "🥁", shift: 2, blurb: "An African folk tale in four reading levels. Lesson: " },
-    everyday: { cat: EVERYDAY, emoji: "🏡", shift: 6, blurb: "A story from Akello's everyday life, in four reading levels. Lesson: " }
+    everyday: { cat: EVERYDAY, emoji: "🏡", shift: 6, blurb: "A story from Akello's everyday life, in four reading levels. Lesson: " },
+    bible: { cat: BIBLE, emoji: "✝️", shift: 1, blurb: "A Bible story in two reading levels. " }
   };
-  const SB_CATS = [FABLES, TALMUD, AFRICAN, EVERYDAY];
+  const SB_CATS = [FABLES, TALMUD, AFRICAN, EVERYDAY, BIBLE];
   const SB_LEVELS = [
     { key: "starter", label: "Starter", hint: "Very short sentences" },
     { key: "easy", label: "Easy", hint: "Short sentences" },
@@ -102,6 +104,7 @@
         cover: "books/covers/" + sb.id + ".webp", scenes: sb.scenes, reader: sb.reader || "",
         blurb: set.blurb + sb.moral,
         moral: sb.moral,
+        levels: sb.levels || null,
         summary: sb.scenes.map(function (sc) { return (sc.text.easy || sc.text.starter || [])[0]; }).filter(Boolean),
         vocab: [],
         words: (sb.words && (sb.words.easy || sb.words.starter)) || [],
@@ -750,7 +753,7 @@
 
   // Each reading level has its own colour (see [data-level] in styles.css).
   function levelKey(cat) {
-    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud", "African Folk Tales": "african", "Everyday Stories": "everyday" })[cat] || "";
+    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud", "African Folk Tales": "african", "Everyday Stories": "everyday", "Bible Stories": "bible" })[cat] || "";
   }
   function levelAttr(cat) {
     const k = levelKey(cat);
@@ -779,6 +782,7 @@
     { cat: TALMUD, n: 0, tag: "Illustrated", name: "Talmud Stories", note: "Wisdom stories · four reading levels in every book" },
     { cat: AFRICAN, n: 0, tag: "Illustrated", name: "African Folk Tales", note: "Tales from Africa · four reading levels in every book" },
     { cat: EVERYDAY, n: 0, tag: "Illustrated", name: "Everyday Stories", note: "Akello's life in Soroti · four reading levels in every book" },
+    { cat: BIBLE, n: 0, tag: "Illustrated", name: "Bible Stories", note: "Stories from the Bible · two reading levels in every book" },
     { cat: "Reference", n: 0, tag: "Look it up", name: "Reference", note: "Dictionaries, atlases and fact books" }
   ];
   const COVER_COLORS = ["#2f6f8f", "#8a4f7d", "#3f7d4e", "#b0563a", "#41518f", "#6a4fc9", "#2f7a72", "#9a6b1f", "#b23a5b"];
@@ -1058,6 +1062,7 @@
     const talmud = S.books.filter(function (b) { return b.category === TALMUD; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const african = S.books.filter(function (b) { return b.category === AFRICAN; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const everyday = S.books.filter(function (b) { return b.category === EVERYDAY; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
+    const bible = S.books.filter(function (b) { return b.category === BIBLE; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const ebooks = S.books.filter(function (b) { return isEbook(b) && SB_CATS.indexOf(b.category) < 0; }).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
     const paper = paperBooks().slice().sort(function (a, b) {
       return ((copiesAvailable(b) > 0) - (copiesAvailable(a) > 0)) || byTitle(a, b);
@@ -1072,6 +1077,7 @@
       (talmud.length ? shelf("rowTalmud", "Talmud Stories", "Wisdom stories from the Talmud. Choose your reading level on the book page.", talmud, 'data-cat="' + esc(TALMUD) + '"') : "") +
       (african.length ? shelf("rowAfrican", "African Folk Tales", "Folk tales from across Africa. Choose your reading level on the book page.", african, 'data-cat="' + esc(AFRICAN) + '"') : "") +
       (everyday.length ? shelf("rowEveryday", "Everyday Stories", "Akello's days at home and school in Soroti. Choose your reading level on the book page.", everyday, 'data-cat="' + esc(EVERYDAY) + '"') : "") +
+      (bible.length ? shelf("rowBible", "Bible Stories", "Stories from the Bible. Choose your reading level on the book page.", bible, 'data-cat="' + esc(BIBLE) + '"') : "") +
       shelf("rowRead", "More stories to read now", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
       levelTiles() +
       shelf("rowPaper", "Borrow from our shelves", "Paper books in the school library. Tap a book to see if a copy is free.", paper, 'data-type="paper"');
@@ -1115,7 +1121,7 @@
     const facts = [
       [l && l.tag ? "Collection" : "Reading level", l ? (l.n ? "Level " + l.n + " — " + esc(l.name) : esc(l.name)) : esc(b.category || "—")],
       ["Kind", e ? "E-book · " + e.pages.length + " pages" : "Paper book"],
-      e && e.scenes ? ["Reading levels", e.reader ? "Starter · Easy · Intermediate 1 · Intermediate 2" : "Starter · Easy · Medium · Challenge"] : null,
+      e && e.scenes ? ["Reading levels", e.reader ? (e.levels ? "Easy (KG) · Elementary" : "Starter · Easy · Intermediate 1 · Intermediate 2") : "Starter · Easy · Medium · Challenge"] : null,
       ["Read on this device", n + (n === 1 ? " time" : " times")],
       ["Quiz", quiz && quiz.questions && quiz.questions.length ? quiz.questions.length + " questions" : "Not yet"],
       ["Book ID", esc(b.id)]
@@ -1124,7 +1130,7 @@
       '<div class="detail-cover">' + coverArt(b, "lg") + '<div class="bk-band">' + levelBand(b.category) + "</div></div>" +
       '<div class="detail-info">' +
         (e ? '<p class="detail-blurb">' + esc(e.blurb) + "</p>" : "") +
-        (e && e.reader ? storyChoicesHtml() : "") +
+        (e && e.reader ? storyChoicesHtml(e) : "") +
         '<dl class="facts">' + facts.map(function (f) { return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + "</dl>" +
         status +
       "</div></div>";
@@ -1350,16 +1356,21 @@
       '<div class="detail-info">' +
         '<p class="sb-blurb">' + esc(e.blurb) + "</p>" +
         '<dl class="facts sb-facts">' + facts.map(function (f) { return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + "</dl>" +
-        storyChoicesHtml() +
+        storyChoicesHtml(e) +
         status +
       "</div></div>";
   }
-  function storyChoicesHtml() {
+  function storyChoicesHtml(book) {
     const s = srSettings();
-    const lv = s.level || "starter", quiz = !!s.quiz;
+    let lv = s.level || "starter";
+    const quiz = !!s.quiz;
+    // a book with only some levels (the Bible stories have two) offers only those
+    const only = book && book.levels;
+    const list = only ? SR_LEVELS.filter(function (l) { return only.indexOf(l[0]) >= 0; }).map(function (l) { return [l[0], l[0] === "starter" ? "Easy (KG)" : "Elementary"]; }) : SR_LEVELS;
+    if (only && only.indexOf(lv) < 0) lv = (lv === "starter" || lv === "easy") ? only[0] : only[only.length - 1];
     return '<div class="sr-choose">' +
       '<div class="sr-row"><span class="sr-h" id="srLvH">Reading level</span><div class="sr-group" role="radiogroup" aria-labelledby="srLvH">' +
-      SR_LEVELS.map(function (l) { return '<button type="button" class="sr-chip" role="radio" aria-checked="' + (l[0] === lv) + '" data-action="sr-level" data-level="' + l[0] + '">' + l[1] + "</button>"; }).join("") +
+      list.map(function (l) { return '<button type="button" class="sr-chip" role="radio" aria-checked="' + (l[0] === lv) + '" data-action="sr-level" data-level="' + l[0] + '">' + l[1] + "</button>"; }).join("") +
       '</div></div><div class="sr-row"><span class="sr-h" id="srModeH">How to read</span><div class="sr-group" role="radiogroup" aria-labelledby="srModeH">' +
       '<button type="button" class="sr-chip" role="radio" aria-checked="' + !quiz + '" data-action="sr-quiz" data-quiz="0">Just read</button>' +
       '<button type="button" class="sr-chip" role="radio" aria-checked="' + quiz + '" data-action="sr-quiz" data-quiz="1">Read + quiz</button>' +

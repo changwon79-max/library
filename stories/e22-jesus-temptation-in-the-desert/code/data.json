@@ -1,0 +1,1436 @@
+{
+ "id": "e22-jesus-temptation-in-the-desert",
+ "title": "Jesus' Temptation in the Desert",
+ "moral": "You can read this story in the Bible: Matthew 4:1-11.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "jesus_k1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.689,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "jesus_k2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.831,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "devil_k2": {
+   "name": "Devil",
+   "kind": "character",
+   "size": 0.837,
+   "poses": {
+    "idle": "cut-2-devil.webp"
+   }
+  },
+  "stones_k2": {
+   "name": "Stones",
+   "kind": "prop",
+   "size": 0.2,
+   "poses": {
+    "idle": "cut-2-stones.webp"
+   }
+  },
+  "devil_k3": {
+   "name": "Devil",
+   "kind": "character",
+   "size": 0.777,
+   "poses": {
+    "idle": "cut-3-devil.webp"
+   }
+  },
+  "jesus_k3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.704,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "devil_k4": {
+   "name": "Devil",
+   "kind": "character",
+   "size": 0.785,
+   "poses": {
+    "idle": "cut-4-devil.webp"
+   }
+  },
+  "jesus_k4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.702,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "jesus_k5": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.725,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "angel1_k5": {
+   "name": "Angel",
+   "kind": "character",
+   "size": 0.444,
+   "poses": {
+    "idle": "cut-5-angel1.webp"
+   }
+  },
+  "angel2_k5": {
+   "name": "Angel",
+   "kind": "character",
+   "size": 0.499,
+   "poses": {
+    "idle": "cut-5-angel2.webp"
+   }
+  },
+  "jesus_e1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.689,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "jesus_e2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.831,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "devil_e2": {
+   "name": "Devil",
+   "kind": "character",
+   "size": 0.837,
+   "poses": {
+    "idle": "cut-2-devil.webp"
+   }
+  },
+  "stones_e2": {
+   "name": "Stones",
+   "kind": "prop",
+   "size": 0.2,
+   "poses": {
+    "idle": "cut-2-stones.webp"
+   }
+  },
+  "devil_e3": {
+   "name": "Devil",
+   "kind": "character",
+   "size": 0.777,
+   "poses": {
+    "idle": "cut-3-devil.webp"
+   }
+  },
+  "jesus_e3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.704,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "devil_e4": {
+   "name": "Devil",
+   "kind": "character",
+   "size": 0.785,
+   "poses": {
+    "idle": "cut-4-devil.webp"
+   }
+  },
+  "jesus_e4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.702,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "jesus_e5": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.725,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "angel1_e5": {
+   "name": "Angel",
+   "kind": "character",
+   "size": 0.444,
+   "poses": {
+    "idle": "cut-5-angel1.webp"
+   }
+  },
+  "angel2_e5": {
+   "name": "Angel",
+   "kind": "character",
+   "size": 0.499,
+   "poses": {
+    "idle": "cut-5-angel2.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "After Jesus was baptized, God's Spirit led Him into the desert.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k1",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.87
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "jesus_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "After Jesus was baptized, God's Spirit led Him into the desert.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s01.mp3"
+     },
+     {
+      "text": "Jesus stayed there for forty days and forty nights.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s02.mp3"
+     },
+     {
+      "text": "He did not eat.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s03.mp3"
+     },
+     {
+      "text": "He was very hungry.",
+      "cues": [],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Then the devil came.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "at": [
+      0.29,
+      0.955
+     ]
+    },
+    {
+     "actor": "devil_k2",
+     "pose": "idle",
+     "at": [
+      0.675,
+      0.924
+     ]
+    },
+    {
+     "actor": "stones_k2",
+     "pose": "idle",
+     "at": [
+      0.885,
+      0.735
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "devil_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "devil_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "jesus_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "stones_k2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "devil_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then the devil came.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s05.mp3"
+     },
+     {
+      "text": "The devil is God's enemy.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s06.mp3"
+     },
+     {
+      "text": "He wanted Jesus to do wrong.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s07.mp3"
+     },
+     {
+      "text": "\"If You are God's Son,\" he said, \"tell these stones to turn into bread.\"",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s08.mp3"
+     },
+     {
+      "text": "Jesus was hungry.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s09.mp3"
+     },
+     {
+      "text": "But He said, \"No! God's word says, 'People do not live by bread alone. They live by every word of God.'\"",
+      "cues": [],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then the devil took Jesus to the top of the temple.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "devil_k3",
+     "pose": "idle",
+     "at": [
+      0.34,
+      0.938
+     ]
+    },
+    {
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.897
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "devil_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "devil_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then the devil took Jesus to the top of the temple.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s11.mp3"
+     },
+     {
+      "text": "\"If You are God's Son,\" he said, \"jump down! God's angels will catch You.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s12.mp3"
+     },
+     {
+      "text": "But Jesus said, \"No! God's word says, 'Do not test the Lord your God.'\"",
+      "cues": [
+       "c3",
+       "k3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s13.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then the devil took Jesus to a very high mountain.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "devil_k4",
+     "pose": "idle",
+     "at": [
+      0.23,
+      0.97
+     ]
+    },
+    {
+     "actor": "jesus_k4",
+     "pose": "idle",
+     "at": [
+      0.615,
+      0.836
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "devil_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "jesus_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "move",
+     "actor": "jesus_k4",
+     "to": [
+      0.615,
+      0.836
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then the devil took Jesus to a very high mountain.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s14.mp3"
+     },
+     {
+      "text": "He showed Jesus all the kingdoms of the world.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s15.mp3"
+     },
+     {
+      "text": "\"I will give You all this,\" he said, \"if You bow down and worship me.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s16.mp3"
+     },
+     {
+      "text": "Jesus said, \"No! Go away! God's word says, 'Worship the Lord your God. Serve Him only.'\"",
+      "cues": [
+       "c4",
+       "c5",
+       "k3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "The devil went away.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k5",
+     "pose": "idle",
+     "at": [
+      0.29,
+      0.942
+     ]
+    },
+    {
+     "actor": "angel1_k5",
+     "pose": "idle",
+     "at": [
+      0.575,
+      0.872
+     ]
+    },
+    {
+     "actor": "angel2_k5",
+     "pose": "idle",
+     "at": [
+      0.785,
+      0.849
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "angel1_k5",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "angel2_k5",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "jesus_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "jesus_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "angel1_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The devil went away.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s18.mp3"
+     },
+     {
+      "text": "Then God's angels came.",
+      "cues": [
+       "c1",
+       "c2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s19.mp3"
+     },
+     {
+      "text": "They took care of Jesus.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s20.mp3"
+     },
+     {
+      "text": "Jesus did not do wrong.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s21.mp3"
+     },
+     {
+      "text": "He won!",
+      "cues": [],
+      "audio": "e22-jesus-temptation-in-the-desert_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "After John baptized Jesus in the Jordan River, God's Spirit led Jesus out into the desert.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.87
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "After John baptized Jesus in the Jordan River, God's Spirit led Jesus out into the desert.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s01.mp3"
+     },
+     {
+      "text": "Jesus stayed there for forty days and forty nights.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s02.mp3"
+     },
+     {
+      "text": "He did not eat anything at all, and He was very hungry.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s03.mp3"
+     },
+     {
+      "text": "God's Spirit was with Him there.",
+      "cues": [],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Then the devil came to Him.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "at": [
+      0.29,
+      0.955
+     ]
+    },
+    {
+     "actor": "devil_e2",
+     "pose": "idle",
+     "at": [
+      0.675,
+      0.924
+     ]
+    },
+    {
+     "actor": "stones_e2",
+     "pose": "idle",
+     "at": [
+      0.885,
+      0.735
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "devil_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "devil_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "stones_e2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "devil_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "devil_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then the devil came to Him.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s05.mp3"
+     },
+     {
+      "text": "The devil is God's enemy, and he wanted Jesus to do wrong.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s06.mp3"
+     },
+     {
+      "text": "\"If You are God's Son,\" he said, \"tell these stones to turn into bread.\"",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s07.mp3"
+     },
+     {
+      "text": "Jesus was so hungry, but He did not listen to the devil.",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s08.mp3"
+     },
+     {
+      "text": "He said, \"It is written in God's word: 'People do not live by bread alone. They live by every word that comes from God.'\"",
+      "cues": [],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s09.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then the devil took Jesus to the holy city and set Him on the highest point of the temple.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "devil_e3",
+     "pose": "idle",
+     "at": [
+      0.34,
+      0.938
+     ]
+    },
+    {
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.897
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "devil_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "devil_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then the devil took Jesus to the holy city and set Him on the highest point of the temple.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s10.mp3"
+     },
+     {
+      "text": "\"If You are God's Son,\" he said, \"jump down! God's word says His angels will catch You.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s11.mp3"
+     },
+     {
+      "text": "But Jesus answered, \"It is also written: 'Do not test the Lord your God.'\"",
+      "cues": [
+       "c3",
+       "k3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then the devil took Jesus to a very high mountain and showed Him all the kingdoms of the world and all their glory.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "devil_e4",
+     "pose": "idle",
+     "at": [
+      0.23,
+      0.97
+     ]
+    },
+    {
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "at": [
+      0.615,
+      0.836
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "devil_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "jesus_e4",
+     "to": [
+      0.615,
+      0.836
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then the devil took Jesus to a very high mountain and showed Him all the kingdoms of the world and all their glory.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s13.mp3"
+     },
+     {
+      "text": "\"I will give You all of this,\" he said, \"if You will bow down and worship me.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s14.mp3"
+     },
+     {
+      "text": "Jesus answered, \"Go away, Satan! It is written: 'Worship the Lord your God, and serve Him only.'\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "At that, the devil left Jesus alone.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e5",
+     "pose": "idle",
+     "at": [
+      0.29,
+      0.942
+     ]
+    },
+    {
+     "actor": "angel1_e5",
+     "pose": "idle",
+     "at": [
+      0.575,
+      0.872
+     ]
+    },
+    {
+     "actor": "angel2_e5",
+     "pose": "idle",
+     "at": [
+      0.785,
+      0.849
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "angel1_e5",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "angel2_e5",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "jesus_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "jesus_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "angel1_e5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "At that, the devil left Jesus alone.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s16.mp3"
+     },
+     {
+      "text": "Then God's angels came and took care of Him.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s17.mp3"
+     },
+     {
+      "text": "Jesus had been tempted in every way, just as we are, but He did not sin.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s18.mp3"
+     },
+     {
+      "text": "He won the battle, because He trusted God's word.",
+      "cues": [],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s19.mp3"
+     },
+     {
+      "text": "When we are tempted, we can do what Jesus did.",
+      "cues": [
+       "c5",
+       "k2"
+      ],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s20.mp3"
+     },
+     {
+      "text": "We can trust God's word too.",
+      "cues": [],
+      "audio": "e22-jesus-temptation-in-the-desert_middle1_s21.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k1",
+   "prompt": "How long was Jesus in the desert?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "10 days",
+    "40 days",
+    "7 days",
+    "30 days"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What was the first temptation?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Jump off the temple",
+    "Turn stones to bread",
+    "Worship the devil",
+    "Become a king"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did Jesus use to answer each temptation?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "His own words",
+    "God's Word",
+    "Prayer",
+    "Miracles"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e1",
+   "prompt": "How long was Jesus in the desert?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "10 days",
+    "40 days",
+    "7 days",
+    "30 days"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What was the first temptation?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Jump off the temple",
+    "Turn stones to bread",
+    "Worship the devil",
+    "Become a king"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What did Jesus use to answer each temptation?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "His own words",
+    "God's Word",
+    "Prayer",
+    "Miracles"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Matthew 4:1-11",
+ "testament": "new"
+}

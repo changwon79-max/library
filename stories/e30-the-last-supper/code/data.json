@@ -1,0 +1,2140 @@
+{
+ "id": "e30-the-last-supper",
+ "title": "The Last Supper",
+ "moral": "You can read this story in the Bible: Matthew 26:14–16; John 13:26–30; Mark 14:12–26.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "crowd_left_k1": {
+   "name": "Crowd left",
+   "kind": "character",
+   "size": 0.32,
+   "poses": {
+    "idle": "cut-1-crowd-left.webp"
+   }
+  },
+  "crowd_right_k1": {
+   "name": "Crowd right",
+   "kind": "character",
+   "size": 0.469,
+   "poses": {
+    "idle": "cut-1-crowd-right.webp"
+   }
+  },
+  "leaders_k1": {
+   "name": "Leaders",
+   "kind": "character",
+   "size": 0.229,
+   "poses": {
+    "idle": "cut-1-leaders.webp"
+   }
+  },
+  "jesus_k1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.503,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "judas_k2": {
+   "name": "Judas",
+   "kind": "character",
+   "size": 0.599,
+   "poses": {
+    "idle": "cut-2-judas.webp"
+   }
+  },
+  "chief_k2": {
+   "name": "Chief",
+   "kind": "character",
+   "size": 0.71,
+   "poses": {
+    "idle": "cut-2-chief.webp"
+   }
+  },
+  "leader_green_k2": {
+   "name": "Leader green",
+   "kind": "character",
+   "size": 0.565,
+   "poses": {
+    "idle": "cut-2-leader-green.webp"
+   }
+  },
+  "leader_blue_k2": {
+   "name": "Leader blue",
+   "kind": "character",
+   "size": 0.546,
+   "poses": {
+    "idle": "cut-2-leader-blue.webp"
+   }
+  },
+  "disciples_left_k3": {
+   "name": "Disciples left",
+   "kind": "character",
+   "size": 0.277,
+   "poses": {
+    "idle": "cut-3-disciples-left.webp"
+   }
+  },
+  "disciples_right_k3": {
+   "name": "Disciples right",
+   "kind": "character",
+   "size": 0.359,
+   "poses": {
+    "idle": "cut-3-disciples-right.webp"
+   }
+  },
+  "table_k3": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.392,
+   "poses": {
+    "idle": "cut-3-table.webp"
+   }
+  },
+  "jesus_k3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.367,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "disciples_left_k4": {
+   "name": "Disciples left",
+   "kind": "character",
+   "size": 0.261,
+   "poses": {
+    "idle": "cut-4-disciples-left.webp"
+   }
+  },
+  "disciples_right_k4": {
+   "name": "Disciples right",
+   "kind": "character",
+   "size": 0.336,
+   "poses": {
+    "idle": "cut-4-disciples-right.webp"
+   }
+  },
+  "table_k4": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.301,
+   "poses": {
+    "idle": "cut-4-table.webp"
+   }
+  },
+  "jesus_k4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.334,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "disciples_left_k5": {
+   "name": "Disciples left",
+   "kind": "character",
+   "size": 0.284,
+   "poses": {
+    "idle": "cut-5-disciples-left.webp"
+   }
+  },
+  "disciples_right_k5": {
+   "name": "Disciples right",
+   "kind": "character",
+   "size": 0.319,
+   "poses": {
+    "idle": "cut-5-disciples-right.webp"
+   }
+  },
+  "table_k5": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.453,
+   "poses": {
+    "idle": "cut-5-table.webp"
+   }
+  },
+  "jesus_k5": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.286,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "table_k6": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.609,
+   "poses": {
+    "idle": "cut-6-table.webp"
+   }
+  },
+  "disciple_left1_k6": {
+   "name": "Disciple left",
+   "kind": "character",
+   "size": 0.362,
+   "poses": {
+    "idle": "cut-6-disciple-left1.webp"
+   }
+  },
+  "disciple_left2_k6": {
+   "name": "Disciple left",
+   "kind": "character",
+   "size": 0.333,
+   "poses": {
+    "idle": "cut-6-disciple-left2.webp"
+   }
+  },
+  "jesus_k6": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.414,
+   "poses": {
+    "idle": "cut-6-jesus.webp"
+   }
+  },
+  "disciple_right_k6": {
+   "name": "Disciple right",
+   "kind": "character",
+   "size": 0.472,
+   "poses": {
+    "idle": "cut-6-disciple-right.webp"
+   }
+  },
+  "judas_k6": {
+   "name": "Judas",
+   "kind": "character",
+   "size": 0.561,
+   "poses": {
+    "idle": "cut-6-judas.webp"
+   }
+  },
+  "sleepers_k7": {
+   "name": "Sleepers",
+   "kind": "character",
+   "size": 0.182,
+   "poses": {
+    "idle": "cut-7-sleepers.webp"
+   }
+  },
+  "jesus_k7": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.561,
+   "poses": {
+    "idle": "cut-7-jesus.webp"
+   }
+  },
+  "crowd_left_e1": {
+   "name": "Crowd left",
+   "kind": "character",
+   "size": 0.32,
+   "poses": {
+    "idle": "cut-1-crowd-left.webp"
+   }
+  },
+  "crowd_right_e1": {
+   "name": "Crowd right",
+   "kind": "character",
+   "size": 0.469,
+   "poses": {
+    "idle": "cut-1-crowd-right.webp"
+   }
+  },
+  "leaders_e1": {
+   "name": "Leaders",
+   "kind": "character",
+   "size": 0.229,
+   "poses": {
+    "idle": "cut-1-leaders.webp"
+   }
+  },
+  "jesus_e1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.503,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "judas_e2": {
+   "name": "Judas",
+   "kind": "character",
+   "size": 0.599,
+   "poses": {
+    "idle": "cut-2-judas.webp"
+   }
+  },
+  "chief_e2": {
+   "name": "Chief",
+   "kind": "character",
+   "size": 0.71,
+   "poses": {
+    "idle": "cut-2-chief.webp"
+   }
+  },
+  "leader_green_e2": {
+   "name": "Leader green",
+   "kind": "character",
+   "size": 0.565,
+   "poses": {
+    "idle": "cut-2-leader-green.webp"
+   }
+  },
+  "leader_blue_e2": {
+   "name": "Leader blue",
+   "kind": "character",
+   "size": 0.546,
+   "poses": {
+    "idle": "cut-2-leader-blue.webp"
+   }
+  },
+  "disciples_left_e3": {
+   "name": "Disciples left",
+   "kind": "character",
+   "size": 0.277,
+   "poses": {
+    "idle": "cut-3-disciples-left.webp"
+   }
+  },
+  "disciples_right_e3": {
+   "name": "Disciples right",
+   "kind": "character",
+   "size": 0.359,
+   "poses": {
+    "idle": "cut-3-disciples-right.webp"
+   }
+  },
+  "table_e3": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.392,
+   "poses": {
+    "idle": "cut-3-table.webp"
+   }
+  },
+  "jesus_e3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.367,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "disciples_left_e4": {
+   "name": "Disciples left",
+   "kind": "character",
+   "size": 0.284,
+   "poses": {
+    "idle": "cut-5-disciples-left.webp"
+   }
+  },
+  "disciples_right_e4": {
+   "name": "Disciples right",
+   "kind": "character",
+   "size": 0.319,
+   "poses": {
+    "idle": "cut-5-disciples-right.webp"
+   }
+  },
+  "table_e4": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.453,
+   "poses": {
+    "idle": "cut-5-table.webp"
+   }
+  },
+  "jesus_e4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.286,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "table_e5": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.609,
+   "poses": {
+    "idle": "cut-6-table.webp"
+   }
+  },
+  "disciple_left1_e5": {
+   "name": "Disciple left",
+   "kind": "character",
+   "size": 0.362,
+   "poses": {
+    "idle": "cut-6-disciple-left1.webp"
+   }
+  },
+  "disciple_left2_e5": {
+   "name": "Disciple left",
+   "kind": "character",
+   "size": 0.333,
+   "poses": {
+    "idle": "cut-6-disciple-left2.webp"
+   }
+  },
+  "jesus_e5": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.414,
+   "poses": {
+    "idle": "cut-6-jesus.webp"
+   }
+  },
+  "disciple_right_e5": {
+   "name": "Disciple right",
+   "kind": "character",
+   "size": 0.472,
+   "poses": {
+    "idle": "cut-6-disciple-right.webp"
+   }
+  },
+  "judas_e5": {
+   "name": "Judas",
+   "kind": "character",
+   "size": 0.561,
+   "poses": {
+    "idle": "cut-6-judas.webp"
+   }
+  },
+  "sleepers_e6": {
+   "name": "Sleepers",
+   "kind": "character",
+   "size": 0.182,
+   "poses": {
+    "idle": "cut-7-sleepers.webp"
+   }
+  },
+  "jesus_e6": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.561,
+   "poses": {
+    "idle": "cut-7-jesus.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Jesus came into Jerusalem.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "crowd_left_k1",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.78
+     ]
+    },
+    {
+     "actor": "crowd_right_k1",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.814
+     ]
+    },
+    {
+     "actor": "leaders_k1",
+     "pose": "idle",
+     "at": [
+      0.89,
+      0.514
+     ]
+    },
+    {
+     "actor": "jesus_k1",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.821
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "leaders_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "crowd_left_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus came into Jerusalem.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_starter_s01.mp3"
+     },
+     {
+      "text": "The people were glad to see Him.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s02.mp3"
+     },
+     {
+      "text": "But the proud leaders did not like Him.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_starter_s03.mp3"
+     },
+     {
+      "text": "They wanted to take Him away.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "One of Jesus' friends was Judas.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "judas_k2",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.84
+     ]
+    },
+    {
+     "actor": "chief_k2",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.875
+     ]
+    },
+    {
+     "actor": "leader_green_k2",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.753
+     ]
+    },
+    {
+     "actor": "leader_blue_k2",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.753
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "judas_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "leader_green_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "leader_blue_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "leader_green_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "leader_blue_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "judas_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "judas_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One of Jesus' friends was Judas.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_starter_s05.mp3"
+     },
+     {
+      "text": "He went to the leaders.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "e30-the-last-supper_starter_s06.mp3"
+     },
+     {
+      "text": "\"I will show you where Jesus is,\" he said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_starter_s07.mp3"
+     },
+     {
+      "text": "The leaders gave him money.",
+      "cues": [
+       "c4",
+       "c5"
+      ],
+      "audio": "e30-the-last-supper_starter_s08.mp3"
+     },
+     {
+      "text": "Judas would help them take Jesus.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "e30-the-last-supper_starter_s09.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "That evening, Jesus ate supper with His twelve friends.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "disciples_left_k3",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.739
+     ]
+    },
+    {
+     "actor": "disciples_right_k3",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.779
+     ]
+    },
+    {
+     "actor": "table_k3",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.956
+     ]
+    },
+    {
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.684
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "disciples_left_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "disciples_right_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "jesus_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "table_k3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "table_k3",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "disciples_left_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "That evening, Jesus ate supper with His twelve friends.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_starter_s10.mp3"
+     },
+     {
+      "text": "It was a special meal.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s11.mp3"
+     },
+     {
+      "text": "They ate it every year.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_starter_s12.mp3"
+     },
+     {
+      "text": "They sat at a big table.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e30-the-last-supper_starter_s13.mp3"
+     },
+     {
+      "text": "There was bread and wine on the table.",
+      "cues": [
+       "c5",
+       "k3"
+      ],
+      "audio": "e30-the-last-supper_starter_s14.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Jesus took the bread.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "disciples_left_k4",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.691
+     ]
+    },
+    {
+     "actor": "disciples_right_k4",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.748
+     ]
+    },
+    {
+     "actor": "table_k4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.891
+     ]
+    },
+    {
+     "actor": "jesus_k4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.647
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "disciples_left_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "disciples_right_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "disciples_left_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus took the bread.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_starter_s15.mp3"
+     },
+     {
+      "text": "He thanked God and broke it.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s16.mp3"
+     },
+     {
+      "text": "He gave it to His friends.",
+      "cues": [
+       "c2",
+       "c3",
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_starter_s17.mp3"
+     },
+     {
+      "text": "\"Take this and eat it,\" He said.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s18.mp3"
+     },
+     {
+      "text": "\"This is my body.\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e30-the-last-supper_starter_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Then Jesus took the cup of wine.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "disciples_left_k5",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.702
+     ]
+    },
+    {
+     "actor": "disciples_right_k5",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.739
+     ]
+    },
+    {
+     "actor": "table_k5",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.97
+     ]
+    },
+    {
+     "actor": "jesus_k5",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.613
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "disciples_left_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then Jesus took the cup of wine.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_starter_s20.mp3"
+     },
+     {
+      "text": "He thanked God and gave it to them.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s21.mp3"
+     },
+     {
+      "text": "\"Drink from this,\" He said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_starter_s22.mp3"
+     },
+     {
+      "text": "\"This is my blood. When you eat and drink, remember Me.\"",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s23.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Jesus knew that Judas would leave Him that night.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "table_k6",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.97
+     ]
+    },
+    {
+     "actor": "disciple_left1_k6",
+     "pose": "idle",
+     "at": [
+      0.1,
+      0.761
+     ]
+    },
+    {
+     "actor": "disciple_left2_k6",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.727
+     ]
+    },
+    {
+     "actor": "jesus_k6",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.737
+     ]
+    },
+    {
+     "actor": "disciple_right_k6",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.796
+     ]
+    },
+    {
+     "actor": "judas_k6",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.84
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "judas_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_k6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus knew that Judas would leave Him that night.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_starter_s24.mp3"
+     },
+     {
+      "text": "He was sad, but He loved His friends very much.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_starter_s25.mp3"
+     },
+     {
+      "text": "He wanted them to remember Him always.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "After supper, Jesus went to a garden to pray.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "sleepers_k7",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.781
+     ]
+    },
+    {
+     "actor": "jesus_k7",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.921
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k7",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "jesus_k7",
+     "source": "strong verb"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k7",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "After supper, Jesus went to a garden to pray.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_starter_s27.mp3"
+     },
+     {
+      "text": "It was night.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s28.mp3"
+     },
+     {
+      "text": "The stars were out.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_starter_s29.mp3"
+     },
+     {
+      "text": "His friends went with Him.",
+      "cues": [],
+      "audio": "e30-the-last-supper_starter_s30.mp3"
+     },
+     {
+      "text": "Jesus prayed to His Father in heaven.",
+      "cues": [
+       "c2",
+       "k3"
+      ],
+      "audio": "e30-the-last-supper_starter_s31.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "When Jesus came into Jerusalem, great crowds welcomed Him, waving palm branches and shouting with joy.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "crowd_left_e1",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.78
+     ]
+    },
+    {
+     "actor": "crowd_right_e1",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.814
+     ]
+    },
+    {
+     "actor": "leaders_e1",
+     "pose": "idle",
+     "at": [
+      0.89,
+      0.514
+     ]
+    },
+    {
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.821
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "crowd_left_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "crowd_right_e1",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "jesus_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "leaders_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "crowd_right_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "crowd_left_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "When Jesus came into Jerusalem, great crowds welcomed Him, waving palm branches and shouting with joy.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_middle1_s01.mp3"
+     },
+     {
+      "text": "But the proud religious leaders hated Him.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_middle1_s02.mp3"
+     },
+     {
+      "text": "Even though Jesus had done so much good, they wanted to get rid of Him, and they looked for a way to take Him quietly.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e30-the-last-supper_middle1_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "One of Jesus' twelve disciples was Judas.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "judas_e2",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.84
+     ]
+    },
+    {
+     "actor": "chief_e2",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.875
+     ]
+    },
+    {
+     "actor": "leader_green_e2",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.753
+     ]
+    },
+    {
+     "actor": "leader_blue_e2",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.753
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "judas_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "leader_green_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "leader_blue_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "judas_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "judas_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One of Jesus' twelve disciples was Judas.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_middle1_s04.mp3"
+     },
+     {
+      "text": "He went to the leaders in secret.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "e30-the-last-supper_middle1_s05.mp3"
+     },
+     {
+      "text": "\"What will you give me if I show you where to find Jesus?\" he asked.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_middle1_s06.mp3"
+     },
+     {
+      "text": "They gave him thirty pieces of silver.",
+      "cues": [],
+      "audio": "e30-the-last-supper_middle1_s07.mp3"
+     },
+     {
+      "text": "From then on, Judas watched for a good time to hand Jesus over to them.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e30-the-last-supper_middle1_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "That evening Jesus sat down at supper with His twelve friends.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "disciples_left_e3",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.739
+     ]
+    },
+    {
+     "actor": "disciples_right_e3",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.779
+     ]
+    },
+    {
+     "actor": "table_e3",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.956
+     ]
+    },
+    {
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.684
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "disciples_left_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "disciples_right_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "jesus_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "table_e3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "disciples_left_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "disciples_right_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "disciples_left_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "That evening Jesus sat down at supper with His twelve friends.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_middle1_s09.mp3"
+     },
+     {
+      "text": "It was a special meal, and they were all together at one big table.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e30-the-last-supper_middle1_s10.mp3"
+     },
+     {
+      "text": "Jesus took the bread, thanked God, and broke it.",
+      "cues": [
+       "c5",
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_middle1_s11.mp3"
+     },
+     {
+      "text": "He gave it to His disciples and said, \"Take this and eat it. This is my body, given for you.\"",
+      "cues": [
+       "c6",
+       "c7",
+       "k3"
+      ],
+      "audio": "e30-the-last-supper_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-5.webp",
+   "alt": "Then Jesus took the cup of wine.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "disciples_left_e4",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.702
+     ]
+    },
+    {
+     "actor": "disciples_right_e4",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.739
+     ]
+    },
+    {
+     "actor": "table_e4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.97
+     ]
+    },
+    {
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.613
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "disciples_left_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Jesus took the cup of wine.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_middle1_s13.mp3"
+     },
+     {
+      "text": "He thanked God and gave it to them, and they all drank from it.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_middle1_s14.mp3"
+     },
+     {
+      "text": "\"This is my blood,\" He said, \"poured out for many people. Whenever you eat this bread and drink this cup, remember Me.\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e30-the-last-supper_middle1_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-6.webp",
+   "alt": "Jesus knew that Judas would betray Him that very night, and it made Him sad.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "table_e5",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.97
+     ]
+    },
+    {
+     "actor": "disciple_left1_e5",
+     "pose": "idle",
+     "at": [
+      0.1,
+      0.761
+     ]
+    },
+    {
+     "actor": "disciple_left2_e5",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.727
+     ]
+    },
+    {
+     "actor": "jesus_e5",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.737
+     ]
+    },
+    {
+     "actor": "disciple_right_e5",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.796
+     ]
+    },
+    {
+     "actor": "judas_e5",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.84
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "judas_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "jesus_e5",
+     "to": [
+      0.51,
+      0.737
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "disciple_left1_e5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Jesus knew that Judas would betray Him that very night, and it made Him sad.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_middle1_s16.mp3"
+     },
+     {
+      "text": "But He loved His friends to the very end.",
+      "cues": [],
+      "audio": "e30-the-last-supper_middle1_s17.mp3"
+     },
+     {
+      "text": "Jesus knew His time had come.",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "e30-the-last-supper_middle1_s18.mp3"
+     },
+     {
+      "text": "He had come to give His life for the world.",
+      "cues": [],
+      "audio": "e30-the-last-supper_middle1_s19.mp3"
+     },
+     {
+      "text": "That night He would be taken away, but He was not afraid.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_middle1_s20.mp3"
+     },
+     {
+      "text": "He trusted His Father in heaven.",
+      "cues": [],
+      "audio": "e30-the-last-supper_middle1_s21.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-7.webp",
+   "alt": "After supper, Jesus went out with His disciples to a garden called Gethsemane.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "sleepers_e6",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.781
+     ]
+    },
+    {
+     "actor": "jesus_e6",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.921
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "jesus_e6",
+     "source": "strong verb"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_e6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "After supper, Jesus went out with His disciples to a garden called Gethsemane.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e30-the-last-supper_middle1_s22.mp3"
+     },
+     {
+      "text": "It was night, and the stars shone in the sky.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e30-the-last-supper_middle1_s23.mp3"
+     },
+     {
+      "text": "There, under the olive trees, Jesus knelt down and prayed to His Father in heaven, while His friends waited nearby.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e30-the-last-supper_middle1_s24.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What did Jesus do with the bread?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Ate it all",
+    "Broke it and shared it",
+    "Gave it to Judas",
+    "Threw it away"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did the cup represent?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Wine",
+    "His blood",
+    "Water",
+    "Juice"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k5",
+   "prompt": "What did Jesus do to show how to serve?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Cooked",
+    "Washed their feet",
+    "Cleaned the room",
+    "Sang"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What did Jesus do with the bread?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Ate it all",
+    "Broke it and shared it",
+    "Gave it to Judas",
+    "Threw it away"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "What did the cup represent?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Wine",
+    "His blood",
+    "Water",
+    "Juice"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What did Jesus do to show how to serve?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Cooked",
+    "Washed their feet",
+    "Cleaned the room",
+    "Sang"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Matthew 26:14–16; John 13:26–30; Mark 14:12–26",
+ "testament": "new"
+}

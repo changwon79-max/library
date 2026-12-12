@@ -1,0 +1,2486 @@
+{
+ "id": "e15-david-and-goliath",
+ "title": "David and Goliath",
+ "moral": "You can read this story in the Bible: 1 Samuel 16-17.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "david_k1": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.61,
+   "poses": {
+    "idle": "cut-1-david.webp"
+   }
+  },
+  "lamb_k1": {
+   "name": "Lamb",
+   "kind": "character",
+   "size": 0.249,
+   "poses": {
+    "idle": "cut-1-lamb.webp"
+   }
+  },
+  "sheep1_k1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.197,
+   "poses": {
+    "idle": "cut-1-sheep1.webp"
+   }
+  },
+  "sheep2_k1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.196,
+   "poses": {
+    "idle": "cut-1-sheep2.webp"
+   }
+  },
+  "sheep3_k1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.148,
+   "poses": {
+    "idle": "cut-1-sheep3.webp"
+   }
+  },
+  "sheep4_k1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.11,
+   "poses": {
+    "idle": "cut-1-sheep4.webp"
+   }
+  },
+  "goliath_k2": {
+   "name": "Goliath",
+   "kind": "character",
+   "size": 0.948,
+   "poses": {
+    "idle": "cut-3-goliath.webp"
+   }
+  },
+  "soldiers_k2": {
+   "name": "Soldiers",
+   "kind": "character",
+   "size": 0.18,
+   "poses": {
+    "idle": "cut-3-soldiers.webp"
+   }
+  },
+  "david_k3": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.49,
+   "poses": {
+    "idle": "cut-4-david.webp"
+   }
+  },
+  "brother1_k3": {
+   "name": "Brother",
+   "kind": "character",
+   "size": 0.707,
+   "poses": {
+    "idle": "cut-4-brother1.webp"
+   }
+  },
+  "brother2_k3": {
+   "name": "Brother",
+   "kind": "character",
+   "size": 0.724,
+   "poses": {
+    "idle": "cut-4-brother2.webp"
+   }
+  },
+  "basket_k3": {
+   "name": "Basket",
+   "kind": "prop",
+   "size": 0.172,
+   "poses": {
+    "idle": "cut-4-basket.webp"
+   }
+  },
+  "lion_k3": {
+   "name": "Lion",
+   "kind": "character",
+   "size": 0.084,
+   "poses": {
+    "idle": "cut-4-lion.webp"
+   }
+  },
+  "bear_k3": {
+   "name": "Bear",
+   "kind": "character",
+   "size": 0.08,
+   "poses": {
+    "idle": "cut-4-bear.webp"
+   }
+  },
+  "david_k4": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.566,
+   "poses": {
+    "idle": "cut-5-david.webp"
+   }
+  },
+  "saul_k4": {
+   "name": "Saul",
+   "kind": "character",
+   "size": 0.551,
+   "poses": {
+    "idle": "cut-5-saul.webp"
+   }
+  },
+  "armor_k4": {
+   "name": "Armor",
+   "kind": "character",
+   "size": 0.349,
+   "poses": {
+    "idle": "cut-5-armor.webp"
+   }
+  },
+  "stones_k4": {
+   "name": "Stones",
+   "kind": "prop",
+   "size": 0.12,
+   "poses": {
+    "idle": "cut-5-stones.webp"
+   }
+  },
+  "staff_sling_k4": {
+   "name": "Staff sling",
+   "kind": "prop",
+   "size": 0.22,
+   "poses": {
+    "idle": "cut-5-staff-sling.webp"
+   }
+  },
+  "david_k5": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.46,
+   "poses": {
+    "idle": "cut-6-david.webp"
+   }
+  },
+  "goliath_k5": {
+   "name": "Goliath",
+   "kind": "character",
+   "size": 0.95,
+   "poses": {
+    "idle": "cut-6-goliath.webp"
+   }
+  },
+  "david_k6": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.822,
+   "poses": {
+    "idle": "cut-7-david.webp"
+   }
+  },
+  "goliath_k6": {
+   "name": "Goliath",
+   "kind": "character",
+   "size": 0.95,
+   "poses": {
+    "idle": "cut-7-goliath.webp"
+   }
+  },
+  "soldiers_k6": {
+   "name": "Soldiers",
+   "kind": "character",
+   "size": 0.333,
+   "poses": {
+    "idle": "cut-7-soldiers.webp"
+   }
+  },
+  "helmet_k6": {
+   "name": "Helmet",
+   "kind": "character",
+   "size": 0.091,
+   "poses": {
+    "idle": "cut-7-helmet.webp"
+   }
+  },
+  "stone_k6": {
+   "name": "Stone",
+   "kind": "prop",
+   "size": 0.05,
+   "poses": {
+    "idle": "cut-7-stone.webp"
+   }
+  },
+  "david_e1": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.61,
+   "poses": {
+    "idle": "cut-1-david.webp"
+   }
+  },
+  "lamb_e1": {
+   "name": "Lamb",
+   "kind": "character",
+   "size": 0.249,
+   "poses": {
+    "idle": "cut-1-lamb.webp"
+   }
+  },
+  "sheep1_e1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.197,
+   "poses": {
+    "idle": "cut-1-sheep1.webp"
+   }
+  },
+  "sheep2_e1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.196,
+   "poses": {
+    "idle": "cut-1-sheep2.webp"
+   }
+  },
+  "sheep3_e1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.148,
+   "poses": {
+    "idle": "cut-1-sheep3.webp"
+   }
+  },
+  "sheep4_e1": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.11,
+   "poses": {
+    "idle": "cut-1-sheep4.webp"
+   }
+  },
+  "samuel_e2": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.625,
+   "poses": {
+    "idle": "cut-2-samuel.webp"
+   }
+  },
+  "david_e2": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.537,
+   "poses": {
+    "idle": "cut-2-david.webp"
+   }
+  },
+  "jesse_e2": {
+   "name": "Jesse",
+   "kind": "character",
+   "size": 0.282,
+   "poses": {
+    "idle": "cut-2-jesse.webp"
+   }
+  },
+  "brother1_e2": {
+   "name": "Brother",
+   "kind": "character",
+   "size": 0.396,
+   "poses": {
+    "idle": "cut-2-brother1.webp"
+   }
+  },
+  "brother2_e2": {
+   "name": "Brother",
+   "kind": "character",
+   "size": 0.359,
+   "poses": {
+    "idle": "cut-2-brother2.webp"
+   }
+  },
+  "goliath_e3": {
+   "name": "Goliath",
+   "kind": "character",
+   "size": 0.948,
+   "poses": {
+    "idle": "cut-3-goliath.webp"
+   }
+  },
+  "soldiers_e3": {
+   "name": "Soldiers",
+   "kind": "character",
+   "size": 0.18,
+   "poses": {
+    "idle": "cut-3-soldiers.webp"
+   }
+  },
+  "david_e4": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.49,
+   "poses": {
+    "idle": "cut-4-david.webp"
+   }
+  },
+  "brother1_e4": {
+   "name": "Brother",
+   "kind": "character",
+   "size": 0.707,
+   "poses": {
+    "idle": "cut-4-brother1.webp"
+   }
+  },
+  "brother2_e4": {
+   "name": "Brother",
+   "kind": "character",
+   "size": 0.724,
+   "poses": {
+    "idle": "cut-4-brother2.webp"
+   }
+  },
+  "basket_e4": {
+   "name": "Basket",
+   "kind": "prop",
+   "size": 0.172,
+   "poses": {
+    "idle": "cut-4-basket.webp"
+   }
+  },
+  "lion_e4": {
+   "name": "Lion",
+   "kind": "character",
+   "size": 0.084,
+   "poses": {
+    "idle": "cut-4-lion.webp"
+   }
+  },
+  "bear_e4": {
+   "name": "Bear",
+   "kind": "character",
+   "size": 0.08,
+   "poses": {
+    "idle": "cut-4-bear.webp"
+   }
+  },
+  "david_e5": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.566,
+   "poses": {
+    "idle": "cut-5-david.webp"
+   }
+  },
+  "saul_e5": {
+   "name": "Saul",
+   "kind": "character",
+   "size": 0.551,
+   "poses": {
+    "idle": "cut-5-saul.webp"
+   }
+  },
+  "armor_e5": {
+   "name": "Armor",
+   "kind": "character",
+   "size": 0.349,
+   "poses": {
+    "idle": "cut-5-armor.webp"
+   }
+  },
+  "stones_e5": {
+   "name": "Stones",
+   "kind": "prop",
+   "size": 0.12,
+   "poses": {
+    "idle": "cut-5-stones.webp"
+   }
+  },
+  "staff_sling_e5": {
+   "name": "Staff sling",
+   "kind": "prop",
+   "size": 0.22,
+   "poses": {
+    "idle": "cut-5-staff-sling.webp"
+   }
+  },
+  "david_e6": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.46,
+   "poses": {
+    "idle": "cut-6-david.webp"
+   }
+  },
+  "goliath_e6": {
+   "name": "Goliath",
+   "kind": "character",
+   "size": 0.95,
+   "poses": {
+    "idle": "cut-6-goliath.webp"
+   }
+  },
+  "david_e7": {
+   "name": "David",
+   "kind": "character",
+   "size": 0.822,
+   "poses": {
+    "idle": "cut-7-david.webp"
+   }
+  },
+  "goliath_e7": {
+   "name": "Goliath",
+   "kind": "character",
+   "size": 0.95,
+   "poses": {
+    "idle": "cut-7-goliath.webp"
+   }
+  },
+  "soldiers_e7": {
+   "name": "Soldiers",
+   "kind": "character",
+   "size": 0.333,
+   "poses": {
+    "idle": "cut-7-soldiers.webp"
+   }
+  },
+  "helmet_e7": {
+   "name": "Helmet",
+   "kind": "character",
+   "size": 0.091,
+   "poses": {
+    "idle": "cut-7-helmet.webp"
+   }
+  },
+  "stone_e7": {
+   "name": "Stone",
+   "kind": "prop",
+   "size": 0.05,
+   "poses": {
+    "idle": "cut-7-stone.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "David was a young shepherd boy.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_k1",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.815
+     ]
+    },
+    {
+     "actor": "lamb_k1",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.884
+     ]
+    },
+    {
+     "actor": "sheep1_k1",
+     "pose": "idle",
+     "at": [
+      0.57,
+      0.679
+     ]
+    },
+    {
+     "actor": "sheep2_k1",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.778
+     ]
+    },
+    {
+     "actor": "sheep3_k1",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.644
+     ]
+    },
+    {
+     "actor": "sheep4_k1",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.705
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "sheep1_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "sheep2_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "sheep3_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "sheep4_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "david_k1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "David was a young shepherd boy.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_starter_s01.mp3"
+     },
+     {
+      "text": "He took care of his father's sheep.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_starter_s02.mp3"
+     },
+     {
+      "text": "He loved God.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-3.webp",
+   "alt": "One day, a big giant came.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "goliath_k2",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.97
+     ]
+    },
+    {
+     "actor": "soldiers_k2",
+     "pose": "idle",
+     "at": [
+      0.14,
+      0.64
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "goliath_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "goliath_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "emphasise",
+     "actor": "goliath_k2",
+     "source": "strong verb"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "goliath_k2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One day, a big giant came.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_starter_s04.mp3"
+     },
+     {
+      "text": "His name was Goliath.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e15-david-and-goliath_starter_s05.mp3"
+     },
+     {
+      "text": "He was very tall and strong.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s06.mp3"
+     },
+     {
+      "text": "Goliath shouted at God's people.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_starter_s07.mp3"
+     },
+     {
+      "text": "\"Send a man to fight me!\" he said.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s08.mp3"
+     },
+     {
+      "text": "God's people were afraid.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s09.mp3"
+     },
+     {
+      "text": "No one wanted to fight him.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e15-david-and-goliath_starter_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-4.webp",
+   "alt": "David heard Goliath.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_k3",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.855
+     ]
+    },
+    {
+     "actor": "brother1_k3",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.853
+     ]
+    },
+    {
+     "actor": "brother2_k3",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.862
+     ]
+    },
+    {
+     "actor": "basket_k3",
+     "pose": "idle",
+     "at": [
+      0.14,
+      0.956
+     ]
+    },
+    {
+     "actor": "lion_k3",
+     "pose": "idle",
+     "at": [
+      0.16,
+      0.192
+     ]
+    },
+    {
+     "actor": "bear_k3",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.26
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "brother1_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "brother2_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "david_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "david_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "move",
+     "actor": "david_k3",
+     "to": [
+      0.38,
+      0.855
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c7": {
+     "do": "enter",
+     "actor": "lion_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "david_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "move",
+     "actor": "david_k3",
+     "to": [
+      0.47,
+      0.855
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c10": {
+     "do": "enter",
+     "actor": "bear_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "brother1_k3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "David heard Goliath.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_starter_s11.mp3"
+     },
+     {
+      "text": "\"God will help me fight him!\" he said.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s12.mp3"
+     },
+     {
+      "text": "His big brothers laughed.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "e15-david-and-goliath_starter_s13.mp3"
+     },
+     {
+      "text": "\"You are only a boy!\"",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s14.mp3"
+     },
+     {
+      "text": "But David was not afraid.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_starter_s15.mp3"
+     },
+     {
+      "text": "Once a lion came, and David fought it.",
+      "cues": [
+       "c5",
+       "c6",
+       "c7"
+      ],
+      "audio": "e15-david-and-goliath_starter_s16.mp3"
+     },
+     {
+      "text": "Once a bear came, and David fought it too.",
+      "cues": [
+       "c8",
+       "c9",
+       "c10"
+      ],
+      "audio": "e15-david-and-goliath_starter_s17.mp3"
+     },
+     {
+      "text": "God helped him win.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e15-david-and-goliath_starter_s18.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-5.webp",
+   "alt": "King Saul gave David his armor, but it was too big.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_k4",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.883
+     ]
+    },
+    {
+     "actor": "saul_k4",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.605
+     ]
+    },
+    {
+     "actor": "armor_k4",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.634
+     ]
+    },
+    {
+     "actor": "stones_k4",
+     "pose": "idle",
+     "at": [
+      0.34,
+      0.82
+     ]
+    },
+    {
+     "actor": "staff_sling_k4",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.88
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "saul_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "armor_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "david_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "stones_k4",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "staff_sling_k4",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "saul_k4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "david_k4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "King Saul gave David his armor, but it was too big.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_starter_s19.mp3"
+     },
+     {
+      "text": "David took it off.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e15-david-and-goliath_starter_s20.mp3"
+     },
+     {
+      "text": "He took his stick and his sling and picked five smooth stones from a stream.",
+      "cues": [
+       "c5",
+       "c6",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_starter_s21.mp3"
+     },
+     {
+      "text": "Then he went to fight Goliath.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-6.webp",
+   "alt": "Goliath laughed at David.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_k5",
+     "pose": "idle",
+     "at": [
+      0.37,
+      0.96
+     ]
+    },
+    {
+     "actor": "goliath_k5",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "goliath_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "david_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "david_k5",
+     "to": [
+      0.37,
+      0.96
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "david_k5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Goliath laughed at David.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_starter_s23.mp3"
+     },
+     {
+      "text": "\"You are only a boy!\" he shouted.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_starter_s24.mp3"
+     },
+     {
+      "text": "But David said, \"You come with a spear and a sword. I come in the name of the Lord God. God will help me win today!\"",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "e15-david-and-goliath_starter_s25.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-7.webp",
+   "alt": "David ran at Goliath.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_k6",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.97
+     ]
+    },
+    {
+     "actor": "goliath_k6",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.97
+     ]
+    },
+    {
+     "actor": "soldiers_k6",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.366
+     ]
+    },
+    {
+     "actor": "helmet_k6",
+     "pose": "idle",
+     "at": [
+      0.92,
+      0.766
+     ]
+    },
+    {
+     "actor": "stone_k6",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.365
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "goliath_k6",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "stone_k6",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "goliath_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "stone_k6",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "goliath_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "david_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "david_k6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "David ran at Goliath.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_starter_s26.mp3"
+     },
+     {
+      "text": "He put a stone in his sling, swung it fast, and let it go!",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e15-david-and-goliath_starter_s27.mp3"
+     },
+     {
+      "text": "The stone hit Goliath on the head.",
+      "cues": [
+       "c4",
+       "c5"
+      ],
+      "audio": "e15-david-and-goliath_starter_s28.mp3"
+     },
+     {
+      "text": "Goliath fell down!",
+      "cues": [
+       "c6",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_starter_s29.mp3"
+     },
+     {
+      "text": "God's people shouted with joy.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_starter_s30.mp3"
+     },
+     {
+      "text": "God helped David win, because David trusted God.",
+      "cues": [
+       "c7",
+       "k3"
+      ],
+      "audio": "e15-david-and-goliath_starter_s31.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "David was the youngest son of Jesse.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_e1",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.815
+     ]
+    },
+    {
+     "actor": "lamb_e1",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.884
+     ]
+    },
+    {
+     "actor": "sheep1_e1",
+     "pose": "idle",
+     "at": [
+      0.57,
+      0.679
+     ]
+    },
+    {
+     "actor": "sheep2_e1",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.778
+     ]
+    },
+    {
+     "actor": "sheep3_e1",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.644
+     ]
+    },
+    {
+     "actor": "sheep4_e1",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.705
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "sheep1_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "sheep2_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "sheep3_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "sheep4_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "david_e1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "David was the youngest son of Jesse.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s01.mp3"
+     },
+     {
+      "text": "He took care of his father's sheep on the green hills.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s02.mp3"
+     },
+     {
+      "text": "He was only a boy, but he loved God with all his heart.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_middle1_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "One day, God sent Samuel to Jesse's house to choose a new king.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_e2",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.842
+     ]
+    },
+    {
+     "actor": "david_e2",
+     "pose": "idle",
+     "at": [
+      0.57,
+      0.97
+     ]
+    },
+    {
+     "actor": "jesse_e2",
+     "pose": "idle",
+     "at": [
+      0.67,
+      0.731
+     ]
+    },
+    {
+     "actor": "brother1_e2",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.778
+     ]
+    },
+    {
+     "actor": "brother2_e2",
+     "pose": "idle",
+     "at": [
+      0.89,
+      0.779
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "samuel_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "brother1_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "brother2_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "samuel_e2",
+     "source": "strong verb"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "david_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "samuel_e2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day, God sent Samuel to Jesse's house to choose a new king.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s04.mp3"
+     },
+     {
+      "text": "Samuel looked at David's tall, strong brothers, but God said, \"Do not look at how tall or strong he is. People look at what they can see, but I look at the heart.\"",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s05.mp3"
+     },
+     {
+      "text": "So Samuel called David in from the sheep and poured oil on his head.",
+      "cues": [
+       "c5",
+       "c6",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s06.mp3"
+     },
+     {
+      "text": "God had chosen him to be king one day.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Not long after that, a giant named Goliath came to fight God's people.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "goliath_e3",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.97
+     ]
+    },
+    {
+     "actor": "soldiers_e3",
+     "pose": "idle",
+     "at": [
+      0.14,
+      0.64
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "goliath_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "soldiers_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "soldiers_e3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Not long after that, a giant named Goliath came to fight God's people.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s08.mp3"
+     },
+     {
+      "text": "He was huge, almost three metres tall.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_middle1_s09.mp3"
+     },
+     {
+      "text": "Each day he shouted across the valley, \"Send a man to fight me!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s10.mp3"
+     },
+     {
+      "text": "All the soldiers were afraid.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s11.mp3"
+     },
+     {
+      "text": "No one wanted to fight him.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "One day, David came to the camp to bring food to his brothers.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_e4",
+     "pose": "idle",
+     "at": [
+      0.29,
+      0.855
+     ]
+    },
+    {
+     "actor": "brother1_e4",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.853
+     ]
+    },
+    {
+     "actor": "brother2_e4",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.862
+     ]
+    },
+    {
+     "actor": "basket_e4",
+     "pose": "idle",
+     "at": [
+      0.14,
+      0.956
+     ]
+    },
+    {
+     "actor": "lion_e4",
+     "pose": "idle",
+     "at": [
+      0.16,
+      0.192
+     ]
+    },
+    {
+     "actor": "bear_e4",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.26
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "brother1_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "brother2_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "brother1_e4",
+     "source": "strong verb"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "brother2_e4",
+     "source": "strong verb"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "david_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "enter",
+     "actor": "lion_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c8": {
+     "do": "enter",
+     "actor": "bear_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "brother1_e4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "david_e4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day, David came to the camp to bring food to his brothers.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s13.mp3"
+     },
+     {
+      "text": "He heard Goliath shouting and said, \"God will help me fight him!\"",
+      "cues": [],
+      "audio": "e15-david-and-goliath_middle1_s14.mp3"
+     },
+     {
+      "text": "His brothers laughed.",
+      "cues": [
+       "c4",
+       "c5"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s15.mp3"
+     },
+     {
+      "text": "\"You are only a boy!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s16.mp3"
+     },
+     {
+      "text": "But David said, \"God helped me fight a lion and a bear. He will help me fight this giant too.\"",
+      "cues": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "King Saul gave David his own armor, but it was far too big.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_e5",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.883
+     ]
+    },
+    {
+     "actor": "saul_e5",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.605
+     ]
+    },
+    {
+     "actor": "armor_e5",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.634
+     ]
+    },
+    {
+     "actor": "stones_e5",
+     "pose": "idle",
+     "at": [
+      0.34,
+      0.82
+     ]
+    },
+    {
+     "actor": "staff_sling_e5",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.88
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "saul_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "armor_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "david_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "stones_e5",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "staff_sling_e5",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "david_e5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "King Saul gave David his own armor, but it was far too big.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s18.mp3"
+     },
+     {
+      "text": "David took it off.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s19.mp3"
+     },
+     {
+      "text": "He took his stick and sling and five smooth stones from a stream.",
+      "cues": [
+       "c5",
+       "c6",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s20.mp3"
+     },
+     {
+      "text": "Then he walked out to meet Goliath.",
+      "cues": [],
+      "audio": "e15-david-and-goliath_middle1_s21.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Goliath laughed when he saw David.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_e6",
+     "pose": "idle",
+     "at": [
+      0.37,
+      0.96
+     ]
+    },
+    {
+     "actor": "goliath_e6",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_e6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "goliath_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "david_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "david_e6",
+     "to": [
+      0.37,
+      0.96
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "david_e6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Goliath laughed when he saw David.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s22.mp3"
+     },
+     {
+      "text": "\"You are only a boy!\" he shouted.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s23.mp3"
+     },
+     {
+      "text": "But David answered, \"You come with a spear and a sword. I come in the name of the Lord God. God will help me win today!\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k3"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s24.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "David ran toward Goliath.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "david_e7",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.97
+     ]
+    },
+    {
+     "actor": "goliath_e7",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.97
+     ]
+    },
+    {
+     "actor": "soldiers_e7",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.366
+     ]
+    },
+    {
+     "actor": "helmet_e7",
+     "pose": "idle",
+     "at": [
+      0.92,
+      0.766
+     ]
+    },
+    {
+     "actor": "stone_e7",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.365
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "david_e7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "goliath_e7",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "stone_e7",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "goliath_e7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "stone_e7",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "david_e7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "goliath_e7",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "David ran toward Goliath.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s25.mp3"
+     },
+     {
+      "text": "He put a stone in his sling, swung it fast, and let it go!",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s26.mp3"
+     },
+     {
+      "text": "The stone hit Goliath on the forehead, and the giant fell to the ground.",
+      "cues": [
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s27.mp3"
+     },
+     {
+      "text": "All God's people shouted with joy!",
+      "cues": [],
+      "audio": "e15-david-and-goliath_middle1_s28.mp3"
+     },
+     {
+      "text": "David won because he trusted God.",
+      "cues": [
+       "c6",
+       "k3"
+      ],
+      "audio": "e15-david-and-goliath_middle1_s29.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "How tall was Goliath?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Six feet",
+    "Over nine feet",
+    "Seven feet",
+    "Ten feet"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "What weapon did David use?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A sword",
+    "A spear",
+    "A sling and stone",
+    "A bow"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "Why did David win?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "He was stronger",
+    "He was faster",
+    "He trusted God",
+    "He had armor"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "How tall was Goliath?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Six feet",
+    "Over nine feet",
+    "Seven feet",
+    "Ten feet"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What weapon did David use?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A sword",
+    "A spear",
+    "A sling and stone",
+    "A bow"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e5",
+   "prompt": "Why did David win?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "He was stronger",
+    "He was faster",
+    "He trusted God",
+    "He had armor"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "1 Samuel 16-17",
+ "testament": "old"
+}

@@ -1,0 +1,1963 @@
+{
+ "id": "e06-joseph-and-the-coat-of-many-colors",
+ "title": "Joseph and the Coat of Many Colors",
+ "moral": "You can read this story in the Bible: Genesis 37; Genesis 39:1–6.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "jacob_k1": {
+   "name": "Jacob",
+   "kind": "character",
+   "size": 0.603,
+   "poses": {
+    "idle": "cut-1-jacob.webp"
+   }
+  },
+  "joseph_k1": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.334,
+   "poses": {
+    "idle": "cut-1-joseph.webp"
+   }
+  },
+  "coat_k1": {
+   "name": "Coat",
+   "kind": "prop",
+   "size": 0.276,
+   "poses": {
+    "idle": "cut-1-coat.webp"
+   }
+  },
+  "joseph_k2": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.431,
+   "poses": {
+    "idle": "cut-2-joseph.webp"
+   }
+  },
+  "sheep1_k2": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.099,
+   "poses": {
+    "idle": "cut-2-sheep1.webp"
+   }
+  },
+  "sheep2_k2": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.193,
+   "poses": {
+    "idle": "cut-2-sheep2.webp"
+   }
+  },
+  "brothers_k2": {
+   "name": "Brothers",
+   "kind": "character",
+   "size": 0.084,
+   "poses": {
+    "idle": "cut-2-brothers.webp"
+   }
+  },
+  "joseph_k3": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.284,
+   "poses": {
+    "idle": "cut-3-joseph.webp"
+   }
+  },
+  "sun_k3": {
+   "name": "Sun",
+   "kind": "prop",
+   "size": 0.171,
+   "poses": {
+    "idle": "cut-3-sun.webp"
+   }
+  },
+  "moon_k3": {
+   "name": "Moon",
+   "kind": "prop",
+   "size": 0.149,
+   "poses": {
+    "idle": "cut-3-moon.webp"
+   }
+  },
+  "stars_k3": {
+   "name": "Stars",
+   "kind": "prop",
+   "size": 0.245,
+   "poses": {
+    "idle": "cut-3-stars.webp"
+   }
+  },
+  "brothers_k3": {
+   "name": "Brothers",
+   "kind": "character",
+   "size": 0.276,
+   "poses": {
+    "idle": "cut-3-brothers.webp"
+   }
+  },
+  "brothers_k4": {
+   "name": "Brothers",
+   "kind": "character",
+   "size": 0.406,
+   "poses": {
+    "idle": "cut-4-brothers.webp"
+   }
+  },
+  "joseph_k4": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.294,
+   "poses": {
+    "idle": "cut-4-joseph.webp"
+   }
+  },
+  "coat_k4": {
+   "name": "Coat",
+   "kind": "prop",
+   "size": 0.13,
+   "poses": {
+    "idle": "cut-4-coat.webp"
+   }
+  },
+  "well_k4": {
+   "name": "Well",
+   "kind": "character",
+   "size": 0.195,
+   "poses": {
+    "idle": "cut-4-well.webp"
+   }
+  },
+  "camels_k4": {
+   "name": "Camels",
+   "kind": "character",
+   "size": 0.345,
+   "poses": {
+    "idle": "cut-4-camels.webp"
+   }
+  },
+  "jacob_k5": {
+   "name": "Jacob",
+   "kind": "character",
+   "size": 0.301,
+   "poses": {
+    "idle": "cut-5-jacob.webp"
+   }
+  },
+  "joseph_k5": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.557,
+   "poses": {
+    "idle": "cut-5-joseph.webp"
+   }
+  },
+  "jacob_e1": {
+   "name": "Jacob",
+   "kind": "character",
+   "size": 0.603,
+   "poses": {
+    "idle": "cut-1-jacob.webp"
+   }
+  },
+  "joseph_e1": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.334,
+   "poses": {
+    "idle": "cut-1-joseph.webp"
+   }
+  },
+  "coat_e1": {
+   "name": "Coat",
+   "kind": "prop",
+   "size": 0.276,
+   "poses": {
+    "idle": "cut-1-coat.webp"
+   }
+  },
+  "joseph_e2": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.284,
+   "poses": {
+    "idle": "cut-3-joseph.webp"
+   }
+  },
+  "sun_e2": {
+   "name": "Sun",
+   "kind": "prop",
+   "size": 0.171,
+   "poses": {
+    "idle": "cut-3-sun.webp"
+   }
+  },
+  "moon_e2": {
+   "name": "Moon",
+   "kind": "prop",
+   "size": 0.149,
+   "poses": {
+    "idle": "cut-3-moon.webp"
+   }
+  },
+  "stars_e2": {
+   "name": "Stars",
+   "kind": "prop",
+   "size": 0.245,
+   "poses": {
+    "idle": "cut-3-stars.webp"
+   }
+  },
+  "brothers_e2": {
+   "name": "Brothers",
+   "kind": "character",
+   "size": 0.276,
+   "poses": {
+    "idle": "cut-3-brothers.webp"
+   }
+  },
+  "brothers_e3": {
+   "name": "Brothers",
+   "kind": "character",
+   "size": 0.406,
+   "poses": {
+    "idle": "cut-4-brothers.webp"
+   }
+  },
+  "joseph_e3": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.294,
+   "poses": {
+    "idle": "cut-4-joseph.webp"
+   }
+  },
+  "coat_e3": {
+   "name": "Coat",
+   "kind": "prop",
+   "size": 0.13,
+   "poses": {
+    "idle": "cut-4-coat.webp"
+   }
+  },
+  "well_e3": {
+   "name": "Well",
+   "kind": "character",
+   "size": 0.195,
+   "poses": {
+    "idle": "cut-4-well.webp"
+   }
+  },
+  "camels_e3": {
+   "name": "Camels",
+   "kind": "character",
+   "size": 0.345,
+   "poses": {
+    "idle": "cut-4-camels.webp"
+   }
+  },
+  "jacob_e4": {
+   "name": "Jacob",
+   "kind": "character",
+   "size": 0.301,
+   "poses": {
+    "idle": "cut-5-jacob.webp"
+   }
+  },
+  "joseph_e4": {
+   "name": "Joseph",
+   "kind": "character",
+   "size": 0.557,
+   "poses": {
+    "idle": "cut-5-joseph.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Jacob had twelve sons.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jacob_k1",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.851
+     ]
+    },
+    {
+     "actor": "joseph_k1",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.747
+     ]
+    },
+    {
+     "actor": "coat_k1",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.858
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jacob_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "joseph_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jacob_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "joseph_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "joseph_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "coat_k1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c7": {
+     "do": "emphasise",
+     "actor": "coat_k1",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "joseph_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joseph_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jacob_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jacob had twelve sons.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s01.mp3"
+     },
+     {
+      "text": "Joseph was his son.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s02.mp3"
+     },
+     {
+      "text": "Jacob loved Joseph most of all.",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s03.mp3"
+     },
+     {
+      "text": "He gave Joseph a coat.",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s04.mp3"
+     },
+     {
+      "text": "It was a coat of many colors.",
+      "cues": [
+       "c7"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s05.mp3"
+     },
+     {
+      "text": "Red, blue, green, and gold.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s06.mp3"
+     },
+     {
+      "text": "Joseph was so glad!",
+      "cues": [
+       "c8"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Joseph took care of his father's sheep.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joseph_k2",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.716
+     ]
+    },
+    {
+     "actor": "sheep1_k2",
+     "pose": "idle",
+     "at": [
+      0.1,
+      0.669
+     ]
+    },
+    {
+     "actor": "sheep2_k2",
+     "pose": "idle",
+     "at": [
+      0.66,
+      0.716
+     ]
+    },
+    {
+     "actor": "brothers_k2",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.322
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "joseph_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "sheep1_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "sheep2_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "joseph_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "brothers_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "joseph_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Joseph took care of his father's sheep.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s08.mp3"
+     },
+     {
+      "text": "He was kind and good.",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s09.mp3"
+     },
+     {
+      "text": "His father trusted him.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s10.mp3"
+     },
+     {
+      "text": "He sent Joseph to his brothers with food.",
+      "cues": [
+       "c4",
+       "c5"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s11.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Joseph had a dream.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joseph_k3",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.922
+     ]
+    },
+    {
+     "actor": "sun_k3",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.266
+     ]
+    },
+    {
+     "actor": "moon_k3",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.274
+     ]
+    },
+    {
+     "actor": "stars_k3",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.523
+     ]
+    },
+    {
+     "actor": "brothers_k3",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.688
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "joseph_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "sun_k3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "moon_k3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "stars_k3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "joseph_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "brothers_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "brothers_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joseph_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Joseph had a dream.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s12.mp3"
+     },
+     {
+      "text": "In the dream, the sun, the moon, and the stars bowed down to him.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s13.mp3"
+     },
+     {
+      "text": "Joseph told his brothers about the dream.",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s14.mp3"
+     },
+     {
+      "text": "His brothers were not glad.",
+      "cues": [
+       "c7",
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s15.mp3"
+     },
+     {
+      "text": "They were angry.",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s16.mp3"
+     },
+     {
+      "text": "\"Why should we bow to you?\" they said.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "One day Joseph went to see his brothers.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "brothers_k4",
+     "pose": "idle",
+     "at": [
+      0.37,
+      0.803
+     ]
+    },
+    {
+     "actor": "joseph_k4",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.697
+     ]
+    },
+    {
+     "actor": "coat_k4",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.665
+     ]
+    },
+    {
+     "actor": "well_k4",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.777
+     ]
+    },
+    {
+     "actor": "camels_k4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.353
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "brothers_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "joseph_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "brothers_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "brothers_k4",
+     "to": [
+      0.37,
+      0.803
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "coat_k4",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "well_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "well_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "emphasise",
+     "actor": "joseph_k4",
+     "source": "strong verb"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "brothers_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "enter",
+     "actor": "camels_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c11": {
+     "do": "react",
+     "actor": "brothers_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c12": {
+     "do": "react",
+     "actor": "joseph_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c13": {
+     "do": "react",
+     "actor": "joseph_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "joseph_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One day Joseph went to see his brothers.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s18.mp3"
+     },
+     {
+      "text": "They were far away with the sheep.",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s19.mp3"
+     },
+     {
+      "text": "The brothers saw him come.",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s20.mp3"
+     },
+     {
+      "text": "They took his coat.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s21.mp3"
+     },
+     {
+      "text": "They threw him into a deep well.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s22.mp3"
+     },
+     {
+      "text": "The well was dry and dark.",
+      "cues": [
+       "c7"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s23.mp3"
+     },
+     {
+      "text": "Joseph cried for help.",
+      "cues": [
+       "c8",
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s24.mp3"
+     },
+     {
+      "text": "But his brothers ate their lunch.",
+      "cues": [
+       "c9"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s25.mp3"
+     },
+     {
+      "text": "They did not help him.",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s26.mp3"
+     },
+     {
+      "text": "Then men came with camels.",
+      "cues": [
+       "c10"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s27.mp3"
+     },
+     {
+      "text": "The brothers sold Joseph to them.",
+      "cues": [
+       "c11",
+       "c12"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s28.mp3"
+     },
+     {
+      "text": "The men took Joseph to Egypt.",
+      "cues": [
+       "c13",
+       "k3"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s29.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Back home, Jacob was very sad.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jacob_k5",
+     "pose": "idle",
+     "at": [
+      0.12,
+      0.831
+     ]
+    },
+    {
+     "actor": "joseph_k5",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.828
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jacob_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "joseph_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "joseph_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "joseph_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "joseph_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "joseph_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joseph_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jacob_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Back home, Jacob was very sad.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s30.mp3"
+     },
+     {
+      "text": "He thought Joseph was gone.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s31.mp3"
+     },
+     {
+      "text": "But God was with Joseph.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s32.mp3"
+     },
+     {
+      "text": "In Egypt, Joseph worked in a big house.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s33.mp3"
+     },
+     {
+      "text": "The man was Potiphar.",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s34.mp3"
+     },
+     {
+      "text": "God helped Joseph in all he did.",
+      "cues": [
+       "c5",
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s35.mp3"
+     },
+     {
+      "text": "God was with Joseph.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_starter_s36.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Jacob had twelve sons, and Joseph was one of them.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jacob_e1",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.851
+     ]
+    },
+    {
+     "actor": "joseph_e1",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.747
+     ]
+    },
+    {
+     "actor": "coat_e1",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.858
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jacob_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "joseph_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jacob_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "joseph_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "joseph_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "jacob_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "joseph_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "enter",
+     "actor": "coat_e1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "joseph_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "react",
+     "actor": "joseph_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joseph_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jacob_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Jacob had twelve sons, and Joseph was one of them.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s01.mp3"
+     },
+     {
+      "text": "Jacob loved Joseph most of all, because Joseph was the son of his old age.",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s02.mp3"
+     },
+     {
+      "text": "Joseph was seventeen years old.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s03.mp3"
+     },
+     {
+      "text": "He helped his older brothers look after the sheep.",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s04.mp3"
+     },
+     {
+      "text": "Sometimes he told his father when they did wrong things, and that made them hate him even more.",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s05.mp3"
+     },
+     {
+      "text": "So Jacob gave Joseph a beautiful coat of many colors — red, blue, green, and gold.",
+      "cues": [
+       "c6",
+       "c7",
+       "c8"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s06.mp3"
+     },
+     {
+      "text": "Joseph was so glad!",
+      "cues": [
+       "c9",
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s07.mp3"
+     },
+     {
+      "text": "But his brothers were jealous, because their father loved Joseph more than them.",
+      "cues": [
+       "c10"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-3.webp",
+   "alt": "Then Joseph had a dream.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joseph_e2",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.922
+     ]
+    },
+    {
+     "actor": "sun_e2",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.266
+     ]
+    },
+    {
+     "actor": "moon_e2",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.274
+     ]
+    },
+    {
+     "actor": "stars_e2",
+     "pose": "idle",
+     "at": [
+      0.6,
+      0.523
+     ]
+    },
+    {
+     "actor": "brothers_e2",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.688
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "joseph_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "sun_e2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "moon_e2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "stars_e2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "joseph_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "brothers_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "joseph_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "joseph_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Joseph had a dream.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s09.mp3"
+     },
+     {
+      "text": "In the dream, the sun, the moon, and eleven stars bowed down to him.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s10.mp3"
+     },
+     {
+      "text": "Joseph told his brothers about the dream, and they were angry.",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s11.mp3"
+     },
+     {
+      "text": "\"Why should we bow down to you?\" they said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s12.mp3"
+     },
+     {
+      "text": "\"Do you think you will be our king?\"",
+      "cues": [],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s13.mp3"
+     },
+     {
+      "text": "Their hearts grew hard against Joseph.",
+      "cues": [
+       "c7"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s14.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-4.webp",
+   "alt": "One day Jacob sent Joseph to see his brothers, who were far away with the sheep.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "brothers_e3",
+     "pose": "idle",
+     "at": [
+      0.37,
+      0.803
+     ]
+    },
+    {
+     "actor": "joseph_e3",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.697
+     ]
+    },
+    {
+     "actor": "coat_e3",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.665
+     ]
+    },
+    {
+     "actor": "well_e3",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.777
+     ]
+    },
+    {
+     "actor": "camels_e3",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.353
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "brothers_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "joseph_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "brothers_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "brothers_e3",
+     "to": [
+      0.37,
+      0.803
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "coat_e3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "well_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "enter",
+     "actor": "camels_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "brothers_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "joseph_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "react",
+     "actor": "joseph_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c11": {
+     "do": "react",
+     "actor": "joseph_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c12": {
+     "do": "react",
+     "actor": "joseph_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "brothers_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day Jacob sent Joseph to see his brothers, who were far away with the sheep.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s15.mp3"
+     },
+     {
+      "text": "When the brothers saw him coming, they took his beautiful coat.",
+      "cues": [
+       "c3",
+       "c4",
+       "c5"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s16.mp3"
+     },
+     {
+      "text": "They threw him into a deep, empty well.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s17.mp3"
+     },
+     {
+      "text": "Then some traders came by with camels, on their way to Egypt.",
+      "cues": [
+       "c7"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s18.mp3"
+     },
+     {
+      "text": "The brothers sold Joseph to them, and the traders took Joseph far away to Egypt.",
+      "cues": [
+       "c8",
+       "c9",
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s19.mp3"
+     },
+     {
+      "text": "The traders sold Joseph to Potiphar, the captain of Pharaoh's guard.",
+      "cues": [
+       "c10"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s20.mp3"
+     },
+     {
+      "text": "Joseph worked hard in Potiphar's house, and God blessed everything he did.",
+      "cues": [
+       "c11"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s21.mp3"
+     },
+     {
+      "text": "Potiphar saw this and put Joseph in charge of his whole house.",
+      "cues": [
+       "c12",
+       "k3"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-5.webp",
+   "alt": "Back home, Jacob was very sad, because he thought Joseph was gone forever.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jacob_e4",
+     "pose": "idle",
+     "at": [
+      0.12,
+      0.831
+     ]
+    },
+    {
+     "actor": "joseph_e4",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.828
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jacob_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "joseph_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "joseph_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "joseph_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "joseph_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "joseph_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "joseph_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Back home, Jacob was very sad, because he thought Joseph was gone forever.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s23.mp3"
+     },
+     {
+      "text": "But God was with Joseph.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s24.mp3"
+     },
+     {
+      "text": "In Egypt, Joseph worked in the house of a rich man named Potiphar.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s25.mp3"
+     },
+     {
+      "text": "God helped Joseph in all he did, and Potiphar saw that God was with him.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s26.mp3"
+     },
+     {
+      "text": "Joseph was a slave, but God was with him.",
+      "cues": [
+       "c6",
+       "k3"
+      ],
+      "audio": "e06-joseph-and-the-coat-of-many-colors_middle1_s27.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k1",
+   "prompt": "What special gift did Jacob give Joseph?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A horse",
+    "A colorful coat",
+    "A ring",
+    "A sword"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Where did Joseph end up?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Egypt",
+    "Israel",
+    "Babylon",
+    "Canaan"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did Joseph do when his brothers came for food?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Sent them away",
+    "Forgave them",
+    "Put them in jail",
+    "Made them slaves"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e1",
+   "prompt": "What special gift did Jacob give Joseph?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A horse",
+    "A colorful coat",
+    "A ring",
+    "A sword"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "Where did Joseph end up?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Egypt",
+    "Israel",
+    "Babylon",
+    "Canaan"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "What did Joseph do when his brothers came for food?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Sent them away",
+    "Forgave them",
+    "Put them in jail",
+    "Made them slaves"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Genesis 37; Genesis 39:1–6",
+ "testament": "old"
+}

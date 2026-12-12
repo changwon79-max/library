@@ -1,0 +1,2142 @@
+{
+ "id": "e14-samuel-is-called-by-god",
+ "title": "Samuel is Called by God",
+ "moral": "You can read this story in the Bible: 1 Samuel 1; 1 Samuel 2:11; 1 Samuel 3.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "hannah_k1": {
+   "name": "Hannah",
+   "kind": "character",
+   "size": 0.621,
+   "poses": {
+    "idle": "cut-1-hannah.webp"
+   }
+  },
+  "cradle_k1": {
+   "name": "Cradle",
+   "kind": "character",
+   "size": 0.378,
+   "poses": {
+    "idle": "cut-1-cradle.webp"
+   }
+  },
+  "hannah_k2": {
+   "name": "Hannah",
+   "kind": "character",
+   "size": 0.568,
+   "poses": {
+    "idle": "cut-2-hannah.webp"
+   }
+  },
+  "samuel_k2": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.493,
+   "poses": {
+    "idle": "cut-2-samuel.webp"
+   }
+  },
+  "eli_k2": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-2-eli.webp"
+   }
+  },
+  "samuel_k3": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.598,
+   "poses": {
+    "idle": "cut-3-samuel.webp"
+   }
+  },
+  "eli_k3": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.207,
+   "poses": {
+    "idle": "cut-3-eli.webp"
+   }
+  },
+  "lamp_k3": {
+   "name": "Lamp",
+   "kind": "prop",
+   "size": 0.123,
+   "poses": {
+    "idle": "cut-3-lamp.webp"
+   }
+  },
+  "samuel_k4": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.621,
+   "poses": {
+    "idle": "cut-4-samuel.webp"
+   }
+  },
+  "eli_k4": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.629,
+   "poses": {
+    "idle": "cut-4-eli.webp"
+   }
+  },
+  "eli_k5": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.452,
+   "poses": {
+    "idle": "cut-5-eli.webp"
+   }
+  },
+  "samuel_k5": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.649,
+   "poses": {
+    "idle": "cut-5-samuel.webp"
+   }
+  },
+  "samuel_k6": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.413,
+   "poses": {
+    "idle": "cut-6-samuel.webp"
+   }
+  },
+  "candle_k6": {
+   "name": "Candle",
+   "kind": "prop",
+   "size": 0.246,
+   "poses": {
+    "idle": "cut-6-candle.webp"
+   }
+  },
+  "hannah_e1": {
+   "name": "Hannah",
+   "kind": "character",
+   "size": 0.621,
+   "poses": {
+    "idle": "cut-1-hannah.webp"
+   }
+  },
+  "cradle_e1": {
+   "name": "Cradle",
+   "kind": "character",
+   "size": 0.378,
+   "poses": {
+    "idle": "cut-1-cradle.webp"
+   }
+  },
+  "hannah_e2": {
+   "name": "Hannah",
+   "kind": "character",
+   "size": 0.568,
+   "poses": {
+    "idle": "cut-2-hannah.webp"
+   }
+  },
+  "samuel_e2": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.493,
+   "poses": {
+    "idle": "cut-2-samuel.webp"
+   }
+  },
+  "eli_e2": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-2-eli.webp"
+   }
+  },
+  "samuel_e3": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.598,
+   "poses": {
+    "idle": "cut-3-samuel.webp"
+   }
+  },
+  "eli_e3": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.207,
+   "poses": {
+    "idle": "cut-3-eli.webp"
+   }
+  },
+  "lamp_e3": {
+   "name": "Lamp",
+   "kind": "prop",
+   "size": 0.123,
+   "poses": {
+    "idle": "cut-3-lamp.webp"
+   }
+  },
+  "samuel_e4": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.621,
+   "poses": {
+    "idle": "cut-4-samuel.webp"
+   }
+  },
+  "eli_e4": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.629,
+   "poses": {
+    "idle": "cut-4-eli.webp"
+   }
+  },
+  "eli_e5": {
+   "name": "Eli",
+   "kind": "character",
+   "size": 0.452,
+   "poses": {
+    "idle": "cut-5-eli.webp"
+   }
+  },
+  "samuel_e5": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.649,
+   "poses": {
+    "idle": "cut-5-samuel.webp"
+   }
+  },
+  "samuel_e6": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.413,
+   "poses": {
+    "idle": "cut-6-samuel.webp"
+   }
+  },
+  "candle_e6": {
+   "name": "Candle",
+   "kind": "prop",
+   "size": 0.246,
+   "poses": {
+    "idle": "cut-6-candle.webp"
+   }
+  },
+  "samuel_e7": {
+   "name": "Samuel",
+   "kind": "character",
+   "size": 0.347,
+   "poses": {
+    "idle": "cut-7-samuel.webp"
+   }
+  },
+  "crowd_left_e7": {
+   "name": "Crowd left",
+   "kind": "character",
+   "size": 0.254,
+   "poses": {
+    "idle": "cut-7-crowd-left.webp"
+   }
+  },
+  "crowd_right_e7": {
+   "name": "Crowd right",
+   "kind": "character",
+   "size": 0.236,
+   "poses": {
+    "idle": "cut-7-crowd-right.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Hannah was sad.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "hannah_k1",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.86
+     ]
+    },
+    {
+     "actor": "cradle_k1",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.919
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "hannah_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "cradle_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "hannah_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Hannah was sad.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s01.mp3"
+     },
+     {
+      "text": "She had no child.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s02.mp3"
+     },
+     {
+      "text": "She prayed, \"Please give me a son. I will give him back to You.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s03.mp3"
+     },
+     {
+      "text": "God heard her prayer.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s04.mp3"
+     },
+     {
+      "text": "He gave her a son.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s05.mp3"
+     },
+     {
+      "text": "His name was Samuel.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "When Samuel was still a little boy, Hannah took him to God's house.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "hannah_k2",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.844
+     ]
+    },
+    {
+     "actor": "samuel_k2",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.926
+     ]
+    },
+    {
+     "actor": "eli_k2",
+     "pose": "idle",
+     "at": [
+      0.73,
+      0.632
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "hannah_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "samuel_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "eli_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "hannah_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "samuel_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "eli_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "hannah_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "When Samuel was still a little boy, Hannah took him to God's house.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s07.mp3"
+     },
+     {
+      "text": "A priest named Eli lived there.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s08.mp3"
+     },
+     {
+      "text": "\"Here is my son,\" Hannah said.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s09.mp3"
+     },
+     {
+      "text": "\"He will serve God here.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s10.mp3"
+     },
+     {
+      "text": "So Samuel lived with Eli.",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s11.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "One night, Samuel lay in bed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_k3",
+     "pose": "idle",
+     "at": [
+      0.34,
+      0.749
+     ]
+    },
+    {
+     "actor": "eli_k3",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.603
+     ]
+    },
+    {
+     "actor": "lamp_k3",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.561
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "samuel_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "samuel_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "samuel_k3",
+     "to": [
+      0.34,
+      0.749
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "eli_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "eli_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "move",
+     "actor": "eli_k3",
+     "to": [
+      0.69,
+      0.603
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "samuel_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One night, Samuel lay in bed.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s12.mp3"
+     },
+     {
+      "text": "The house was dark and quiet.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s13.mp3"
+     },
+     {
+      "text": "Then he heard a voice.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s14.mp3"
+     },
+     {
+      "text": "\"Samuel! Samuel!\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s15.mp3"
+     },
+     {
+      "text": "Samuel got up and ran to Eli.",
+      "cues": [
+       "c3",
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s16.mp3"
+     },
+     {
+      "text": "\"Here I am,\" he said.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s17.mp3"
+     },
+     {
+      "text": "\"You called me.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s18.mp3"
+     },
+     {
+      "text": "But Eli said, \"I did not call you. Go back to bed.\"",
+      "cues": [
+       "c6",
+       "c7",
+       "k3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "The voice called again.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_k4",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.86
+     ]
+    },
+    {
+     "actor": "eli_k4",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.864
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "samuel_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "samuel_k4",
+     "to": [
+      0.38,
+      0.86
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "eli_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "eli_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "move",
+     "actor": "eli_k4",
+     "to": [
+      0.61,
+      0.864
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "eli_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The voice called again.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s20.mp3"
+     },
+     {
+      "text": "\"Samuel!\"",
+      "cues": [
+       "c1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s21.mp3"
+     },
+     {
+      "text": "Samuel ran to Eli again.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s22.mp3"
+     },
+     {
+      "text": "\"Here I am,\" he said.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s23.mp3"
+     },
+     {
+      "text": "Eli said, \"I did not call you. Go back to bed.\"",
+      "cues": [
+       "c5",
+       "c6",
+       "k3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s24.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "A third time, the voice called, \"Samuel!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "eli_k5",
+     "pose": "idle",
+     "at": [
+      0.39,
+      0.676
+     ]
+    },
+    {
+     "actor": "samuel_k5",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.874
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "eli_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "samuel_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "samuel_k5",
+     "to": [
+      0.71,
+      0.874
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "eli_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "eli_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "move",
+     "actor": "eli_k5",
+     "to": [
+      0.39,
+      0.676
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "eli_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "samuel_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A third time, the voice called, \"Samuel!\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s25.mp3"
+     },
+     {
+      "text": "Samuel ran to Eli again.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s26.mp3"
+     },
+     {
+      "text": "Then Eli knew.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s27.mp3"
+     },
+     {
+      "text": "It was God!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s28.mp3"
+     },
+     {
+      "text": "\"Son,\" Eli said, \"go back to bed. If you hear the voice again, say, 'Speak, Lord. I am listening.'\"",
+      "cues": [
+       "c6",
+       "c7"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s29.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Samuel went back to bed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_k6",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.706
+     ]
+    },
+    {
+     "actor": "candle_k6",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.763
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "samuel_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "samuel_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "samuel_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "samuel_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "samuel_k6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Samuel went back to bed.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s30.mp3"
+     },
+     {
+      "text": "God called again.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s31.mp3"
+     },
+     {
+      "text": "\"Samuel! Samuel!\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s32.mp3"
+     },
+     {
+      "text": "Samuel said, \"Speak, Lord. I am listening.\"",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s33.mp3"
+     },
+     {
+      "text": "God spoke to Samuel.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s34.mp3"
+     },
+     {
+      "text": "Samuel grew up, and God was with him.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e14-samuel-is-called-by-god_starter_s35.mp3"
+     },
+     {
+      "text": "He told God's words to all the people.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s36.mp3"
+     },
+     {
+      "text": "He became God's prophet.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_starter_s37.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, a woman named Hannah was very sad.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "hannah_e1",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.86
+     ]
+    },
+    {
+     "actor": "cradle_e1",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.919
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "hannah_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "cradle_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "hannah_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Long ago, a woman named Hannah was very sad.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s01.mp3"
+     },
+     {
+      "text": "She had no child, and she wanted a son.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s02.mp3"
+     },
+     {
+      "text": "So she prayed to God.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s03.mp3"
+     },
+     {
+      "text": "\"Lord, please give me a son,\" she said.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s04.mp3"
+     },
+     {
+      "text": "\"If You do, I will give him back to You. He will serve You all his life.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s05.mp3"
+     },
+     {
+      "text": "God heard Hannah's prayer, and He gave her a son.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s06.mp3"
+     },
+     {
+      "text": "She named him Samuel, which means \"God heard.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "When Samuel was still a little boy, Hannah took him to God's house at Shiloh.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "hannah_e2",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.844
+     ]
+    },
+    {
+     "actor": "samuel_e2",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.926
+     ]
+    },
+    {
+     "actor": "eli_e2",
+     "pose": "idle",
+     "at": [
+      0.73,
+      0.632
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "hannah_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "samuel_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "eli_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "hannah_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "samuel_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "eli_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "hannah_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "When Samuel was still a little boy, Hannah took him to God's house at Shiloh.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s08.mp3"
+     },
+     {
+      "text": "An old priest named Eli lived there.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s09.mp3"
+     },
+     {
+      "text": "\"Here is my son,\" Hannah said.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s10.mp3"
+     },
+     {
+      "text": "\"I promised him to the Lord. He will serve God here.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s11.mp3"
+     },
+     {
+      "text": "So Samuel stayed with Eli and helped him in God's house.",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "One night, Samuel lay in bed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_e3",
+     "pose": "idle",
+     "at": [
+      0.43,
+      0.749
+     ]
+    },
+    {
+     "actor": "eli_e3",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.603
+     ]
+    },
+    {
+     "actor": "lamp_e3",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.561
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "samuel_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "samuel_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "samuel_e3",
+     "to": [
+      0.34,
+      0.749
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "eli_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "eli_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "move",
+     "actor": "eli_e3",
+     "to": [
+      0.69,
+      0.603
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "samuel_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "move",
+     "actor": "samuel_e3",
+     "to": [
+      0.43,
+      0.749
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "samuel_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One night, Samuel lay in bed.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s13.mp3"
+     },
+     {
+      "text": "The house was dark and quiet.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s14.mp3"
+     },
+     {
+      "text": "Then he heard a voice call, \"Samuel! Samuel!\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s15.mp3"
+     },
+     {
+      "text": "Samuel jumped up and ran to Eli.",
+      "cues": [
+       "c3",
+       "c4",
+       "c5"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s16.mp3"
+     },
+     {
+      "text": "\"Here I am,\" he said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s17.mp3"
+     },
+     {
+      "text": "\"You called me.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s18.mp3"
+     },
+     {
+      "text": "But Eli said, \"I did not call you. Go back to bed.\"",
+      "cues": [
+       "c6",
+       "c7"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s19.mp3"
+     },
+     {
+      "text": "So Samuel went back to bed.",
+      "cues": [
+       "c8",
+       "c9",
+       "k3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s20.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Again the voice called, \"Samuel!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_e4",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.86
+     ]
+    },
+    {
+     "actor": "eli_e4",
+     "pose": "idle",
+     "at": [
+      0.61,
+      0.864
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "samuel_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "samuel_e4",
+     "to": [
+      0.38,
+      0.86
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "eli_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "eli_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "move",
+     "actor": "eli_e4",
+     "to": [
+      0.61,
+      0.864
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "eli_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Again the voice called, \"Samuel!\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s21.mp3"
+     },
+     {
+      "text": "Again Samuel ran to Eli.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s22.mp3"
+     },
+     {
+      "text": "\"Here I am,\" he said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s23.mp3"
+     },
+     {
+      "text": "\"You called me.\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s24.mp3"
+     },
+     {
+      "text": "Eli said, \"I did not call you, my son. Go back to bed.\"",
+      "cues": [
+       "c5",
+       "c6",
+       "k3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s25.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "A third time, the voice called, \"Samuel!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "eli_e5",
+     "pose": "idle",
+     "at": [
+      0.39,
+      0.676
+     ]
+    },
+    {
+     "actor": "samuel_e5",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.874
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "eli_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "samuel_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "samuel_e5",
+     "to": [
+      0.71,
+      0.874
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "eli_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "eli_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "move",
+     "actor": "eli_e5",
+     "to": [
+      0.39,
+      0.676
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "eli_e5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "samuel_e5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "A third time, the voice called, \"Samuel!\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s26.mp3"
+     },
+     {
+      "text": "Samuel ran to Eli once more.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s27.mp3"
+     },
+     {
+      "text": "Then Eli understood.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s28.mp3"
+     },
+     {
+      "text": "It was God who was calling the boy!",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s29.mp3"
+     },
+     {
+      "text": "\"Go back to bed,\" Eli said.",
+      "cues": [
+       "c6",
+       "c7",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s30.mp3"
+     },
+     {
+      "text": "\"If you hear the voice again, say, 'Speak, Lord. I am listening.'\"",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s31.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Samuel went back to bed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_e6",
+     "pose": "idle",
+     "at": [
+      0.7,
+      0.706
+     ]
+    },
+    {
+     "actor": "candle_e6",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.763
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "samuel_e6",
+     "source": "strong verb"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "samuel_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "samuel_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "samuel_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "samuel_e6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Samuel went back to bed.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s32.mp3"
+     },
+     {
+      "text": "Then God called again, \"Samuel! Samuel!\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s33.mp3"
+     },
+     {
+      "text": "And Samuel said, \"Speak, Lord. I am listening.\"",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s34.mp3"
+     },
+     {
+      "text": "God spoke to Samuel.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s35.mp3"
+     },
+     {
+      "text": "Samuel listened well, and he told Eli everything God had said.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s36.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "Samuel grew up, and God was with him.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "samuel_e7",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.494
+     ]
+    },
+    {
+     "actor": "crowd_left_e7",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.847
+     ]
+    },
+    {
+     "actor": "crowd_right_e7",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.838
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "samuel_e7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "samuel_e7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "samuel_e7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "samuel_e7",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Samuel grew up, and God was with him.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s37.mp3"
+     },
+     {
+      "text": "Everything he said came true.",
+      "cues": [],
+      "audio": "e14-samuel-is-called-by-god_middle1_s38.mp3"
+     },
+     {
+      "text": "All the people knew Samuel was God's prophet.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s39.mp3"
+     },
+     {
+      "text": "God spoke to Samuel many times after that, and Samuel always listened.",
+      "cues": [
+       "c3",
+       "k3"
+      ],
+      "audio": "e14-samuel-is-called-by-god_middle1_s40.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Where did Samuel live?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "At home",
+    "At the temple",
+    "In a palace",
+    "In a tent"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "How many times did God call Samuel?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did Eli tell Samuel to say?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Here I am",
+    "Speak, Lord, your servant is listening",
+    "Who is this?",
+    "Go away"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "Where did Samuel live?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "At home",
+    "At the temple",
+    "In a palace",
+    "In a tent"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "How many times did God call Samuel?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e5",
+   "prompt": "What did Eli tell Samuel to say?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Here I am",
+    "Speak, Lord, your servant is listening",
+    "Who is this?",
+    "Go away"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "1 Samuel 1; 1 Samuel 2:11; 1 Samuel 3",
+ "testament": "old"
+}
