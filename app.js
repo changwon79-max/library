@@ -517,6 +517,14 @@
   // and e-books added in a later app version also reach devices that were set up earlier.
   async function ensureBuiltins() {
     const now = new Date().toISOString();
+    // One-time clean-up: the temporary sample books (6 e-books, 10 paper books) are gone from the app.
+    const cleaned = await DB.get("meta", "sampleBooksRemoved");
+    if (!cleaned) {
+      const gone = ["eb-001", "eb-002", "eb-003", "eb-004", "eb-005", "eb-006"];
+      for (let i = 1; i <= 10; i++) gone.push("ACS-" + String(i).padStart(4, "0"));
+      for (const id of gone) { await DB.del("books", id); await DB.del("quizzes", id); }
+      await DB.put("meta", { key: "sampleBooksRemoved", value: true, at: now });
+    }
     const haveBooks = new Set((await DB.all("books")).map(function (b) { return b.id; }));
     await DB.bulkPut("books", A.EBOOKS.filter(function (e) { return !haveBooks.has(e.id); }).map(function (e) {
       return { id: e.id, title: e.title, author: e.author, category: e.level, copies: 0, type: "ebook", addedAt: now };
