@@ -1,0 +1,198 @@
+{
+ "story": {
+  "id": "gods-people-share",
+  "title": "God's People Share",
+  "moral": "God's people share and care.",
+  "interactionLevel": 2,
+  "actors": [
+   "barnabas",
+   "believer",
+   "neighbour",
+   "apostle"
+  ],
+  "targetWords": {
+   "starter": [
+    "shared",
+    "food",
+    "money",
+    "praised"
+   ],
+   "easy": [
+    "shared",
+    "money",
+    "food",
+    "homes",
+    "happy",
+    "thankful"
+   ],
+   "middle1": [
+    "together",
+    "shared",
+    "field",
+    "money",
+    "food",
+    "homes",
+    "happy",
+    "praised"
+   ],
+   "middle2": [
+    "together",
+    "shared",
+    "belongings",
+    "field",
+    "Barnabas",
+    "money",
+    "need",
+    "neighbour",
+    "thankful",
+    "praised"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "God's people meet together and pray.",
+    "sentences": {
+     "starter": [
+      "God's people met together.",
+      "They prayed every day."
+     ],
+     "easy": [
+      "God's people met together every day.",
+      "They listened, prayed and ate together."
+     ],
+     "middle1": [
+      "The new believers met together every day.",
+      "They listened to the apostles teach about Jesus.",
+      "They prayed together like one big family."
+     ],
+     "middle2": [
+      "The new believers in Jerusalem met together every day.",
+      "They listened to the apostles and learned more about Jesus.",
+      "They prayed together and cared for one another."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "Believers share everything with each other.",
+    "sentences": {
+     "starter": [
+      "They shared everything.",
+      "No one was alone."
+     ],
+     "easy": [
+      "They shared everything they had.",
+      "No one kept things only for themselves."
+     ],
+     "middle1": [
+      "They shared everything with one another.",
+      "No one said, 'This is only mine.'",
+      "They treated each other like family."
+     ],
+     "middle2": [
+      "All the believers were together and shared everything they had together.",
+      "No one claimed their belongings were only for themselves.",
+      "They loved one another like one big happy family."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "People sell things and give money to help others.",
+    "sentences": {
+     "starter": [
+      "Some sold their fields.",
+      "They gave money away."
+     ],
+     "easy": [
+      "Some people sold fields and houses.",
+      "They gave the money to help others."
+     ],
+     "middle1": [
+      "Some believers sold their fields and houses.",
+      "They brought the money to the apostles.",
+      "The apostles gave it to anyone in need."
+     ],
+     "middle2": [
+      "From time to time, believers sold a field or a house.",
+      "They brought the money and gave it to the apostles.",
+      "Then it was shared with anyone who was really in need."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "Barnabas sells his field and brings the money.",
+    "sentences": {
+     "starter": [
+      "Barnabas sold his field.",
+      "He gave all the money."
+     ],
+     "easy": [
+      "Barnabas sold a field he owned.",
+      "He brought the money to help everyone."
+     ],
+     "middle1": [
+      "One believer was called Barnabas.",
+      "He sold a field that he owned.",
+      "He brought all the money to the apostles."
+     ],
+     "middle2": [
+      "One kind believer was Joseph, whom the apostles called Barnabas.",
+      "Barnabas sold a field that belonged to him.",
+      "He brought the money and laid it all before the apostles."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "Families eat together in their homes with joy.",
+    "sentences": {
+     "starter": [
+      "They ate food happily.",
+      "They praised God."
+     ],
+     "easy": [
+      "They ate food together in their homes.",
+      "Their hearts were happy and thankful."
+     ],
+     "middle1": [
+      "Every day, they ate together in their homes.",
+      "They shared their food with happy hearts.",
+      "They praised and thanked God together."
+     ],
+     "middle2": [
+      "They broke bread together in their homes every single day.",
+      "They ate their food with happy and thankful hearts.",
+      "They praised God and enjoyed being together."
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "No one is in need, and more people join.",
+    "sentences": {
+     "starter": [
+      "No one was hungry.",
+      "Everyone was cared for."
+     ],
+     "easy": [
+      "No one among them was in need.",
+      "God added more people every day."
+     ],
+     "middle1": [
+      "Because they shared, no one was in need.",
+      "Every widow and neighbour was cared for.",
+      "God added more people to them daily."
+     ],
+     "middle2": [
+      "Because God's people shared, there was no needy person among them.",
+      "Every widow and neighbour was looked after with love.",
+      "And every day, God added more happy people to their growing family."
+     ]
+    }
+   }
+  ]
+ }
+}

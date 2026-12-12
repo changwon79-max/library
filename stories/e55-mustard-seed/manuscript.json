@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "mustard-seed",
+    "title": "The Mustard Seed",
+    "moral": "Small faith can grow big with God.",
+    "interactionLevel": 2,
+    "actors": [
+      "jesus",
+      "man",
+      "bird"
+    ],
+    "targetWords": {
+      "starter": [
+        "Jesus",
+        "seed",
+        "plant",
+        "faith"
+      ],
+      "easy": [
+        "Jesus",
+        "kingdom",
+        "seed",
+        "man",
+        "plant",
+        "faith"
+      ],
+      "middle1": [
+        "kingdom",
+        "mustard",
+        "seed",
+        "smallest",
+        "planted",
+        "sprout",
+        "branches",
+        "faith"
+      ],
+      "middle2": [
+        "kingdom",
+        "mustard",
+        "seed",
+        "smallest",
+        "garden",
+        "sprout",
+        "branches",
+        "birds",
+        "faith",
+        "grow"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "An open place where Jesus teaches.",
+        "sentences": {
+          "starter": [
+            "Jesus told a story.",
+            "It was about a seed."
+          ],
+          "easy": [
+            "Jesus told a story about God's kingdom.",
+            "'It is like a tiny seed,' he said."
+          ],
+          "middle1": [
+            "Jesus told his friends about God's kingdom.",
+            "'It is like a mustard seed,' he said.",
+            "'It is the smallest of all seeds.'"
+          ],
+          "middle2": [
+            "Jesus told his friends a story about the kingdom of God.",
+            "'It is like a tiny mustard seed,' he said to them.",
+            "'Though it is the smallest seed, something wonderful will happen.'"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Soft soil in a garden.",
+        "sentences": {
+          "starter": [
+            "A man planted it.",
+            "He waited and watched."
+          ],
+          "easy": [
+            "A man planted the tiny seed.",
+            "He watered it and waited very patiently."
+          ],
+          "middle1": [
+            "A man took the seed and planted it.",
+            "He covered it gently with soft soil.",
+            "Then he watered it and waited patiently."
+          ],
+          "middle2": [
+            "A man took the tiny seed and planted it in his garden.",
+            "He covered it gently with soil and gave it water.",
+            "Then he waited patiently, trusting God to make it grow."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A garden bed in warm sunshine.",
+        "sentences": {
+          "starter": [
+            "A sprout came up.",
+            "It grew bigger daily."
+          ],
+          "easy": [
+            "Soon a small green sprout appeared.",
+            "It grew taller every single day."
+          ],
+          "middle1": [
+            "Soon a tiny green sprout pushed up.",
+            "Leaves opened in the warm sunshine.",
+            "The little plant grew taller every day."
+          ],
+          "middle2": [
+            "Soon a tiny green sprout pushed through the soft, dark soil.",
+            "Its leaves opened wide to catch the warm sunshine and rain.",
+            "Day by day, the little plant grew taller and stronger."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A garden with a very big plant.",
+        "sentences": {
+          "starter": [
+            "It became very big.",
+            "Its branches spread wide."
+          ],
+          "easy": [
+            "It grew into a big plant.",
+            "Its branches spread out very wide."
+          ],
+          "middle1": [
+            "It grew bigger than all the garden plants.",
+            "Its branches spread wide like a tree.",
+            "People were amazed at its size."
+          ],
+          "middle2": [
+            "It grew and grew, bigger than all the other garden plants.",
+            "Its branches spread wide, almost like a small tree in the garden.",
+            "Everyone who saw it was amazed at how big it became."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Wide branches with shade underneath.",
+        "sentences": {
+          "starter": [
+            "Birds came to rest.",
+            "They nested in the branches."
+          ],
+          "easy": [
+            "Birds came and rested in its branches.",
+            "They built nests in its cool shade."
+          ],
+          "middle1": [
+            "Birds came and rested in its branches.",
+            "They built their nests in the shade.",
+            "The big plant gave them a home."
+          ],
+          "middle2": [
+            "Birds of the air came and rested in its wide branches.",
+            "They built their nests safely in the cool, green shade.",
+            "The plant that began so small now gave them a home."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "An open place where Jesus teaches.",
+        "sentences": {
+          "starter": [
+            "Small faith grows big.",
+            "Trust God every day."
+          ],
+          "easy": [
+            "Small faith can grow very big indeed.",
+            "Trust God and keep growing every day."
+          ],
+          "middle1": [
+            "'Small beginnings can grow big,' said Jesus.",
+            "'Trust God, and your faith will grow.'",
+            "Like the seed, keep growing every day."
+          ],
+          "middle2": [
+            "'Do not despise small beginnings,' Jesus said with a smile.",
+            "'Trust God, and your small faith will grow strong and big.'",
+            "Like the mustard seed, God's kingdom grows in wonderful ways."
+          ]
+        }
+      }
+    ]
+  }
+}

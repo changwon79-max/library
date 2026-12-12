@@ -1,0 +1,198 @@
+{
+  "story": {
+    "id": "deborah-the-judge",
+    "title": "Deborah the Judge",
+    "moral": "God gives wisdom to those who listen.",
+    "interactionLevel": 2,
+    "actors": [
+      "deborah",
+      "barak",
+      "crowd",
+      "soldiers"
+    ],
+    "targetWords": {
+      "starter": [
+        "judge",
+        "palm",
+        "victory",
+        "song"
+      ],
+      "easy": [
+        "judge",
+        "palm",
+        "army",
+        "river",
+        "song",
+        "peace"
+      ],
+      "middle1": [
+        "suffering",
+        "chariots",
+        "prophet",
+        "judge",
+        "palm",
+        "victory",
+        "river",
+        "peace"
+      ],
+      "middle2": [
+        "chariots",
+        "prophet",
+        "wisdom",
+        "palm",
+        "victory",
+        "mountain",
+        "river",
+        "flooded",
+        "song",
+        "peace"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A village under dry hills.",
+        "sentences": {
+          "starter": [
+            "God's people were very sad.",
+            "A cruel king ruled them."
+          ],
+          "easy": [
+            "God's people were sad under a cruel king.",
+            "His strong army frightened them for many years."
+          ],
+          "middle1": [
+            "God's people were suffering under a cruel king.",
+            "His general, Sisera, had many iron chariots.",
+            "The people cried to God for help."
+          ],
+          "middle2": [
+            "For many years, God's people suffered under a cruel king.",
+            "His army commander Sisera frightened them with many iron chariots.",
+            "At last, the people cried out to God for help."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A tall palm tree in open land.",
+        "sentences": {
+          "starter": [
+            "Deborah was a wise judge.",
+            "She sat under a palm tree."
+          ],
+          "easy": [
+            "Deborah was a wise judge of God's people.",
+            "She sat under a palm tree and listened."
+          ],
+          "middle1": [
+            "Deborah was a prophet and a judge in Israel.",
+            "She sat under a palm tree each day.",
+            "People came to her, and she gave wise answers."
+          ],
+          "middle2": [
+            "Deborah was a prophet who judged God's people with great wisdom.",
+            "Every day she sat under a tall palm tree.",
+            "People travelled to her, and she helped them decide fairly."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A tall palm tree in open land.",
+        "sentences": {
+          "starter": [
+            "Deborah called Barak to come.",
+            "'God will help you win.'"
+          ],
+          "easy": [
+            "Deborah sent for Barak, a brave leader.",
+            "'God will help you defeat Sisera's army.'"
+          ],
+          "middle1": [
+            "Deborah sent for Barak and spoke God's message.",
+            "'Take ten thousand men to Mount Tabor,' she said.",
+            "'God will give Sisera's army into your hands.'"
+          ],
+          "middle2": [
+            "One day Deborah sent for Barak and gave him God's message.",
+            "'Take ten thousand men and go to Mount Tabor,' she said.",
+            "'God will draw out Sisera's army and give you victory.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A mountain top above a wide valley.",
+        "sentences": {
+          "starter": [
+            "Barak said, 'Please come too.'",
+            "Deborah went with him gladly."
+          ],
+          "easy": [
+            "Barak said, 'I will go if you come.'",
+            "So Deborah went with Barak and his army."
+          ],
+          "middle1": [
+            "Barak answered, 'I will go if you go with me.'",
+            "Deborah said, 'I will gladly go with you.'",
+            "Together they gathered the army on the mountain."
+          ],
+          "middle2": [
+            "Barak answered, 'If you go with me, I will go.'",
+            "Deborah smiled and said, 'I will certainly go with you.'",
+            "Together they gathered ten thousand men on the mountain top."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "A river valley below the mountain.",
+        "sentences": {
+          "starter": [
+            "Deborah cried, 'Go now, Barak!'",
+            "God gave them the victory."
+          ],
+          "easy": [
+            "Deborah cried, 'Go! God goes before you!'",
+            "Rain fell, and the river swept the chariots away."
+          ],
+          "middle1": [
+            "Deborah cried, 'Go now! God goes before you!'",
+            "Barak and his men rushed down the mountain.",
+            "Rain flooded the river, and the chariots were stuck."
+          ],
+          "middle2": [
+            "Deborah cried, 'Go now, Barak! The Lord goes before you!'",
+            "Barak led his men rushing down the mountain side.",
+            "Heavy rain flooded the river, and Sisera's chariots were stuck fast."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A village under dry hills.",
+        "sentences": {
+          "starter": [
+            "Deborah sang a happy song.",
+            "The land had peace again."
+          ],
+          "easy": [
+            "Deborah and Barak sang a song to God.",
+            "God's people lived in peace for many years."
+          ],
+          "middle1": [
+            "Deborah and Barak sang a joyful song to God.",
+            "'Praise God, who rescued his people!' they sang.",
+            "Then the land enjoyed peace for many years."
+          ],
+          "middle2": [
+            "After the victory, Deborah and Barak sang a song to God.",
+            "They praised God for rescuing his people from their enemies.",
+            "Then God's people lived in peace for forty happy years."
+          ]
+        }
+      }
+    ]
+  }
+}

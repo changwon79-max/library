@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "through-the-red-sea",
+    "title": "Through the Red Sea",
+    "moral": "God makes a way when there is no way.",
+    "interactionLevel": 2,
+    "actors": [
+      "moses",
+      "crowd",
+      "soldiers"
+    ],
+    "targetWords": {
+      "starter": [
+        "sea",
+        "staff",
+        "afraid",
+        "sing"
+      ],
+      "easy": [
+        "sea",
+        "staff",
+        "afraid",
+        "trapped",
+        "wind",
+        "sing"
+      ],
+      "middle1": [
+        "sea",
+        "soldiers",
+        "trapped",
+        "afraid",
+        "staff",
+        "wind",
+        "dry",
+        "rescue"
+      ],
+      "middle2": [
+        "Pharaoh",
+        "chariots",
+        "trapped",
+        "staff",
+        "wind",
+        "divided",
+        "dry",
+        "cloud",
+        "rescue",
+        "joy"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "God's people walk on a desert road.",
+        "sentences": {
+          "starter": [
+            "God's people left Egypt happily.",
+            "They walked towards the sea."
+          ],
+          "easy": [
+            "God's people left Egypt with songs and joy.",
+            "God led them towards the wide Red Sea."
+          ],
+          "middle1": [
+            "At last, God's people were free from Egypt.",
+            "They walked happily towards the wide Red Sea.",
+            "God himself was leading them on their journey."
+          ],
+          "middle2": [
+            "At last Pharaoh let God's people go free from Egypt.",
+            "Families walked together with their animals and all they owned.",
+            "God led them with a tall cloud towards the Red Sea."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The sea shore with desert behind.",
+        "sentences": {
+          "starter": [
+            "Pharaoh chased them with soldiers.",
+            "The sea was in front."
+          ],
+          "easy": [
+            "But Pharaoh changed his mind and chased them.",
+            "The sea was in front, and they were trapped."
+          ],
+          "middle1": [
+            "But Pharaoh changed his mind and sent his soldiers.",
+            "Chariots rushed after God's people across the desert.",
+            "The sea was in front, and there was no escape."
+          ],
+          "middle2": [
+            "Soon Pharaoh changed his mind and wanted his slaves back.",
+            "His soldiers and chariots rushed after God's people in the desert.",
+            "The wide sea lay in front of them, and they felt trapped."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The sea shore with desert behind.",
+        "sentences": {
+          "starter": [
+            "The people cried, 'We are trapped!'",
+            "Moses said, 'Do not be afraid.'"
+          ],
+          "easy": [
+            "The people cried out because they were afraid.",
+            "Moses said, 'Stand firm. God will help us.'"
+          ],
+          "middle1": [
+            "The people cried, 'Moses, we are trapped here!'",
+            "Moses answered, 'Do not be afraid, my friends.'",
+            "'Stand firm, and see how God will rescue us.'"
+          ],
+          "middle2": [
+            "The frightened people cried, 'Moses, why did you bring us here?'",
+            "Moses answered calmly, 'Do not be afraid. Stand firm today.'",
+            "'God himself will fight for you and rescue his people.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The sea shore with desert behind.",
+        "sentences": {
+          "starter": [
+            "Moses lifted his staff high.",
+            "God opened the sea wide."
+          ],
+          "easy": [
+            "Moses stretched his staff over the sea.",
+            "God sent a wind and opened the water."
+          ],
+          "middle1": [
+            "God told Moses to stretch out his staff.",
+            "A strong wind blew over the sea all night.",
+            "The water divided, and dry ground appeared below."
+          ],
+          "middle2": [
+            "God told Moses, 'Stretch out your staff over the sea.'",
+            "All night a strong east wind pushed the water back.",
+            "The sea divided, leaving a dry path with walls of water."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "A dry path between tall walls of water.",
+        "sentences": {
+          "starter": [
+            "The people walked through safely.",
+            "Walls of water stood beside them."
+          ],
+          "easy": [
+            "God's people walked through on dry ground.",
+            "Tall walls of water stood on both sides."
+          ],
+          "middle1": [
+            "God's people walked through the sea on dry ground.",
+            "Walls of water stood tall on both sides.",
+            "Even the children and animals crossed safely over."
+          ],
+          "middle2": [
+            "Then God's people walked through the middle of the sea.",
+            "The ground under their feet was completely dry and firm.",
+            "Walls of water stood on their right and on their left."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The far shore of the sea at sunrise.",
+        "sentences": {
+          "starter": [
+            "The water came back again.",
+            "God's people sang with joy."
+          ],
+          "easy": [
+            "The water returned, and Pharaoh could not follow.",
+            "God's people sang and thanked God happily."
+          ],
+          "middle1": [
+            "When everyone was safe, the water returned again.",
+            "Pharaoh's army could not follow God's people any more.",
+            "Then Moses and the people sang songs to God."
+          ],
+          "middle2": [
+            "When the last person was safe, Moses stretched out his staff.",
+            "The water rushed back, and Pharaoh's army could not follow them.",
+            "God's people sang with joy because God had rescued them all."
+          ]
+        }
+      }
+    ]
+  }
+}

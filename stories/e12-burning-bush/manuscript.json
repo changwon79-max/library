@@ -1,0 +1,196 @@
+{
+  "story": {
+    "id": "burning-bush",
+    "title": "Moses and the Burning Bush",
+    "moral": "God hears his people and sends help.",
+    "interactionLevel": 2,
+    "actors": [
+      "moses",
+      "sheep"
+    ],
+    "targetWords": {
+      "starter": [
+        "bush",
+        "fire",
+        "sheep",
+        "sandals"
+      ],
+      "easy": [
+        "bush",
+        "fire",
+        "holy",
+        "sandals",
+        "desert",
+        "sheep"
+      ],
+      "middle1": [
+        "bush",
+        "holy",
+        "sandals",
+        "desert",
+        "Egypt",
+        "Pharaoh",
+        "rescue",
+        "afraid"
+      ],
+      "middle2": [
+        "desert",
+        "bush",
+        "flames",
+        "holy",
+        "sandals",
+        "suffering",
+        "rescue",
+        "Pharaoh",
+        "promise",
+        "afraid"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Moses watches sheep in the quiet desert.",
+        "sentences": {
+          "starter": [
+            "Moses watched his sheep.",
+            "He walked near God's mountain."
+          ],
+          "easy": [
+            "Moses was a shepherd in the quiet desert.",
+            "One day he led his sheep near a mountain."
+          ],
+          "middle1": [
+            "Moses lived in the desert and cared for sheep.",
+            "One day he led the flock near God's mountain.",
+            "Everything was quiet under the hot desert sun."
+          ],
+          "middle2": [
+            "Moses had lived in the desert for many years, caring for sheep.",
+            "One day he led his flock to the far side of the desert.",
+            "He came to the mountain of God, where the ground was rocky and quiet."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A bush burns with bright fire.",
+        "sentences": {
+          "starter": [
+            "Moses saw a bush on fire.",
+            "The bush did not burn up."
+          ],
+          "easy": [
+            "Suddenly Moses saw a bush full of fire.",
+            "The bush burned, but it did not burn up."
+          ],
+          "middle1": [
+            "Then Moses saw a bush that was on fire.",
+            "The flames were bright, but the bush stayed green.",
+            "Moses said, 'I must go and see this.'"
+          ],
+          "middle2": [
+            "Suddenly Moses noticed a bush that was burning with bright flames.",
+            "He stared because the bush did not burn up at all.",
+            "Moses thought, 'I will go closer and see this strange sight.'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Moses kneels before the burning bush.",
+        "sentences": {
+          "starter": [
+            "God called, 'Moses, Moses!'",
+            "Moses took off his sandals."
+          ],
+          "easy": [
+            "God called from the bush, 'Moses, Moses!'",
+            "'Take off your sandals. This ground is holy.'"
+          ],
+          "middle1": [
+            "God called to him from the bush, 'Moses, Moses!'",
+            "Moses answered, 'Here I am, Lord.'",
+            "God said, 'Take off your sandals. This ground is holy.'"
+          ],
+          "middle2": [
+            "Then God called to Moses from inside the burning bush.",
+            "'Moses, Moses!' God said, and Moses answered, 'Here I am.'",
+            "'Take off your sandals,' God said. 'The ground where you stand is holy.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Light shines from the burning bush.",
+        "sentences": {
+          "starter": [
+            "God heard his people crying.",
+            "'I will send you,' God said."
+          ],
+          "easy": [
+            "God said, 'I have heard my people crying.'",
+            "'I will send you to Pharaoh in Egypt.'"
+          ],
+          "middle1": [
+            "God said, 'I have seen my people suffering in Egypt.'",
+            "'I have heard their cries, and I will rescue them.'",
+            "'Now I am sending you to Pharaoh, Moses.'"
+          ],
+          "middle2": [
+            "God said, 'I have seen how my people suffer in Egypt.'",
+            "'I have heard their cries, so I have come to rescue them.'",
+            "'I will send you to Pharaoh to lead my people out.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Moses listens before the burning bush.",
+        "sentences": {
+          "starter": [
+            "Moses felt afraid and small.",
+            "God said, 'I will help you.'"
+          ],
+          "easy": [
+            "Moses asked, 'Who am I to do this?'",
+            "God said, 'I will be with you always.'"
+          ],
+          "middle1": [
+            "Moses felt afraid and asked, 'Who am I, Lord?'",
+            "He did not feel strong or brave enough.",
+            "God promised, 'I will be with you, Moses.'"
+          ],
+          "middle2": [
+            "Moses felt small and afraid when he heard God's plan.",
+            "'Who am I to go to Pharaoh?' he asked quietly.",
+            "God answered kindly, 'I will be with you every step.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A desert road under the morning sky.",
+        "sentences": {
+          "starter": [
+            "Moses trusted God's promise.",
+            "He went to help God's people."
+          ],
+          "easy": [
+            "Moses believed that God would help him.",
+            "He set out to free God's people."
+          ],
+          "middle1": [
+            "Moses trusted God, even though he felt afraid.",
+            "He knew God had heard his people's cries.",
+            "So Moses went to Egypt to help them."
+          ],
+          "middle2": [
+            "Moses still felt afraid, but he trusted God's promise to help.",
+            "He knew God had heard every cry of his suffering people.",
+            "So Moses set out for Egypt, and God went with him."
+          ]
+        }
+      }
+    ]
+  }
+}

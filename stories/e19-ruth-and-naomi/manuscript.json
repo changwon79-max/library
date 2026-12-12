@@ -1,0 +1,198 @@
+{
+  "story": {
+    "id": "ruth-and-naomi",
+    "title": "Ruth and Naomi",
+    "moral": "Love stays loyal in hard times.",
+    "interactionLevel": 2,
+    "actors": [
+      "ruth",
+      "naomi",
+      "boaz",
+      "baby"
+    ],
+    "targetWords": {
+      "starter": [
+        "grain",
+        "baby",
+        "home",
+        "sad"
+      ],
+      "easy": [
+        "Moab",
+        "Bethlehem",
+        "grain",
+        "harvest",
+        "baby",
+        "joy"
+      ],
+      "middle1": [
+        "Moab",
+        "Bethlehem",
+        "harvest",
+        "grain",
+        "field",
+        "kindness",
+        "baby",
+        "rejoiced"
+      ],
+      "middle2": [
+        "Moab",
+        "Bethlehem",
+        "barley",
+        "harvest",
+        "grain",
+        "basket",
+        "baby",
+        "Obed",
+        "grandfather",
+        "David"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A small house in a foreign land.",
+        "sentences": {
+          "starter": [
+            "Naomi lived far from home.",
+            "She felt sad and lonely."
+          ],
+          "easy": [
+            "Naomi lived in Moab, far from her home.",
+            "Her husband and sons had died, and she felt sad."
+          ],
+          "middle1": [
+            "Naomi lived in the land of Moab.",
+            "Her husband and both her sons had died.",
+            "She decided to return home to Bethlehem."
+          ],
+          "middle2": [
+            "Naomi had moved to Moab with her husband and two sons.",
+            "Sadly, her husband and both sons died in that land.",
+            "Naomi heard God had given food back home in Bethlehem."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A road through dry hills.",
+        "sentences": {
+          "starter": [
+            "Ruth said, 'I will stay.'",
+            "'Your God will be mine.'"
+          ],
+          "easy": [
+            "Ruth said, 'Do not ask me to leave.'",
+            "'Where you go, I will go too.'"
+          ],
+          "middle1": [
+            "Ruth held Naomi and said, 'I will not leave you.'",
+            "'Where you go, I will go with you.'",
+            "'Your people will be my people, and your God mine.'"
+          ],
+          "middle2": [
+            "But Ruth clung to Naomi and would not leave her.",
+            "'Where you go, I will go. Where you stay, I will stay.'",
+            "'Your people will be my people, and your God my God.'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A golden barley field at harvest.",
+        "sentences": {
+          "starter": [
+            "They arrived in Bethlehem safely.",
+            "Ruth gathered grain in fields."
+          ],
+          "easy": [
+            "Naomi and Ruth arrived safely in Bethlehem.",
+            "Ruth gathered leftover grain behind the harvest workers."
+          ],
+          "middle1": [
+            "Naomi and Ruth arrived in Bethlehem at harvest time.",
+            "Ruth went to the fields to gather leftover grain.",
+            "She worked hard all day behind the harvest workers."
+          ],
+          "middle2": [
+            "Naomi and Ruth arrived in Bethlehem as the barley harvest began.",
+            "Ruth asked to gather leftover grain behind the harvest workers.",
+            "She worked from morning until evening without stopping to rest."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A golden barley field at harvest.",
+        "sentences": {
+          "starter": [
+            "Boaz saw Ruth working hard.",
+            "He gave her food kindly."
+          ],
+          "easy": [
+            "Boaz, the field owner, noticed Ruth working hard.",
+            "He told her, 'Stay here and eat with us.'"
+          ],
+          "middle1": [
+            "Boaz owned the field and noticed Ruth working.",
+            "'Stay in my field,' he told her kindly.",
+            "'Drink our water and eat with my workers.'"
+          ],
+          "middle2": [
+            "Boaz, who owned the field, asked about the young woman.",
+            "'Stay here in my field,' he told Ruth kindly.",
+            "'You may drink our water and eat with my workers.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Inside a small warm house.",
+        "sentences": {
+          "starter": [
+            "Boaz shared grain with Ruth.",
+            "Later, Boaz married Ruth happily."
+          ],
+          "easy": [
+            "Boaz gave Ruth extra grain to take home.",
+            "Later, Boaz married Ruth, and Naomi rejoiced."
+          ],
+          "middle1": [
+            "Boaz made sure Ruth took home plenty of grain.",
+            "Naomi thanked God for his kindness to them.",
+            "Later, Boaz married Ruth, just as Naomi had hoped."
+          ],
+          "middle2": [
+            "Boaz ordered his workers to leave extra grain for Ruth.",
+            "Ruth carried a heavy basket of grain home to Naomi.",
+            "In time, Boaz married Ruth, and everyone celebrated together."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Inside a small warm house.",
+        "sentences": {
+          "starter": [
+            "God gave Ruth a baby.",
+            "Naomi held baby Obed happily."
+          ],
+          "easy": [
+            "God gave Ruth and Boaz a baby boy.",
+            "Naomi held baby Obed and smiled with joy."
+          ],
+          "middle1": [
+            "God gave Ruth and Boaz a baby boy.",
+            "They named the baby Obed, and Naomi rejoiced.",
+            "Naomi held him close and thanked God happily."
+          ],
+          "middle2": [
+            "God blessed Ruth and Boaz with a baby boy named Obed.",
+            "The women said, 'Naomi has a son again!'",
+            "Obed would become the grandfather of King David one day."
+          ]
+        }
+      }
+    ]
+  }
+}

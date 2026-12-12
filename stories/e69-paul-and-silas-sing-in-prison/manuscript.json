@@ -1,0 +1,201 @@
+{
+  "story": {
+    "id": "paul-and-silas-sing-in-prison",
+    "title": "Paul and Silas Sing in Prison",
+    "moral": "Sing and pray in trouble; God is near.",
+    "interactionLevel": 2,
+    "actors": [
+      "paul",
+      "silas",
+      "girl",
+      "crowd",
+      "jailer",
+      "prisoners",
+      "family"
+    ],
+    "targetWords": {
+      "starter": [
+        "prison",
+        "midnight",
+        "sang",
+        "jailer"
+      ],
+      "easy": [
+        "Philippi",
+        "prison",
+        "midnight",
+        "earthquake",
+        "chains",
+        "baptised"
+      ],
+      "middle1": [
+        "Philippi",
+        "prison",
+        "midnight",
+        "praise",
+        "earthquake",
+        "chains",
+        "jailer",
+        "baptised"
+      ],
+      "middle2": [
+        "Philippi",
+        "prison",
+        "midnight",
+        "praise",
+        "earthquake",
+        "foundations",
+        "chains",
+        "terrified",
+        "wounds",
+        "baptised"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A busy street in the city of Philippi.",
+        "sentences": {
+          "starter": [
+            "Paul and Silas loved Jesus.",
+            "They helped a sad girl."
+          ],
+          "easy": [
+            "Paul and Silas told people about Jesus in Philippi.",
+            "They helped a girl, and her owners were angry."
+          ],
+          "middle1": [
+            "Paul and Silas travelled to the city of Philippi.",
+            "There they told many people about Jesus.",
+            "They helped a girl, but her owners were angry."
+          ],
+          "middle2": [
+            "Paul and Silas travelled to Philippi to tell people about Jesus.",
+            "One day they helped a girl who was in trouble.",
+            "Her owners were angry because they could no longer use her."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A dark prison cell with stone walls.",
+        "sentences": {
+          "starter": [
+            "Some men were angry with them.",
+            "They put them in prison."
+          ],
+          "easy": [
+            "The leaders put Paul and Silas in prison.",
+            "Their feet were held fast in wooden blocks."
+          ],
+          "middle1": [
+            "The city leaders had Paul and Silas beaten.",
+            "Then they put them in the inner prison.",
+            "Their feet were fastened in heavy wooden blocks."
+          ],
+          "middle2": [
+            "The owners dragged Paul and Silas before the city leaders.",
+            "The leaders had them beaten and put in prison.",
+            "The jailer fastened their feet in heavy wooden blocks."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The dark prison cell at midnight.",
+        "sentences": {
+          "starter": [
+            "At midnight, Paul and Silas prayed.",
+            "They sang songs to God."
+          ],
+          "easy": [
+            "At midnight, Paul and Silas prayed to God.",
+            "They sang songs, and the prisoners listened."
+          ],
+          "middle1": [
+            "At midnight, Paul and Silas were praying to God.",
+            "They sang songs of praise in the dark.",
+            "The other prisoners listened to them quietly."
+          ],
+          "middle2": [
+            "About midnight, Paul and Silas were praying in the dark prison.",
+            "They sang songs of praise to God with joyful hearts.",
+            "The other prisoners listened quietly to every song they sang."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The prison shakes and the doors fly open.",
+        "sentences": {
+          "starter": [
+            "Suddenly, the ground shook hard.",
+            "All the prison doors opened."
+          ],
+          "easy": [
+            "Suddenly, a great earthquake shook the prison walls.",
+            "Every door opened, and everyone's chains fell off."
+          ],
+          "middle1": [
+            "Suddenly, a great earthquake shook the whole prison.",
+            "All the doors flew open at once.",
+            "Everyone's chains fell off their hands and feet."
+          ],
+          "middle2": [
+            "Suddenly, a great earthquake shook the foundations of the prison.",
+            "At once, all the doors flew open wide.",
+            "Everyone's chains fell off, and nobody tried to run away."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The jailer stands at the open prison door.",
+        "sentences": {
+          "starter": [
+            "The jailer was very afraid.",
+            "'We are all here!' Paul said."
+          ],
+          "easy": [
+            "The jailer woke up and felt very afraid.",
+            "'Do not be afraid. We are all here,' Paul called."
+          ],
+          "middle1": [
+            "The jailer woke up and saw the open doors.",
+            "He was afraid, but Paul called out to him.",
+            "'Do not hurt yourself. We are all here!'"
+          ],
+          "middle2": [
+            "The jailer woke up and saw every door standing open.",
+            "He was terrified, but Paul shouted, 'Do not hurt yourself!'",
+            "'We are all here,' Paul told the trembling jailer."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The jailer's home, with food on the table.",
+        "sentences": {
+          "starter": [
+            "The jailer believed in Jesus.",
+            "His family was baptised too."
+          ],
+          "easy": [
+            "'Believe in Jesus,' Paul told the jailer.",
+            "The jailer and his family were baptised with joy."
+          ],
+          "middle1": [
+            "'What must I do to be saved?' the jailer asked.",
+            "'Believe in Jesus,' Paul and Silas answered.",
+            "That night, the jailer and his family were baptised."
+          ],
+          "middle2": [
+            "'What must I do to be saved?' the jailer asked.",
+            "'Believe in the Lord Jesus,' Paul and Silas answered.",
+            "That night the jailer washed their wounds, and his family was baptised."
+          ]
+        }
+      }
+    ]
+  }
+}

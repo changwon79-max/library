@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "jesus-will-come-again",
+    "title": "Jesus Will Come Again",
+    "moral": "One day Jesus will come and make everything new.",
+    "interactionLevel": 2,
+    "actors": [
+      "john",
+      "jesus",
+      "people"
+    ],
+    "targetWords": {
+      "starter": [
+        "vision",
+        "city",
+        "river",
+        "tree"
+      ],
+      "easy": [
+        "vision",
+        "heaven",
+        "earth",
+        "tear",
+        "city",
+        "river"
+      ],
+      "middle1": [
+        "vision",
+        "heaven",
+        "earth",
+        "tear",
+        "city",
+        "light",
+        "river",
+        "healing"
+      ],
+      "middle2": [
+        "vision",
+        "heaven",
+        "earth",
+        "tear",
+        "city",
+        "glory",
+        "river",
+        "healing",
+        "fruit",
+        "joy"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "John looks up at the sky in wonder.",
+        "sentences": {
+          "starter": [
+            "Jesus will come again.",
+            "John saw a wonderful vision."
+          ],
+          "easy": [
+            "Jesus promised that he will come again one day.",
+            "John saw a wonderful vision of the future."
+          ],
+          "middle1": [
+            "Jesus promised his friends that he will come again.",
+            "One day, John saw a wonderful vision.",
+            "He saw what God will do one day."
+          ],
+          "middle2": [
+            "Jesus promised his friends that one day he will come again.",
+            "Long afterwards, John saw a wonderful vision of the future.",
+            "He saw the beautiful things God has prepared for his people."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A new heaven and a new earth, green and bright.",
+        "sentences": {
+          "starter": [
+            "God will make everything new.",
+            "God will live with people."
+          ],
+          "easy": [
+            "God will make a new heaven and earth.",
+            "God will live with his people for ever."
+          ],
+          "middle1": [
+            "John saw a new heaven and a new earth.",
+            "God will live with his people for ever.",
+            "They will be his people, and he will be their God."
+          ],
+          "middle2": [
+            "John saw a new heaven and a new earth appear.",
+            "God will live with his people for ever and ever.",
+            "They will be his people, and God himself will be with them."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Happy people in a bright, peaceful place.",
+        "sentences": {
+          "starter": [
+            "God will wipe away every tear.",
+            "There will be no more sadness."
+          ],
+          "easy": [
+            "God will wipe away every tear from their eyes.",
+            "There will be no more death or sadness."
+          ],
+          "middle1": [
+            "God will wipe away every tear from their eyes.",
+            "There will be no more death or crying.",
+            "There will be no more pain or sadness."
+          ],
+          "middle2": [
+            "God will wipe away every tear from their eyes.",
+            "There will be no more death, crying, pain or sadness.",
+            "All the old, sad things will have passed away for ever."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A beautiful shining city with open gates.",
+        "sentences": {
+          "starter": [
+            "The city will shine brightly.",
+            "There will be no night there."
+          ],
+          "easy": [
+            "The new city will shine with God's light.",
+            "Its gates will always stand open wide."
+          ],
+          "middle1": [
+            "John saw a beautiful city shining with God's light.",
+            "The city needs no sun or moon.",
+            "Jesus himself is the light of the city."
+          ],
+          "middle2": [
+            "John saw a beautiful city coming down from heaven.",
+            "The city shines with the glory and light of God.",
+            "It needs no sun or moon, because Jesus is its light."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "A clear river and a great tree in the city.",
+        "sentences": {
+          "starter": [
+            "A river will flow there.",
+            "The tree of life will grow."
+          ],
+          "easy": [
+            "A clear river of life will flow there.",
+            "The tree of life will bear fruit."
+          ],
+          "middle1": [
+            "A river of life flows through the city.",
+            "The tree of life grows beside the river.",
+            "Its leaves bring healing to all the nations."
+          ],
+          "middle2": [
+            "A clear river of life flows through the middle of the city.",
+            "The tree of life grows on both sides of the river.",
+            "Its leaves bring healing, and its fruit is always ripe."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Jesus smiles, and people look up with joy.",
+        "sentences": {
+          "starter": [
+            "'I am coming soon,' Jesus says.",
+            "Amen! Come, Lord Jesus!"
+          ],
+          "easy": [
+            "'I am coming soon,' Jesus says to us.",
+            "Amen! Come, Lord Jesus, come soon!"
+          ],
+          "middle1": [
+            "'I am coming soon,' Jesus says to everyone.",
+            "One day he will make everything new.",
+            "Amen! Come, Lord Jesus, come soon!"
+          ],
+          "middle2": [
+            "'Yes, I am coming soon,' Jesus says to everyone.",
+            "One day he will come and make everything new.",
+            "So we say with joy, 'Amen! Come, Lord Jesus!'"
+          ]
+        }
+      }
+    ]
+  }
+}

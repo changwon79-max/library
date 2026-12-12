@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "paul-meets-jesus",
+    "title": "Paul Meets Jesus",
+    "moral": "Jesus can change anyone's heart.",
+    "interactionLevel": 2,
+    "actors": [
+      "saul",
+      "ananias",
+      "companions"
+    ],
+    "targetWords": {
+      "starter": [
+        "light",
+        "ground",
+        "friends",
+        "baptised"
+      ],
+      "easy": [
+        "Damascus",
+        "light",
+        "heaven",
+        "voice",
+        "hand",
+        "baptised"
+      ],
+      "middle1": [
+        "Damascus",
+        "light",
+        "heaven",
+        "voice",
+        "hand",
+        "prayed",
+        "baptised",
+        "friends"
+      ],
+      "middle2": [
+        "Damascus",
+        "light",
+        "heaven",
+        "voice",
+        "trembling",
+        "praying",
+        "baptised",
+        "brother",
+        "obeyed",
+        "city"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A dusty road on the way to Damascus.",
+        "sentences": {
+          "starter": [
+            "Saul hurt Jesus' friends.",
+            "He travelled to Damascus."
+          ],
+          "easy": [
+            "Saul was unkind to people who loved Jesus.",
+            "He travelled to Damascus to catch Jesus' friends."
+          ],
+          "middle1": [
+            "Saul did not believe in Jesus at all.",
+            "He was unkind to people who followed Jesus.",
+            "He travelled to Damascus to catch Jesus' friends."
+          ],
+          "middle2": [
+            "Long ago, Saul did not believe that Jesus was God's Son.",
+            "He was unkind to Jesus' friends and wanted to stop them.",
+            "So Saul set out on the road to Damascus."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Bright light shines on the road near Damascus.",
+        "sentences": {
+          "starter": [
+            "Bright light shone around Saul.",
+            "Saul fell to the ground."
+          ],
+          "easy": [
+            "Suddenly, bright light from heaven shone around Saul.",
+            "Saul fell to the ground, surprised and afraid."
+          ],
+          "middle1": [
+            "Suddenly, a bright light from heaven shone around him.",
+            "Saul fell to the ground in surprise.",
+            "A voice said, 'Saul, Saul, why do you hurt me?'"
+          ],
+          "middle2": [
+            "Suddenly, a bright light from heaven shone all around Saul.",
+            "He fell to the ground, surprised and trembling with fear.",
+            "A voice said, 'Saul, Saul, why do you hurt me?'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Saul kneels on the road in the bright light.",
+        "sentences": {
+          "starter": [
+            "'Why do you hurt me, Saul?'",
+            "'I am Jesus,' said the voice."
+          ],
+          "easy": [
+            "A voice said, 'Saul, why do you hurt me?'",
+            "'I am Jesus,' the voice answered him."
+          ],
+          "middle1": [
+            "'Who are you, Lord?' Saul asked the voice.",
+            "'I am Jesus,' the voice answered him.",
+            "Saul got up, but he could not see."
+          ],
+          "middle2": [
+            "'Who are you, Lord?' Saul asked, listening carefully.",
+            "'I am Jesus, the one you are hurting,' the voice replied.",
+            "'Go into the city, and you will be told what to do.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A quiet room in a house in Damascus.",
+        "sentences": {
+          "starter": [
+            "Saul could not see anything.",
+            "Friends led him by the hand."
+          ],
+          "easy": [
+            "Saul opened his eyes but could not see.",
+            "His friends led him by the hand."
+          ],
+          "middle1": [
+            "His friends led him by the hand.",
+            "In Damascus, Saul waited and prayed for three days.",
+            "He did not eat or drink anything."
+          ],
+          "middle2": [
+            "Saul got up and opened his eyes, but he could not see.",
+            "His friends took his hand and led him into Damascus.",
+            "For three days he waited, praying and not eating or drinking."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Ananias listens to God in his home.",
+        "sentences": {
+          "starter": [
+            "Ananias came to help Saul.",
+            "Then Saul could see again."
+          ],
+          "easy": [
+            "God sent Ananias to pray for Saul.",
+            "Ananias touched Saul, and he could see again."
+          ],
+          "middle1": [
+            "God spoke to a man named Ananias.",
+            "'Go and pray for Saul,' God said.",
+            "Ananias went, though he felt afraid."
+          ],
+          "middle2": [
+            "In Damascus lived a kind man named Ananias.",
+            "God spoke to Ananias and told him to visit Saul.",
+            "Ananias was afraid, but he obeyed and went to Saul."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Saul tells people about Jesus in Damascus.",
+        "sentences": {
+          "starter": [
+            "Saul was baptised that day.",
+            "Saul told everyone about Jesus."
+          ],
+          "easy": [
+            "Saul was baptised and ate some food.",
+            "Then Saul told everyone that Jesus is God's Son."
+          ],
+          "middle1": [
+            "Ananias put his hands on Saul and prayed.",
+            "At once, Saul could see again clearly.",
+            "Saul was baptised and told everyone about Jesus."
+          ],
+          "middle2": [
+            "'Brother Saul, Jesus has sent me,' Ananias said gently.",
+            "He put his hands on Saul, and Saul could see again.",
+            "Saul was baptised, and soon he told everyone about Jesus."
+          ]
+        }
+      }
+    ]
+  }
+}

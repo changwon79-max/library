@@ -1,0 +1,201 @@
+{
+  "story": {
+    "id": "good-samaritan",
+    "title": "The Good Samaritan",
+    "moral": "Love your neighbour and help anyone in need.",
+    "interactionLevel": 2,
+    "actors": [
+      "jesus",
+      "teacher",
+      "man",
+      "priest",
+      "levite",
+      "samaritan",
+      "donkey"
+    ],
+    "targetWords": {
+      "starter": [
+        "Jesus",
+        "neighbour",
+        "Samaritan",
+        "help"
+      ],
+      "easy": [
+        "Jesus",
+        "neighbour",
+        "road",
+        "priest",
+        "Samaritan",
+        "inn"
+      ],
+      "middle1": [
+        "neighbour",
+        "travelling",
+        "robbers",
+        "priest",
+        "Levite",
+        "Samaritan",
+        "oil",
+        "innkeeper"
+      ],
+      "middle2": [
+        "neighbour",
+        "Jerusalem",
+        "Jericho",
+        "robbers",
+        "priest",
+        "Levite",
+        "Samaritan",
+        "wounds",
+        "donkey",
+        "innkeeper"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Jesus teaching beside the road.",
+        "sentences": {
+          "starter": [
+            "Jesus told a story.",
+            "'Who is my neighbour?'"
+          ],
+          "easy": [
+            "A teacher asked Jesus a question.",
+            "'Who is my neighbour?' he asked Jesus."
+          ],
+          "middle1": [
+            "A teacher asked Jesus, 'Who is my neighbour?'",
+            "Jesus answered by telling him a story.",
+            "'Listen,' said Jesus. 'A man was travelling.'"
+          ],
+          "middle2": [
+            "One day a teacher asked Jesus, 'Who is my neighbour?'",
+            "Jesus did not answer with a list of names.",
+            "Instead, he told a story about a man on a road."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A lonely road between rocks.",
+        "sentences": {
+          "starter": [
+            "The man travelled alone.",
+            "Robbers hurt him badly."
+          ],
+          "easy": [
+            "The man travelled down a lonely road.",
+            "Robbers took his things and hurt him."
+          ],
+          "middle1": [
+            "A man travelled from Jerusalem down to Jericho.",
+            "Robbers stopped him, took everything, and hurt him.",
+            "They left him lying beside the road."
+          ],
+          "middle2": [
+            "A man was travelling from Jerusalem down the lonely road to Jericho.",
+            "Robbers attacked him, took his clothes and money, and hurt him badly.",
+            "Then they ran away and left him lying beside the road."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The same lonely road, quiet and empty.",
+        "sentences": {
+          "starter": [
+            "A priest walked past.",
+            "Another man walked past."
+          ],
+          "easy": [
+            "A priest saw him and passed by.",
+            "A Levite also passed by very quickly."
+          ],
+          "middle1": [
+            "Soon a priest came along the road.",
+            "He saw the hurt man but passed by.",
+            "A Levite came too, and he also passed by."
+          ],
+          "middle2": [
+            "Soon a priest came walking along the same lonely road.",
+            "He saw the hurt man, but he crossed over and passed by.",
+            "Later a Levite came, looked at the man, and also passed by."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The roadside where the Samaritan stops.",
+        "sentences": {
+          "starter": [
+            "A Samaritan stopped to help.",
+            "He cleaned the man's wounds."
+          ],
+          "easy": [
+            "Then a Samaritan saw him and stopped.",
+            "He cleaned his wounds gently with oil."
+          ],
+          "middle1": [
+            "Then a Samaritan came and saw the man.",
+            "He felt sorry for him and stopped.",
+            "He cleaned his wounds with oil and wine."
+          ],
+          "middle2": [
+            "Then a Samaritan came along, and when he saw the man, he stopped.",
+            "His heart was full of pity for the hurt stranger.",
+            "He gently cleaned the wounds with oil and wine, and bandaged them."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "An inn with a yard for animals.",
+        "sentences": {
+          "starter": [
+            "He lifted him up.",
+            "He took him to an inn."
+          ],
+          "easy": [
+            "He put him on his donkey.",
+            "He took him to an inn nearby."
+          ],
+          "middle1": [
+            "He put the man on his own donkey.",
+            "He took him to an inn and cared for him.",
+            "He paid the innkeeper to look after him."
+          ],
+          "middle2": [
+            "He lifted the man carefully onto his own donkey.",
+            "He took him to an inn and stayed to care for him.",
+            "Next day he paid the innkeeper and promised to return."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Jesus and the teacher talking together.",
+        "sentences": {
+          "starter": [
+            "'Go and help others.'",
+            "Love your neighbour always."
+          ],
+          "easy": [
+            "'Who was a neighbour?' asked Jesus.",
+            "'The kind man,' said the teacher quietly."
+          ],
+          "middle1": [
+            "'Who was a neighbour to him?' asked Jesus.",
+            "'The one who helped him,' said the teacher.",
+            "'Go and do the same,' said Jesus."
+          ],
+          "middle2": [
+            "'Which of these three was a neighbour to the man?' asked Jesus.",
+            "'The one who showed him mercy,' the teacher replied.",
+            "'Go and do likewise,' Jesus told him with a smile."
+          ]
+        }
+      }
+    ]
+  }
+}

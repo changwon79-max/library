@@ -1,0 +1,196 @@
+{
+  "story": {
+    "id": "ten-commandments",
+    "title": "The Ten Commandments",
+    "moral": "God's rules show us how to love.",
+    "interactionLevel": 2,
+    "actors": [
+      "moses",
+      "crowd"
+    ],
+    "targetWords": {
+      "starter": [
+        "mountain",
+        "tablets",
+        "rules",
+        "love"
+      ],
+      "easy": [
+        "mountain",
+        "cloud",
+        "idols",
+        "tablets",
+        "rules",
+        "love"
+      ],
+      "middle1": [
+        "mountain",
+        "cloud",
+        "idols",
+        "respect",
+        "honour",
+        "tablets",
+        "rules",
+        "love"
+      ],
+      "middle2": [
+        "mountain",
+        "cloud",
+        "idols",
+        "respect",
+        "worship",
+        "honour",
+        "faithful",
+        "steal",
+        "tablets",
+        "neighbours"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "God's people camp beside a great mountain.",
+        "sentences": {
+          "starter": [
+            "God's people camped by a mountain.",
+            "Moses climbed up to God."
+          ],
+          "easy": [
+            "God's people camped at the foot of a mountain.",
+            "God called Moses to come up and listen."
+          ],
+          "middle1": [
+            "God's people camped at the foot of Mount Sinai.",
+            "God had rescued them, and now he would teach them.",
+            "He called Moses to climb up the mountain."
+          ],
+          "middle2": [
+            "After leaving Egypt, God's people camped beside a great mountain.",
+            "God had rescued them because he loved them very much.",
+            "Now God called Moses to climb up and listen to him."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A thick cloud covers the mountain.",
+        "sentences": {
+          "starter": [
+            "Thunder rumbled over the mountain.",
+            "God spoke to his people."
+          ],
+          "easy": [
+            "Thunder rumbled, and a thick cloud covered the mountain.",
+            "God spoke, and everyone listened very carefully."
+          ],
+          "middle1": [
+            "Thunder rumbled, and lightning flashed over the mountain top.",
+            "A thick cloud covered the mountain like a blanket.",
+            "God spoke to his people, and everyone listened."
+          ],
+          "middle2": [
+            "On the third morning, thunder rumbled loudly over the mountain.",
+            "Lightning flashed, and a thick cloud covered the mountain top.",
+            "God spoke to his people, and they listened with wonder."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Moses listens in the cloud on the mountain.",
+        "sentences": {
+          "starter": [
+            "'Love God most of all.'",
+            "'Rest and worship God.'"
+          ],
+          "easy": [
+            "God said, 'I am your God. Love me most.'",
+            "'Do not worship idols. Use my name kindly.'"
+          ],
+          "middle1": [
+            "God said, 'I am the Lord your God.'",
+            "'Love me most, and do not worship idols.'",
+            "'Use my name with respect, and rest each week.'"
+          ],
+          "middle2": [
+            "God said, 'I am the Lord your God who rescued you.'",
+            "'Love me most of all, and never worship idols.'",
+            "'Use my name with respect, and keep a day for rest and worship.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Moses listens in the cloud on the mountain.",
+        "sentences": {
+          "starter": [
+            "'Honour your father and mother.'",
+            "'Do not steal or lie.'"
+          ],
+          "easy": [
+            "'Honour your parents. Do not hurt anyone.'",
+            "'Do not steal. Do not lie to others.'"
+          ],
+          "middle1": [
+            "'Honour your father and mother,' God said.",
+            "'Do not kill, steal, or tell lies.'",
+            "'Be faithful, and do not want others' things.'"
+          ],
+          "middle2": [
+            "'Honour your father and your mother,' God told his people.",
+            "'Do not kill anyone, and husbands and wives must be faithful.'",
+            "'Do not steal or lie, and do not want what belongs to others.'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Moses carries stone tablets down the mountain.",
+        "sentences": {
+          "starter": [
+            "God gave Moses stone tablets.",
+            "God's rules were written there."
+          ],
+          "easy": [
+            "God gave Moses two stone tablets.",
+            "His good rules were written on them."
+          ],
+          "middle1": [
+            "Then God gave Moses two flat stone tablets.",
+            "God's own finger had written the rules there.",
+            "Moses carried them carefully down the mountain path."
+          ],
+          "middle2": [
+            "When God finished speaking, he gave Moses two stone tablets.",
+            "The rules were written on the stone by God's own finger.",
+            "Moses carried the heavy tablets carefully down the mountain path."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "God's people gather below the mountain.",
+        "sentences": {
+          "starter": [
+            "The people promised to obey.",
+            "God's rules help us love."
+          ],
+          "easy": [
+            "The people said, 'We will obey God.'",
+            "God's rules show us how to love."
+          ],
+          "middle1": [
+            "The people promised, 'We will do everything God says.'",
+            "They knew God's rules were good for them.",
+            "God's rules teach us to love God and people."
+          ],
+          "middle2": [
+            "The people answered together, 'We will do everything the Lord says.'",
+            "They were thankful because God's rules were good and wise.",
+            "His rules show us how to love God and our neighbours."
+          ]
+        }
+      }
+    ]
+  }
+}

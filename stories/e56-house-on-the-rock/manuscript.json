@@ -1,0 +1,198 @@
+{
+  "story": {
+    "id": "house-on-the-rock",
+    "title": "The House on the Rock",
+    "moral": "Build your life on Jesus' words.",
+    "interactionLevel": 2,
+    "actors": [
+      "jesus",
+      "wise-man",
+      "foolish-man",
+      "crowd"
+    ],
+    "targetWords": {
+      "starter": [
+        "Jesus",
+        "wise",
+        "rock",
+        "sand"
+      ],
+      "easy": [
+        "Jesus",
+        "words",
+        "wise",
+        "rock",
+        "foolish",
+        "sand"
+      ],
+      "middle1": [
+        "wise",
+        "obeys",
+        "rock",
+        "foolish",
+        "sand",
+        "rain",
+        "storm",
+        "words"
+      ],
+      "middle2": [
+        "crowd",
+        "words",
+        "wise",
+        "rock",
+        "foolish",
+        "sand",
+        "rain",
+        "floods",
+        "foundation",
+        "life"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A hillside where people listen to Jesus.",
+        "sentences": {
+          "starter": [
+            "Jesus taught the people.",
+            "'Listen and obey me.'"
+          ],
+          "easy": [
+            "Jesus taught people on the hill.",
+            "'Listen to my words and obey them.'"
+          ],
+          "middle1": [
+            "Jesus taught the people with kind words.",
+            "'Everyone who hears and obeys is wise,' he said.",
+            "'Listen carefully to what I tell you.'"
+          ],
+          "middle2": [
+            "Jesus taught the crowd and finished his words on the hill.",
+            "'Everyone who hears my words and obeys them is wise,' he said.",
+            "'Listen carefully, because these words will help you stand strong.'"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Solid rock under the ground.",
+        "sentences": {
+          "starter": [
+            "A wise man built on rock.",
+            "His house was strong."
+          ],
+          "easy": [
+            "A wise man built on solid rock.",
+            "He dug deep and built very strongly."
+          ],
+          "middle1": [
+            "A wise man built his house on rock.",
+            "He dug deep down to strong stone.",
+            "His house stood firm and safe."
+          ],
+          "middle2": [
+            "The wise man chose a place where solid rock lay underneath.",
+            "He dug deep down and built his house on the rock.",
+            "His house was strong, steady, and safe from the start."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Soft sand near the water.",
+        "sentences": {
+          "starter": [
+            "A foolish man built on sand.",
+            "His house was weak."
+          ],
+          "easy": [
+            "A foolish man built on soft sand.",
+            "He built quickly without digging deep down."
+          ],
+          "middle1": [
+            "But a foolish man built on sand.",
+            "He built quickly and did not dig deep.",
+            "His house looked fine, but was weak."
+          ],
+          "middle2": [
+            "But the foolish man built his house quickly on soft sand.",
+            "He did not dig deep or look for strong rock below.",
+            "His house looked fine at first, but its base was weak."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Dark clouds, rain and rising floods.",
+        "sentences": {
+          "starter": [
+            "Rain fell down hard.",
+            "Wind blew very strong."
+          ],
+          "easy": [
+            "Rain poured down on both houses.",
+            "Wind and floods beat them very hard."
+          ],
+          "middle1": [
+            "Then heavy rain poured from the sky.",
+            "Floods rose, and strong winds blew hard.",
+            "The storm beat against both houses."
+          ],
+          "middle2": [
+            "Then the rain poured down and the floods rose quickly.",
+            "Strong winds blew and beat hard against both of the houses.",
+            "The storm tested every wall, every door, and every foundation."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "After the storm, one house standing.",
+        "sentences": {
+          "starter": [
+            "Rock house stood firm.",
+            "Sand house fell down."
+          ],
+          "easy": [
+            "The rock house stood firm and safe.",
+            "The sand house fell down completely flat."
+          ],
+          "middle1": [
+            "The house on the rock stood firm.",
+            "It did not fall in the storm.",
+            "But the house on sand fell down."
+          ],
+          "middle2": [
+            "The house built on the rock stood firm through the storm.",
+            "It did not move, because its foundation was deep and strong.",
+            "But the house on the sand fell with a great crash."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A hillside where people listen to Jesus.",
+        "sentences": {
+          "starter": [
+            "Build on Jesus' words.",
+            "Listen and obey him."
+          ],
+          "easy": [
+            "Build your life on Jesus' words.",
+            "Listen to him and obey every day."
+          ],
+          "middle1": [
+            "'Build your life on my words,' said Jesus.",
+            "'Hear them, obey them, and stand strong.'",
+            "Jesus' words are like solid rock."
+          ],
+          "middle2": [
+            "'Build your life on my words,' Jesus told the listening crowd.",
+            "'Hear them and obey them, and you will stand strong.'",
+            "His words are a safe foundation, like rock under a house."
+          ]
+        }
+      }
+    ]
+  }
+}

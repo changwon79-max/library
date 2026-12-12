@@ -1,0 +1,197 @@
+{
+ "story": {
+  "id": "holy-spirit-comes",
+  "title": "The Holy Spirit Comes",
+  "moral": "God gives his Spirit to help us.",
+  "interactionLevel": 2,
+  "actors": [
+   "peter",
+   "disciple",
+   "crowd"
+  ],
+  "targetWords": {
+   "starter": [
+    "wind",
+    "flames",
+    "Spirit",
+    "languages"
+   ],
+   "easy": [
+    "wind",
+    "fire",
+    "Spirit",
+    "language",
+    "crowd",
+    "baptised"
+   ],
+   "middle1": [
+    "promise",
+    "wind",
+    "fire",
+    "Spirit",
+    "language",
+    "people",
+    "believed",
+    "baptised"
+   ],
+   "middle2": [
+    "promised",
+    "wind",
+    "flame",
+    "Spirit",
+    "languages",
+    "amazed",
+    "believed",
+    "baptised",
+    "Jerusalem",
+    "three"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Jesus' friends pray together in a room in Jerusalem.",
+    "sentences": {
+     "starter": [
+      "Jesus' friends prayed together.",
+      "They waited for God's promise."
+     ],
+     "easy": [
+      "Jesus' friends were together in Jerusalem.",
+      "They prayed and waited for God's promise."
+     ],
+     "middle1": [
+      "After Jesus went up to heaven, his friends stayed in Jerusalem.",
+      "They met together in one room.",
+      "They prayed and waited for the promise Jesus gave."
+     ],
+     "middle2": [
+      "After Jesus went up to heaven, his friends stayed together in Jerusalem.",
+      "Jesus had promised that God would send them a special helper.",
+      "So they met in one room, praying and waiting together."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "A strong wind fills the whole house.",
+    "sentences": {
+     "starter": [
+      "A strong wind came.",
+      "The wind filled the house."
+     ],
+     "easy": [
+      "Suddenly, a sound like strong wind came.",
+      "The wind filled the whole house."
+     ],
+     "middle1": [
+      "Suddenly, a loud sound came from heaven.",
+      "It sounded like a very strong wind.",
+      "The sound filled the whole house."
+     ],
+     "middle2": [
+      "Suddenly, on the day of Pentecost, a loud sound came from heaven.",
+      "It sounded like a strong wind rushing through the house.",
+      "Everyone in the room heard it and looked up."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "Flames like fire rest on each friend.",
+    "sentences": {
+     "starter": [
+      "Flames rested on them.",
+      "God gave his Spirit."
+     ],
+     "easy": [
+      "Flames like fire rested on each person.",
+      "God filled them with his Holy Spirit."
+     ],
+     "middle1": [
+      "Then flames like fire appeared above them.",
+      "A flame rested on each friend of Jesus.",
+      "God filled them all with his Holy Spirit."
+     ],
+     "middle2": [
+      "Then they saw what looked like flames of fire above them.",
+      "One flame came down and rested on each person there.",
+      "God filled them all with his Holy Spirit."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "A crowd in the street hears many languages.",
+    "sentences": {
+     "starter": [
+      "They spoke many languages.",
+      "The crowd was amazed."
+     ],
+     "easy": [
+      "They began to speak in many languages.",
+      "The crowd heard their own language."
+     ],
+     "middle1": [
+      "They began to speak in many different languages.",
+      "People from many countries heard them.",
+      "Each person heard words in their own language."
+     ],
+     "middle2": [
+      "With the Spirit's help, they began to speak in many languages.",
+      "A crowd from many countries gathered in the street.",
+      "Each person was amazed to hear their own language."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "Peter speaks to the crowd outside.",
+    "sentences": {
+     "starter": [
+      "Peter stood and spoke.",
+      "'Jesus is alive,' Peter said."
+     ],
+     "easy": [
+      "Peter stood up and spoke to the crowd.",
+      "'God kept his promise,' he said."
+     ],
+     "middle1": [
+      "Peter stood up with the other friends.",
+      "'God promised to pour out his Spirit,' he said.",
+      "'Jesus is alive, and he sent this gift.'"
+     ],
+     "middle2": [
+      "Then Peter stood up and spoke bravely to the crowd.",
+      "'This is what God promised long ago,' he said.",
+      "'Jesus is alive, and he has poured out God's Spirit.'"
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "Many people are baptised and join the believers.",
+    "sentences": {
+     "starter": [
+      "Many people believed.",
+      "They were baptised happily."
+     ],
+     "easy": [
+      "Many people believed Peter's words.",
+      "About three thousand people were baptised."
+     ],
+     "middle1": [
+      "Many people believed the good news about Jesus.",
+      "They turned to God and were baptised.",
+      "About three thousand people joined them that day."
+     ],
+     "middle2": [
+      "Many people believed the good news and turned to God.",
+      "They were baptised in the name of Jesus that day.",
+      "About three thousand people joined God's family with joy."
+     ]
+    }
+   }
+  ]
+ }
+}

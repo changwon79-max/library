@@ -1,0 +1,199 @@
+{
+ "story": {
+  "id": "jesus-is-alive",
+  "title": "Jesus Is Alive",
+  "moral": "Jesus is alive!",
+  "interactionLevel": 2,
+  "actors": [
+   "mary",
+   "angel",
+   "peter",
+   "jesus",
+   "friends"
+  ],
+  "targetWords": {
+   "starter": [
+    "tomb",
+    "stone",
+    "angel",
+    "alive"
+   ],
+   "easy": [
+    "morning",
+    "tomb",
+    "stone",
+    "angel",
+    "garden",
+    "news"
+   ],
+   "middle1": [
+    "Sunday",
+    "tomb",
+    "stone",
+    "angel",
+    "alive",
+    "garden",
+    "voice",
+    "joy"
+   ],
+   "middle2": [
+    "Sunday",
+    "garden",
+    "tomb",
+    "stone",
+    "cloths",
+    "angel",
+    "risen",
+    "alive",
+    "voice",
+    "joy"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Mary walks through the dark garden towards the tomb.",
+    "sentences": {
+     "starter": [
+      "Mary went to the tomb.",
+      "She felt very sad."
+     ],
+     "easy": [
+      "Early in the morning, Mary walked to Jesus' tomb.",
+      "She felt sad, because Jesus had died."
+     ],
+     "middle1": [
+      "Very early on Sunday morning, Mary went to the tomb.",
+      "The sky was still dark and quiet.",
+      "She felt sad, because Jesus had died on Friday."
+     ],
+     "middle2": [
+      "Very early on Sunday morning, while it was still dark, Mary went to the tomb.",
+      "Her heart was heavy, because Jesus, her dear friend, had died.",
+      "She walked quietly through the garden towards the place of the tomb."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "The big stone has rolled away and the tomb is empty.",
+    "sentences": {
+     "starter": [
+      "The stone had moved.",
+      "The tomb was empty."
+     ],
+     "easy": [
+      "But the big stone had rolled away from the door.",
+      "Mary looked inside, and the tomb was empty."
+     ],
+     "middle1": [
+      "When she arrived, the big stone had rolled away.",
+      "Mary bent down and looked into the tomb.",
+      "Jesus' body was not there, only the cloths."
+     ],
+     "middle2": [
+      "When Mary arrived, she saw that the big stone had rolled away.",
+      "She bent down and looked carefully into the dark, empty tomb.",
+      "Jesus' body was gone, and only the white cloths lay there."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "An angel in bright clothes sits inside the empty tomb.",
+    "sentences": {
+     "starter": [
+      "An angel sat inside.",
+      "'Jesus is alive!' he said."
+     ],
+     "easy": [
+      "An angel in bright clothes sat inside the tomb.",
+      "'Do not be afraid. Jesus is alive!' he said."
+     ],
+     "middle1": [
+      "Inside, an angel in bright clothes was sitting there.",
+      "'Do not be afraid,' the angel said kindly.",
+      "'Jesus is not here. He is alive again!'"
+     ],
+     "middle2": [
+      "Inside the tomb, Mary saw an angel dressed in bright, shining clothes.",
+      "'Do not be afraid,' the angel said in a kind voice.",
+      "'Jesus is not here, because he has risen, just as he said.'"
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "Mary runs to tell Peter and the friends the news.",
+    "sentences": {
+     "starter": [
+      "Mary ran to Peter.",
+      "'Jesus is alive!' she said."
+     ],
+     "easy": [
+      "Mary ran quickly to tell Peter and the friends.",
+      "'The tomb is empty, and Jesus is alive!'"
+     ],
+     "middle1": [
+      "Mary ran all the way to tell Peter.",
+      "The other friends listened with wide, surprised eyes.",
+      "'The tomb is empty! Jesus is alive!' she cried."
+     ],
+     "middle2": [
+      "Mary ran all the way back to tell Peter and the other friends.",
+      "They listened with wide eyes, hardly daring to believe her words.",
+      "'The tomb is empty, and the angel said Jesus is alive!'"
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "Mary meets Jesus in the garden and hears her name.",
+    "sentences": {
+     "starter": [
+      "Mary saw Jesus there.",
+      "'Mary,' he said kindly."
+     ],
+     "easy": [
+      "Later, Mary saw a man standing in the garden.",
+      "'Mary,' he said, and she knew it was Jesus."
+     ],
+     "middle1": [
+      "Later, Mary stood crying quietly in the garden.",
+      "A man behind her said, 'Why are you crying?'",
+      "Then he said, 'Mary,' and she knew Jesus' voice."
+     ],
+     "middle2": [
+      "Later, Mary stood alone in the garden, crying quietly beside the tomb.",
+      "A man behind her asked gently, 'Why are you crying, Mary?'",
+      "When he said her name again, she knew it was Jesus himself."
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "Mary tells the friends she has seen Jesus, and they rejoice.",
+    "sentences": {
+     "starter": [
+      "'I saw Jesus!' Mary said.",
+      "Everyone felt great joy."
+     ],
+     "easy": [
+      "Mary hurried back with wonderful news for everyone.",
+      "'I have seen Jesus. He is alive!' she said."
+     ],
+     "middle1": [
+      "Mary hurried back to Jesus' friends with the news.",
+      "'I have seen Jesus with my own eyes!'",
+      "Their sad hearts filled with wonder and great joy."
+     ],
+     "middle2": [
+      "Mary hurried back to Jesus' friends, her face shining with joy.",
+      "'I have seen Jesus with my own eyes,' she told them.",
+      "He is alive, and he sent me to tell you all."
+     ]
+    }
+   }
+  ]
+ }
+}

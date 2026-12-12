@@ -1,0 +1,198 @@
+{
+ "story": {
+  "id": "peter-and-john-heal-a-man",
+  "title": "Peter and John Heal a Man",
+  "moral": "Jesus' name brings healing.",
+  "interactionLevel": 2,
+  "actors": [
+   "peter",
+   "john",
+   "beggar",
+   "crowd"
+  ],
+  "targetWords": {
+   "starter": [
+    "temple",
+    "walk",
+    "hand",
+    "praised"
+   ],
+   "easy": [
+    "temple",
+    "gate",
+    "money",
+    "walk",
+    "jumped",
+    "praised"
+   ],
+   "middle1": [
+    "temple",
+    "gate",
+    "beggar",
+    "silver",
+    "gold",
+    "walk",
+    "jumped",
+    "praised"
+   ],
+   "middle2": [
+    "temple",
+    "gate",
+    "beggar",
+    "silver",
+    "gold",
+    "strong",
+    "ankles",
+    "leaping",
+    "praising",
+    "amazed"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Peter and John walk to the temple.",
+    "sentences": {
+     "starter": [
+      "Peter and John walked together.",
+      "They went to the temple."
+     ],
+     "easy": [
+      "Peter and John went to the temple.",
+      "They went there to pray."
+     ],
+     "middle1": [
+      "One afternoon, Peter and John went to the temple.",
+      "It was the time for prayer.",
+      "They walked together towards the temple gate."
+     ],
+     "middle2": [
+      "One afternoon, Peter and John went up to the temple together.",
+      "It was three o'clock, the time for prayer.",
+      "They walked towards the beautiful temple gate."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "A man who cannot walk sits at the gate.",
+    "sentences": {
+     "starter": [
+      "A man sat there.",
+      "He could not walk."
+     ],
+     "easy": [
+      "A man sat at the temple gate.",
+      "He could not walk at all."
+     ],
+     "middle1": [
+      "A beggar sat at the temple gate every day.",
+      "He had never been able to walk.",
+      "People carried him there to ask for money."
+     ],
+     "middle2": [
+      "At the gate sat a beggar who had never walked.",
+      "Every day, people carried him there and put him down.",
+      "He asked everyone going in for some money."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "The man asks Peter and John for money.",
+    "sentences": {
+     "starter": [
+      "'Please give me money.'",
+      "Peter looked at him."
+     ],
+     "easy": [
+      "'Please give me some money,' he said.",
+      "Peter and John looked at him kindly."
+     ],
+     "middle1": [
+      "The beggar saw Peter and John coming.",
+      "'Please give me some money,' he asked.",
+      "Peter said, 'Look at us.'"
+     ],
+     "middle2": [
+      "When the beggar saw Peter and John, he asked for money.",
+      "Peter and John looked straight at him with kindness.",
+      "'Look at us,' Peter said gently to the man."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "Peter takes the man's hand and helps him up.",
+    "sentences": {
+     "starter": [
+      "'I have no silver.'",
+      "'Walk in Jesus' name.'"
+     ],
+     "easy": [
+      "'I have no silver or gold,' Peter said.",
+      "'In Jesus' name, walk!'"
+     ],
+     "middle1": [
+      "'I have no silver or gold,' said Peter.",
+      "'But I give you what I have.'",
+      "'In the name of Jesus, walk!'"
+     ],
+     "middle2": [
+      "'Silver and gold I do not have,' Peter told him.",
+      "'But what I have, I give to you gladly.'",
+      "'In the name of Jesus Christ, get up and walk!'"
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "The man jumps up and walks, praising God.",
+    "sentences": {
+     "starter": [
+      "Peter took his hand.",
+      "The man jumped up!"
+     ],
+     "easy": [
+      "Peter took his hand and helped him.",
+      "The man jumped up and walked!"
+     ],
+     "middle1": [
+      "Peter took him by the right hand.",
+      "At once, the man's feet became strong.",
+      "He jumped up, walked and praised God."
+     ],
+     "middle2": [
+      "Peter took the man by the right hand and helped him up.",
+      "At once, his feet and ankles became strong.",
+      "He jumped to his feet and began walking and leaping."
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "The crowd watches the man praise God in the temple.",
+    "sentences": {
+     "starter": [
+      "Everyone was amazed.",
+      "The man praised God."
+     ],
+     "easy": [
+      "The man went into the temple praising God.",
+      "Everyone was amazed and praised God."
+     ],
+     "middle1": [
+      "The man went into the temple with them.",
+      "He walked and jumped, praising God happily.",
+      "All the people were amazed at what happened."
+     ],
+     "middle2": [
+      "The man went into the temple, walking and leaping and praising God.",
+      "All the people saw him and were completely amazed.",
+      "They knew Jesus' name had made this man strong."
+     ]
+    }
+   }
+  ]
+ }
+}

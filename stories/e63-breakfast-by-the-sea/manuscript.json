@@ -1,0 +1,197 @@
+{
+ "story": {
+  "id": "breakfast-by-the-sea",
+  "title": "Breakfast by the Sea",
+  "moral": "Jesus forgives us and gives us work to do.",
+  "interactionLevel": 2,
+  "actors": [
+   "jesus",
+   "peter",
+   "friends"
+  ],
+  "targetWords": {
+   "starter": [
+    "fish",
+    "net",
+    "bread",
+    "love"
+   ],
+   "easy": [
+    "boat",
+    "fish",
+    "shore",
+    "net",
+    "fire",
+    "breakfast"
+   ],
+   "middle1": [
+    "night",
+    "net",
+    "shore",
+    "fish",
+    "fire",
+    "breakfast",
+    "love",
+    "sheep"
+   ],
+   "middle2": [
+    "fishing",
+    "boat",
+    "net",
+    "shore",
+    "fish",
+    "fire",
+    "breakfast",
+    "love",
+    "sheep",
+    "follow"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Peter and his friends fish all night in a boat.",
+    "sentences": {
+     "starter": [
+      "Peter went fishing at night.",
+      "They caught no fish."
+     ],
+     "easy": [
+      "Peter and his friends went fishing in a boat.",
+      "They fished all night, but caught no fish."
+     ],
+     "middle1": [
+      "One night, Peter and his friends went out fishing.",
+      "They threw their net into the dark sea.",
+      "All night long, they caught no fish at all."
+     ],
+     "middle2": [
+      "One night, Peter said, 'I am going fishing,' and his friends went too.",
+      "They climbed into the boat and threw their net into the sea.",
+      "They fished all night long, but they caught no fish at all."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "Jesus stands on the shore in the morning and calls to them.",
+    "sentences": {
+     "starter": [
+      "Jesus stood on the shore.",
+      "'Throw your net there,' he said."
+     ],
+     "easy": [
+      "In the morning, Jesus stood on the shore.",
+      "'Throw your net on the other side,' he called."
+     ],
+     "middle1": [
+      "Early in the morning, Jesus stood on the shore.",
+      "The friends did not know it was Jesus.",
+      "'Throw your net on the right side,' he called."
+     ],
+     "middle2": [
+      "Early in the morning, Jesus stood on the shore beside the sea.",
+      "His friends in the boat did not know that it was Jesus.",
+      "'Throw your net on the right side, and you will find fish.'"
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "The net fills with fish and Peter swims to Jesus.",
+    "sentences": {
+     "starter": [
+      "The net filled with fish.",
+      "Peter swam to Jesus quickly."
+     ],
+     "easy": [
+      "Suddenly, the net was full of big fish.",
+      "Peter jumped into the water and swam to Jesus."
+     ],
+     "middle1": [
+      "Suddenly, their net was full of many big fish.",
+      "'It is Jesus!' one friend cried with joy.",
+      "Peter jumped into the sea and swam to him."
+     ],
+     "middle2": [
+      "Suddenly, the net was so full of fish that they could hardly pull it.",
+      "'It is Jesus!' one of the friends cried out with joy.",
+      "Peter jumped straight into the water and swam quickly towards the shore."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "Jesus cooks bread and fish over a fire on the shore.",
+    "sentences": {
+     "starter": [
+      "Jesus cooked bread and fish.",
+      "'Come and eat,' he said."
+     ],
+     "easy": [
+      "On the shore, Jesus had a warm fire ready.",
+      "He gave them bread and fish for breakfast."
+     ],
+     "middle1": [
+      "On the shore, a fire was burning warmly.",
+      "Bread and fish were cooking over the fire.",
+      "'Come and eat breakfast,' Jesus said with a smile."
+     ],
+     "middle2": [
+      "When they reached the shore, they saw a fire burning there.",
+      "Bread and fish were cooking, and Jesus stood beside the warm fire.",
+      "'Come and have breakfast,' he said, and he gave them bread."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "Jesus asks Peter three times if he loves him.",
+    "sentences": {
+     "starter": [
+      "'Do you love me?' Jesus asked.",
+      "'Yes, Lord,' Peter said."
+     ],
+     "easy": [
+      "Jesus asked Peter three times, 'Do you love me?'",
+      "Each time, Peter said, 'Yes, Lord, I do.'"
+     ],
+     "middle1": [
+      "After breakfast, Jesus looked kindly at Peter.",
+      "'Do you love me?' he asked three times.",
+      "Each time Peter answered, 'Yes, Lord, you know I do.'"
+     ],
+     "middle2": [
+      "After breakfast, Jesus turned to Peter and asked him a gentle question.",
+      "'Peter, do you love me?' he asked, and Peter answered, 'Yes, Lord.'",
+      "Jesus asked him three times, and each time Peter said yes."
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "Jesus tells Peter to feed his sheep and follow him.",
+    "sentences": {
+     "starter": [
+      "'Feed my sheep,' Jesus said.",
+      "Peter followed Jesus happily."
+     ],
+     "easy": [
+      "'Feed my sheep,' Jesus told Peter kindly.",
+      "Peter knew Jesus forgave him and loved him."
+     ],
+     "middle1": [
+      "'Feed my sheep,' Jesus said to Peter.",
+      "Jesus forgave Peter and gave him work to do.",
+      "Peter would care for Jesus' people and follow him."
+     ],
+     "middle2": [
+      "'Feed my sheep,' Jesus said, giving Peter special work to do.",
+      "Peter knew that Jesus had forgiven him and still loved him.",
+      "'Follow me,' Jesus said, and Peter walked happily beside him."
+     ]
+    }
+   }
+  ]
+ }
+}

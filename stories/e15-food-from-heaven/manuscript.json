@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "food-from-heaven",
+    "title": "Food from Heaven",
+    "moral": "God gives us what we need each day.",
+    "interactionLevel": 2,
+    "actors": [
+      "moses",
+      "crowd",
+      "child"
+    ],
+    "targetWords": {
+      "starter": [
+        "hungry",
+        "bread",
+        "quail",
+        "manna"
+      ],
+      "easy": [
+        "desert",
+        "hungry",
+        "bread",
+        "heaven",
+        "quail",
+        "manna"
+      ],
+      "middle1": [
+        "desert",
+        "hungry",
+        "heaven",
+        "quail",
+        "manna",
+        "honey",
+        "baskets",
+        "trust"
+      ],
+      "middle2": [
+        "desert",
+        "complaining",
+        "heaven",
+        "quail",
+        "manna",
+        "honey",
+        "baskets",
+        "enough",
+        "trust",
+        "morning"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Tents in the hot, empty desert.",
+        "sentences": {
+          "starter": [
+            "The people were hungry.",
+            "They cried, 'We need food!'"
+          ],
+          "easy": [
+            "God's people walked through the hot, empty desert.",
+            "They were hungry and cried, 'We need food!'"
+          ],
+          "middle1": [
+            "God's people walked through the hot, empty desert.",
+            "Soon their food was gone, and they felt hungry.",
+            "They cried to Moses, 'We need food to eat!'"
+          ],
+          "middle2": [
+            "God's people travelled through the hot desert with their children and animals.",
+            "Soon the food they carried from Egypt was all gone.",
+            "Hungry and tired, they cried, 'Moses, we need food to eat!'"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Tents in the hot, empty desert.",
+        "sentences": {
+          "starter": [
+            "God said, 'I will feed you.'",
+            "Bread will fall from heaven."
+          ],
+          "easy": [
+            "God told Moses, 'I will feed my people.'",
+            "'Bread will rain down from heaven for them.'"
+          ],
+          "middle1": [
+            "God told Moses, 'I have heard my people crying.'",
+            "'I will rain down bread from heaven for them.'",
+            "'Everyone will gather enough food for each day.'"
+          ],
+          "middle2": [
+            "God said to Moses, 'I have heard my people complaining.'",
+            "'I will rain down bread from heaven to feed them.'",
+            "'Each morning they will gather enough for that day.'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Tents in the desert at evening.",
+        "sentences": {
+          "starter": [
+            "Quail came in the evening.",
+            "The people ate meat happily."
+          ],
+          "easy": [
+            "That evening, quail flew into the camp.",
+            "God's people ate meat and felt full."
+          ],
+          "middle1": [
+            "That evening, many quail flew into the camp.",
+            "The birds landed all around the people's tents.",
+            "Everyone ate meat that night and felt full."
+          ],
+          "middle2": [
+            "That same evening, a huge flock of quail flew into the camp.",
+            "The birds covered the ground all around the people's tents.",
+            "Everyone ate meat that night, just as God had promised."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Dew on the desert ground at sunrise.",
+        "sentences": {
+          "starter": [
+            "Morning dew covered the ground.",
+            "White manna lay everywhere."
+          ],
+          "easy": [
+            "In the morning, dew covered the desert ground.",
+            "White manna lay there, thin like wafers."
+          ],
+          "middle1": [
+            "In the morning, dew lay all over the ground.",
+            "When the dew dried, white manna appeared everywhere.",
+            "It was thin and sweet, like wafers with honey."
+          ],
+          "middle2": [
+            "Early next morning, a layer of dew covered the desert ground.",
+            "When the dew was gone, thin white flakes lay everywhere.",
+            "The manna tasted sweet, like wafers made with honey."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Dew on the desert ground at sunrise.",
+        "sentences": {
+          "starter": [
+            "They gathered manna each morning.",
+            "God gave enough for everyone."
+          ],
+          "easy": [
+            "Each family gathered manna in a basket.",
+            "God gave enough food for everyone, every day."
+          ],
+          "middle1": [
+            "Each morning, families gathered manna into their baskets.",
+            "God always gave enough for every single person.",
+            "Before the rest day, they gathered twice as much."
+          ],
+          "middle2": [
+            "Every morning, each family gathered manna into baskets for the day.",
+            "Some gathered more and some less, but everyone had enough.",
+            "Before the day of rest, God gave them twice as much."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Tents in the desert at sunrise.",
+        "sentences": {
+          "starter": [
+            "The people thanked God daily.",
+            "God cared for them always."
+          ],
+          "easy": [
+            "God's people thanked him for food each day.",
+            "They learned to trust God every morning."
+          ],
+          "middle1": [
+            "Day after day, God fed his people in the desert.",
+            "They learned to trust him for each new morning.",
+            "God gives us what we need each day."
+          ],
+          "middle2": [
+            "For many years, God fed his people in the empty desert.",
+            "Every morning reminded them that God had not forgotten them.",
+            "They learned to trust God for what they needed each day."
+          ]
+        }
+      }
+    ]
+  }
+}

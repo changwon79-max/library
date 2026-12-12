@@ -1,0 +1,197 @@
+{
+ "story": {
+  "id": "last-supper",
+  "title": "The Last Supper",
+  "moral": "Jesus gave himself for us, and we remember him with love.",
+  "interactionLevel": 2,
+  "actors": [
+   "jesus",
+   "disciples",
+   "peter"
+  ],
+  "targetWords": {
+   "starter": [
+    "Jesus",
+    "bread",
+    "cup",
+    "love"
+   ],
+   "easy": [
+    "Jesus",
+    "supper",
+    "bread",
+    "cup",
+    "feet",
+    "love"
+   ],
+   "middle1": [
+    "Jesus",
+    "supper",
+    "disciple",
+    "feet",
+    "bread",
+    "cup",
+    "remember",
+    "love"
+   ],
+   "middle2": [
+    "Jesus",
+    "Passover",
+    "supper",
+    "disciple",
+    "towel",
+    "feet",
+    "bread",
+    "cup",
+    "remember",
+    "love"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Jesus eats the Passover supper with his disciples.",
+    "sentences": {
+     "starter": [
+      "Jesus ate with his friends.",
+      "It was a special supper."
+     ],
+     "easy": [
+      "One evening, Jesus ate supper with his disciples.",
+      "It was the special Passover meal together."
+     ],
+     "middle1": [
+      "One evening, Jesus sat down with his disciples.",
+      "They were eating the special Passover supper together.",
+      "Jesus loved his friends very much."
+     ],
+     "middle2": [
+      "On the evening before he died, Jesus ate with his disciples.",
+      "They were sharing the special Passover supper in an upstairs room.",
+      "Jesus loved his friends, and he wanted to teach them something."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "Jesus washes his disciples' feet like a servant.",
+    "sentences": {
+     "starter": [
+      "Jesus washed their feet.",
+      "Peter was very surprised."
+     ],
+     "easy": [
+      "Jesus took a towel and washed their feet.",
+      "Peter was surprised, but Jesus smiled gently."
+     ],
+     "middle1": [
+      "Jesus stood up and took a towel.",
+      "Then he washed his disciples' feet, one by one.",
+      "Peter said, 'Lord, will you wash my feet?'"
+     ],
+     "middle2": [
+      "During supper, Jesus stood up and wrapped a towel around him.",
+      "Then he knelt down and washed his disciples' feet, one by one.",
+      "Peter was surprised and said, 'Lord, will you wash my feet?'"
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "Jesus teaches his friends to love and serve.",
+    "sentences": {
+     "starter": [
+      "'Love one another,' Jesus said.",
+      "'Help and serve others.'"
+     ],
+     "easy": [
+      "'I have washed your feet,' Jesus said.",
+      "'Now love and serve one another too.'"
+     ],
+     "middle1": [
+      "'I have given you an example,' Jesus said.",
+      "'Wash one another's feet, and serve each other.'",
+      "'Love one another, just as I love you.'"
+     ],
+     "middle2": [
+      "'Do you understand what I have done?' Jesus asked his friends.",
+      "'I have given you an example, so serve one another with love.'",
+      "'Love one another, just as I have loved you,' he said."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "Jesus breaks the bread and shares it.",
+    "sentences": {
+     "starter": [
+      "Jesus broke the bread.",
+      "'Remember me,' he said."
+     ],
+     "easy": [
+      "Jesus took bread and gave thanks to God.",
+      "He broke it and shared it with them."
+     ],
+     "middle1": [
+      "Then Jesus took the bread in his hands.",
+      "He gave thanks, broke it, and shared it.",
+      "'This is my body, given for you.'"
+     ],
+     "middle2": [
+      "Then Jesus took the bread, gave thanks to God, and broke it.",
+      "He shared the bread with his disciples around the table.",
+      "'This is my body, given for you; do this to remember me.'"
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "Jesus shares the cup with his friends.",
+    "sentences": {
+     "starter": [
+      "Jesus shared the cup.",
+      "'Remember my love,' he said."
+     ],
+     "easy": [
+      "Jesus took the cup and gave thanks.",
+      "He shared it with all his friends."
+     ],
+     "middle1": [
+      "After supper, Jesus took the cup.",
+      "'This cup is God's new promise,' he said.",
+      "'Drink it, and remember my love.'"
+     ],
+     "middle2": [
+      "After supper, Jesus took the cup and gave thanks to God.",
+      "'This cup is the new promise in my blood,' he said.",
+      "'Whenever you drink it, remember me and my love for you.'"
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "They sing a song and go to the garden.",
+    "sentences": {
+     "starter": [
+      "They sang a song together.",
+      "Then they went outside."
+     ],
+     "easy": [
+      "Jesus and his friends sang a song together.",
+      "Then they went out into the night."
+     ],
+     "middle1": [
+      "Then Jesus and his disciples sang a hymn together.",
+      "After the song, they went out into the night.",
+      "They walked towards a quiet garden."
+     ],
+     "middle2": [
+      "Then Jesus and his disciples sang a hymn together with love.",
+      "After the song, they went out into the cool night air.",
+      "They walked together towards a quiet garden of olive trees."
+     ]
+    }
+   }
+  ]
+ }
+}

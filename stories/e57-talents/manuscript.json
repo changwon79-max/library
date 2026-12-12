@@ -1,0 +1,198 @@
+{
+ "story": {
+  "id": "talents",
+  "title": "The Talents",
+  "moral": "Use what God gives you well, and do not hide it away.",
+  "interactionLevel": 2,
+  "actors": [
+   "master",
+   "first-servant",
+   "second-servant",
+   "third-servant"
+  ],
+  "targetWords": {
+   "starter": [
+    "master",
+    "gold",
+    "bag",
+    "work"
+   ],
+   "easy": [
+    "master",
+    "gold",
+    "bag",
+    "work",
+    "happy",
+    "hid"
+   ],
+   "middle1": [
+    "master",
+    "journey",
+    "gold",
+    "bag",
+    "work",
+    "hole",
+    "hid",
+    "sad"
+   ],
+   "middle2": [
+    "master",
+    "journey",
+    "servant",
+    "gold",
+    "trade",
+    "hole",
+    "afraid",
+    "faithful",
+    "praise",
+    "hidden"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "The master gives bags of gold to his servants.",
+    "sentences": {
+     "starter": [
+      "The master went on a journey.",
+      "He gave gold to three servants."
+     ],
+     "easy": [
+      "A master was going on a long journey.",
+      "He gave bags of gold to three servants."
+     ],
+     "middle1": [
+      "Jesus told a story about a kind master.",
+      "The master was going away on a long journey.",
+      "He called three servants and trusted them with gold."
+     ],
+     "middle2": [
+      "Jesus told his friends a story about a master and his servants.",
+      "Before a long journey, the master called three servants to him.",
+      "He trusted each servant with bags of gold to use well."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "The servants receive five, two and one bags.",
+    "sentences": {
+     "starter": [
+      "One servant got five bags.",
+      "One got two, one got one."
+     ],
+     "easy": [
+      "The first servant got five bags of gold.",
+      "The second got two, and the third got one."
+     ],
+     "middle1": [
+      "The first servant received five bags of gold.",
+      "The second servant received two bags of gold.",
+      "The third servant received one bag of gold."
+     ],
+     "middle2": [
+      "To the first servant, the master gave five bags of gold.",
+      "To the second servant, he gave two bags of gold.",
+      "To the third servant, he gave just one bag of gold."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "Two servants trade and work with the gold.",
+    "sentences": {
+     "starter": [
+      "Two servants worked very hard.",
+      "Their gold grew and grew."
+     ],
+     "easy": [
+      "The first two servants worked hard with their gold.",
+      "Soon their bags of gold grew bigger."
+     ],
+     "middle1": [
+      "The first servant worked hard and traded wisely.",
+      "The second servant also worked hard every day.",
+      "Their gold grew until it was twice as much."
+     ],
+     "middle2": [
+      "The first servant went at once and traded with his five bags.",
+      "The second servant also worked hard with his two bags.",
+      "After some time, each of them had twice as much gold."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "The third servant digs a hole and hides his bag.",
+    "sentences": {
+     "starter": [
+      "One servant dug a hole.",
+      "He hid his gold bag."
+     ],
+     "easy": [
+      "The third servant was afraid to use his gold.",
+      "He dug a hole and hid his bag."
+     ],
+     "middle1": [
+      "But the third servant was afraid to try.",
+      "He dug a deep hole in the ground.",
+      "Then he hid his master's gold inside it."
+     ],
+     "middle2": [
+      "But the third servant was afraid, so he did not use his gold.",
+      "Instead, he dug a hole in the ground under a tree.",
+      "He hid his master's one bag of gold safely inside."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "The master returns and praises two servants.",
+    "sentences": {
+     "starter": [
+      "The master came home again.",
+      "Two servants showed more gold."
+     ],
+     "easy": [
+      "At last, the master came home from his journey.",
+      "Two servants happily showed him their extra gold."
+     ],
+     "middle1": [
+      "After a long time, the master came home.",
+      "The first servant brought ten bags of gold.",
+      "The second servant brought four bags of gold."
+     ],
+     "middle2": [
+      "After a long time, the master returned home from his journey.",
+      "The first servant came happily and brought ten bags of gold.",
+      "The second servant also came and brought four bags of gold."
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "The master praises the faithful servants.",
+    "sentences": {
+     "starter": [
+      "'Well done!' said the master.",
+      "Use God's gifts well."
+     ],
+     "easy": [
+      "'Well done, good servants!' said the happy master.",
+      "God wants us to use his gifts well."
+     ],
+     "middle1": [
+      "'Well done, good and faithful servants!' said the master.",
+      "But the third servant brought back only one bag.",
+      "The master was sad, because the gift was hidden."
+     ],
+     "middle2": [
+      "'Well done, good and faithful servants!' the master said with praise.",
+      "But the third servant only brought back the one hidden bag.",
+      "The master was sad, and he gave that bag to the first servant."
+     ]
+    }
+   }
+  ]
+ }
+}

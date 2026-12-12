@@ -1,0 +1,196 @@
+{
+  "story": {
+    "id": "samuel-hears-gods-voice",
+    "title": "Samuel Hears God's Voice",
+    "moral": "God speaks; we can listen.",
+    "interactionLevel": 2,
+    "actors": [
+      "samuel",
+      "eli"
+    ],
+    "targetWords": {
+      "starter": [
+        "night",
+        "sleeping",
+        "listening",
+        "morning"
+      ],
+      "easy": [
+        "night",
+        "lamp",
+        "voice",
+        "listening",
+        "morning",
+        "grew"
+      ],
+      "middle1": [
+        "house",
+        "lamp",
+        "called",
+        "listening",
+        "morning",
+        "honestly",
+        "grew",
+        "servant"
+      ],
+      "middle2": [
+        "priest",
+        "lamp",
+        "night",
+        "realised",
+        "servant",
+        "listening",
+        "morning",
+        "doors",
+        "grew",
+        "Lord"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Inside God's house at night.",
+        "sentences": {
+          "starter": [
+            "Samuel helped Eli daily.",
+            "One night, Samuel was sleeping."
+          ],
+          "easy": [
+            "Samuel was a boy who helped Eli.",
+            "One night, he lay down near God's lamp."
+          ],
+          "middle1": [
+            "Samuel was a young boy serving in God's house.",
+            "Eli was old, and his eyes were weak.",
+            "One night, Samuel lay down while the lamp still burned."
+          ],
+          "middle2": [
+            "Samuel was still a boy, serving God under Eli the priest.",
+            "Eli was very old, and his eyes had grown weak.",
+            "One night Samuel lay down in God's house, where the lamp still burned."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Inside God's house at night.",
+        "sentences": {
+          "starter": [
+            "God called, 'Samuel, Samuel!'",
+            "Samuel ran to Eli quickly."
+          ],
+          "easy": [
+            "A voice called, 'Samuel, Samuel!'",
+            "Samuel ran to Eli and said, 'Here I am.'"
+          ],
+          "middle1": [
+            "Then God called out, 'Samuel, Samuel!'",
+            "Samuel jumped up and ran to Eli.",
+            "'Here I am. You called me,' he said."
+          ],
+          "middle2": [
+            "Then the Lord called out in the night, 'Samuel, Samuel!'",
+            "Samuel jumped up quickly and ran to Eli's bed.",
+            "'Here I am. You called me,' the boy said."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Inside God's house at night.",
+        "sentences": {
+          "starter": [
+            "'I did not call you.'",
+            "Samuel lay down again."
+          ],
+          "easy": [
+            "Eli said, 'I did not call you, Samuel.'",
+            "So Samuel went back and lay down."
+          ],
+          "middle1": [
+            "Eli answered, 'I did not call you, my son.'",
+            "'Go back and lie down again,' he said.",
+            "Samuel obeyed and lay down in the quiet house."
+          ],
+          "middle2": [
+            "Eli answered sleepily, 'I did not call you, my son.'",
+            "'Go back and lie down,' the old priest told him.",
+            "Samuel obeyed, wondering who had called his name."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Inside God's house at night.",
+        "sentences": {
+          "starter": [
+            "God called Samuel again.",
+            "Eli knew it was God."
+          ],
+          "easy": [
+            "God called Samuel a third time that night.",
+            "Eli understood that God was calling the boy."
+          ],
+          "middle1": [
+            "God called Samuel again, a third time that night.",
+            "Samuel ran to Eli once more, ready to listen.",
+            "Then Eli understood that God was calling Samuel."
+          ],
+          "middle2": [
+            "The Lord called Samuel again, for the third time that night.",
+            "Samuel got up and went to Eli once more.",
+            "Then Eli realised that the Lord was calling the boy."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Inside God's house at night.",
+        "sentences": {
+          "starter": [
+            "'Speak, Lord. I am listening.'",
+            "God spoke to Samuel."
+          ],
+          "easy": [
+            "Samuel said, 'Speak, Lord. I am listening.'",
+            "God gave Samuel an important message."
+          ],
+          "middle1": [
+            "Eli taught Samuel the right words to say.",
+            "Samuel lay down and waited in the quiet.",
+            "'Speak, Lord. Your servant is listening,' Samuel answered."
+          ],
+          "middle2": [
+            "Eli told him, 'Say, Speak, Lord, for your servant is listening.'",
+            "Samuel went back and lay down in the quiet house.",
+            "When God called again, Samuel answered, 'Speak, Lord. I am listening.'"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "The doors of God's house at sunrise.",
+        "sentences": {
+          "starter": [
+            "Samuel told Eli everything.",
+            "God was with Samuel."
+          ],
+          "easy": [
+            "In the morning, Samuel told Eli everything.",
+            "Samuel grew, and God was with him."
+          ],
+          "middle1": [
+            "In the morning, Samuel told Eli everything honestly.",
+            "Eli said, 'He is the Lord. Let him do what is good.'",
+            "Samuel grew up, and God was with him always."
+          ],
+          "middle2": [
+            "In the morning Samuel opened the doors of God's house.",
+            "He told Eli everything God had said to him.",
+            "As Samuel grew, the Lord was with him, and everyone knew it."
+          ]
+        }
+      }
+    ]
+  }
+}

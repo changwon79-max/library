@@ -1,0 +1,198 @@
+{
+  "story": {
+    "id": "walls-of-jericho",
+    "title": "The Walls of Jericho",
+    "moral": "God helps us when we trust and obey.",
+    "interactionLevel": 2,
+    "actors": [
+      "joshua",
+      "priests",
+      "soldiers",
+      "rahab"
+    ],
+    "targetWords": {
+      "starter": [
+        "walls",
+        "gates",
+        "trumpets",
+        "shout"
+      ],
+      "easy": [
+        "walls",
+        "gates",
+        "march",
+        "trumpets",
+        "shout",
+        "safe"
+      ],
+      "middle1": [
+        "walls",
+        "gates",
+        "priests",
+        "ark",
+        "trumpets",
+        "silent",
+        "shout",
+        "promise"
+      ],
+      "middle2": [
+        "river",
+        "walls",
+        "afraid",
+        "priests",
+        "ark",
+        "trumpets",
+        "silent",
+        "seventh",
+        "shout",
+        "promised"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "High city walls under a blue sky.",
+        "sentences": {
+          "starter": [
+            "Jericho had very high walls.",
+            "The gates were shut tight."
+          ],
+          "easy": [
+            "The city of Jericho had very high walls.",
+            "Its gates were shut tight, and nobody came out."
+          ],
+          "middle1": [
+            "God's people came to the city of Jericho.",
+            "High, strong walls stood all around the city.",
+            "The gates were shut tight, and nobody went in or out."
+          ],
+          "middle2": [
+            "After crossing the river, God's people came to the city of Jericho.",
+            "The city had high, strong walls all around it.",
+            "Its gates were shut tight because the people inside were afraid."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "High city walls under a blue sky.",
+        "sentences": {
+          "starter": [
+            "God spoke to Joshua.",
+            "'March around the city.'"
+          ],
+          "easy": [
+            "God said, 'Joshua, I will give you Jericho.'",
+            "'March around the city once every day.'"
+          ],
+          "middle1": [
+            "God said to Joshua, 'I will give you Jericho.'",
+            "'March around the city once a day for six days.'",
+            "'The priests will carry the ark and blow trumpets.'"
+          ],
+          "middle2": [
+            "God said to Joshua, 'See, I have given Jericho into your hands.'",
+            "'March around the city once a day for six days.'",
+            "'Priests will carry the ark of God and blow their trumpets.'"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "High city walls under a blue sky.",
+        "sentences": {
+          "starter": [
+            "They marched quietly every day.",
+            "Only trumpets made a sound."
+          ],
+          "easy": [
+            "For six days, they marched around Jericho quietly.",
+            "Only the priests' trumpets made any sound."
+          ],
+          "middle1": [
+            "For six days, the army marched around the city.",
+            "The priests blew trumpets, but the people stayed silent.",
+            "Joshua said, 'Do not shout until I tell you.'"
+          ],
+          "middle2": [
+            "For six days, God's people marched once around the great walls.",
+            "Priests carried the ark and blew trumpets as they walked.",
+            "Everyone else stayed completely silent, just as Joshua had commanded."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "High city walls at sunrise.",
+        "sentences": {
+          "starter": [
+            "On day seven, they marched seven times.",
+            "The trumpets blew very loudly."
+          ],
+          "easy": [
+            "On the seventh day, they marched seven times.",
+            "Then the priests blew their trumpets loudly."
+          ],
+          "middle1": [
+            "On the seventh day, they rose early at sunrise.",
+            "They marched around the city seven times that day.",
+            "Then the priests gave a long, loud trumpet blast."
+          ],
+          "middle2": [
+            "On the seventh day, God's people rose early as the sun came up.",
+            "They marched around the city seven times, just as God said.",
+            "Then the priests blew a long, loud blast on their trumpets."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "City walls under a blue sky.",
+        "sentences": {
+          "starter": [
+            "Joshua shouted, 'Shout now, everyone!'",
+            "The great walls fell down."
+          ],
+          "easy": [
+            "Joshua cried, 'Shout! God has given us Jericho!'",
+            "The people shouted, and the walls fell flat."
+          ],
+          "middle1": [
+            "Joshua cried, 'Shout, for God has given you the city!'",
+            "All the people gave a great, loud shout together.",
+            "Suddenly the high walls fell down flat before them."
+          ],
+          "middle2": [
+            "Joshua cried out, 'Shout! The Lord has given you the city!'",
+            "Every person shouted as loudly as they possibly could.",
+            "At that moment, the great walls of Jericho fell down flat."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Fallen walls and an open city entrance.",
+        "sentences": {
+          "starter": [
+            "God's people entered the city.",
+            "Rahab and her family were safe."
+          ],
+          "easy": [
+            "God's people walked into Jericho safely.",
+            "Rahab and her family were kept safe too."
+          ],
+          "middle1": [
+            "God's people walked straight into the city of Jericho.",
+            "Rahab, who had helped God's spies, was kept safe.",
+            "God had kept his promise to Joshua and Israel."
+          ],
+          "middle2": [
+            "God's people went straight up into the city from every side.",
+            "Rahab and her whole family were brought out safely, as promised.",
+            "God had done exactly what he said he would do."
+          ]
+        }
+      }
+    ]
+  }
+}

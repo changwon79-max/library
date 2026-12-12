@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "hannahs-prayer",
+    "title": "Hannah's Prayer",
+    "moral": "God hears our prayers.",
+    "interactionLevel": 2,
+    "actors": [
+      "hannah",
+      "eli",
+      "samuel"
+    ],
+    "targetWords": {
+      "starter": [
+        "baby",
+        "temple",
+        "prayed",
+        "coat"
+      ],
+      "easy": [
+        "baby",
+        "prayer",
+        "priest",
+        "peace",
+        "Samuel",
+        "coat"
+      ],
+      "middle1": [
+        "baby",
+        "prayer",
+        "priest",
+        "peace",
+        "Samuel",
+        "coat",
+        "blessed",
+        "heart"
+      ],
+      "middle2": [
+        "Shiloh",
+        "tears",
+        "promised",
+        "priest",
+        "peace",
+        "Samuel",
+        "lamp",
+        "coat",
+        "faithfully",
+        "blessed"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Inside God's house, quiet and still.",
+        "sentences": {
+          "starter": [
+            "Hannah wanted a baby.",
+            "She prayed at the temple."
+          ],
+          "easy": [
+            "Hannah wanted a baby, but she had none.",
+            "She went to God's house and prayed sadly."
+          ],
+          "middle1": [
+            "Hannah longed for a baby of her own.",
+            "Year after year, she prayed at God's house.",
+            "One day she cried and prayed with all her heart."
+          ],
+          "middle2": [
+            "Hannah longed for a child, but year after year she had none.",
+            "At God's house in Shiloh, she prayed with tears running down.",
+            "She poured out her sad heart before the Lord."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Inside God's house, quiet and still.",
+        "sentences": {
+          "starter": [
+            "'God, please give me a son.'",
+            "'I will give him back.'"
+          ],
+          "easy": [
+            "'Lord, please give me a baby boy.'",
+            "'I will give him back to serve you.'"
+          ],
+          "middle1": [
+            "'Lord, if you give me a son,' Hannah prayed.",
+            "'I will give him back to serve you always.'",
+            "Her lips moved, but no sound came out."
+          ],
+          "middle2": [
+            "'Lord Almighty, if you give me a son,' Hannah promised.",
+            "'I will give him back to serve you all his life.'",
+            "Her lips moved silently as she prayed in her heart."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Inside God's house, quiet and still.",
+        "sentences": {
+          "starter": [
+            "Eli saw Hannah praying.",
+            "'Go in peace,' he said."
+          ],
+          "easy": [
+            "Eli the priest watched Hannah praying quietly.",
+            "'Go in peace. God will answer you.'"
+          ],
+          "middle1": [
+            "Eli the priest saw Hannah praying silently.",
+            "She told him, 'I am pouring out my heart.'",
+            "Eli said, 'Go in peace. God will answer you.'"
+          ],
+          "middle2": [
+            "Eli the priest noticed Hannah praying with moving lips.",
+            "'I am pouring out my heart to God,' she explained.",
+            "Eli answered kindly, 'Go in peace. May God grant your request.'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Inside a small warm house.",
+        "sentences": {
+          "starter": [
+            "God answered Hannah's prayer.",
+            "She had a baby boy."
+          ],
+          "easy": [
+            "God remembered Hannah and answered her prayer.",
+            "She had a baby boy named Samuel."
+          ],
+          "middle1": [
+            "God remembered Hannah and answered her heartfelt prayer.",
+            "She gave birth to a baby boy.",
+            "She named him Samuel, because God had heard her."
+          ],
+          "middle2": [
+            "In time, God remembered Hannah and answered her prayer.",
+            "She gave birth to a son and named him Samuel.",
+            "'I asked the Lord for him,' she said happily."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The entrance of God's house.",
+        "sentences": {
+          "starter": [
+            "Hannah took Samuel to Eli.",
+            "'He will serve God here.'"
+          ],
+          "easy": [
+            "When Samuel was older, Hannah took him to Eli.",
+            "'I promised him to God,' she said."
+          ],
+          "middle1": [
+            "When Samuel was old enough, Hannah took him to Shiloh.",
+            "She brought him to Eli at God's house.",
+            "'I prayed for this child,' she said thankfully."
+          ],
+          "middle2": [
+            "When Samuel was weaned, Hannah took him up to God's house.",
+            "She brought the little boy to Eli near the lamp.",
+            "'I prayed for this child, and God answered me,' she said."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Inside God's house, quiet and still.",
+        "sentences": {
+          "starter": [
+            "Hannah brought Samuel a coat.",
+            "Samuel grew serving God."
+          ],
+          "easy": [
+            "Every year, Hannah brought Samuel a little coat.",
+            "Samuel grew up serving God at his house."
+          ],
+          "middle1": [
+            "Every year Hannah visited and brought a little coat.",
+            "Samuel grew taller and served God each day.",
+            "God blessed Hannah with more children too."
+          ],
+          "middle2": [
+            "Each year Hannah made Samuel a little coat and brought it.",
+            "Samuel grew up in God's house, serving the Lord faithfully.",
+            "And God blessed Hannah with more sons and daughters."
+          ]
+        }
+      }
+    ]
+  }
+}

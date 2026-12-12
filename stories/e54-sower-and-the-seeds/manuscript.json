@@ -1,0 +1,198 @@
+{
+  "story": {
+    "id": "sower-and-the-seeds",
+    "title": "The Sower and the Seeds",
+    "moral": "Listen to God's word and grow.",
+    "interactionLevel": 2,
+    "actors": [
+      "jesus",
+      "sower",
+      "crowd",
+      "bird"
+    ],
+    "targetWords": {
+      "starter": [
+        "Jesus",
+        "sower",
+        "seeds",
+        "soil"
+      ],
+      "easy": [
+        "Jesus",
+        "crowd",
+        "sower",
+        "seeds",
+        "path",
+        "soil"
+      ],
+      "middle1": [
+        "sower",
+        "seeds",
+        "path",
+        "rocky",
+        "thorns",
+        "soil",
+        "harvest",
+        "heart"
+      ],
+      "middle2": [
+        "crowd",
+        "farmer",
+        "seeds",
+        "path",
+        "rocky",
+        "thorns",
+        "soil",
+        "roots",
+        "harvest",
+        "fruit"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Beside a lake where a crowd listens.",
+        "sentences": {
+          "starter": [
+            "Jesus taught beside the lake.",
+            "A sower scattered seeds."
+          ],
+          "easy": [
+            "Jesus taught a crowd beside the lake.",
+            "He told about a sower scattering seeds."
+          ],
+          "middle1": [
+            "Jesus sat by the lake, teaching a big crowd.",
+            "'A sower went out to sow seeds,' he said.",
+            "He scattered seeds across his field."
+          ],
+          "middle2": [
+            "Jesus sat beside the lake while a big crowd listened to him.",
+            "'A farmer went out to sow seed in his field,' he said.",
+            "He scattered the seeds widely as he walked across the ground."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A hard path across the field.",
+        "sentences": {
+          "starter": [
+            "Some seeds fell on the path.",
+            "Birds ate them quickly."
+          ],
+          "easy": [
+            "Some seeds fell on the hard path.",
+            "Birds came and ate them all up."
+          ],
+          "middle1": [
+            "Some seeds fell on the hard path.",
+            "People walked there, and birds ate them.",
+            "Those seeds could not grow at all."
+          ],
+          "middle2": [
+            "Some seeds fell on the hard path where people walked every day.",
+            "Birds quickly came down and ate every one of those seeds.",
+            "They never had a chance to grow roots or leaves."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Rocky ground under a hot sun.",
+        "sentences": {
+          "starter": [
+            "Some fell on rocks.",
+            "The sun dried them."
+          ],
+          "easy": [
+            "Some seeds fell on rocky ground.",
+            "They grew, then dried in the sun."
+          ],
+          "middle1": [
+            "Some seeds fell on rocky ground.",
+            "They sprouted quickly in the shallow soil.",
+            "But the hot sun dried them up."
+          ],
+          "middle2": [
+            "Some seeds fell on rocky ground with only shallow soil above.",
+            "They sprouted quickly because the soil was warm and thin.",
+            "But their roots were weak, and the hot sun dried them."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Sharp thorns growing in the field.",
+        "sentences": {
+          "starter": [
+            "Some fell among thorns.",
+            "Thorns stopped them growing."
+          ],
+          "easy": [
+            "Some seeds fell among sharp thorns.",
+            "The thorns grew and choked them all."
+          ],
+          "middle1": [
+            "Other seeds fell among sharp thorns.",
+            "The thorns grew up around them.",
+            "They choked the young plants, stopping growth."
+          ],
+          "middle2": [
+            "Other seeds fell among thorns that grew thick and sharp.",
+            "The thorns grew faster and crowded around the young plants.",
+            "Soon the plants were choked and could not grow well."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Rich, good soil with tall grain.",
+        "sentences": {
+          "starter": [
+            "Some fell on good soil.",
+            "They grew tall and strong."
+          ],
+          "easy": [
+            "Some seeds fell on good soil.",
+            "They grew and gave much golden grain."
+          ],
+          "middle1": [
+            "But some seeds fell on good soil.",
+            "They grew tall, strong, and healthy.",
+            "They gave a wonderful harvest of grain."
+          ],
+          "middle2": [
+            "But some seeds fell on rich, good soil in the field.",
+            "They grew tall and strong, with deep roots and green leaves.",
+            "At harvest time, they gave many, many times more grain."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Beside the lake, Jesus explaining to friends.",
+        "sentences": {
+          "starter": [
+            "Listen to God's word.",
+            "Grow like good plants."
+          ],
+          "easy": [
+            "Jesus said, 'Listen to God's word carefully.'",
+            "Good hearts grow and bear good fruit."
+          ],
+          "middle1": [
+            "'The seed is God's word,' said Jesus.",
+            "'Good soil means a listening heart.'",
+            "'Listen, obey, and you will grow.'"
+          ],
+          "middle2": [
+            "'The seed is God's word,' Jesus explained to his friends.",
+            "'The good soil is a heart that listens and obeys.'",
+            "'That heart grows strong and bears good fruit for God.'"
+          ]
+        }
+      }
+    ]
+  }
+}

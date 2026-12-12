@@ -1,0 +1,197 @@
+{
+  "story": {
+    "id": "son-who-came-home",
+    "title": "The Son Who Came Home",
+    "moral": "God welcomes us home when we come back to him.",
+    "interactionLevel": 2,
+    "actors": [
+      "father",
+      "younger-son",
+      "older-son"
+    ],
+    "targetWords": {
+      "starter": [
+        "father",
+        "son",
+        "home",
+        "feast"
+      ],
+      "easy": [
+        "father",
+        "son",
+        "money",
+        "home",
+        "robe",
+        "feast"
+      ],
+      "middle1": [
+        "father",
+        "younger",
+        "money",
+        "home",
+        "robe",
+        "ring",
+        "feast",
+        "brother"
+      ],
+      "middle2": [
+        "father",
+        "younger",
+        "money",
+        "country",
+        "hungry",
+        "home",
+        "robe",
+        "feast",
+        "lost",
+        "found"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A father and his two sons at home.",
+        "sentences": {
+          "starter": [
+            "A father had two sons.",
+            "He wanted his money."
+          ],
+          "easy": [
+            "A father lived with his two sons.",
+            "The younger son asked for his share of money."
+          ],
+          "middle1": [
+            "A kind father lived with his two sons.",
+            "The younger son said, 'Father, give me my share.'",
+            "The father gave him money, though his heart was sad."
+          ],
+          "middle2": [
+            "A kind father lived in a house with his two sons.",
+            "One day the younger son said, 'Father, please give me my share now.'",
+            "The father gave him the money, even though it made him sad."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A far country with parties and bright lights.",
+        "sentences": {
+          "starter": [
+            "He travelled far away.",
+            "He spent all his money."
+          ],
+          "easy": [
+            "The son travelled to a far country.",
+            "He spent all his money on parties."
+          ],
+          "middle1": [
+            "The son packed his things and travelled far away.",
+            "In the far country, he spent money on parties.",
+            "Soon all his money was gone."
+          ],
+          "middle2": [
+            "The son packed his bags and travelled to a country far away.",
+            "There he spent his money quickly on parties and foolish things.",
+            "Soon every coin was gone, and he had nothing left."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Dry fields where pigs are fed.",
+        "sentences": {
+          "starter": [
+            "Then he became very hungry.",
+            "He fed pigs for work."
+          ],
+          "easy": [
+            "A famine came, and he was very hungry.",
+            "He worked feeding pigs in the fields."
+          ],
+          "middle1": [
+            "Then hard times came, and food became scarce.",
+            "He found work feeding pigs in the fields.",
+            "He was so hungry, even pig food looked good."
+          ],
+          "middle2": [
+            "Then a famine came to that country, and food became very scarce.",
+            "The son found poor work feeding pigs in someone else's fields.",
+            "He was so hungry that even the pigs' food looked good."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A long road leading back home.",
+        "sentences": {
+          "starter": [
+            "He decided to go home.",
+            "His father ran to him."
+          ],
+          "easy": [
+            "He decided to go back home.",
+            "His father saw him and ran to him."
+          ],
+          "middle1": [
+            "'I will go home,' he said sadly.",
+            "While he was still far away, his father saw him.",
+            "The father ran, hugged him, and kissed him."
+          ],
+          "middle2": [
+            "'I will go home and say sorry to my father,' he thought.",
+            "While he was still a long way off, his father saw him coming.",
+            "Filled with love, the father ran to him and hugged him tightly."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "A joyful feast at the father's house.",
+        "sentences": {
+          "starter": [
+            "Father gave him a robe.",
+            "Everyone celebrated with a feast."
+          ],
+          "easy": [
+            "His father gave him a fine robe.",
+            "They prepared a feast to celebrate together."
+          ],
+          "middle1": [
+            "'Bring the best robe and a ring,' said Father.",
+            "Put shoes on his feet and prepare a feast.",
+            "'My son was lost, but now he is found.'"
+          ],
+          "middle2": [
+            "'Bring the best robe, a ring, and shoes for my son,' said Father.",
+            "'Prepare a feast, because my son has come home at last.'",
+            "'He was lost, but now he is found,' the father said joyfully."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "Outside the house, music from the feast inside.",
+        "sentences": {
+          "starter": [
+            "The older son was angry.",
+            "Father said, 'Please come in.'"
+          ],
+          "easy": [
+            "The older son heard music and dancing.",
+            "He was angry and stayed outside the house."
+          ],
+          "middle1": [
+            "The older son came from the fields, hearing music.",
+            "He felt angry and would not go in.",
+            "'Please come,' said Father. 'Your brother is home.'"
+          ],
+          "middle2": [
+            "Later the older son came in from the fields and heard music.",
+            "He felt angry and refused to join the feast inside.",
+            "'Please come in,' his father begged. 'Your brother was lost and is found.'"
+          ]
+        }
+      }
+    ]
+  }
+}

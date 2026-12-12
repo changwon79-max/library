@@ -1,0 +1,199 @@
+{
+ "story": {
+  "id": "jesus-prays-in-the-garden",
+  "title": "Jesus Prays in the Garden",
+  "moral": "Pray to God in hard times, and trust him.",
+  "interactionLevel": 2,
+  "actors": [
+   "jesus",
+   "peter",
+   "james",
+   "john",
+   "soldiers"
+  ],
+  "targetWords": {
+   "starter": [
+    "Jesus",
+    "garden",
+    "pray",
+    "sleep"
+   ],
+   "easy": [
+    "Jesus",
+    "garden",
+    "pray",
+    "friend",
+    "sleep",
+    "sad"
+   ],
+   "middle1": [
+    "Jesus",
+    "garden",
+    "olive",
+    "pray",
+    "Father",
+    "friend",
+    "sleep",
+    "trust"
+   ],
+   "middle2": [
+    "Jesus",
+    "Gethsemane",
+    "garden",
+    "olive",
+    "pray",
+    "Father",
+    "watch",
+    "sleep",
+    "soldier",
+    "trust"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Jesus goes to a garden of olive trees.",
+    "sentences": {
+     "starter": [
+      "Jesus went to a garden.",
+      "His friends went with him."
+     ],
+     "easy": [
+      "After supper, Jesus went to a quiet garden.",
+      "His closest friends went with him."
+     ],
+     "middle1": [
+      "After supper, Jesus went to a garden called Gethsemane.",
+      "Tall olive trees stood quietly in the moonlight.",
+      "Peter, James and John went with him."
+     ],
+     "middle2": [
+      "After supper, Jesus went with his disciples to a garden called Gethsemane.",
+      "Tall olive trees stood still and quiet under the bright moon.",
+      "He took Peter, James and John a little further with him."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "Jesus asks his friends to watch and pray.",
+    "sentences": {
+     "starter": [
+      "Jesus felt very sad.",
+      "'Please pray with me.'"
+     ],
+     "easy": [
+      "Jesus felt sad, because hard times were coming.",
+      "'Stay here and pray with me,' he said."
+     ],
+     "middle1": [
+      "Jesus felt very sad and troubled that night.",
+      "'My heart is heavy with sorrow,' he said.",
+      "'Stay here, and watch and pray with me.'"
+     ],
+     "middle2": [
+      "Jesus knew that a very hard time was coming for him.",
+      "'My heart is heavy with sorrow,' he told his three friends.",
+      "'Stay here and watch with me while I go and pray.'"
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "Jesus prays to his Father in the garden.",
+    "sentences": {
+     "starter": [
+      "Jesus prayed to God.",
+      "'I trust you, Father.'"
+     ],
+     "easy": [
+      "Jesus knelt down and prayed to his Father.",
+      "'Not my will, but yours,' he prayed."
+     ],
+     "middle1": [
+      "Jesus went a little further and knelt down.",
+      "'Father, if it is possible, take this away.'",
+      "'But not my will; your will be done.'"
+     ],
+     "middle2": [
+      "Jesus went a little further, knelt down, and prayed to his Father.",
+      "'Father, if it is possible, please take this hard time away.'",
+      "'But not my will, Father; let your will be done.'"
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "The disciples fall asleep while Jesus prays.",
+    "sentences": {
+     "starter": [
+      "His friends fell asleep.",
+      "Jesus woke them gently."
+     ],
+     "easy": [
+      "But Peter, James and John fell asleep.",
+      "Jesus came back and woke them gently."
+     ],
+     "middle1": [
+      "When Jesus came back, his friends were asleep.",
+      "Their eyes were heavy, and they were tired.",
+      "'Could you not watch with me?' he asked."
+     ],
+     "middle2": [
+      "When Jesus came back to his friends, he found them fast asleep.",
+      "Their eyes were heavy, because it was late and they were tired.",
+      "'Could you not watch with me for one hour?' he asked gently."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "Jesus prays again and trusts his Father.",
+    "sentences": {
+     "starter": [
+      "Jesus prayed again quietly.",
+      "He trusted his Father."
+     ],
+     "easy": [
+      "Jesus went away and prayed once more.",
+      "His friends slept, but he trusted God."
+     ],
+     "middle1": [
+      "Jesus went away and prayed to his Father again.",
+      "'Father, I will do what you ask.'",
+      "He prayed with trust in his heart."
+     ],
+     "middle2": [
+      "Jesus went away a second time and prayed to his Father again.",
+      "'Father, if this must happen, I will do what you ask.'",
+      "He prayed with a trusting heart, even though it was hard."
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "Soldiers come, and Jesus goes with them calmly.",
+    "sentences": {
+     "starter": [
+      "Soldiers came to the garden.",
+      "Jesus went quietly with them."
+     ],
+     "easy": [
+      "Soon soldiers came into the dark garden.",
+      "Jesus went with them calmly and bravely."
+     ],
+     "middle1": [
+      "Then soldiers came into the garden with torches.",
+      "Jesus stood up, calm and brave.",
+      "He went quietly with them, trusting his Father."
+     ],
+     "middle2": [
+      "Then a group of soldiers came into the garden carrying torches.",
+      "Jesus stood up to meet them, calm and brave in the night.",
+      "He went quietly with them, because he trusted his Father completely."
+     ]
+    }
+   }
+  ]
+ }
+}

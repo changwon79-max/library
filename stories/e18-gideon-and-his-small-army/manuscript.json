@@ -1,0 +1,198 @@
+{
+  "story": {
+    "id": "gideon-and-his-small-army",
+    "title": "Gideon and His Small Army",
+    "moral": "God can use small people to do big things.",
+    "interactionLevel": 2,
+    "actors": [
+      "gideon",
+      "angel",
+      "soldiers",
+      "enemy"
+    ],
+    "targetWords": {
+      "starter": [
+        "fleece",
+        "jar",
+        "torches",
+        "enemy"
+      ],
+      "easy": [
+        "fleece",
+        "army",
+        "trumpet",
+        "jar",
+        "torches",
+        "enemy"
+      ],
+      "middle1": [
+        "Midianites",
+        "angel",
+        "warrior",
+        "fleece",
+        "army",
+        "trumpet",
+        "jar",
+        "torch"
+      ],
+      "middle2": [
+        "Midianites",
+        "angel",
+        "warrior",
+        "fleece",
+        "wet",
+        "army",
+        "trumpet",
+        "jar",
+        "torch",
+        "terrified"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A quiet winepress hiding place.",
+        "sentences": {
+          "starter": [
+            "Gideon hid from the Midianites.",
+            "He threshed wheat quietly."
+          ],
+          "easy": [
+            "The Midianites kept stealing Israel's food every year.",
+            "Gideon threshed wheat in a hiding place."
+          ],
+          "middle1": [
+            "The Midianites came every year and stole Israel's food.",
+            "God's people were hungry and cried for help.",
+            "Gideon threshed wheat secretly in a winepress."
+          ],
+          "middle2": [
+            "Every harvest time, the Midianites came and stole Israel's food.",
+            "God's people hid in caves and cried out for help.",
+            "Gideon was threshing wheat secretly in a winepress one day."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A great tree in open land.",
+        "sentences": {
+          "starter": [
+            "An angel came to Gideon.",
+            "'The Lord is with you!'"
+          ],
+          "easy": [
+            "An angel sat under a tree near Gideon.",
+            "'The Lord is with you, mighty warrior!'"
+          ],
+          "middle1": [
+            "An angel of God sat under a tree.",
+            "'The Lord is with you, mighty warrior,' he said.",
+            "Gideon looked around, surprised and a little afraid."
+          ],
+          "middle2": [
+            "Suddenly an angel of the Lord appeared under a great tree.",
+            "'The Lord is with you, mighty warrior,' the angel said.",
+            "Gideon stared in surprise, because he did not feel mighty."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A threshing floor in the morning.",
+        "sentences": {
+          "starter": [
+            "Gideon asked God for a sign.",
+            "The fleece was wet with dew."
+          ],
+          "easy": [
+            "Gideon put a fleece on the ground overnight.",
+            "In the morning, only the fleece was wet."
+          ],
+          "middle1": [
+            "Gideon asked God, 'Please give me a sign.'",
+            "He put a wool fleece on the ground overnight.",
+            "In the morning, the fleece was wet, but the ground was dry."
+          ],
+          "middle2": [
+            "Gideon prayed, 'Lord, please show me that you will save Israel.'",
+            "He laid a wool fleece on the threshing floor overnight.",
+            "In the morning the fleece was soaking wet, but the ground stayed dry."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A hillside above a wide valley.",
+        "sentences": {
+          "starter": [
+            "Gideon's army was too big.",
+            "Only three hundred men stayed."
+          ],
+          "easy": [
+            "God said Gideon's army was too big.",
+            "Only three hundred brave men stayed with him."
+          ],
+          "middle1": [
+            "God said, 'Your army is too big, Gideon.'",
+            "'Israel might boast that they saved themselves.'",
+            "At last, only three hundred men remained with Gideon."
+          ],
+          "middle2": [
+            "God told Gideon, 'You have too many men with you.'",
+            "'Israel must know that I am the one who saves.'",
+            "After the tests, only three hundred men stayed with Gideon."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "An enemy camp at night.",
+        "sentences": {
+          "starter": [
+            "Each man held a jar.",
+            "Torches hid inside the jars."
+          ],
+          "easy": [
+            "At night, each man held a trumpet and jar.",
+            "Bright torches were hidden inside the clay jars."
+          ],
+          "middle1": [
+            "Gideon gave each man a trumpet and a clay jar.",
+            "Inside every jar, a bright torch was hidden.",
+            "They surrounded the enemy camp in the dark night."
+          ],
+          "middle2": [
+            "Gideon divided his three hundred men into three groups that night.",
+            "He gave every man a trumpet and an empty clay jar.",
+            "Inside each jar, a flaming torch was hidden from sight."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "An enemy camp at night.",
+        "sentences": {
+          "starter": [
+            "They smashed the jars loudly.",
+            "The enemy ran away frightened."
+          ],
+          "easy": [
+            "They blew trumpets and smashed their jars.",
+            "The frightened enemy ran away in the dark."
+          ],
+          "middle1": [
+            "Suddenly they blew trumpets and smashed the clay jars.",
+            "'A sword for the Lord and for Gideon!' they shouted.",
+            "The enemy woke in panic and ran away."
+          ],
+          "middle2": [
+            "At Gideon's signal, they blew their trumpets and smashed the jars.",
+            "Holding torches high, they shouted, 'A sword for the Lord!'",
+            "The terrified enemy army woke up and ran away in confusion."
+          ]
+        }
+      }
+    ]
+  }
+}

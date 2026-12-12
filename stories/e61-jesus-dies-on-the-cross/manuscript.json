@@ -1,0 +1,198 @@
+{
+ "story": {
+  "id": "jesus-dies-on-the-cross",
+  "title": "Jesus Dies on the Cross",
+  "moral": "Jesus died because he loves us so much.",
+  "interactionLevel": 2,
+  "actors": [
+   "jesus",
+   "women",
+   "joseph",
+   "soldier"
+  ],
+  "targetWords": {
+   "starter": [
+    "Jesus",
+    "cross",
+    "dark",
+    "tomb"
+   ],
+   "easy": [
+    "Jesus",
+    "cross",
+    "hill",
+    "dark",
+    "tomb",
+    "love"
+   ],
+   "middle1": [
+    "Jesus",
+    "cross",
+    "hill",
+    "forgive",
+    "dark",
+    "curtain",
+    "tomb",
+    "love"
+   ],
+   "middle2": [
+    "Jesus",
+    "cross",
+    "hill",
+    "forgive",
+    "darkness",
+    "curtain",
+    "finished",
+    "tomb",
+    "stone",
+    "love"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Jesus is taken to a hill outside the city.",
+    "sentences": {
+     "starter": [
+      "Jesus was on a cross.",
+      "His friends watched sadly."
+     ],
+     "easy": [
+      "Soldiers took Jesus to a hill outside Jerusalem.",
+      "His friends watched from far away, very sad."
+     ],
+     "middle1": [
+      "The soldiers led Jesus to a hill outside the city.",
+      "There they put him on a wooden cross.",
+      "Some women who loved Jesus watched sadly nearby."
+     ],
+     "middle2": [
+      "The soldiers led Jesus out of the city to a quiet hill.",
+      "There they put him on a wooden cross, and he did not fight.",
+      "Some women who loved Jesus stood nearby, watching with sad hearts."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "Jesus prays for the people around him.",
+    "sentences": {
+     "starter": [
+      "Jesus prayed for everyone.",
+      "'Father, forgive them.'"
+     ],
+     "easy": [
+      "Even on the cross, Jesus prayed with love.",
+      "'Father, forgive them,' he said gently."
+     ],
+     "middle1": [
+      "Even on the cross, Jesus thought of others.",
+      "'Father, forgive them,' he prayed with love.",
+      "He also asked John to care for his mother."
+     ],
+     "middle2": [
+      "Even on the cross, Jesus was thinking of other people with love.",
+      "'Father, forgive them, for they do not know what they do.'",
+      "He also asked his friend John to care for his mother."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "Darkness covers the land at midday.",
+    "sentences": {
+     "starter": [
+      "The sky became dark.",
+      "It was quiet everywhere."
+     ],
+     "easy": [
+      "At midday, the sky became very dark.",
+      "Darkness covered the land for three hours."
+     ],
+     "middle1": [
+      "At midday, something strange happened in the sky.",
+      "Darkness covered the whole land.",
+      "It stayed dark for three long hours."
+     ],
+     "middle2": [
+      "At midday, when the sun should have been bright and warm,",
+      "darkness slowly covered the whole land like night-time.",
+      "For three hours, everything was dark and very quiet."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "Jesus says, 'It is finished,' and dies.",
+    "sentences": {
+     "starter": [
+      "'It is finished,' Jesus said.",
+      "Then Jesus died quietly."
+     ],
+     "easy": [
+      "'It is finished,' Jesus said with love.",
+      "Then he bowed his head and died."
+     ],
+     "middle1": [
+      "At last, Jesus spoke once more with love.",
+      "'It is finished,' he said.",
+      "Then he bowed his head and died quietly."
+     ],
+     "middle2": [
+      "At last, Jesus spoke once more, full of love for everyone.",
+      "'It is finished,' he said, because his work of love was done.",
+      "Then he bowed his head and died quietly on the cross."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "The temple curtain tears, and a soldier believes.",
+    "sentences": {
+     "starter": [
+      "The big curtain tore.",
+      "'Jesus is God's Son.'"
+     ],
+     "easy": [
+      "In the temple, the big curtain tore in two.",
+      "A soldier said, 'Jesus truly is God's Son.'"
+     ],
+     "middle1": [
+      "In the temple, the great curtain tore in two.",
+      "It tore from the top to the bottom.",
+      "A soldier said, 'Truly, this was God's Son.'"
+     ],
+     "middle2": [
+      "At that moment, in the temple, the great curtain tore in two.",
+      "It tore all the way from the top to the bottom.",
+      "The soldier watching said, 'Truly, this man was the Son of God.'"
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "Joseph lays Jesus gently in a tomb.",
+    "sentences": {
+     "starter": [
+      "Joseph put Jesus in a tomb.",
+      "A big stone closed it."
+     ],
+     "easy": [
+      "A kind man, Joseph, took Jesus' body down.",
+      "He laid him gently in a new tomb."
+     ],
+     "middle1": [
+      "A kind man named Joseph took Jesus' body down.",
+      "He wrapped it gently and laid it in a tomb.",
+      "Then a big stone was rolled across the door."
+     ],
+     "middle2": [
+      "A kind man named Joseph carefully took Jesus' body down from the cross.",
+      "He wrapped it gently in clean cloth and laid it in a new tomb.",
+      "Then a big stone was rolled across the door, and his friends waited sadly."
+     ]
+    }
+   }
+  ]
+ }
+}

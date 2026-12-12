@@ -1,0 +1,197 @@
+{
+ "story": {
+  "id": "jesus-goes-up-to-heaven",
+  "title": "Jesus Goes Up to Heaven",
+  "moral": "Jesus will come again, so tell everyone about him.",
+  "interactionLevel": 2,
+  "actors": [
+   "jesus",
+   "friends",
+   "angels"
+  ],
+  "targetWords": {
+   "starter": [
+    "friends",
+    "heaven",
+    "cloud",
+    "angels"
+   ],
+   "easy": [
+    "friends",
+    "kingdom",
+    "Jerusalem",
+    "Spirit",
+    "heaven",
+    "cloud"
+   ],
+   "middle1": [
+    "kingdom",
+    "Jerusalem",
+    "Spirit",
+    "power",
+    "hill",
+    "heaven",
+    "cloud",
+    "angels"
+   ],
+   "middle2": [
+    "kingdom",
+    "Jerusalem",
+    "Spirit",
+    "power",
+    "heaven",
+    "cloud",
+    "angels",
+    "joy",
+    "gift",
+    "news"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Jesus teaches his friends about God's kingdom.",
+    "sentences": {
+     "starter": [
+      "Jesus stayed with his friends.",
+      "He taught them many things."
+     ],
+     "easy": [
+      "After Jesus came alive, he stayed with his friends.",
+      "He taught them about God's kingdom every day."
+     ],
+     "middle1": [
+      "After Jesus came alive again, he stayed with his friends.",
+      "For many days, he taught them about God's kingdom.",
+      "His friends listened carefully to every word he said."
+     ],
+     "middle2": [
+      "After Jesus came alive again, he stayed with his friends for forty days.",
+      "He taught them about God's kingdom and showed them he was alive.",
+      "His friends listened carefully, because they loved every word he said."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "Jesus promises the Holy Spirit and tells them to wait.",
+    "sentences": {
+     "starter": [
+      "'Wait in Jerusalem,' Jesus said.",
+      "'God will send his Spirit.'"
+     ],
+     "easy": [
+      "'Wait in Jerusalem,' Jesus told his friends.",
+      "'God will send the Holy Spirit to help you.'"
+     ],
+     "middle1": [
+      "'Do not leave Jerusalem yet,' Jesus told them.",
+      "'Wait for the gift my Father promised you.'",
+      "'The Holy Spirit will come and give you power.'"
+     ],
+     "middle2": [
+      "'Do not leave Jerusalem,' Jesus said, 'but wait for my Father's gift.'",
+      "'Soon the Holy Spirit will come and give you great power.'",
+      "'Then you will tell people everywhere about me,' he said."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "On the hill, Jesus blesses his friends and rises to heaven.",
+    "sentences": {
+     "starter": [
+      "Jesus blessed his friends kindly.",
+      "Then he rose into heaven."
+     ],
+     "easy": [
+      "On the hill, Jesus blessed his friends.",
+      "Then he rose up into heaven before them."
+     ],
+     "middle1": [
+      "Jesus led his friends out to a green hill.",
+      "He lifted his hands and blessed them all.",
+      "Then he rose slowly up into heaven."
+     ],
+     "middle2": [
+      "Jesus led his friends out of the city to a green hill.",
+      "There he lifted his hands and blessed every one of them.",
+      "While they watched, he rose slowly up into heaven."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "A bright cloud hides Jesus while the friends look up.",
+    "sentences": {
+     "starter": [
+      "A cloud hid Jesus.",
+      "His friends looked up."
+     ],
+     "easy": [
+      "A white cloud came and hid Jesus from them.",
+      "His friends kept looking up into the sky."
+     ],
+     "middle1": [
+      "A bright cloud came and hid Jesus from sight.",
+      "His friends stood still, looking up into the sky.",
+      "They did not want to stop watching him."
+     ],
+     "middle2": [
+      "Then a bright cloud came and hid Jesus from their sight.",
+      "His friends stood very still, looking up into the wide sky.",
+      "They kept watching, hoping to see him one more time."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "Two angels promise that Jesus will come again.",
+    "sentences": {
+     "starter": [
+      "Two angels stood beside them.",
+      "'Jesus will come again,' they said."
+     ],
+     "easy": [
+      "Suddenly, two angels stood beside the friends.",
+      "'Jesus will come again one day,' they said."
+     ],
+     "middle1": [
+      "Suddenly, two angels in white stood beside them.",
+      "'Why do you stand looking at the sky?'",
+      "'Jesus will come back in the same way.'"
+     ],
+     "middle2": [
+      "Suddenly, two angels dressed in white were standing beside them.",
+      "'Why do you stand here looking into the sky?' they asked.",
+      "'Jesus will come back one day in the same way.'"
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "The friends return to Jerusalem with joy and pray together.",
+    "sentences": {
+     "starter": [
+      "His friends went back happily.",
+      "They prayed and told everyone."
+     ],
+     "easy": [
+      "The friends went back to Jerusalem with joy.",
+      "They prayed together and told everyone about Jesus."
+     ],
+     "middle1": [
+      "The friends walked back to Jerusalem full of joy.",
+      "They prayed together while they waited for God's gift.",
+      "And they told everyone the good news about Jesus."
+     ],
+     "middle2": [
+      "The friends walked back to Jerusalem with hearts full of joy.",
+      "They prayed together every day while they waited for God's gift.",
+      "Soon they would tell everyone, everywhere, the good news about Jesus."
+     ]
+    }
+   }
+  ]
+ }
+}

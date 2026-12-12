@@ -1,0 +1,198 @@
+{
+ "story": {
+  "id": "jesus-rides-a-donkey",
+  "title": "Jesus Rides a Donkey",
+  "moral": "Jesus is the humble King who comes in peace.",
+  "interactionLevel": 2,
+  "actors": [
+   "jesus",
+   "disciples",
+   "crowd",
+   "donkey"
+  ],
+  "targetWords": {
+   "starter": [
+    "Jesus",
+    "donkey",
+    "king",
+    "Hosanna"
+   ],
+   "easy": [
+    "Jesus",
+    "donkey",
+    "city",
+    "crowd",
+    "branch",
+    "joy"
+   ],
+   "middle1": [
+    "Jesus",
+    "donkey",
+    "Jerusalem",
+    "disciple",
+    "cloak",
+    "branch",
+    "crowd",
+    "king"
+   ],
+   "middle2": [
+    "Jesus",
+    "Jerusalem",
+    "disciple",
+    "donkey",
+    "cloak",
+    "palm",
+    "branch",
+    "crowd",
+    "Hosanna",
+    "king"
+   ]
+  },
+  "scenes": [
+   {
+    "id": "s1",
+    "background": "Jesus sends two disciples to find a donkey.",
+    "sentences": {
+     "starter": [
+      "Jesus walked to Jerusalem city.",
+      "He sent two friends ahead."
+     ],
+     "easy": [
+      "Jesus was walking towards the city of Jerusalem.",
+      "He sent two disciples to a village ahead."
+     ],
+     "middle1": [
+      "Jesus was walking with his friends towards Jerusalem.",
+      "Near the city, he sent two disciples ahead.",
+      "'Go to the village,' Jesus said kindly."
+     ],
+     "middle2": [
+      "Jesus and his disciples were walking towards the great city of Jerusalem.",
+      "When they came near, Jesus sent two disciples into the village ahead.",
+      "'You will find a donkey there,' he told them gently."
+     ]
+    }
+   },
+   {
+    "id": "s2",
+    "background": "The disciples bring a young donkey to Jesus.",
+    "sentences": {
+     "starter": [
+      "They found a young donkey.",
+      "They brought it to Jesus."
+     ],
+     "easy": [
+      "The disciples found a young donkey waiting there.",
+      "They untied it and brought it to Jesus."
+     ],
+     "middle1": [
+      "The disciples found a young donkey, just as Jesus said.",
+      "They untied the donkey and led it back.",
+      "Then they brought the donkey to Jesus."
+     ],
+     "middle2": [
+      "The disciples found the young donkey, just as Jesus had told them.",
+      "They untied it and led it carefully back along the road.",
+      "Then they brought the donkey to Jesus, ready for him."
+     ]
+    }
+   },
+   {
+    "id": "s3",
+    "background": "Jesus rides the donkey towards the city.",
+    "sentences": {
+     "starter": [
+      "Jesus rode the little donkey.",
+      "His friends walked with him."
+     ],
+     "easy": [
+      "The disciples put their cloaks on the donkey.",
+      "Jesus sat on it and rode slowly."
+     ],
+     "middle1": [
+      "The disciples put their cloaks on the donkey's back.",
+      "Jesus sat on the donkey and rode slowly.",
+      "His friends walked happily beside him."
+     ],
+     "middle2": [
+      "The disciples spread their cloaks over the donkey's back for Jesus.",
+      "Jesus sat on the donkey and began to ride towards Jerusalem.",
+      "His friends walked beside him, full of joy and hope."
+     ]
+    }
+   },
+   {
+    "id": "s4",
+    "background": "The crowd spreads cloaks and palm branches.",
+    "sentences": {
+     "starter": [
+      "People put cloaks down.",
+      "They waved green branches."
+     ],
+     "easy": [
+      "Many people spread their cloaks on the road.",
+      "Others cut palm branches and waved them happily."
+     ],
+     "middle1": [
+      "A big crowd came out to meet Jesus.",
+      "People spread their cloaks on the road before him.",
+      "Others cut palm branches and laid them down."
+     ],
+     "middle2": [
+      "A great crowd came out of the city to meet Jesus.",
+      "Many people spread their cloaks on the road in front of him.",
+      "Others cut green palm branches and spread them on the road."
+     ]
+    }
+   },
+   {
+    "id": "s5",
+    "background": "The crowd shouts Hosanna with joy.",
+    "sentences": {
+     "starter": [
+      "'Hosanna!' the people shouted.",
+      "Jesus is our King."
+     ],
+     "easy": [
+      "'Hosanna!' the crowd shouted with great joy.",
+      "'Blessed is the King who comes!' they sang."
+     ],
+     "middle1": [
+      "The crowd shouted, 'Hosanna to the Son of David!'",
+      "'Blessed is he who comes in God's name!'",
+      "Their happy voices filled the whole road."
+     ],
+     "middle2": [
+      "The crowd shouted with joy, 'Hosanna to the Son of David!'",
+      "'Blessed is the King who comes in the name of the Lord!'",
+      "Their happy singing filled the road all the way to Jerusalem."
+     ]
+    }
+   },
+   {
+    "id": "s6",
+    "background": "Jesus enters Jerusalem as a humble King.",
+    "sentences": {
+     "starter": [
+      "Jesus entered the city.",
+      "He is a gentle King."
+     ],
+     "easy": [
+      "Jesus rode into Jerusalem on the little donkey.",
+      "He came as a gentle and humble King."
+     ],
+     "middle1": [
+      "Jesus rode through the gates of Jerusalem.",
+      "The people asked, 'Who is this?'",
+      "'This is Jesus, the prophet,' they answered."
+     ],
+     "middle2": [
+      "Jesus rode through the city gates, and all Jerusalem was stirred.",
+      "'Who is this?' the people in the city asked one another.",
+      "'This is Jesus, the prophet from Nazareth,' the crowd answered happily."
+     ]
+    }
+   }
+  ]
+ }
+}
