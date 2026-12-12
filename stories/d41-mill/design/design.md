@@ -1,7 +1,7 @@
 # D41 The Mill — 디자인
 
 *테마: 일상생활 (D01 확정, D01–D50 공통) — C안: 구아슈·컷페이퍼 콜라주. D01 `design/design.md`의 테마·recurring 캐릭터 정의를 그대로 따랐다. farmers 외형 신규 확정.*
-*날짜: 2026-12-11 · 작업자: NU · 이미지 24장 (상한 24장)*
+*날짜: 2026-12-11 · 작업자: NU · 이미지 30장 (누락 보완 후)*
 
 ## 테마 및 화풍
 
@@ -28,6 +28,8 @@
 ## 핵심 사물 시트
 
 - **flour**: 상태 1장 — `flowing`(청록 방앗간 슈트에서 흰 밀가루가 열린 자루로 흘러내리고 가루 먼지가 피어오르는 상태).
+- **maize-sack**: 상태 3장 — `full`(가득 차 묶인 자루), `lifted`(들어 올려진 자루), `poured`(옥수수를 쏟아내는 자루). 누락 보완으로 추가.
+- **queue**: 상태 3장 — `long`(농부 8명의 긴 줄), `moving`(자루 메고 전진하는 농부 5명), `short`(농부 2명의 짧은 줄). 누락 보완으로 추가.
 
 ## 배경 목록 (빈 장소, 4장)
 
@@ -36,7 +38,7 @@
 - **bg-03.webp**: `queue outside mill` — 청록 양철 지붕의 크림·청록 벽 방앗간 건물, 베란다, 옆에 쌓인 옥수수 자루, 붉은 흙 앞마당. 간판 없음. s3–s5.
 - **bg-04.webp**: `inside mill` — 패턴 장식 호퍼가 달린 청록·주황 제분 기계, 양옆에 쌓인 옥수수·밀가루 자루, 창빛. s6.
 
-## 파일 목록 (총 24개)
+## 파일 목록 (총 30개)
 
 | 파일 | 분류 | 비고 |
 | --- | --- | --- |
@@ -64,10 +66,17 @@
 | `simba_wag-tail.webp` | 인물 | 꼬리 흔드는 개 (RGBA, ≤30,000바이트) |
 | `farmers_wait.webp` | 인물 | 줄 서서 기다리는 농부 4명 (RGBA, ≤30,000바이트) |
 | `flour_flowing.webp` | 사물 | 슈트에서 흘러내리는 밀가루 (RGBA, ≤30,000바이트) |
+| `maize-sack_full.webp` | 사물 | 가득 찬 옥수수 자루, 묶인 입구 (RGBA, ≤30,000바이트) |
+| `maize-sack_lifted.webp` | 사물 | 들어 올려진 자루, 움직임 곡선 (RGBA, ≤30,000바이트) |
+| `maize-sack_poured.webp` | 사물 | 기울어져 옥수수 알갱이를 쏟아내는 자루 (RGBA, ≤30,000바이트) |
+| `queue_long.webp` | 사물 | 자루 든 농부 8명의 긴 줄 (RGBA, ≤30,000바이트) |
+| `queue_moving.webp` | 사물 | 자루 메고 앞으로 걸어가는 농부 5명의 줄 (RGBA, ≤30,000바이트) |
+| `queue_short.webp` | 사물 | 농부 2명만 남은 짧은 줄 (RGBA, ≤30,000바이트) |
 
 ## 비고
 
 - 가이드 일러스트 명세 총수 24개와 나열(배경 4, akello 9, okello 6, simba 3, farmers 1, 사물 1)이 일치해 그대로 제작했다. 사물 시트의 나머지 상태(maize-sack full·lifted·poured, flour absent·bagged, queue long·moving·short)는 명세 나열에 없고 핵심 사물은 flour flowing이라 상한(24장) 때문에 제외했다. 자루는 인물 포즈와 배경에 포함돼 있다.
+- 누락 보완 (2026-12-12, 장수 제한 없음): maize-sack full·lifted·poured, queue long(농부 8명 정지)·moving(농부 5명 전진)·short(농부 2명) 6장을 추가해 총 30장. flour absent·bagged는 이번 보완 대상이 아니었다. queue_long은 8명이 한 줄이라 용량 상한 안에서 가로 566px로 줄었다.
 - `akello_nod`는 끄덕이는 동작이 정지 화면에서는 손 모은 부드러운 미소로만 읽힌다.
 - `simba_trot`은 네 발이 모두 뜬 달리기 자세에 가깝다.
 - `flour_flowing`의 가루 먼지 가장자리에 옅은 분홍 기운이 조금 남았다(마젠타 배경 영향, 크림색으로 보정함).
