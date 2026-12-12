@@ -18,11 +18,13 @@
   (B.audio || []).forEach(function (a) { audioSet[a] = true; });
 
   // ---------- settings (light per-viewer convenience) ----------
-  var settings = { level: "starter", font: 1, reduce: false, sound: true, quiz: false };
+  var settings = { level: "starter", font: 1.1, reduce: false, sound: true, quiz: false };
   try {
     settings.reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var saved = JSON.parse(localStorage.getItem("storyReaderSettings") || "null");
     if (saved) Object.keys(settings).forEach(function (k) { if (k in saved) settings[k] = saved[k]; });
+    // The starting size is now step 4 of 9 (1.1). Move people still on the old default (1.0) once.
+    if (saved && !saved.fontStart4) { if (settings.font === 1) settings.font = 1.1; settings.fontStart4 = true; }
   } catch (e) { /* storage unavailable: defaults */ }
   function saveSettings() {
     try { localStorage.setItem("storyReaderSettings", JSON.stringify(settings)); } catch (e) { /* ignore */ }
