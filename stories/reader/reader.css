@@ -227,10 +227,30 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
   #read-view .stage-wrap {
     width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: start;
   }
-  #read-view .stage { width: calc((100vh - 112px) * 4 / 3); max-width: 62vw; }
+  #read-view .stage-box { width: calc((100vh - 60px) * 4 / 3); max-width: 62vw; }
   #read-view .stage-wrap .text-panel {
     position: static; align-self: stretch; background: #fff; padding: 52px 14px 10px; /* room for the ☰ tab */
-    max-height: calc(100vh - 112px); overflow-y: auto; font-size: calc(1.15rem * var(--font-scale));
+    max-height: calc(100vh - 60px); overflow-y: auto; font-size: calc(1.15rem * var(--font-scale));
   }
   #read-view .scene-count { grid-column: 1 / -1; margin-top: 0; }
+}
+
+/* ---------- page turning: a triangle on each side of the picture ---------- */
+.stage-box { position: relative; }
+.side {
+  position: absolute; top: 50%; z-index: 30; width: 52px; height: 76px; margin-top: -38px; padding: 0; border: 0;
+  background: #1a6fb8; opacity: .92; cursor: pointer; filter: drop-shadow(0 2px 4px rgba(0,0,0,.35));
+  -webkit-tap-highlight-color: transparent;
+}
+.side-prev { left: -64px; clip-path: polygon(100% 0, 0 50%, 100% 100%); }
+.side-next { right: -64px; clip-path: polygon(0 0, 100% 50%, 0 100%); }
+.side:hover:not(:disabled) { opacity: 1; background: #145a98; }
+.side:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+.side:disabled { opacity: .25; cursor: default; }
+.side[hidden] { display: none; }
+/* No room beside the picture (phones, small windows): the triangles sit on its edges. */
+@media (max-width: 960px), (max-height: 620px) {
+  .side { width: 44px; height: 68px; margin-top: -34px; background: rgba(26, 111, 184, .82); }
+  .side-prev { left: 4px; }
+  .side-next { right: 4px; }
 }

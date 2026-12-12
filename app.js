@@ -1120,10 +1120,9 @@
         '<dl class="facts">' + facts.map(function (f) { return "<div><dt>" + f[0] + "</dt><dd>" + f[1] + "</dd></div>"; }).join("") + "</dl>" +
         status +
       "</div></div>";
-    const footer =
+    const footer = main +   // the main button (Read now) comes first
       (quiz ? '<button type="button" class="btn btn-ghost" data-action="take-quiz" data-book="' + esc(b.id) + '">Take the quiz</button>' : "") +
-      (e ? '<button type="button" class="btn btn-ghost" data-action="ask-helper" data-book="' + esc(b.id) + '">Ask the Reading Helper</button>' : "") +
-      main;
+      (e ? '<button type="button" class="btn btn-ghost" data-action="ask-helper" data-book="' + esc(b.id) + '">Ask the Reading Helper</button>' : "");
     openModal({ title: b.title, sub: "by " + esc(b.author || "—"), body: body, footer: footer, wide: true });
   }
 

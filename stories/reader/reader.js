@@ -756,9 +756,20 @@
     if (!row || !row.audio) return;
     var key = S.story.folder + "/" + row.audio;
     if (!audioSet[key]) return; // no recording yet: text only
-    currentAudio = new Audio("../" + S.story.folder + "/audio/" + row.audio);
-    currentAudio.play().catch(function () { /* blocked or missing: text only */ });
+    var audio = currentAudio = new Audio("../" + S.story.folder + "/audio/" + row.audio);
+    var p = audio.play();
+    if (p && p.catch) p.catch(function (err) {
+      // Phones block sound until the first tap. Start this sentence on that tap instead of staying silent.
+      if (err && err.name === "NotAllowedError") pendingAudio = audio;
+    });
   }
+  var pendingAudio = null;
+  ["pointerdown", "keydown", "touchstart"].forEach(function (t) {
+    document.addEventListener(t, function () {
+      var a = pendingAudio; pendingAudio = null;
+      if (a && a === currentAudio && settings.sound) { var q = a.play(); if (q && q.catch) q.catch(function () { /* still blocked */ }); }
+    }, true);
+  });
 
   // ======================================================================
   // Flow
