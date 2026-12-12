@@ -1,7 +1,7 @@
 # D33 The Market Day — 디자인
 
 *테마: 일상생활 (D01 확정, D01–D50 공통) — C안: 구아슈·컷페이퍼 콜라주. `stories/d01-mango-tree/design/design.md`의 정의를 그대로 따른다.*
-*날짜: 2026-12-11 · 작업자: NU · 이미지 24장 (상한 24장)*
+*날짜: 2026-12-11 · 작업자: NU · 이미지 27장 (누락 보완 후, 장수 제한 없음)*
 
 ## 테마 및 화풍
 
@@ -34,9 +34,9 @@
 
 ## 핵심 사물 시트
 
-- **basket**: 상태 1장 — `on-boda`(토마토 가득 담아 밧줄로 묶은 큰 짠 바구니).
-- **mat**: 상태 1장 — `spread`(청록·주황 패턴 테두리의 짠 매트 펼친 모습).
-- **tomatoes**: 상태 1장 — `on-mat`(매트 위에 줄 맞춰 놓인 붉은 토마토).
+- **basket**: 상태 2장 — `on-boda`(토마토 가득 담아 밧줄로 묶은 큰 짠 바구니), `at-stall`(나무 가판대 위에 놓인 토마토 바구니, 패턴 천막 자락).
+- **mat**: 상태 2장 — `spread`(청록·주황 패턴 테두리의 짠 매트 펼친 모습), `folded`(같은 매트를 접어 겹겹이 쌓은 모습).
+- **tomatoes**: 상태 2장 — `on-mat`(매트 위에 줄 맞춰 놓인 붉은 토마토), `in-basket`(짠 바구니에 가득 담긴 붉은 토마토).
 - **money**: 상태 1장 — `counted`(글자·숫자 없는 빈 지폐 묶음과 무늬 없는 금 동전 줄).
 
 ## 배경 스타일 및 목록 (빈 장소, 3장)
@@ -45,7 +45,7 @@
 - **bg-02.webp**: `dusty road to Soroti` — 붉은 흙길, 아카시아나무, 먼 마을 지붕, 전봇대, 초록 언덕. s2.
 - **bg-03.webp**: `market stall` — 줄무늬 천막(주황·청록·초록)의 나무 시장 가판대, 짠 바구니, 붉은 흙바닥, 간판·가격표 없음. s3–s5 공용.
 
-## 파일 목록 (총 24개)
+## 파일 목록 (총 27개)
 
 | 파일 | 분류 | 비고 |
 | --- | --- | --- |
@@ -73,8 +73,13 @@
 | `mat_spread.webp` | 사물 | 펼친 매트 (RGBA, ≤30,000바이트) |
 | `tomatoes_on-mat.webp` | 사물 | 매트 위 토마토 줄 (RGBA, ≤30,000바이트) |
 | `money_counted.webp` | 사물 | 빈 지폐와 동전 (RGBA, ≤30,000바이트) |
+| `mat_folded.webp` | 사물 | 접힌 매트 (RGBA, ≤30,000바이트) |
+| `tomatoes_in-basket.webp` | 사물 | 바구니 속 토마토 (RGBA, ≤30,000바이트) |
+| `basket_at-stall.webp` | 사물 | 가판대 위 바구니 (RGBA, ≤30,000바이트) |
 
 ## 비고
+
+- 누락 보완 (2026-12-12, 장수 제한 없음): s3 등장 상태인 `mat_folded`·`tomatoes_in-basket`·`basket_at-stall` 3장 추가, 총 27장. `tomatoes_in-basket`·`basket_at-stall`의 토마토는 기존보다 꼭지가 도드라지고, `basket_at-stall` 천막 자락이 왼쪽으로 떠 보인다.
 
 - 가이드 일러스트 명세 총수 24개와 나열(배경 3, akello 6, apio 4, simba 2, jajja 1, driver 2, customer 2, 사물 4)이 일치해 그대로 제작했다. 사물 시트의 나머지 상태(basket empty·packed·at-stall, tomatoes on-vine·in-basket, mat folded, money none)는 명세 나열에 없어 상한 때문에 제외했다.
 - 신규 외형은 driver·customer만 확정했다. 어른 인물은 어른 비례를 유지했고 전원 샌들·신발을 신었다.
