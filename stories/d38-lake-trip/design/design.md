@@ -1,7 +1,7 @@
 # D38 The Lake Trip — 디자인
 
 *테마: 일상생활 (D01 확정 C안 — 구아슈·컷페이퍼 콜라주, 아프리카 천 패턴 액센트, 따뜻한 흙빛 주황·초록·청록 팔레트). 테마 정의는 `stories/d01-mango-tree/design/design.md`를 따른다.*
-*날짜: 2026-12-11 · 작업자: NU · 이미지 24장 (상한 24장)*
+*날짜: 2026-12-11 · 작업자: NU · 이미지 26장 (누락 보완 2026-12-12)*
 
 ## 테마 및 화풍
 
@@ -36,6 +36,7 @@
 ## 핵심 사물 시트
 
 - **sand-castle**: 상태 1장 — `built`(청록·주황 깃발 꽂힌 모래탑 세 개와 조개껍데기).
+- **water-level**: 상태 2장 — `shallow`(모래 둔덕에 꽂힌 색 띠 눈금 막대, 물이 막대 발치에만 낮게 차고 초록·주황·빨강 띠가 모두 드러남), `deep`(같은 막대·같은 구도, 물이 빨강 띠까지 차올라 막대 윗부분만 물 위로 나옴). 글자·숫자 없이 색 띠와 흰 눈금 줄로만 표시. 누락 보완으로 추가.
 
 ## 배경 목록 (빈 장소, 3장)
 
@@ -43,7 +44,7 @@
 - **bg-02.webp**: `dirt road through cassava and groundnut gardens` — 카사바·땅콩 정원 사이로 굽어 가는 붉은 흙길, 마을 집, 황금 태양. s2 공용.
 - **bg-03.webp**: `lake shore` — 파란 호수 물결과 먼 초록 언덕, 모래사장, 양쪽 가장자리의 줄무늬 나무배(배 이름 없음), 파피루스. s3–s5 공용.
 
-## 파일 목록 (총 24개)
+## 파일 목록 (총 26개)
 
 | 파일 | 분류 | 비고 |
 | --- | --- | --- |
@@ -71,8 +72,12 @@
 | `jajja_hug.webp` | 인물 | 양팔 벌려 안기 (RGBA, ≤30,000바이트) |
 | `fishermen_push-boat.webp` | 인물 | 어부들이 배 밀기 (RGBA, ≤30,000바이트) |
 | `sand-castle_built.webp` | 사물 | 완성된 모래성 (RGBA, ≤30,000바이트) |
+| `water-level_shallow.webp` | 사물 | 얕은 수위 — 물이 눈금 막대 발치에만 낮게 참 (RGBA, ≤30,000바이트) |
+| `water-level_deep.webp` | 사물 | 깊은 수위 — 물이 눈금 막대 빨강 띠까지 차오름 (RGBA, ≤30,000바이트) |
 
 ## 비고
+
+- 누락 보완 (2026-12-12, 장수 제한 없음): 상한 때문에 제외했던 `water-level` shallow·deep 2장을 추가해 총 26장이 됐다. 두 상태는 같은 막대·모래 둔덕 구도에서 수위만 달라 얕음/깊음이 한눈에 구분되며, 눈금은 색 띠(초록·주황·빨강)와 흰 줄로만 표시하고 글자·숫자는 없다. 막대가 다소 넓고 deep의 물 덩어리가 네모반듯한 점, shallow의 물이 막대 오른쪽에 주로 있는 점이 흠이다.
 
 - 가이드 일러스트 명세 총수 24개와 나열(배경 3, akello 7, opolot 2, auma 3, madam-rose 2, apio 1, etop 1, nono 1, jajja 2, fishermen 1, sand-castle 1)이 일치해 그대로 제작했다. 사물 시트의 나머지 상태(bag empty·packed, water-level shallow·deep, sand-castle not-built, mango whole·eaten)는 명세 나열에 없어 상한 때문에 제외했다. fishermen 외형 신규 확정.
 - others 시트 첫 생성본은 Apio·Madam Rose가 작아 보여(어른 비례 부족) 재생성본을 썼다.
