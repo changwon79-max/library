@@ -4111,6 +4111,11 @@
   function registerServiceWorker() {
     if (!("serviceWorker" in navigator)) return;
     if (location.protocol !== "http:" && location.protocol !== "https:") return;
+    const hadWorker = !!navigator.serviceWorker.controller;
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (hadWorker && !reloaded) { reloaded = true; location.reload(); }  // a new version took over: show it now
+    });
     const start = function () {
       navigator.serviceWorker.register("./sw.js").then(function (reg) {
         if (reg && reg.update) reg.update().catch(function () {});

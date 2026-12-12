@@ -1288,6 +1288,10 @@
 
   // offline cache (only when served over http/https; file:// works offline already)
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+    var hadWorker = !!navigator.serviceWorker.controller, reloaded = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (hadWorker && !reloaded) { reloaded = true; location.reload(); }  // a new version took over: show it now
+    });
     navigator.serviceWorker.register("sw.js").catch(function () { /* ignore */ });
   }
 

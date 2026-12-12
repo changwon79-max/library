@@ -26,13 +26,37 @@ self.addEventListener("activate", function (event) {
   );
 });
 
+// Code (html/js/css) is fetched fresh when the network answers within 3 s, so a new version
+// shows up on the next open; pictures and everything offline come from the cache.
+function isCode(url) { return /\.(html|js|css)$/.test(url.pathname) || /\/$/.test(url.pathname); }
+function fromNetwork(req) {
+  return fetch(req).then(function (res) {
+    if (res && res.ok) { var copy = res.clone(); caches.open(CACHE).then(function (c) { c.put(req, copy); }); }
+    return res;
+  });
+}
 self.addEventListener("fetch", function (event) {
   var req = event.request;
   if (req.method !== "GET") return;
+  var url = new URL(req.url);
+  if (url.origin === location.origin && isCode(url)) {
+    event.respondWith(new Promise(function (resolve) {
+      var done = false;
+      var timer = setTimeout(function () {
+        caches.match(req, { ignoreSearch: true }).then(function (hit) { if (hit && !done) { done = true; resolve(hit); } });
+      }, 3000);
+      fromNetwork(req).then(function (res) { if (!done) { done = true; clearTimeout(timer); resolve(res); } })
+        .catch(function () {
+          clearTimeout(timer);
+          caches.match(req, { ignoreSearch: true }).then(function (hit) { if (!done) { done = true; resolve(hit || Response.error()); } });
+        });
+    }));
+    return;
+  }
   event.respondWith(
     caches.match(req, { ignoreSearch: true }).then(function (hit) {
       return hit || fetch(req).then(function (res) {
-        if (res && res.ok && new URL(req.url).origin === location.origin) {
+        if (res && res.ok && url.origin === location.origin) {
           var copy = res.clone();
           caches.open(CACHE).then(function (c) { c.put(req, copy); });
         }

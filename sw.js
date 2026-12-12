@@ -1,7 +1,7 @@
 /* Amen Christian School Library — service worker
    Caches only the app shell. It never opens, clears or upgrades
    IndexedDB, so saved library data survives every update. */
-const CACHE = "amen-library-shell-v1.5.10";
+const CACHE = "amen-library-shell-v1.5.11";
 // Story pictures live in their own cache so an app update does not throw them away.
 const MEDIA = "amen-library-media-v1";
 const ASSETS = [
@@ -260,6 +260,28 @@ self.addEventListener("fetch", (event) => {
   }
 
   const isStoryMedia = url.pathname.indexOf("/stories/") >= 0 && /\.(webp|png|jpg|jpeg|svg)$/i.test(url.pathname);
+
+  // Code is fetched fresh when the network answers within 3 s (new versions appear on the next open);
+  // the cache answers when offline or slow. Pictures stay cache-first.
+  if (/\.(js|css|json)$/i.test(url.pathname) && url.pathname.indexOf("/stories/") < 0 || /\/stories\/reader\/.*\.(js|css|html)$/i.test(url.pathname)) {
+    event.respondWith(new Promise((resolve) => {
+      let done = false;
+      const timer = setTimeout(() => {
+        caches.match(request).then((hit) => { if (hit && !done) { done = true; resolve(hit); } });
+      }, 3000);
+      fetch(request).then((response) => {
+        if (response && response.status === 200 && response.type === "basic") {
+          const copy = response.clone();
+          caches.open(CACHE).then((cache) => cache.put(request, copy));
+        }
+        if (!done) { done = true; clearTimeout(timer); resolve(response); }
+      }).catch(() => {
+        clearTimeout(timer);
+        caches.match(request).then((hit) => { if (!done) { done = true; resolve(hit || Response.error()); } });
+      });
+    }));
+    return;
+  }
 
   event.respondWith(
     caches.match(request).then((hit) => {
