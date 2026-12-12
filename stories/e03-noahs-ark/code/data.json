@@ -703,6 +703,30 @@
      "source": "comes down: first named"
     },
     "c5": {
+     "do": "react",
+     "actor": "lions_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "elephants_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "sheep_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "birds_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
      "do": "enter",
      "actor": "noah_k3",
      "from": "right",
@@ -737,6 +761,10 @@
      {
       "text": "Then the animals came.",
       "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
        "k1"
       ],
       "audio": "e03-noahs-ark_starter_s12.mp3"
@@ -749,17 +777,17 @@
      {
       "text": "Lions, elephants, birds, and sheep.",
       "cues": [
-       "c1",
-       "c2",
-       "c3",
-       "c4"
+       "c5",
+       "c6",
+       "c7",
+       "c8"
       ],
       "audio": "e03-noahs-ark_starter_s14.mp3"
      },
      {
       "text": "Noah took them into the ark.",
       "cues": [
-       "c5",
+       "c9",
        "k2"
       ],
       "audio": "e03-noahs-ark_starter_s15.mp3"
@@ -937,10 +965,34 @@
     },
     "c3": {
      "do": "enter",
+     "actor": "sheep_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
      "actor": "birds_k5",
      "from": "top",
      "pose": "idle",
      "source": "comes down: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "lion_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "lamb_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "emphasise",
+     "actor": "birds_k5",
+     "source": "strong verb"
     },
     "k1": {
      "camera": "zoom-out",
@@ -969,21 +1021,26 @@
      },
      {
       "text": "The animals were safe inside.",
-      "cues": [],
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4"
+      ],
       "audio": "e03-noahs-ark_starter_s24.mp3"
      },
      {
       "text": "The lion lay down by the lamb.",
       "cues": [
-       "c1",
-       "c2"
+       "c5",
+       "c6"
       ],
       "audio": "e03-noahs-ark_starter_s25.mp3"
      },
      {
       "text": "The birds sang.",
       "cues": [
-       "c3",
+       "c7",
        "k2"
       ],
       "audio": "e03-noahs-ark_starter_s26.mp3"
@@ -1116,6 +1173,33 @@
      "pose": "idle",
      "source": "takes steps"
     },
+    "c6": {
+     "do": "enter",
+     "actor": "lion_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "enter",
+     "actor": "sheep_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c8": {
+     "do": "enter",
+     "actor": "elephant_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "dove_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
     "k1": {
      "camera": "zoom-in",
      "focus": "noah_k6",
@@ -1185,7 +1269,12 @@
      },
      {
       "text": "The animals came out too.",
-      "cues": [],
+      "cues": [
+       "c6",
+       "c7",
+       "c8",
+       "c9"
+      ],
       "audio": "e03-noahs-ark_starter_s35.mp3"
      },
      {
@@ -1487,7 +1576,7 @@
      "actor": "lions_e3",
      "pose": "idle",
      "at": [
-      0.3,
+      0.39,
       0.642
      ]
     },
@@ -1495,7 +1584,7 @@
      "actor": "elephants_e3",
      "pose": "idle",
      "at": [
-      0.46,
+      0.55,
       0.682
      ]
     },
@@ -1503,7 +1592,7 @@
      "actor": "sheep_e3",
      "pose": "idle",
      "at": [
-      0.33,
+      0.42,
       0.785
      ]
     },
@@ -1547,11 +1636,27 @@
     },
     "c5": {
      "do": "react",
-     "actor": "elephants_e3",
+     "actor": "lions_e3",
      "pose": "idle",
      "source": "named again"
     },
     "c6": {
+     "do": "move",
+     "actor": "lions_e3",
+     "to": [
+      0.39,
+      0.642
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "elephants_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
      "do": "move",
      "actor": "elephants_e3",
      "to": [
@@ -1561,20 +1666,58 @@
      "pose": "idle",
      "source": "takes steps"
     },
-    "c7": {
+    "c9": {
+     "do": "react",
+     "actor": "sheep_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "move",
+     "actor": "sheep_e3",
+     "to": [
+      0.42,
+      0.785
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c11": {
      "do": "react",
      "actor": "birds_e3",
      "pose": "idle",
      "source": "named again"
     },
-    "c8": {
+    "c12": {
+     "do": "react",
+     "actor": "elephants_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c13": {
+     "do": "move",
+     "actor": "elephants_e3",
+     "to": [
+      0.55,
+      0.682
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c14": {
+     "do": "react",
+     "actor": "birds_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c15": {
      "do": "enter",
      "actor": "noah_e3",
      "from": "right",
      "pose": "idle",
      "source": "walks in: first named"
     },
-    "c9": {
+    "c16": {
      "do": "enter",
      "actor": "wife_e3",
      "from": "right",
@@ -1609,6 +1752,10 @@
      {
       "text": "Then the animals came.",
       "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
        "k1"
       ],
       "audio": "e03-noahs-ark_middle1_s14.mp3"
@@ -1616,18 +1763,21 @@
      {
       "text": "Two by two they came to the ark — lions and elephants, birds and sheep, big animals and small ones.",
       "cues": [
-       "c1",
-       "c2",
-       "c3",
-       "c4"
+       "c5",
+       "c6",
+       "c7",
+       "c8",
+       "c9",
+       "c10",
+       "c11"
       ],
       "audio": "e03-noahs-ark_middle1_s15.mp3"
      },
      {
       "text": "The elephants walked in slowly.",
       "cues": [
-       "c5",
-       "c6"
+       "c12",
+       "c13"
       ],
       "audio": "e03-noahs-ark_middle1_s16.mp3"
      },
@@ -1639,7 +1789,7 @@
      {
       "text": "The birds flew in through the big door.",
       "cues": [
-       "c7",
+       "c14",
        "k2"
       ],
       "audio": "e03-noahs-ark_middle1_s18.mp3"
@@ -1647,14 +1797,14 @@
      {
       "text": "Noah took them all inside.",
       "cues": [
-       "c8"
+       "c15"
       ],
       "audio": "e03-noahs-ark_middle1_s19.mp3"
      },
      {
       "text": "His wife and his sons and their wives went in too.",
       "cues": [
-       "c9"
+       "c16"
       ],
       "audio": "e03-noahs-ark_middle1_s20.mp3"
      },
@@ -1852,12 +2002,39 @@
      "source": "takes steps"
     },
     "c6": {
+     "do": "enter",
+     "actor": "lion_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "enter",
+     "actor": "sheep_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c8": {
+     "do": "enter",
+     "actor": "elephant_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "dove_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
      "do": "react",
      "actor": "noah_e5",
      "pose": "idle",
      "source": "named again"
     },
-    "c7": {
+    "c11": {
      "do": "react",
      "actor": "noah_e5",
      "pose": "idle",
@@ -1912,7 +2089,11 @@
       "text": "Noah and his family came out of the ark, and all the animals came out too.",
       "cues": [
        "c4",
-       "c5"
+       "c5",
+       "c6",
+       "c7",
+       "c8",
+       "c9"
       ],
       "audio": "e03-noahs-ark_middle1_s32.mp3"
      },
@@ -1936,14 +2117,14 @@
      {
       "text": "Noah built an altar and thanked God.",
       "cues": [
-       "c6"
+       "c10"
       ],
       "audio": "e03-noahs-ark_middle1_s36.mp3"
      },
      {
       "text": "God blessed Noah and his sons.",
       "cues": [
-       "c7"
+       "c11"
       ],
       "audio": "e03-noahs-ark_middle1_s37.mp3"
      },

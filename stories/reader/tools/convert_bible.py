@@ -83,7 +83,7 @@ def split_sentences(par):
 
 
 def cut_name(src):
-    m = re.match(r"cut-\d+-(.+)\.webp$", os.path.basename(src))
+    m = re.match(r"cut-(?:s?\d+-)?(.+)\.(?:webp|png)$", os.path.basename(src))
     return m.group(1) if m else os.path.splitext(os.path.basename(src))[0]
 
 
@@ -189,11 +189,11 @@ def cut_audio(src, sentences, out_paths):
 
 BIRDS = {"dove", "raven", "bird", "birds", "eagle", "eagles", "quail", "sparrow", "sparrows", "rooster", "owl", "ravens", "doves", "bat"}
 SWIMMERS = {"fish", "whale", "bigfish", "big-fish", "fishes", "dolphin"}
-LIGHTS = {"fire", "flame", "flames", "lamp", "lamps", "star", "stars", "sun", "moon", "rainbow", "cloud", "pillar", "light", "bush", "torch", "candle", "lightning"}
+LIGHTS = {"mercury", "venus", "earth", "mars", "jupiter", "saturn", "uranus", "neptune", "splash", "fire", "flame", "flames", "lamp", "lamps", "star", "stars", "sun", "moon", "rainbow", "cloud", "pillar", "light", "bush", "torch", "candle", "lightning"}
 OBJECTS = {"ark", "basket", "stone", "stones", "tablets", "tablet", "altar", "boat", "bread", "cross", "coat", "table", "wall", "walls", "tree", "trees",
            "jar", "jars", "pot", "pots", "cup", "scroll", "staff", "rod", "water", "net", "nets", "tent", "tents", "door", "gate", "stable", "manger",
            "ladder", "crown", "sword", "sling", "harp", "tomb", "grave", "boxes", "box", "chest", "bowl", "city", "house", "temple", "tower", "bricks"}
-ANIMALS = {"lion", "lions", "sheep", "lamb", "lambs", "ox", "oxen", "donkey", "camel", "camels", "serpent", "snake", "elephant", "elephants", "goat", "goats",
+ANIMALS = {"crab", "oyster", "turtle", "otter", "rabbit", "hippo", "adam-tiger", "lion", "lions", "sheep", "lamb", "lambs", "ox", "oxen", "donkey", "camel", "camels", "serpent", "snake", "elephant", "elephants", "goat", "goats",
            "dog", "dogs", "horse", "horses", "cow", "cows", "bull", "pig", "pigs", "frog", "frogs", "locust", "locusts", "bear", "bears", "giraffe", "monkey",
            "rhino", "ram", "calf", "bulls", "mule", "wolf", "fox", "foxes", "lizard", "gnats", "flies", "animals", "animal", "cattle", "herd", "flock"}
 GODLY = {"angel", "angels"}
@@ -252,14 +252,14 @@ def clamp(v, lo, hi):
 
 def build_scene(sid, level, par_text, bg_file, cut_list, design_dir, img_dir, camera_style, story_no):
     """cut_list: Bible cutouts of this page. Returns (scene dict, actors dict to add)."""
-    sents = split_sentences(par_text)
+    sents = par_text if isinstance(par_text, list) else split_sentences(par_text)
     bgw, bgh = Image.open(os.path.join(design_dir, bg_file)).size
     aspect = bgw / float(bgh)
     actors, cast = {}, []
     infos = []
     for c in cut_list:
         base = os.path.basename(c["src"])
-        name = cut_name(base)
+        name = c.get("name") or cut_name(base)
         aid = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") + "_" + sid
         w, h = Image.open(os.path.join(design_dir, base)).size
         wfrac = float(c["w"])
@@ -288,6 +288,8 @@ def build_scene(sid, level, par_text, bg_file, cut_list, design_dir, img_dir, ca
     for i, text in enumerate(sents):
         keys = []
         named = [a for a in infos if mentions(a["name"], text)]
+        if words_of(text) & {"animals", "creatures"}:      # "the animals": every animal on the page
+            named += [a for a in infos if a["kind"] in ("animal", "bird", "fish") and a not in named]
         if not main_actor and named:
             main_actor = next((a for a in named if a["kind"] in ("person", "animal")), named[0])
         for a in named:
@@ -454,6 +456,88 @@ def convert(repo, n, st, camera_offset):
     return folder, data
 
 
+def convert_creation(repo):
+    """Story 1 (Creation) has its own reader in the Bible app: 9 pages, one set of pictures, a sentence-level recording for
+    each sentence of both versions. Here the two versions are the same pages with their own sentences."""
+    dist = os.path.join(repo, "dist")
+    js = ("const fs=require('fs');let s=fs.readFileSync(process.argv[1],'utf8');const i=s.indexOf('const STORY1');"
+          "const j=s.indexOf('\\n};',i)+3;const o=eval('('+s.slice(s.indexOf('{',i),j-1).replace(/;\\s*$/,'')+')');process.stdout.write(JSON.stringify(o));")
+    o = json.loads(subprocess.run(["node", "-e", js, os.path.join(dist, "story/story1/story1.js")], capture_output=True, check=True).stdout)
+    folder = "e01-creation-of-the-world"
+    out = os.path.join(STORIES, folder)
+    if os.path.exists(out):
+        shutil.rmtree(out)
+    for sub in ("design", "audio", "code"):
+        os.makedirs(os.path.join(out, sub))
+    imgdir = os.path.join(dist, "assets/images/story-1")
+    copied = set()
+
+    def take(name):
+        if name not in copied:
+            shutil.copy(os.path.join(imgdir, name), os.path.join(out, "design", name))
+            copied.add(name)
+        return name
+
+    pages = [p for p in o["pages"] if p["id"].startswith("scene")]
+    scenes, actors, count = [], {}, {"starter": 0, "middle1": 0}
+    for lv_key, level in (("sentences", "starter"), ("sentencesOld", "middle1")):
+        pre = "k" if level == "starter" else "e"
+        pn = 0
+        for page in pages:
+            n = int(page["id"][5:])
+            old = level == "middle1" and bool(page.get(lv_key))      # the opening page has only one version
+            sents = page[lv_key] if old else page["sentences"]
+            audio_names = ["s%d-old-%d.mp3" % (n, i + 1) if old else "s%d-%d.mp3" % (n, i + 1) for i in range(len(sents))]
+            parts = [(page["bg"], sents, audio_names, page["layers"])]
+            if page.get("bgAlt"):            # Day 1: dark first, then the light comes
+                cut = 1 if level == "starter" else 2
+                parts = [(page["bgAlt"], sents[:cut], audio_names[:cut], []), (page["bg"], sents[cut:], audio_names[cut:], [])]
+            for bgp, ss, an, layers in parts:
+                pn += 1
+                bg = take(os.path.basename(bgp))
+                cuts = []
+                for l in layers:
+                    base = take(os.path.basename(l["src"]))
+                    w, h = Image.open(os.path.join(out, "design", base)).size
+                    bgw, bgh = Image.open(os.path.join(out, "design", bg)).size
+                    wf = float(l["width"].rstrip("%")) / 100.0
+                    hf = wf * (bgw / float(bgh)) * h / w
+                    cx = (float(l["left"].rstrip("%")) / 100.0 + wf / 2) if "left" in l else (1 - float(l["right"].rstrip("%")) / 100.0 - wf / 2)
+                    cy = (1 - float(l["bottom"].rstrip("%")) / 100.0 - hf / 2) if "bottom" in l else (float(l["top"].rstrip("%")) / 100.0 + hf / 2)
+                    # the stage shows the middle 3/4 of a wide picture, so the group is drawn a little closer together
+                    cuts.append({"src": base, "name": l["id"], "x": 0.14 + cx * 0.72, "y": cy, "w": wf * 0.9})
+                sc, act = build_scene("%s%d" % (pre, pn), level, ss, bg, cuts, os.path.join(out, "design"), imgdir, n * 2 + (1 if level == "starter" else 0), 1)
+                sc["title"] = "Page %d" % pn
+                rows = sc["sentences"][level]
+                for r, a in zip(rows, an):
+                    count[level] += 1
+                    f = "e01-creation-of-the-world_%s_s%02d.mp3" % (level, count[level])
+                    src = os.path.join(dist, "assets/audio/story1/sentences", a)
+                    if os.path.exists(src):
+                        shutil.copy(src, os.path.join(out, "audio", f))
+                    r["audio"] = f
+                actors.update(act)
+                scenes.append(sc)
+    q = []
+    last = {lv: [s for s in scenes if s["id"][0] == lv][-1]["id"] for lv in ("k", "e")}
+    mid = {lv: [s for s in scenes if s["id"][0] == lv] for lv in ("k", "e")}
+    for lv in ("k", "e"):
+        L = mid[lv]
+        for j, t in enumerate(o["trivia"]):
+            opts = [x["label"] for x in t["options"]]
+            ans = [x["correct"] for x in t["options"]].index(True)
+            at = [L[1]["id"], L[-2]["id"], L[-1]["id"]][j]
+            q.append({"id": "q%d%s" % (j + 1, lv), "type": "quiz", "afterScene": at, "prompt": t["question"], "source": "Bible app quiz",
+                      "level": 2, "options": opts, "answer": ans, "hint": "Think about what happened in the story."})
+    data = {"id": folder, "title": "Creation of the World", "moral": "You can read this story in the Bible: Genesis 1\u20132.",
+            "interactionLevel": 2, "targetWords": {"starter": [], "middle1": []}, "actors": actors, "scenes": scenes,
+            "interactions": q, "reference": "Genesis 1\u20132", "testament": "old"}
+    json.dump(data, open(os.path.join(out, "code", "data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(out, "code", "README.md"), "w", encoding="utf-8").write(
+        "# Creation of the World\n\nMade by stories/reader/tools/convert_bible.py (story 1) from the Bible stories repo. Do not edit by hand.\n")
+    return folder, data
+
+
 def paint_cover(folder, data, out_path, width=520):
     design = os.path.join(STORIES, folder, "design")
     best = max(data["scenes"][:max(1, len([s for s in data["scenes"] if s["id"][0] == "k"]))], key=lambda s: len(s["cast"]))
@@ -495,6 +579,11 @@ def main():
     books = []
     covers = os.path.join(ROOT, "books", "covers")
     os.makedirs(covers, exist_ok=True)
+    if not only or 1 in only:
+        folder, d = convert_creation(repo)
+        paint_cover(folder, d, os.path.join(covers, "sb-e01.webp"))
+        books.append(shelf_entry(folder, d, 1))
+        print("e01 %s: %d pages" % (d["title"], len(d["scenes"])))
     for key in sorted(data, key=int):
         n = int(key)
         if only and n not in only:

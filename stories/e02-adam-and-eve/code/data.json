@@ -422,11 +422,29 @@
     },
     "c6": {
      "do": "react",
-     "actor": "eve_k1",
+     "actor": "lion_k1",
      "pose": "idle",
      "source": "named again"
     },
     "c7": {
+     "do": "react",
+     "actor": "bird_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "fish_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "eve_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
      "do": "react",
      "actor": "adam_k1",
      "pose": "idle",
@@ -478,15 +496,19 @@
      },
      {
       "text": "Many animals lived there too.",
-      "cues": [],
+      "cues": [
+       "c3",
+       "c4",
+       "c5"
+      ],
       "audio": "e02-adam-and-eve_starter_s05.mp3"
      },
      {
       "text": "Lions, birds, and fish.",
       "cues": [
-       "c3",
-       "c4",
-       "c5"
+       "c6",
+       "c7",
+       "c8"
       ],
       "audio": "e02-adam-and-eve_starter_s06.mp3"
      },
@@ -500,8 +522,8 @@
      {
       "text": "Adam and Eve said yes.",
       "cues": [
-       "c6",
-       "c7"
+       "c9",
+       "c10"
       ],
       "audio": "e02-adam-and-eve_starter_s08.mp3"
      }
@@ -579,12 +601,25 @@
     },
     "c3": {
      "do": "enter",
+     "actor": "lion_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "bird_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "enter",
      "actor": "eve_k2",
      "from": "right",
      "pose": "idle",
      "source": "walks in: first named"
     },
-    "c4": {
+    "c6": {
      "do": "emphasise",
      "actor": "bird_k2",
      "source": "strong verb"
@@ -635,6 +670,8 @@
       "text": "Adam gave names to the animals.",
       "cues": [
        "c2",
+       "c3",
+       "c4",
        "k2"
       ],
       "audio": "e02-adam-and-eve_starter_s13.mp3"
@@ -642,8 +679,8 @@
      {
       "text": "Eve sang with the birds.",
       "cues": [
-       "c3",
-       "c4"
+       "c5",
+       "c6"
       ],
       "audio": "e02-adam-and-eve_starter_s14.mp3"
      },
@@ -1325,6 +1362,20 @@
      "pose": "idle",
      "source": "walks in: first named"
     },
+    "c3": {
+     "do": "enter",
+     "actor": "lion_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "bird_e2",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
     "k1": {
      "camera": "zoom-out",
      "focus": "adam_e2",
@@ -1354,7 +1405,9 @@
       "text": "Adam named the animals, and Eve gathered fruit.",
       "cues": [
        "c1",
-       "c2"
+       "c2",
+       "c3",
+       "c4"
       ],
       "audio": "e02-adam-and-eve_middle1_s07.mp3"
      },

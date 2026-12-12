@@ -793,6 +793,20 @@
      "pose": "idle",
      "source": "pops in: first named"
     },
+    "c3": {
+     "do": "enter",
+     "actor": "donkey_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "sheep_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
     "k1": {
      "camera": "zoom-out",
      "focus": "mary_k4",
@@ -829,7 +843,9 @@
      {
       "text": "She wrapped Him in soft cloths and laid Him in a manger, a box where animals eat.",
       "cues": [
-       "c2"
+       "c2",
+       "c3",
+       "c4"
       ],
       "audio": "e20-the-birth-of-jesus-christ_starter_s13.mp3"
      }
@@ -1546,21 +1562,47 @@
    "cues": {
     "c1": {
      "do": "enter",
+     "actor": "donkey_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "sheep_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
      "actor": "mary_e4",
      "from": "left",
      "pose": "idle",
      "source": "walks in: first named"
     },
-    "c2": {
+    "c4": {
      "do": "enter",
      "actor": "manger_e4",
      "from": "pop",
      "pose": "idle",
      "source": "pops in: first named"
     },
+    "c5": {
+     "do": "react",
+     "actor": "donkey_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "sheep_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
     "k1": {
      "camera": "zoom-out",
-     "focus": "mary_e4",
+     "focus": "donkey_e4",
      "from": 1.35,
      "to": 1.0,
      "ms": 2600,
@@ -1579,6 +1621,8 @@
      {
       "text": "At last, they found a stable, where animals sleep.",
       "cues": [
+       "c1",
+       "c2",
        "k1"
       ],
       "audio": "e20-the-birth-of-jesus-christ_middle1_s15.mp3"
@@ -1586,7 +1630,7 @@
      {
       "text": "There Mary had her baby.",
       "cues": [
-       "c1"
+       "c3"
       ],
       "audio": "e20-the-birth-of-jesus-christ_middle1_s16.mp3"
      },
@@ -1600,7 +1644,9 @@
      {
       "text": "She wrapped Him in soft cloths and laid Him in a manger, where the animals eat their hay.",
       "cues": [
-       "c2"
+       "c4",
+       "c5",
+       "c6"
       ],
       "audio": "e20-the-birth-of-jesus-christ_middle1_s18.mp3"
      }

@@ -104,8 +104,8 @@
     "idle": "cut-2-man-green.webp"
    }
   },
-  "cut_flame_k2": {
-   "name": "Cut flame",
+  "flame_k2": {
+   "name": "Flame",
    "kind": "prop",
    "size": 0.079,
    "poses": {
@@ -176,8 +176,8 @@
     "idle": "cut-3-woman-yellow.webp"
    }
   },
-  "cut_flame_k3": {
-   "name": "Cut flame",
+  "flame_k3": {
+   "name": "Flame",
    "kind": "prop",
    "size": 0.072,
    "poses": {
@@ -504,8 +504,8 @@
     "idle": "cut-2-man-green.webp"
    }
   },
-  "cut_flame_e2": {
-   "name": "Cut flame",
+  "flame_e2": {
+   "name": "Flame",
    "kind": "prop",
    "size": 0.079,
    "poses": {
@@ -913,7 +913,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "pose": "idle",
      "at": [
       0.205,
@@ -921,7 +921,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "pose": "idle",
      "at": [
       0.375,
@@ -929,7 +929,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "pose": "idle",
      "at": [
       0.53,
@@ -937,7 +937,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "pose": "idle",
      "at": [
       0.675,
@@ -945,7 +945,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "pose": "idle",
      "at": [
       0.805,
@@ -956,34 +956,34 @@
    "cues": {
     "c1": {
      "do": "enter",
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "from": "pop",
      "pose": "idle",
      "source": "pops in: first named"
     },
     "c2": {
      "do": "emphasise",
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "source": "named again"
     },
     "c3": {
      "do": "emphasise",
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "source": "named again"
     },
     "c4": {
      "do": "emphasise",
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "source": "named again"
     },
     "c5": {
      "do": "emphasise",
-     "actor": "cut_flame_k2",
+     "actor": "flame_k2",
      "source": "named again"
     },
     "k1": {
      "camera": "zoom-in",
-     "focus": "cut_flame_k2",
+     "focus": "flame_k2",
      "from": 1.0,
      "to": 1.3,
      "ms": 2400,
@@ -1124,7 +1124,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k3",
+     "actor": "flame_k3",
      "pose": "idle",
      "at": [
       0.175,
@@ -1132,7 +1132,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k3",
+     "actor": "flame_k3",
      "pose": "idle",
      "at": [
       0.285,
@@ -1140,7 +1140,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k3",
+     "actor": "flame_k3",
      "pose": "idle",
      "at": [
       0.385,
@@ -1148,7 +1148,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k3",
+     "actor": "flame_k3",
      "pose": "idle",
      "at": [
       0.485,
@@ -1808,7 +1808,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "pose": "idle",
      "at": [
       0.205,
@@ -1816,7 +1816,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "pose": "idle",
      "at": [
       0.375,
@@ -1824,7 +1824,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "pose": "idle",
      "at": [
       0.53,
@@ -1832,7 +1832,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "pose": "idle",
      "at": [
       0.675,
@@ -1840,7 +1840,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "pose": "idle",
      "at": [
       0.805,
@@ -1851,34 +1851,34 @@
    "cues": {
     "c1": {
      "do": "enter",
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "from": "pop",
      "pose": "idle",
      "source": "pops in: first named"
     },
     "c2": {
      "do": "emphasise",
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "source": "named again"
     },
     "c3": {
      "do": "emphasise",
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "source": "named again"
     },
     "c4": {
      "do": "emphasise",
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "source": "named again"
     },
     "c5": {
      "do": "emphasise",
-     "actor": "cut_flame_e2",
+     "actor": "flame_e2",
      "source": "named again"
     },
     "k1": {
      "camera": "zoom-in",
-     "focus": "cut_flame_e2",
+     "focus": "flame_e2",
      "from": 1.0,
      "to": 1.3,
      "ms": 2400,

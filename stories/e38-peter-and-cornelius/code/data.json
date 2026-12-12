@@ -762,6 +762,13 @@
      "pose": "idle",
      "source": "appears: first named"
     },
+    "c4": {
+     "do": "enter",
+     "actor": "bird_k3",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
     "k1": {
      "camera": "zoom-in",
      "focus": "peter_k3",
@@ -818,6 +825,7 @@
      {
       "text": "It was full of animals!",
       "cues": [
+       "c4",
        "k3"
       ],
       "audio": "e38-peter-and-cornelius_starter_s14.mp3"
@@ -1614,6 +1622,13 @@
      "pose": "idle",
      "source": "appears: first named"
     },
+    "c3": {
+     "do": "enter",
+     "actor": "bird_e3",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
     "k1": {
      "camera": "zoom-in",
      "focus": "peter_e3",
@@ -1658,6 +1673,7 @@
       "text": "A great sheet came down from heaven, and it was full of all kinds of animals.",
       "cues": [
        "c2",
+       "c3",
        "k3"
       ],
       "audio": "e38-peter-and-cornelius_middle1_s08.mp3"

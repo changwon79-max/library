@@ -1,0 +1,3125 @@
+{
+ "id": "e01-creation-of-the-world",
+ "title": "Creation of the World",
+ "moral": "You can read this story in the Bible: Genesis 1–2.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "elephant_k1": {
+   "name": "Elephant",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-elephant.png"
+   }
+  },
+  "rhino_k1": {
+   "name": "Rhino",
+   "kind": "character",
+   "size": 0.434,
+   "poses": {
+    "idle": "cut-s0-rhino.png"
+   }
+  },
+  "giraffe_k1": {
+   "name": "Giraffe",
+   "kind": "character",
+   "size": 0.579,
+   "poses": {
+    "idle": "cut-s0-giraffe.png"
+   }
+  },
+  "monkey_k1": {
+   "name": "Monkey",
+   "kind": "character",
+   "size": 0.27,
+   "poses": {
+    "idle": "cut-s0-monkey.png"
+   }
+  },
+  "pelican_k1": {
+   "name": "Pelican",
+   "kind": "character",
+   "size": 0.153,
+   "poses": {
+    "idle": "cut-s0-pelican.png"
+   }
+  },
+  "dolphin_k1": {
+   "name": "Dolphin",
+   "kind": "character",
+   "size": 0.388,
+   "poses": {
+    "idle": "cut-s0-dolphin.png"
+   }
+  },
+  "fish_k1": {
+   "name": "Fish",
+   "kind": "character",
+   "size": 0.209,
+   "poses": {
+    "idle": "cut-s0-fish.png"
+   }
+  },
+  "turtle_k1": {
+   "name": "Turtle",
+   "kind": "character",
+   "size": 0.284,
+   "poses": {
+    "idle": "cut-s0-turtle.png"
+   }
+  },
+  "cloud_dog_k4": {
+   "name": "Cloud dog",
+   "kind": "prop",
+   "size": 0.42,
+   "poses": {
+    "idle": "cut-s2-cloud-dog.png"
+   }
+  },
+  "cloud_bird_k4": {
+   "name": "Cloud bird",
+   "kind": "character",
+   "size": 0.31,
+   "poses": {
+    "idle": "cut-s2-cloud-bird.png"
+   }
+  },
+  "cloud_butterfly_k4": {
+   "name": "Cloud butterfly",
+   "kind": "prop",
+   "size": 0.281,
+   "poses": {
+    "idle": "cut-s2-cloud-butterfly.png"
+   }
+  },
+  "splash_k5": {
+   "name": "Splash",
+   "kind": "prop",
+   "size": 0.28,
+   "poses": {
+    "idle": "cut-s3-splash.png"
+   }
+  },
+  "mercury_k6": {
+   "name": "Mercury",
+   "kind": "prop",
+   "size": 0.112,
+   "poses": {
+    "idle": "cut-s4-mercury.png"
+   }
+  },
+  "venus_k6": {
+   "name": "Venus",
+   "kind": "prop",
+   "size": 0.145,
+   "poses": {
+    "idle": "cut-s4-venus.png"
+   }
+  },
+  "earth_k6": {
+   "name": "Earth",
+   "kind": "prop",
+   "size": 0.172,
+   "poses": {
+    "idle": "cut-s4-earth.png"
+   }
+  },
+  "mars_k6": {
+   "name": "Mars",
+   "kind": "prop",
+   "size": 0.129,
+   "poses": {
+    "idle": "cut-s4-mars.png"
+   }
+  },
+  "jupiter_k6": {
+   "name": "Jupiter",
+   "kind": "prop",
+   "size": 0.26,
+   "poses": {
+    "idle": "cut-s4-jupiter.png"
+   }
+  },
+  "saturn_k6": {
+   "name": "Saturn",
+   "kind": "prop",
+   "size": 0.126,
+   "poses": {
+    "idle": "cut-s4-saturn.png"
+   }
+  },
+  "uranus_k6": {
+   "name": "Uranus",
+   "kind": "prop",
+   "size": 0.162,
+   "poses": {
+    "idle": "cut-s4-uranus.png"
+   }
+  },
+  "neptune_k6": {
+   "name": "Neptune",
+   "kind": "prop",
+   "size": 0.163,
+   "poses": {
+    "idle": "cut-s4-neptune.png"
+   }
+  },
+  "fish_k7": {
+   "name": "Fish",
+   "kind": "character",
+   "size": 0.139,
+   "poses": {
+    "idle": "cut-s5-fish.png"
+   }
+  },
+  "whale_k7": {
+   "name": "Whale",
+   "kind": "character",
+   "size": 0.571,
+   "poses": {
+    "idle": "cut-s5-whale.png"
+   }
+  },
+  "shark_k7": {
+   "name": "Shark",
+   "kind": "character",
+   "size": 0.427,
+   "poses": {
+    "idle": "cut-s5-shark.png"
+   }
+  },
+  "crab_k7": {
+   "name": "Crab",
+   "kind": "character",
+   "size": 0.169,
+   "poses": {
+    "idle": "cut-s5-crab.png"
+   }
+  },
+  "oyster_k7": {
+   "name": "Oyster",
+   "kind": "character",
+   "size": 0.211,
+   "poses": {
+    "idle": "cut-s5-oyster.png"
+   }
+  },
+  "pelican_k7": {
+   "name": "Pelican",
+   "kind": "character",
+   "size": 0.153,
+   "poses": {
+    "idle": "cut-s0-pelican.png"
+   }
+  },
+  "donkey_k8": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.391,
+   "poses": {
+    "idle": "cut-s6-donkey.png"
+   }
+  },
+  "giraffe_k8": {
+   "name": "Giraffe",
+   "kind": "character",
+   "size": 0.579,
+   "poses": {
+    "idle": "cut-s0-giraffe.png"
+   }
+  },
+  "elephant_k8": {
+   "name": "Elephant",
+   "kind": "character",
+   "size": 0.352,
+   "poses": {
+    "idle": "cut-elephant.png"
+   }
+  },
+  "monkey_k8": {
+   "name": "Monkey",
+   "kind": "character",
+   "size": 0.27,
+   "poses": {
+    "idle": "cut-s0-monkey.png"
+   }
+  },
+  "bear_k8": {
+   "name": "Bear",
+   "kind": "character",
+   "size": 0.346,
+   "poses": {
+    "idle": "cut-s6-bear.png"
+   }
+  },
+  "rhino_k8": {
+   "name": "Rhino",
+   "kind": "character",
+   "size": 0.407,
+   "poses": {
+    "idle": "cut-s0-rhino.png"
+   }
+  },
+  "adam_k9": {
+   "name": "Adam",
+   "kind": "character",
+   "size": 0.49,
+   "poses": {
+    "idle": "cut-s7-adam-tiger.png"
+   }
+  },
+  "eve_k9": {
+   "name": "Eve",
+   "kind": "character",
+   "size": 0.552,
+   "poses": {
+    "idle": "cut-s7-eve-croc.png"
+   }
+  },
+  "lion_k9": {
+   "name": "Lion",
+   "kind": "character",
+   "size": 0.332,
+   "poses": {
+    "idle": "cut-s6-lion.png"
+   }
+  },
+  "rabbit_k9": {
+   "name": "Rabbit",
+   "kind": "character",
+   "size": 0.165,
+   "poses": {
+    "idle": "cut-s7-rabbit.png"
+   }
+  },
+  "bird_k9": {
+   "name": "Bird",
+   "kind": "character",
+   "size": 0.264,
+   "poses": {
+    "idle": "cut-s7-bird.png"
+   }
+  },
+  "otter_k9": {
+   "name": "Otter",
+   "kind": "character",
+   "size": 0.141,
+   "poses": {
+    "idle": "cut-s7-otter.png"
+   }
+  },
+  "rhino_k10": {
+   "name": "Rhino",
+   "kind": "character",
+   "size": 0.138,
+   "poses": {
+    "idle": "cut-s8-rhino.png"
+   }
+  },
+  "lion_k10": {
+   "name": "Lion",
+   "kind": "character",
+   "size": 0.1,
+   "poses": {
+    "idle": "cut-s8-lion.png"
+   }
+  },
+  "hippo_k10": {
+   "name": "Hippo",
+   "kind": "character",
+   "size": 0.137,
+   "poses": {
+    "idle": "cut-s8-hippo.png"
+   }
+  },
+  "giraffe_k10": {
+   "name": "Giraffe",
+   "kind": "character",
+   "size": 0.07,
+   "poses": {
+    "idle": "cut-s8-giraffe.png"
+   }
+  },
+  "elephant_k10": {
+   "name": "Elephant",
+   "kind": "character",
+   "size": 0.17,
+   "poses": {
+    "idle": "cut-s8-elephant.png"
+   }
+  },
+  "turtle_k10": {
+   "name": "Turtle",
+   "kind": "character",
+   "size": 0.101,
+   "poses": {
+    "idle": "cut-s8-turtle.png"
+   }
+  },
+  "donkey_k10": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.147,
+   "poses": {
+    "idle": "cut-s8-donkey.png"
+   }
+  },
+  "monkey_k10": {
+   "name": "Monkey",
+   "kind": "character",
+   "size": 0.134,
+   "poses": {
+    "idle": "cut-s8-monkey.png"
+   }
+  },
+  "elephant_e1": {
+   "name": "Elephant",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-elephant.png"
+   }
+  },
+  "rhino_e1": {
+   "name": "Rhino",
+   "kind": "character",
+   "size": 0.434,
+   "poses": {
+    "idle": "cut-s0-rhino.png"
+   }
+  },
+  "giraffe_e1": {
+   "name": "Giraffe",
+   "kind": "character",
+   "size": 0.579,
+   "poses": {
+    "idle": "cut-s0-giraffe.png"
+   }
+  },
+  "monkey_e1": {
+   "name": "Monkey",
+   "kind": "character",
+   "size": 0.27,
+   "poses": {
+    "idle": "cut-s0-monkey.png"
+   }
+  },
+  "pelican_e1": {
+   "name": "Pelican",
+   "kind": "character",
+   "size": 0.153,
+   "poses": {
+    "idle": "cut-s0-pelican.png"
+   }
+  },
+  "dolphin_e1": {
+   "name": "Dolphin",
+   "kind": "character",
+   "size": 0.388,
+   "poses": {
+    "idle": "cut-s0-dolphin.png"
+   }
+  },
+  "fish_e1": {
+   "name": "Fish",
+   "kind": "character",
+   "size": 0.209,
+   "poses": {
+    "idle": "cut-s0-fish.png"
+   }
+  },
+  "turtle_e1": {
+   "name": "Turtle",
+   "kind": "character",
+   "size": 0.284,
+   "poses": {
+    "idle": "cut-s0-turtle.png"
+   }
+  },
+  "cloud_dog_e4": {
+   "name": "Cloud dog",
+   "kind": "prop",
+   "size": 0.42,
+   "poses": {
+    "idle": "cut-s2-cloud-dog.png"
+   }
+  },
+  "cloud_bird_e4": {
+   "name": "Cloud bird",
+   "kind": "character",
+   "size": 0.31,
+   "poses": {
+    "idle": "cut-s2-cloud-bird.png"
+   }
+  },
+  "cloud_butterfly_e4": {
+   "name": "Cloud butterfly",
+   "kind": "prop",
+   "size": 0.281,
+   "poses": {
+    "idle": "cut-s2-cloud-butterfly.png"
+   }
+  },
+  "splash_e5": {
+   "name": "Splash",
+   "kind": "prop",
+   "size": 0.28,
+   "poses": {
+    "idle": "cut-s3-splash.png"
+   }
+  },
+  "mercury_e6": {
+   "name": "Mercury",
+   "kind": "prop",
+   "size": 0.112,
+   "poses": {
+    "idle": "cut-s4-mercury.png"
+   }
+  },
+  "venus_e6": {
+   "name": "Venus",
+   "kind": "prop",
+   "size": 0.145,
+   "poses": {
+    "idle": "cut-s4-venus.png"
+   }
+  },
+  "earth_e6": {
+   "name": "Earth",
+   "kind": "prop",
+   "size": 0.172,
+   "poses": {
+    "idle": "cut-s4-earth.png"
+   }
+  },
+  "mars_e6": {
+   "name": "Mars",
+   "kind": "prop",
+   "size": 0.129,
+   "poses": {
+    "idle": "cut-s4-mars.png"
+   }
+  },
+  "jupiter_e6": {
+   "name": "Jupiter",
+   "kind": "prop",
+   "size": 0.26,
+   "poses": {
+    "idle": "cut-s4-jupiter.png"
+   }
+  },
+  "saturn_e6": {
+   "name": "Saturn",
+   "kind": "prop",
+   "size": 0.126,
+   "poses": {
+    "idle": "cut-s4-saturn.png"
+   }
+  },
+  "uranus_e6": {
+   "name": "Uranus",
+   "kind": "prop",
+   "size": 0.162,
+   "poses": {
+    "idle": "cut-s4-uranus.png"
+   }
+  },
+  "neptune_e6": {
+   "name": "Neptune",
+   "kind": "prop",
+   "size": 0.163,
+   "poses": {
+    "idle": "cut-s4-neptune.png"
+   }
+  },
+  "fish_e7": {
+   "name": "Fish",
+   "kind": "character",
+   "size": 0.139,
+   "poses": {
+    "idle": "cut-s5-fish.png"
+   }
+  },
+  "whale_e7": {
+   "name": "Whale",
+   "kind": "character",
+   "size": 0.571,
+   "poses": {
+    "idle": "cut-s5-whale.png"
+   }
+  },
+  "shark_e7": {
+   "name": "Shark",
+   "kind": "character",
+   "size": 0.427,
+   "poses": {
+    "idle": "cut-s5-shark.png"
+   }
+  },
+  "crab_e7": {
+   "name": "Crab",
+   "kind": "character",
+   "size": 0.169,
+   "poses": {
+    "idle": "cut-s5-crab.png"
+   }
+  },
+  "oyster_e7": {
+   "name": "Oyster",
+   "kind": "character",
+   "size": 0.211,
+   "poses": {
+    "idle": "cut-s5-oyster.png"
+   }
+  },
+  "pelican_e7": {
+   "name": "Pelican",
+   "kind": "character",
+   "size": 0.153,
+   "poses": {
+    "idle": "cut-s0-pelican.png"
+   }
+  },
+  "donkey_e8": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.391,
+   "poses": {
+    "idle": "cut-s6-donkey.png"
+   }
+  },
+  "giraffe_e8": {
+   "name": "Giraffe",
+   "kind": "character",
+   "size": 0.579,
+   "poses": {
+    "idle": "cut-s0-giraffe.png"
+   }
+  },
+  "elephant_e8": {
+   "name": "Elephant",
+   "kind": "character",
+   "size": 0.352,
+   "poses": {
+    "idle": "cut-elephant.png"
+   }
+  },
+  "monkey_e8": {
+   "name": "Monkey",
+   "kind": "character",
+   "size": 0.27,
+   "poses": {
+    "idle": "cut-s0-monkey.png"
+   }
+  },
+  "bear_e8": {
+   "name": "Bear",
+   "kind": "character",
+   "size": 0.346,
+   "poses": {
+    "idle": "cut-s6-bear.png"
+   }
+  },
+  "rhino_e8": {
+   "name": "Rhino",
+   "kind": "character",
+   "size": 0.407,
+   "poses": {
+    "idle": "cut-s0-rhino.png"
+   }
+  },
+  "adam_e9": {
+   "name": "Adam",
+   "kind": "character",
+   "size": 0.49,
+   "poses": {
+    "idle": "cut-s7-adam-tiger.png"
+   }
+  },
+  "eve_e9": {
+   "name": "Eve",
+   "kind": "character",
+   "size": 0.552,
+   "poses": {
+    "idle": "cut-s7-eve-croc.png"
+   }
+  },
+  "lion_e9": {
+   "name": "Lion",
+   "kind": "character",
+   "size": 0.332,
+   "poses": {
+    "idle": "cut-s6-lion.png"
+   }
+  },
+  "rabbit_e9": {
+   "name": "Rabbit",
+   "kind": "character",
+   "size": 0.165,
+   "poses": {
+    "idle": "cut-s7-rabbit.png"
+   }
+  },
+  "bird_e9": {
+   "name": "Bird",
+   "kind": "character",
+   "size": 0.264,
+   "poses": {
+    "idle": "cut-s7-bird.png"
+   }
+  },
+  "otter_e9": {
+   "name": "Otter",
+   "kind": "character",
+   "size": 0.141,
+   "poses": {
+    "idle": "cut-s7-otter.png"
+   }
+  },
+  "rhino_e10": {
+   "name": "Rhino",
+   "kind": "character",
+   "size": 0.138,
+   "poses": {
+    "idle": "cut-s8-rhino.png"
+   }
+  },
+  "lion_e10": {
+   "name": "Lion",
+   "kind": "character",
+   "size": 0.1,
+   "poses": {
+    "idle": "cut-s8-lion.png"
+   }
+  },
+  "hippo_e10": {
+   "name": "Hippo",
+   "kind": "character",
+   "size": 0.137,
+   "poses": {
+    "idle": "cut-s8-hippo.png"
+   }
+  },
+  "giraffe_e10": {
+   "name": "Giraffe",
+   "kind": "character",
+   "size": 0.07,
+   "poses": {
+    "idle": "cut-s8-giraffe.png"
+   }
+  },
+  "elephant_e10": {
+   "name": "Elephant",
+   "kind": "character",
+   "size": 0.17,
+   "poses": {
+    "idle": "cut-s8-elephant.png"
+   }
+  },
+  "turtle_e10": {
+   "name": "Turtle",
+   "kind": "character",
+   "size": 0.101,
+   "poses": {
+    "idle": "cut-s8-turtle.png"
+   }
+  },
+  "donkey_e10": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.147,
+   "poses": {
+    "idle": "cut-s8-donkey.png"
+   }
+  },
+  "monkey_e10": {
+   "name": "Monkey",
+   "kind": "character",
+   "size": 0.134,
+   "poses": {
+    "idle": "cut-s8-monkey.png"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-s0-beach.jpg",
+   "alt": "Look at our beautiful world!",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "elephant_k1",
+     "pose": "idle",
+     "at": [
+      0.363,
+      0.928
+     ]
+    },
+    {
+     "actor": "rhino_k1",
+     "pose": "idle",
+     "at": [
+      0.219,
+      0.856
+     ]
+    },
+    {
+     "actor": "giraffe_k1",
+     "pose": "idle",
+     "at": [
+      0.781,
+      0.948
+     ]
+    },
+    {
+     "actor": "monkey_k1",
+     "pose": "idle",
+     "at": [
+      0.752,
+      0.435
+     ]
+    },
+    {
+     "actor": "pelican_k1",
+     "pose": "idle",
+     "at": [
+      0.522,
+      0.241
+     ]
+    },
+    {
+     "actor": "dolphin_k1",
+     "pose": "idle",
+     "at": [
+      0.601,
+      0.658
+     ]
+    },
+    {
+     "actor": "fish_k1",
+     "pose": "idle",
+     "at": [
+      0.464,
+      0.648
+     ]
+    },
+    {
+     "actor": "turtle_k1",
+     "pose": "idle",
+     "at": [
+      0.486,
+      0.924
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "elephant_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "rhino_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "giraffe_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "monkey_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "dolphin_k1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "fish_k1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c7": {
+     "do": "enter",
+     "actor": "turtle_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "rhino_k1",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Look at our beautiful world!",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s01.mp3"
+     },
+     {
+      "text": "The sea, the land, the animals.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6",
+       "c7"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s02.mp3"
+     },
+     {
+      "text": "God made them all.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s03.mp3"
+     },
+     {
+      "text": "Let's go back to the very beginning.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-s1-dark.jpg",
+   "alt": "In the beginning, there was only darkness.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "In the beginning, there was only darkness.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s05.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-s1-light.jpg",
+   "alt": "Then God said, 'Let there be light!'",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then God said, 'Let there be light!'",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s06.mp3"
+     },
+     {
+      "text": "And the light came.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s07.mp3"
+     },
+     {
+      "text": "God called the light Day, and the dark Night.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s08.mp3"
+     },
+     {
+      "text": "That was Day 1.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s09.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-s2-sky.jpg",
+   "alt": "Then God made the sky.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "cloud_dog_k4",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.644
+     ]
+    },
+    {
+     "actor": "cloud_bird_k4",
+     "pose": "idle",
+     "at": [
+      0.493,
+      0.377
+     ]
+    },
+    {
+     "actor": "cloud_butterfly_k4",
+     "pose": "idle",
+     "at": [
+      0.745,
+      0.477
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "cloud_bird_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then God made the sky.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s10.mp3"
+     },
+     {
+      "text": "He put the waters above and the waters below, and the sky in between.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s11.mp3"
+     },
+     {
+      "text": "That was Day 2.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-s3-land.jpg",
+   "alt": "God gathered the water together, and dry land appeared.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "splash_k5",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.904
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "God gathered the water together, and dry land appeared.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s13.mp3"
+     },
+     {
+      "text": "Then green plants grew.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s14.mp3"
+     },
+     {
+      "text": "Grass, flowers, and trees.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s15.mp3"
+     },
+     {
+      "text": "That was Day 3.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-s4-space.jpg",
+   "alt": "God made the sun for the day, and the moon and stars for the night.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mercury_k6",
+     "pose": "idle",
+     "at": [
+      0.201,
+      0.568
+     ]
+    },
+    {
+     "actor": "venus_k6",
+     "pose": "idle",
+     "at": [
+      0.273,
+      0.533
+     ]
+    },
+    {
+     "actor": "earth_k6",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.502
+     ]
+    },
+    {
+     "actor": "mars_k6",
+     "pose": "idle",
+     "at": [
+      0.442,
+      0.416
+     ]
+    },
+    {
+     "actor": "jupiter_k6",
+     "pose": "idle",
+     "at": [
+      0.543,
+      0.494
+     ]
+    },
+    {
+     "actor": "saturn_k6",
+     "pose": "idle",
+     "at": [
+      0.669,
+      0.333
+     ]
+    },
+    {
+     "actor": "uranus_k6",
+     "pose": "idle",
+     "at": [
+      0.766,
+      0.421
+     ]
+    },
+    {
+     "actor": "neptune_k6",
+     "pose": "idle",
+     "at": [
+      0.795,
+      0.472
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "God made the sun for the day, and the moon and stars for the night.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s17.mp3"
+     },
+     {
+      "text": "They shine in the sky.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s18.mp3"
+     },
+     {
+      "text": "That was Day 4.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "title": "Page 7",
+   "background": "bg-s5-sea.jpg",
+   "alt": "God made the fish to swim in the sea, and the birds to fly in the sky.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "fish_k7",
+     "pose": "idle",
+     "at": [
+      0.255,
+      0.697
+     ]
+    },
+    {
+     "actor": "whale_k7",
+     "pose": "idle",
+     "at": [
+      0.414,
+      0.952
+     ]
+    },
+    {
+     "actor": "shark_k7",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.9
+     ]
+    },
+    {
+     "actor": "crab_k7",
+     "pose": "idle",
+     "at": [
+      0.327,
+      0.941
+     ]
+    },
+    {
+     "actor": "oyster_k7",
+     "pose": "idle",
+     "at": [
+      0.673,
+      0.938
+     ]
+    },
+    {
+     "actor": "pelican_k7",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.211
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "fish_k7",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "fish_k7",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "God made the fish to swim in the sea, and the birds to fly in the sky.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s20.mp3"
+     },
+     {
+      "text": "'Fill the world!' He said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s21.mp3"
+     },
+     {
+      "text": "That was Day 5.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k8",
+   "title": "Page 8",
+   "background": "bg-s6-savanna.jpg",
+   "alt": "Then God made the animals.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "donkey_k8",
+     "pose": "idle",
+     "at": [
+      0.219,
+      0.928
+     ]
+    },
+    {
+     "actor": "giraffe_k8",
+     "pose": "idle",
+     "at": [
+      0.349,
+      0.888
+     ]
+    },
+    {
+     "actor": "elephant_k8",
+     "pose": "idle",
+     "at": [
+      0.486,
+      0.95
+     ]
+    },
+    {
+     "actor": "monkey_k8",
+     "pose": "idle",
+     "at": [
+      0.687,
+      0.835
+     ]
+    },
+    {
+     "actor": "bear_k8",
+     "pose": "idle",
+     "at": [
+      0.766,
+      0.931
+     ]
+    },
+    {
+     "actor": "rhino_k8",
+     "pose": "idle",
+     "at": [
+      0.648,
+      0.897
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "donkey_k8",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "giraffe_k8",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "elephant_k8",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "monkey_k8",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "bear_k8",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "rhino_k8",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "donkey_k8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "giraffe_k8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "elephant_k8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "react",
+     "actor": "monkey_k8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c11": {
+     "do": "react",
+     "actor": "bear_k8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c12": {
+     "do": "react",
+     "actor": "rhino_k8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "giraffe_k8",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then God made the animals.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6",
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s23.mp3"
+     },
+     {
+      "text": "Big ones and small ones, wild ones and tame ones.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s24.mp3"
+     },
+     {
+      "text": "So many animals!",
+      "cues": [
+       "c7",
+       "c8",
+       "c9",
+       "c10",
+       "c11",
+       "c12",
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s25.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k9",
+   "title": "Page 9",
+   "background": "bg-s7-garden.jpg",
+   "alt": "Last of all, God made people.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "adam_k9",
+     "pose": "idle",
+     "at": [
+      0.306,
+      0.767
+     ]
+    },
+    {
+     "actor": "eve_k9",
+     "pose": "idle",
+     "at": [
+      0.694,
+      0.833
+     ]
+    },
+    {
+     "actor": "lion_k9",
+     "pose": "idle",
+     "at": [
+      0.219,
+      0.902
+     ]
+    },
+    {
+     "actor": "rabbit_k9",
+     "pose": "idle",
+     "at": [
+      0.306,
+      0.941
+     ]
+    },
+    {
+     "actor": "bird_k9",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.328
+     ]
+    },
+    {
+     "actor": "otter_k9",
+     "pose": "idle",
+     "at": [
+      0.752,
+      0.942
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "adam_k9",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Last of all, God made people.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s26.mp3"
+     },
+     {
+      "text": "A man and a woman.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s27.mp3"
+     },
+     {
+      "text": "'Take care of the world,' He said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s28.mp3"
+     },
+     {
+      "text": "That was Day 6.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s29.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k10",
+   "title": "Page 10",
+   "background": "bg-s8-night.jpg",
+   "alt": "God looked at all He had made.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "rhino_k10",
+     "pose": "idle",
+     "at": [
+      0.212,
+      0.892
+     ]
+    },
+    {
+     "actor": "lion_k10",
+     "pose": "idle",
+     "at": [
+      0.327,
+      0.874
+     ]
+    },
+    {
+     "actor": "hippo_k10",
+     "pose": "idle",
+     "at": [
+      0.457,
+      0.912
+     ]
+    },
+    {
+     "actor": "giraffe_k10",
+     "pose": "idle",
+     "at": [
+      0.572,
+      0.946
+     ]
+    },
+    {
+     "actor": "elephant_k10",
+     "pose": "idle",
+     "at": [
+      0.687,
+      0.891
+     ]
+    },
+    {
+     "actor": "turtle_k10",
+     "pose": "idle",
+     "at": [
+      0.687,
+      0.844
+     ]
+    },
+    {
+     "actor": "donkey_k10",
+     "pose": "idle",
+     "at": [
+      0.752,
+      0.872
+     ]
+    },
+    {
+     "actor": "monkey_k10",
+     "pose": "idle",
+     "at": [
+      0.795,
+      0.813
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "lion_k10",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "God looked at all He had made.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s30.mp3"
+     },
+     {
+      "text": "'It is very good!' He said.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_starter_s31.mp3"
+     },
+     {
+      "text": "Then on the seventh day, God rested.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s32.mp3"
+     },
+     {
+      "text": "God made our world, and He made it very good.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_starter_s33.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-s0-beach.jpg",
+   "alt": "Look at our beautiful world!",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "elephant_e1",
+     "pose": "idle",
+     "at": [
+      0.363,
+      0.928
+     ]
+    },
+    {
+     "actor": "rhino_e1",
+     "pose": "idle",
+     "at": [
+      0.219,
+      0.856
+     ]
+    },
+    {
+     "actor": "giraffe_e1",
+     "pose": "idle",
+     "at": [
+      0.781,
+      0.948
+     ]
+    },
+    {
+     "actor": "monkey_e1",
+     "pose": "idle",
+     "at": [
+      0.752,
+      0.435
+     ]
+    },
+    {
+     "actor": "pelican_e1",
+     "pose": "idle",
+     "at": [
+      0.522,
+      0.241
+     ]
+    },
+    {
+     "actor": "dolphin_e1",
+     "pose": "idle",
+     "at": [
+      0.601,
+      0.658
+     ]
+    },
+    {
+     "actor": "fish_e1",
+     "pose": "idle",
+     "at": [
+      0.464,
+      0.648
+     ]
+    },
+    {
+     "actor": "turtle_e1",
+     "pose": "idle",
+     "at": [
+      0.486,
+      0.924
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "elephant_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "rhino_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "giraffe_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "monkey_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "dolphin_e1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "fish_e1",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c7": {
+     "do": "enter",
+     "actor": "turtle_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "elephant_e1",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Look at our beautiful world!",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s01.mp3"
+     },
+     {
+      "text": "The sea, the land, the animals.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6",
+       "c7"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s02.mp3"
+     },
+     {
+      "text": "God made them all.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s03.mp3"
+     },
+     {
+      "text": "Let's go back to the very beginning.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-s1-dark.jpg",
+   "alt": "In the beginning, there was nothing but darkness.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "In the beginning, there was nothing but darkness.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s05.mp3"
+     },
+     {
+      "text": "The world was empty and quiet.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-s1-light.jpg",
+   "alt": "Then God spoke.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then God spoke.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s07.mp3"
+     },
+     {
+      "text": "\"Let there be light!\" He said.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s08.mp3"
+     },
+     {
+      "text": "And suddenly, light shone everywhere!",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s09.mp3"
+     },
+     {
+      "text": "God saw that the light was good.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s10.mp3"
+     },
+     {
+      "text": "He called the light Day, and the darkness Night.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s11.mp3"
+     },
+     {
+      "text": "That was the first day.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-s2-sky.jpg",
+   "alt": "On the second day, God made the sky.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "cloud_dog_e4",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.644
+     ]
+    },
+    {
+     "actor": "cloud_bird_e4",
+     "pose": "idle",
+     "at": [
+      0.493,
+      0.377
+     ]
+    },
+    {
+     "actor": "cloud_butterfly_e4",
+     "pose": "idle",
+     "at": [
+      0.745,
+      0.477
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "cloud_bird_e4",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "On the second day, God made the sky.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s13.mp3"
+     },
+     {
+      "text": "He put some water above the sky and some water below it.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s14.mp3"
+     },
+     {
+      "text": "The sky was like a big blue roof over the world.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-s3-land.jpg",
+   "alt": "On the third day, God gathered the water together.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "splash_e5",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.904
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "On the third day, God gathered the water together.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s16.mp3"
+     },
+     {
+      "text": "Dry land appeared, and God called it Earth.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s17.mp3"
+     },
+     {
+      "text": "Then He made green plants grow.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s18.mp3"
+     },
+     {
+      "text": "Soft grass covered the ground.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s19.mp3"
+     },
+     {
+      "text": "Bright flowers opened.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s20.mp3"
+     },
+     {
+      "text": "Tall trees reached up to the sky.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s21.mp3"
+     },
+     {
+      "text": "God saw that it was good.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-s4-space.jpg",
+   "alt": "On the fourth day, God made the sun to shine in the day and the moon and stars to shine at night.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mercury_e6",
+     "pose": "idle",
+     "at": [
+      0.201,
+      0.568
+     ]
+    },
+    {
+     "actor": "venus_e6",
+     "pose": "idle",
+     "at": [
+      0.273,
+      0.533
+     ]
+    },
+    {
+     "actor": "earth_e6",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.502
+     ]
+    },
+    {
+     "actor": "mars_e6",
+     "pose": "idle",
+     "at": [
+      0.442,
+      0.416
+     ]
+    },
+    {
+     "actor": "jupiter_e6",
+     "pose": "idle",
+     "at": [
+      0.543,
+      0.494
+     ]
+    },
+    {
+     "actor": "saturn_e6",
+     "pose": "idle",
+     "at": [
+      0.669,
+      0.333
+     ]
+    },
+    {
+     "actor": "uranus_e6",
+     "pose": "idle",
+     "at": [
+      0.766,
+      0.421
+     ]
+    },
+    {
+     "actor": "neptune_e6",
+     "pose": "idle",
+     "at": [
+      0.795,
+      0.472
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "On the fourth day, God made the sun to shine in the day and the moon and stars to shine at night.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s23.mp3"
+     },
+     {
+      "text": "The sun is big and warm.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s24.mp3"
+     },
+     {
+      "text": "The moon is soft and gentle.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s25.mp3"
+     },
+     {
+      "text": "The stars twinkle like tiny lights.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Page 7",
+   "background": "bg-s5-sea.jpg",
+   "alt": "On the fifth day, God filled the sea with fish and the sky with birds.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "fish_e7",
+     "pose": "idle",
+     "at": [
+      0.255,
+      0.697
+     ]
+    },
+    {
+     "actor": "whale_e7",
+     "pose": "idle",
+     "at": [
+      0.414,
+      0.952
+     ]
+    },
+    {
+     "actor": "shark_e7",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.9
+     ]
+    },
+    {
+     "actor": "crab_e7",
+     "pose": "idle",
+     "at": [
+      0.327,
+      0.941
+     ]
+    },
+    {
+     "actor": "oyster_e7",
+     "pose": "idle",
+     "at": [
+      0.673,
+      0.938
+     ]
+    },
+    {
+     "actor": "pelican_e7",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.211
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "fish_e7",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "fish_e7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "shark_e7",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "fish_e7",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "On the fifth day, God filled the sea with fish and the sky with birds.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s27.mp3"
+     },
+     {
+      "text": "Big fish and little fish swam in the deep blue sea.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s28.mp3"
+     },
+     {
+      "text": "Colourful birds flew high in the sky.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s29.mp3"
+     },
+     {
+      "text": "\"Fill the world!\" God said.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s30.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e8",
+   "title": "Page 8",
+   "background": "bg-s6-savanna.jpg",
+   "alt": "On the sixth day, God made the animals.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "donkey_e8",
+     "pose": "idle",
+     "at": [
+      0.219,
+      0.928
+     ]
+    },
+    {
+     "actor": "giraffe_e8",
+     "pose": "idle",
+     "at": [
+      0.349,
+      0.888
+     ]
+    },
+    {
+     "actor": "elephant_e8",
+     "pose": "idle",
+     "at": [
+      0.486,
+      0.95
+     ]
+    },
+    {
+     "actor": "monkey_e8",
+     "pose": "idle",
+     "at": [
+      0.687,
+      0.835
+     ]
+    },
+    {
+     "actor": "bear_e8",
+     "pose": "idle",
+     "at": [
+      0.766,
+      0.931
+     ]
+    },
+    {
+     "actor": "rhino_e8",
+     "pose": "idle",
+     "at": [
+      0.648,
+      0.897
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "donkey_e8",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "giraffe_e8",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "elephant_e8",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "monkey_e8",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "bear_e8",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "rhino_e8",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "elephant_e8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "donkey_e8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "giraffe_e8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "react",
+     "actor": "elephant_e8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c11": {
+     "do": "react",
+     "actor": "monkey_e8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c12": {
+     "do": "react",
+     "actor": "bear_e8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c13": {
+     "do": "react",
+     "actor": "rhino_e8",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "donkey_e8",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "On the sixth day, God made the animals.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "c6",
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s31.mp3"
+     },
+     {
+      "text": "Big elephants and tiny mice.",
+      "cues": [
+       "c7"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s32.mp3"
+     },
+     {
+      "text": "Wild lions and gentle sheep.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s33.mp3"
+     },
+     {
+      "text": "So many animals, all different and all wonderful!",
+      "cues": [
+       "c8",
+       "c9",
+       "c10",
+       "c11",
+       "c12",
+       "c13",
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s34.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e9",
+   "title": "Page 9",
+   "background": "bg-s7-garden.jpg",
+   "alt": "Last of all, God made people — a man and a woman.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "adam_e9",
+     "pose": "idle",
+     "at": [
+      0.306,
+      0.767
+     ]
+    },
+    {
+     "actor": "eve_e9",
+     "pose": "idle",
+     "at": [
+      0.694,
+      0.833
+     ]
+    },
+    {
+     "actor": "lion_e9",
+     "pose": "idle",
+     "at": [
+      0.219,
+      0.902
+     ]
+    },
+    {
+     "actor": "rabbit_e9",
+     "pose": "idle",
+     "at": [
+      0.306,
+      0.941
+     ]
+    },
+    {
+     "actor": "bird_e9",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.328
+     ]
+    },
+    {
+     "actor": "otter_e9",
+     "pose": "idle",
+     "at": [
+      0.752,
+      0.942
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "eve_e9",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "adam_e9",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Last of all, God made people — a man and a woman.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s35.mp3"
+     },
+     {
+      "text": "\"Take care of the world,\" God said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s36.mp3"
+     },
+     {
+      "text": "\"It is yours to love and to look after.\"",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s37.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e10",
+   "title": "Page 10",
+   "background": "bg-s8-night.jpg",
+   "alt": "Then God looked at everything He had made.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "rhino_e10",
+     "pose": "idle",
+     "at": [
+      0.212,
+      0.892
+     ]
+    },
+    {
+     "actor": "lion_e10",
+     "pose": "idle",
+     "at": [
+      0.327,
+      0.874
+     ]
+    },
+    {
+     "actor": "hippo_e10",
+     "pose": "idle",
+     "at": [
+      0.457,
+      0.912
+     ]
+    },
+    {
+     "actor": "giraffe_e10",
+     "pose": "idle",
+     "at": [
+      0.572,
+      0.946
+     ]
+    },
+    {
+     "actor": "elephant_e10",
+     "pose": "idle",
+     "at": [
+      0.687,
+      0.891
+     ]
+    },
+    {
+     "actor": "turtle_e10",
+     "pose": "idle",
+     "at": [
+      0.687,
+      0.844
+     ]
+    },
+    {
+     "actor": "donkey_e10",
+     "pose": "idle",
+     "at": [
+      0.752,
+      0.872
+     ]
+    },
+    {
+     "actor": "monkey_e10",
+     "pose": "idle",
+     "at": [
+      0.795,
+      0.813
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "rhino_e10",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then God looked at everything He had made.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s38.mp3"
+     },
+     {
+      "text": "\"It is very good!\" He said.",
+      "cues": [],
+      "audio": "e01-creation-of-the-world_middle1_s39.mp3"
+     },
+     {
+      "text": "On the seventh day, God rested.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s40.mp3"
+     },
+     {
+      "text": "He had made a beautiful world, and it was very good.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "e01-creation-of-the-world_middle1_s41.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What did God make on Day 1?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Light / Earth",
+    "Tree",
+    "Elephant"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k9",
+   "prompt": "Were the animals the most special thing God made?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k10",
+   "prompt": "God was pleased with His creation, and He rested on the seventh day.",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What did God make on Day 1?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Light / Earth",
+    "Tree",
+    "Elephant"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e9",
+   "prompt": "Were the animals the most special thing God made?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Yes",
+    "No"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e10",
+   "prompt": "God was pleased with His creation, and He rested on the seventh day.",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Genesis 1–2",
+ "testament": "old"
+}

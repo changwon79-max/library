@@ -288,8 +288,8 @@
     "idle": "cut-6-man-green.webp"
    }
   },
-  "cut_flame_k6": {
-   "name": "Cut flame",
+  "flame_k6": {
+   "name": "Flame",
    "kind": "prop",
    "size": 0.129,
    "poses": {
@@ -576,8 +576,8 @@
     "idle": "cut-6-man-green.webp"
    }
   },
-  "cut_flame_e6": {
-   "name": "Cut flame",
+  "flame_e6": {
+   "name": "Flame",
    "kind": "prop",
    "size": 0.129,
    "poses": {
@@ -1317,7 +1317,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k6",
+     "actor": "flame_k6",
      "pose": "idle",
      "at": [
       0.235,
@@ -1325,7 +1325,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k6",
+     "actor": "flame_k6",
      "pose": "idle",
      "at": [
       0.365,
@@ -1333,7 +1333,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k6",
+     "actor": "flame_k6",
      "pose": "idle",
      "at": [
       0.49,
@@ -1341,7 +1341,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k6",
+     "actor": "flame_k6",
      "pose": "idle",
      "at": [
       0.62,
@@ -1349,7 +1349,7 @@
      ]
     },
     {
-     "actor": "cut_flame_k6",
+     "actor": "flame_k6",
      "pose": "idle",
      "at": [
       0.735,
@@ -1996,7 +1996,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e6",
+     "actor": "flame_e6",
      "pose": "idle",
      "at": [
       0.235,
@@ -2004,7 +2004,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e6",
+     "actor": "flame_e6",
      "pose": "idle",
      "at": [
       0.365,
@@ -2012,7 +2012,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e6",
+     "actor": "flame_e6",
      "pose": "idle",
      "at": [
       0.49,
@@ -2020,7 +2020,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e6",
+     "actor": "flame_e6",
      "pose": "idle",
      "at": [
       0.62,
@@ -2028,7 +2028,7 @@
      ]
     },
     {
-     "actor": "cut_flame_e6",
+     "actor": "flame_e6",
      "pose": "idle",
      "at": [
       0.735,
