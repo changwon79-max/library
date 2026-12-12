@@ -367,3 +367,4 @@
 - 2026-12-05 — Mu — 전체 — 연출 가이드 200/200 완료. 원고 200/200 완료.
 - 2026-12-12 05:16 (UTC) — Claude (코드담당) — C01–C50 — 완료. `code/data.json` 50편 변환(guide 그대로, 기본 배치) + 앱 책장 연결(커버 50장), 리더로 50편 모두 끝까지 읽기 시험 통과(오류·깨진 이미지 0). 장면별 발 위치·크기 미세조정은 하지 않음.
 - 2026-12-12 05:33 (UTC) — Claude (코드담당) — C01–C50 — 배치 조정(규칙 기반): 인물 크기를 실제 비율(코끼리>어른>아이>토끼>거북), 발을 바닥 띠(y 0.74–0.88)에 세움, 머리·좌우가 프레임 밖으로 안 나가게. 도구 `stories/reader/tools/tune_layout.py`. 편별 눈으로 하나씩 맞춘 것은 아님(샘플 6편 확인).
+- 2026-12-12 05:46 (UTC) — Claude (코드담당) — D15·D27·D31·D33·D38·D41–D44·D46·D50 — 새로 들어온 그림 반영(다시 변환, 기존 배치 유지). D50 s2 boda-boda·tomatoes는 Apio ride-boda 그림에 이미 들어 있어 구석 그림 칸 유지(자전거 두 대로 겹쳐 보여서). 남은 그림 없음 목록: tail_absent·tomatoes_on-vine·money_none·mango_eaten(없는 상태), flour_bagged·tools_in-use·braids_loose/tied.
