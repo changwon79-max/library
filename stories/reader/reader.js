@@ -1028,6 +1028,7 @@
   function openStory(story) {
     S = { story: story, sceneId: firstScene(story), sent: 0, phase: "read", history: [], done: {}, rejoin: null, ix: null, endingChoice: null };
     el.title.textContent = story.title;
+    keepStoryOffline(story);
     $("btn-back").setAttribute("aria-label", fromApp() ? "Back to the library" : "Back to stories");
     el.listView.hidden = true;
     el.readView.hidden = false;
@@ -1285,6 +1286,27 @@
   window.addEventListener("hashchange", route);
   if (window.ResizeObserver) new ResizeObserver(relayout).observe(el.stage);
   else window.addEventListener("resize", relayout);
+
+  // Keep the story being read available offline: its pictures and sound are stored once, in the
+  // background, the first time it is opened. Stories never opened need the internet.
+  var keeping = {};
+  function keepStoryOffline(st) {
+    keeping = keeping || {};
+    if (!st || !st.media || keeping[st.id] || !window.caches || !/^https?:$/.test(location.protocol)) return;
+    keeping[st.id] = true;
+    caches.open("story-media-v1").then(function (cache) {
+      var list = st.media.slice(), running = 0;
+      function next() {
+        if (!list.length) return;
+        var f = list.shift();
+        cache.match(f).then(function (hit) {
+          if (hit) return;
+          return fetch(f).then(function (res) { if (res && res.status === 200) return cache.put(f, res); });
+        }).catch(function () { /* offline or missing: try again next time */ }).then(next);
+      }
+      for (running = 0; running < 4; running++) next();
+    }).catch(function () { keeping[st.id] = false; });
+  }
 
   // offline cache (only when served over http/https; file:// works offline already)
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {

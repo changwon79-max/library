@@ -9,7 +9,8 @@ New stories appear in the reader as soon as they have code/data.json and
 this script is run again. Nothing is hard-coded per story.
 
 The bundle also lists:
-- files: every file the offline cache (sw.js) should store
+- files: what the offline cache (sw.js) stores at install: the reader shell + each story's cover picture
+- stories[].media: all pictures and sentence audio of one story (stored when that story is first opened)
 - audio: sentence audio files that really exist in stories/<id>/audio/
   (no file -> the reader shows text only, it never makes sound up)
 """
@@ -36,6 +37,7 @@ def main():
         data["folder"] = folder
         design = os.path.join(STORIES, folder, "design")
         used = set()
+        media = []
         for a in data["actors"].values():
             used.update(a["poses"].values())
         for s in data["scenes"]:
@@ -44,18 +46,24 @@ def main():
                 for r in rows:
                     if os.path.exists(os.path.join(STORIES, folder, "audio", r["audio"])):
                         audio.append("%s/%s" % (folder, r["audio"]))
+                        media.append("../%s/audio/%s" % (folder, r["audio"]))
         dims = {}
         for f in sorted(used):
             if not os.path.exists(os.path.join(design, f)):
                 raise SystemExit("missing %s/design/%s" % (folder, f))
             files.append("../%s/design/%s" % (folder, f))
+            media.append("../%s/design/%s" % (folder, f))
             with Image.open(os.path.join(design, f)) as im:
                 dims[f] = list(im.size)
+        data["media"] = sorted(set(media))  # everything this story needs; kept offline when the story is opened
         data["dims"] = dims  # picture sizes, so the reader keeps each actor's height fixed across poses
         stories.append(data)
     for a in audio:
         files.append("../" + a.replace("/", "/audio/", 1))
-    body = json.dumps({"stories": stories, "audio": audio, "files": SHELL + files},
+    # Installing the reader stores only the shell and one cover picture per story (small).
+    # A story's pictures and sound are stored the first time it is opened (see keepStoryOffline in reader.js).
+    covers = ["../%s/design/%s" % (st["folder"], st["scenes"][0]["background"]) for st in stories]
+    body = json.dumps({"stories": stories, "audio": audio, "files": SHELL + sorted(set(covers))},
                       ensure_ascii=False, separators=(",", ":"))
     h = hashlib.sha1(body.encode("utf-8"))
     for name in ("index.html", "reader.css", "reader.js", "sw.js"):
