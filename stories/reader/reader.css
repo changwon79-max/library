@@ -254,3 +254,6 @@ h1, h2 { font-family: "Fredoka", system-ui, sans-serif; font-weight: 700; margin
   .side-prev { left: 4px; }
   .side-next { right: 4px; }
 }
+
+/* With a mouse the menu appears when the pointer touches the top edge, so the ☰ tab is only for touch screens. */
+@media (hover: hover) and (pointer: fine) { .bar-tab { display: none; } }
