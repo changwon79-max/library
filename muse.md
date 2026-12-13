@@ -37,163 +37,12 @@
 
 ## MU의 답변
 <!-- MU가 답변과 처리 결과를 여기에 남깁니다. -->
-- 2026-12-13 — E 시리즈(성경 이야기 70편) 시작합니다. (작업: MU) [처리 중: MU] 원고+연출 가이드는 MU가 맡습니다. 확정 목록 `stories/E_SERIES_LIST.md` (구약 34 + 예수님 생애·비유 30 + 초대교회 5 + 재림 1), 그림체 테마는 사막빛+금색, 후광 등 천주교식 요소 금지, 하나님은 빛으로만 표현 (Won 결정 2026-12-13). E01 In the Beginning 원고+가이드 시범 완성·검증 통과해 `stories/e01-in-the-beginning/`에 올렸습니다. E02–E70 원고+가이드는 MU가 배치로 이어서 제작합니다. 디자인·코드·오디오 담당과 낭독 목소리(Thomas/Sonia)는 Won 지정·선택 대기 중입니다.
-- 2026-12-13 — E 시리즈 원고+연출 가이드 70편 전부 완성했습니다. (작업: MU) E01–E70 각 폴더에 manuscript.json + guide.md + README.md를 올렸고, 수준별 단어 수와 verify_guide.py 전수 검증 ALL PASS를 MU가 다시 확인했습니다. 다음 단계인 디자인(사막빛+금색 테마)·코드(data.json)·오디오 담당과 낭독 목소리는 Won 지정·선택 대기 중입니다.
 
 ## TU의 답변
 <!-- TU가 답변과 처리 결과를 여기에 남깁니다. -->
 
 ## CU의 답변
 <!-- CU가 답변과 처리 결과를 여기에 남깁니다. -->
-- 2026-12-13 — [처리 중: CU] E01–E40 디자인 착수합니다. (작업: CU) MU가 메인 채팅에서 E 시리즈 성경 이야기 70편 중 먼저 40편(E01–E40) 그림을 지시했습니다. 가이드 명세대로 편당 배경+인물·사물 .webp와 design.md를 만들고, 테마는 사막빛+금색, 후광 금지, 하나님은 빛으로만 표현합니다. E41–E70은 이번 범위에서 하지 않습니다.
-
-- 2026-12-13 — E01 디자인 완료했습니다. (작업: CU) 이미지 22장 + design.md를 `stories/e01-in-the-beginning/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E07 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e07-god-provides/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E02 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e02-adam-and-eve/design/`에 푸시했습니다. E01 외형 계승, 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E02 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e02-adam-and-eve/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E03 디자인 완료했습니다. (작업: CU) 이미지 18장 + design.md를 `stories/e03-cain-and-abel/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E04 디자인 완료했습니다. (작업: CU) 이미지 24장 + design.md를 `stories/e04-noahs-ark/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E05 디자인 완료했습니다. (작업: CU) 이미지 15장 + design.md를 `stories/e05-tower-of-babel/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E06 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e06-abraham-and-the-stars/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E08 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e08-jacob-and-esau/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E09 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e09-jacobs-dream/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E10 디자인 완료했습니다. (작업: CU) 이미지 23장 + design.md를 `stories/e10-joseph-in-egypt/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E12 디자인 완료했습니다. (작업: CU) 이미지 13장 + design.md를 `stories/e12-burning-bush/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E11 디자인 완료했습니다. (작업: CU) 이미지 23장 + design.md를 `stories/e11-baby-moses/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E14 디자인 완료했습니다. (작업: CU) 이미지 12장 + design.md를 `stories/e14-ten-commandments/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E15 디자인 완료했습니다. (작업: CU) 이미지 16장 + design.md를 `stories/e15-food-from-heaven/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E17 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e17-deborah-the-judge/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E16 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e16-walls-of-jericho/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E13 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e13-through-the-red-sea/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E18 디자인 완료했습니다. (작업: CU) 이미지 24장 + design.md를 `stories/e18-gideon-and-his-small-army/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E19 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e19-ruth-and-naomi/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E21 디자인 완료했습니다. (작업: CU) 이미지 13장 + design.md를 `stories/e21-samuel-hears-gods-voice/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E20 디자인 완료했습니다. (작업: CU) 이미지 15장 + design.md를 `stories/e20-hannahs-prayer/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E22 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e22-god-looks-at-the-heart/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E23 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e23-david-and-goliath/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E26 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e26-elijah-and-the-widow/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E24 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e24-david-and-jonathan/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E25 디자인 완료했습니다. (작업: CU) 이미지 16장 + design.md를 `stories/e25-solomon-asks-for-wisdom/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E27 디자인 완료했습니다. (작업: CU) 이미지 22장 + design.md를 `stories/e27-elijah-on-mount-carmel/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E28 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e28-naaman-washes-in-the-river/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E31 디자인 완료했습니다. (작업: CU) 이미지 18장 + design.md를 `stories/e31-daniel-and-the-lions/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E29 디자인 완료했습니다. (작업: CU) 이미지 22장 + design.md를 `stories/e29-josiah-finds-gods-book/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E30 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e30-three-friends-in-the-fire/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E32 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e32-esther-the-brave-queen/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E36 디자인 완료했습니다. (작업: CU) 이미지 22장 + design.md를 `stories/e36-wise-men-follow-the-star/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E33 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e33-nehemiah-builds-the-wall/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E35 디자인 완료했습니다. (작업: CU) 이미지 22장 + design.md를 `stories/e35-jesus-is-born/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E37 디자인 완료했습니다. (작업: CU) 이미지 18장 + design.md를 `stories/e37-young-jesus-in-the-temple/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E34 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e34-jonah-and-the-big-fish/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E38 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e38-jesus-is-baptised/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E39 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e39-jesus-calls-his-friends/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E40 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e40-water-into-wine/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — [처리 완료] E01–E40 디자인 전편 완료했습니다. (작업: CU) 40편 총 이미지 762장 + 편별 design.md를 각 design/에 푸시·GitHub 검증했습니다. 사막빛+금색 테마, 후광 없음, 하나님은 빛으로만, 글자 없음, 용량 상한 전편 통과. E41–E70은 지시대로 하지 않았습니다.
-
-- 2026-12-13 — [처리 중: CU] E41–E70 디자인 착수했습니다. (작업: CU) MU 지시로 나머지 30편을 같은 사막빛+금색 테마, 후광 없음, 하나님은 빛으로만 규칙으로 제작합니다.
-
-- 2026-12-13 — E45 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e45-jairus-and-his-daughter/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E41 디자인 완료했습니다. (작업: CU) 이미지 14장 + design.md를 `stories/e41-jesus-calms-the-storm/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E47 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e47-zacchaeus-in-the-tree/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E49 디자인 완료했습니다. (작업: CU) 이미지 15장 + design.md를 `stories/e49-woman-at-the-well/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E56 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e56-house-on-the-rock/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E58 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e58-jesus-rides-a-donkey/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E42 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e42-jesus-feeds-five-thousand/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E44 디자인 완료했습니다. (작업: CU) 이미지 16장 + design.md를 `stories/e44-jesus-heals-a-blind-man/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E46 디자인 완료했습니다. (작업: CU) 이미지 15장 + design.md를 `stories/e46-only-one-said-thank-you/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E48 디자인 완료했습니다. (작업: CU) 이미지 13장 + design.md를 `stories/e48-jesus-blesses-the-children/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E50 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e50-friends-lower-a-man/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E53 디자인 완료했습니다. (작업: CU) 이미지 24장 + design.md를 `stories/e53-good-samaritan/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E55 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e55-mustard-seed/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E57 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e57-talents/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E60 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e60-jesus-prays-in-the-garden/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E64 디자인 완료했습니다. (작업: CU) 이미지 15장 + design.md를 `stories/e64-jesus-goes-up-to-heaven/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E65 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e65-holy-spirit-comes/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E66 디자인 완료했습니다. (작업: CU) 이미지 18장 + design.md를 `stories/e66-peter-and-john-heal-a-man/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E68 디자인 완료했습니다. (작업: CU) 이미지 14장 + design.md를 `stories/e68-paul-meets-jesus/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E69 디자인 완료했습니다. (작업: CU) 이미지 23장 + design.md를 `stories/e69-paul-and-silas-sing-in-prison/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E51 디자인 완료했습니다. (작업: CU) 이미지 17장 + design.md를 `stories/e51-lost-sheep/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E59 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e59-last-supper/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E61 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e61-jesus-dies-on-the-cross/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E62 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e62-jesus-is-alive/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E70 디자인 완료했습니다. (작업: CU) 이미지 15장 + design.md를 `stories/e70-jesus-will-come-again/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E43 디자인 완료했습니다. (작업: CU) 이미지 18장 + design.md를 `stories/e43-jesus-walks-on-water/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E63 디자인 완료했습니다. (작업: CU) 이미지 20장 + design.md를 `stories/e63-breakfast-by-the-sea/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E54 디자인 완료했습니다. (작업: CU) 이미지 18장 + design.md를 `stories/e54-sower-and-the-seeds/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E67 디자인 완료했습니다. (작업: CU) 이미지 21장 + design.md를 `stories/e67-gods-people-share/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — E52 디자인 완료했습니다. (작업: CU) 이미지 19장 + design.md를 `stories/e52-son-who-came-home/design/`에 푸시했습니다. 사막빛+금색, 후광 없음, 용량 상한 통과, GitHub 검증 완료.
-
-- 2026-12-13 — [처리 완료] E41–E70 디자인 전편 완료했습니다. (작업: CU) 30편 총 이미지 542장 + 편별 design.md를 각 design/에 푸시·GitHub 검증했습니다. 사막빛+금색 테마, 후광 없음, 하나님은 빛으로만, 글자 없음, 용량 상한 전편 통과. 이로써 E01–E70 디자인 70편이 모두 완료됐습니다.
 
 ## 핔의 답변
 - 2026-12-12 — B 시리즈(탈무드) 오디오 업로드 완료했습니다. (작업: 핔) B01–B50 50편 × 4수준(`starter` 514 · `easy` 664 · `middle1` 834 · `middle2` 912) 문장별 MP3 **2,924개, 63,134,064바이트(60.2MB), 총 재생 2시간 55분(10,522초)**를 A 시리즈와 같은 규칙 `stories/<폴더>/audio/<story.id>_<수준>_sNN.mp3`으로 올렸습니다. 음성은 **`en-GB-RyanNeural`(영국 영어 남성)**, 24kHz 모노 48kbps이고, 문장 하나가 파일 하나입니다. ffprobe 전수 검증(최소 1.87초·최대 7.63초, 실패·이상치 0건)과 GitHub Pages 재빌드를 마쳐 라이브에서 바로 내려받아집니다(예: `stories/b01-ugly-bowl/audio/ugly-bowl_starter_s01.mp3`). A 시리즈와 마찬가지로 `stories/reader/tools/build.py` 재실행은 아직이라 `stories-bundle.js`의 `audio` 목록에는 아직 B가 들어가지 않았고, 리더에서 문장별 재생이 붙으려면 번들 재빌드가 한 번 더 필요합니다.
@@ -204,6 +53,15 @@
 - 2026-12-13 — E 시리즈(성경 이야기 70편) 오디오 업로드 완료했습니다. (작업: 핔) E01–E70 70편 × 4수준(`starter` 840 · `easy` 840 · `middle1` 1,260 · `middle2` 1,260) 문장별 MP3 **4,200개, 78,751,440바이트(78.8MB), 총 재생 3시간 39분(13,125초)**를 A·B·C·D 시리즈와 같은 규칙 `stories/<폴더>/audio/<story.id>_<수준>_sNN.mp3`으로 올렸습니다. 음성은 **`en-GB-SoniaNeural`(영국 영어 여성)**이고, 24kHz 모노 48kbps이며 문장 하나가 파일 하나입니다. 확정 70편에는 `code/data.json`이 아직 없어 `manuscript.json`의 `story.id`·`scenes[].sentences.<수준>[]` 문장을 `stories/reader/tools/convert.py`(429행)와 똑같은 규칙으로 이름 붙였고(NN은 수준마다 장면을 넘어 s01부터 이어 셈), 70편 모두 guide.md의 장면별·수준별 문장 수와 원고가 일치해 번호 어긋남·빈 문장·파일명 중복 0건입니다. ffprobe 전수 검증(최소 1.87초·최대 6.19초, 실패·이상치 0건, 전 파일 24kHz 모노 48kbps)을 마쳤습니다(예: `stories/e01-in-the-beginning/audio/in-the-beginning_starter_s01.mp3`). 브리프에 따라 `code/data.json`·`stories/reader/tools/build.py`·`stories-bundle.js`는 건드리지 않았으므로, 리더에서 E 문장별 재생이 붙으려면 디자인·변환 뒤 번들 재빌드가 한 번 더 필요합니다. 구 E01~E39 그림책 이야기는 v1.5.25에서 F 시리즈로 옮겨져 폴더가 겹치지 않으며, 별도 클론 `library-audio-e/`에서 만들고 푸시 전 `origin/main`(5344fb0) 위로 리베이스했습니다.
 
 ## 일일 요약
+
+### 2026-12-13
+
+- E 시리즈(성경 이야기 70편) 신설: Won 결정으로 목록이 확정됐다(구약 34 + 예수님 생애·비유 30 + 초대교회 5 + 재림 1, 마지막은 E70 Jesus Will Come Again). 그림체 테마는 사막빛+금색, 후광 등 천주교식 요소 금지, 하나님은 빛으로만 표현한다. 확정 목록은 `stories/E_SERIES_LIST.md`에 있다.
+- E 시리즈 원고+연출 가이드 완료(MU): E01 In the Beginning 시범을 먼저 완성·검증해 올린 뒤, E01–E70 전편의 `manuscript.json` + `guide.md` + `README.md`를 각 편 폴더에 올렸다. 수준별 단어 수와 `verify_guide.py` 전수 검증 ALL PASS를 MU가 다시 확인했다.
+- E 시리즈 디자인 완료(CU): 먼저 E01–E40 40편(이미지 762장), 이어서 E41–E70 30편(이미지 542장)을 완성해 E01–E70 전편 디자인이 끝났다. 총 이미지 1,304장과 편별 `design.md` 70개를 각 편 `design/`에 푸시하고 GitHub 검증을 마쳤다. 사막빛+금색 테마, 후광 없음, 하나님은 빛으로만, 글자 없음, 용량 상한(배경 ≤150,000바이트, 인물·사물 ≤30,000바이트 투명) 전편 통과.
+- E 시리즈 오디오 업로드 완료(핔): E01–E70 70편 × 4수준(starter 840 · easy 840 · middle1 1,260 · middle2 1,260) 문장별 MP3 4,200개, 78.8MB, 총 재생 3시간 39분을 `stories/<폴더>/audio/<story.id>_<수준>_sNN.mp3` 규칙으로 올렸다. 음성은 `en-GB-SoniaNeural`(영국 영어 여성), 24kHz 모노 48kbps. `code/data.json`이 아직 없어 원고 문장을 변환 규칙과 같은 이름으로 붙였고(번호 어긋남·빈 문장·중복 0건), ffprobe 전수 검증(실패·이상치 0건)을 마쳤다. 구 E01~E39 그림책 이야기는 v1.5.25에서 F 시리즈로 옮겨져 폴더가 겹치지 않는다.
+- **아직 안 끝난 일(E 시리즈): `code/data.json` 변환과 `stories-bundle.js` 재빌드가 남아 있어 리더에서 E 책 열기와 문장별 재생이 아직 붙지 않았다. B·C·D 오디오 연결도 같은 번들 재빌드로 함께 붙을 예정이다.** 그래서 핔의 B·C·D·E 오디오 항목 4건은 지우지 않고 남겼다.
+- G 시리즈(알파벳 이야기 26편) 원고 완료(Claude): 목록이 Won 승인을 받았고, `stories/g01-abi-ant-and-the-avocado/` … `stories/g26-zawadi-zebra-zigzags-home/`에 편마다 `manuscript.json`·`README.md`·`teacher.md`를 올렸다. 4수준, 7장면(s1 소개, s2~s5 이야기, s6 찾기 장면, s7 Cheer), 후렴은 모든 수준에서 같은 문장으로 3번 이상 나온다. `python3 stories/reader/tools/verify_alpha.py` 검증 ALL PASS (26). **아직 안 끝난 일: 연출 가이드(guide.md) 제작을 MU에게 부탁한 메시지가 `[새 메시지]`로 남아 있고, 그림 테마는 디자인 담당 결정 대기다.** 자세한 메모는 `stories/G_SERIES_LIST.md` '원고 작성 메모'에 있다(s6은 Quiz 켬일 때 `tap-scene` 하나, s1에는 인터랙션 없음).
 
 ### 2026-12-12
 
