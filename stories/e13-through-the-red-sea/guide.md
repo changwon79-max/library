@@ -31,17 +31,18 @@
 ## s2 — Pharaoh chases them
 - 배경: bg-02
 - 등장: crowd afraid [0.4, 0.75]; soldiers march [0.8, 0.7]; sea deep [0.15, 0.65]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter soldiers from right, pose march
   - c2: pose crowd afraid
   - c3: emphasise sea deep
 - 문장 (Int1):
   1. "But Pharaoh changed his mind and sent his soldiers." — c1
-  2. "Chariots rushed after God's people across the desert." — c1
+  2. "Chariots rushed after God's people across the desert." — c1, k1
   3. "The sea was in front, and there was no escape." — c2, c3
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1 · 2→c1, k1 · 3→c2, c3
 
 ## s3 — Stand firm
 - 배경: bg-02
@@ -62,17 +63,18 @@
 ## s4 — The sea divides
 - 배경: bg-02
 - 등장: moses raise-staff [0.4, 0.75]; sea parted [0.7, 0.65]; staff raised [0.48, 0.55]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose moses raise-staff
   - c2: emphasise sea parted
   - c3: fx strong wind blows all night
 - 문장 (Int1):
-  1. "God told Moses to stretch out his staff." — c1
+  1. "God told Moses to stretch out his staff." — c1, k1
   2. "A strong wind blew over the sea all night." — c3
   3. "The water divided, and dry ground appeared below." — c2
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c3 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1, k1 · 2→c3 · 3→c2
 
 ## s5 — Crossing on dry ground
 - 배경: bg-03
@@ -92,18 +94,20 @@
 
 ## s6 — Songs of joy
 - 배경: bg-04
-- 등장: crowd sing [0.5, 0.78]; moses speak [0.3, 0.75]; sea deep [0.85, 0.65]
+- 등장: crowd sing [0.5, 0.78]; moses speak [0.3, 0.75]; sea deep [0.85, 0.65]; staff held [0.12, 0.8]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: emphasise sea deep
   - c2: pose crowd sing
   - c3: fx joyful singing and tambourines
+  - c4: enter staff from fade
 - 문장 (Int1):
   1. "When everyone was safe, the water returned again." — c1
-  2. "Pharaoh's army could not follow God's people any more." — c1
+  2. "Pharaoh's army could not follow God's people any more." — c1, k1
   3. "Then Moses and the people sang songs to God." — c2, c3
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1, c4 · 2→c1, k1 · 3→c2, c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: predict, after s3 — 'How will God rescue his people?' · 선택지: Open a path through the sea / Send a big boat · 정답: Open a path through the sea · 힌트: God can do amazing things.

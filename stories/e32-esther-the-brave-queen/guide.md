@@ -32,6 +32,7 @@
 ## s2 — Haman's bad plan
 - 배경: bg-02
 - 등장: haman idle [0.35, 0.75]; mordecai idle [0.65, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter haman from left, pose idle
   - c2: enter mordecai from right, pose idle
@@ -39,27 +40,29 @@
   - c4: fx angry muttering
 - 문장 (Int1):
   1. "Haman was a proud man in the palace." — c1
-  2. "He was angry because Mordecai would not bow to him." — c2, c3
+  2. "He was angry because Mordecai would not bow to him." — c2, c3, k1
   3. "So he made a bad plan against God's people." — c3, c4
-- Starter 연결: 1→c3 · 2→c3, c4
-- Easy 연결: 1→c2, c3 · 2→c3, c4
-- Int2 연결: 1→c1 · 2→c2, c3 · 3→c3, c4
+- Starter 연결: 1→c3, k1 · 2→c3, c4
+- Easy 연결: 1→c2, c3, k1 · 2→c3, c4
+- Int2 연결: 1→c1 · 2→c2, c3, k1 · 3→c3, c4
 
 ## s3 — Esther prays
 - 배경: bg-03
-- 등장: esther pray [0.5, 0.75]; scroll rolled [0.3, 0.6]
+- 등장: esther pray [0.5, 0.75]; scroll rolled [0.3, 0.6]; mordecai idle [0.88, 0.75]
+- 카메라: k1 zoom-out esther 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter scroll from left
   - c2: pose esther idle
   - c3: pose esther pray
   - c4: fx quiet prayer
+  - c5: enter mordecai from right, pose idle
 - 문장 (Int1):
-  1. "Mordecai sent Esther a message about the plan." — c1, c2
+  1. "Mordecai sent Esther a message about the plan." — c1, c2, c5
   2. "'You must help your people,' he said." — c1
-  3. "Esther prayed to God for three days." — c3, c4
-- Starter 연결: 1→c1 · 2→c3, c4
-- Easy 연결: 1→c1, c2 · 2→c3, c4
-- Int2 연결: 1→c1, c2 · 2→c1 · 3→c3, c4
+  3. "Esther prayed to God for three days." — c3, c4, k1
+- Starter 연결: 1→c1, c5 · 2→c3, c4, k1
+- Easy 연결: 1→c1, c2, c5 · 2→c3, c4, k1
+- Int2 연결: 1→c1, c2, c5 · 2→c1 · 3→c3, c4, k1
 
 ## s4 — Esther goes to the king
 - 배경: bg-04
@@ -80,34 +83,36 @@
 ## s5 — The dinner with the king
 - 배경: bg-05
 - 등장: esther idle [0.4, 0.75]; king idle [0.6, 0.75]; haman idle [0.8, 0.75]
+- 카메라: k1 zoom-in esther 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose esther brave
   - c2: pose king angry
   - c3: pose haman plead
   - c4: fx surprised gasps
 - 문장 (Int1):
-  1. "Esther invited the king and Haman to dinner." — c1
+  1. "Esther invited the king and Haman to dinner." — c1, k1
   2. "At dinner, she told the king Haman's plan." — c1
   3. "The king was angry, and Haman's plan was stopped." — c2, c3, c4
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3, c4
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1, k1 · 2→c1 · 3→c2, c3, c4
 
 ## s6 — God's people are safe
 - 배경: bg-06
-- 등장: esther smile [0.35, 0.75]; mordecai smile [0.55, 0.75]; king smile [0.75, 0.75]
+- 등장: esther smile [0.35, 0.75]; mordecai smile [0.55, 0.75]; king smile [0.75, 0.75]; haman idle [0.12, 0.75]
 - 카메라: k1 zoom-out esther 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose esther smile
   - c2: pose mordecai smile
   - c3: fx joyful music and cheering
+  - c4: enter haman from left, pose idle
 - 문장 (Int1):
   1. "God's people were safe, and they were full of joy." — c3, k1
   2. "Mordecai was honoured by the king." — c2
   3. "Esther was brave, and God helped his people." — c1
 - Starter 연결: 1→c3 · 2→c1, c3
 - Easy 연결: 1→c3, k1 · 2→c1, c3
-- Int2 연결: 1→c3, k1 · 2→c2 · 3→c1
+- Int2 연결: 1→c3, k1 · 2→c2, c4 · 3→c1
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap Queen Esther.' · 대상: esther · 반응: smile react

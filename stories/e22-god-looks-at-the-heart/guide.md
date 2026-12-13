@@ -14,34 +14,36 @@
 
 ## s1 — God sends Samuel
 - 배경: bg-01
-- 등장: samuel walk [0.3, 0.75]
+- 등장: samuel walk [0.3, 0.75]; jesse idle [0.88, 0.75]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: enter samuel from left, pose walk
   - c2: idle samuel walk
   - c3: fx soft wind on the road
+  - c4: enter jesse from right, pose idle
 - 문장 (Int1):
   1. "Samuel was God's prophet, and he listened to God." — c1
   2. "One day God sent him to Bethlehem town." — c2
   3. "'I have chosen a new king there,' God said." — c3, k1
 - Starter 연결: 1→c1 · 2→c2
 - Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, c4
 
 ## s2 — Samuel meets Jesse
 - 배경: bg-02
 - 등장: samuel idle [0.35, 0.75]; jesse idle [0.6, 0.75]; brothers idle [0.8, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter samuel from left, pose idle
   - c2: enter jesse from right, pose idle
   - c3: idle brothers watch
 - 문장 (Int1):
   1. "Samuel arrived at Jesse's house in Bethlehem." — c1
-  2. "Jesse welcomed him and called his sons." — c2
+  2. "Jesse welcomed him and called his sons." — c2, k1
   3. "The sons stood in a line before Samuel." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## s3 — Not the tallest son
 - 배경: bg-02
@@ -62,32 +64,36 @@
 ## s4 — Seven sons pass by
 - 배경: bg-02
 - 등장: brothers watch [0.55, 0.75]; samuel idle [0.25, 0.75]; jesse idle [0.8, 0.75]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: move brothers to [0.4, 0.75], pose watch
   - c2: idle samuel idle
   - c3: pose jesse idle
 - 문장 (Int1):
-  1. "One by one, seven sons walked past Samuel." — c1
+  1. "One by one, seven sons walked past Samuel." — c1, k1
   2. "God had not chosen any of them." — c2
   3. "'Are these all your sons?' Samuel asked Jesse." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — David comes from the sheep
 - 배경: bg-05
-- 등장: david idle [0.5, 0.75]
+- 등장: david idle [0.5, 0.75]; samuel idle [0.12, 0.75]; jesse idle [0.88, 0.75]
+- 카메라: k1 zoom-in david 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter david from right, pose idle
   - c2: pose david smile
   - c3: fx soft sheep sounds
+  - c4: enter samuel from left, pose idle
+  - c5: enter jesse from right, pose idle
 - 문장 (Int1):
-  1. "'My youngest son David is with the sheep,' Jesse said." — c1
-  2. "Samuel said, 'Send for him at once.'" — c2
+  1. "'My youngest son David is with the sheep,' Jesse said." — c1, c5, k1
+  2. "Samuel said, 'Send for him at once.'" — c2, c4
   3. "David came in from the green fields." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3, c5
+- Int2 연결: 1→c1, c5, k1 · 2→c2, c4 · 3→c3
 
 ## s6 — David is anointed
 - 배경: bg-02

@@ -15,62 +15,71 @@
 ## s1 — Best friends
 - 배경: bg-01
 - 등장: david smile [0.4, 0.75]; jonathan smile [0.6, 0.75]
+- 카메라: k1 zoom-in david 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter david from left, pose smile
   - c2: enter jonathan from right, pose smile
   - c3: fx birds singing softly
+  - c4: react david
 - 문장 (Int1):
-  1. "After the giant fell, David met Prince Jonathan." — c1
+  1. "After the giant fell, David met Prince Jonathan." — c1, k1
   2. "They became the best of friends at once." — c2
-  3. "Jonathan loved David like his own brother." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "Jonathan loved David like his own brother." — c3, c4
+- Starter 연결: 1→c1, k1 · 2→c2, c4
+- Easy 연결: 1→c1, k1 · 2→c3, c4
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3, c4
 
 ## s2 — Jonathan gives his robe
 - 배경: bg-01
-- 등장: jonathan idle [0.55, 0.75]; david idle [0.4, 0.75]; robe given [0.48, 0.6]
+- 등장: jonathan idle [0.55, 0.75]; david idle [0.4, 0.75]; robe given [0.48, 0.6]; bow held [0.88, 0.8]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jonathan idle
   - c2: emphasise robe given
   - c3: pose david smile
+  - c4: enter bow from fade
 - 문장 (Int1):
   1. "Jonathan took off his royal robe for David." — c1
-  2. "He gave David his sword, bow and belt." — c2
+  2. "He gave David his sword, bow and belt." — c2, c4, k1
   3. "It was a gift of true friendship." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3, c4
+- Int2 연결: 1→c1 · 2→c2, c4, k1 · 3→c3
 
 ## s3 — Saul is jealous
 - 배경: bg-03
-- 등장: saul angry [0.55, 0.75]; jonathan idle [0.3, 0.75]
+- 등장: saul angry [0.55, 0.75]; jonathan idle [0.3, 0.75]; david idle [0.88, 0.75]
+- 카메라: k1 zoom-out saul 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose saul angry
   - c2: idle jonathan idle
   - c3: fx quiet, tense room
+  - c4: enter david from right, pose idle
 - 문장 (Int1):
-  1. "King Saul grew jealous because people praised David." — c1
+  1. "King Saul grew jealous because people praised David." — c1, c4
   2. "His heart turned against his faithful helper." — c2
-  3. "Jonathan warned David to hide and stay safe." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "Jonathan warned David to hide and stay safe." — c3, k1
+- Starter 연결: 1→c1 · 2→c2, c4, k1
+- Easy 연결: 1→c1, c4 · 2→c3, k1
+- Int2 연결: 1→c1, c4 · 2→c2 · 3→c3, k1
 
 ## s4 — The arrow plan
 - 배경: bg-04
-- 등장: jonathan idle [0.4, 0.75]; david idle [0.6, 0.75]; bow held [0.35, 0.6]
+- 등장: jonathan idle [0.4, 0.75]; david idle [0.6, 0.75]; bow held [0.35, 0.6]; arrow flying [0.88, 0.8]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: enter jonathan from left, pose idle
   - c2: enter david from right, pose idle
   - c3: emphasise bow held
+  - c4: enter arrow from fade
+  - c5: react jonathan
 - 문장 (Int1):
-  1. "Jonathan made a clever plan to keep David safe." — c1
-  2. "'I will shoot three arrows in the field,' he said." — c2
-  3. "'If they land far away, you must run.'" — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  1. "Jonathan made a clever plan to keep David safe." — c1, k1
+  2. "'I will shoot three arrows in the field,' he said." — c2, c4
+  3. "'If they land far away, you must run.'" — c3, c5
+- Starter 연결: 1→c1, k1 · 2→c2, c4, c5
+- Easy 연결: 1→c1, k1 · 2→c3, c4, c5
+- Int2 연결: 1→c1, k1 · 2→c2, c4 · 3→c3, c5
 
 ## s5 — Arrows fly far
 - 배경: bg-05

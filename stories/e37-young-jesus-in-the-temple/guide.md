@@ -21,28 +21,32 @@
   - c2: enter mary from left, pose idle
   - c3: enter joseph from left, pose idle
   - c4: fx happy travelling sounds
+  - c5: react young-jesus
 - 문장 (Int1):
   1. "Every year, Jesus' family went to Jerusalem for the festival." — c2, c3
   2. "When Jesus was twelve years old, they went again." — c1
-  3. "Many families travelled together, singing on the road." — c4, k1
-- Starter 연결: 1→c1 · 2→c1, c2, c3
-- Easy 연결: 1→c1 · 2→c1, c2, c3
-- Int2 연결: 1→c2, c3 · 2→c1 · 3→c4, k1
+  3. "Many families travelled together, singing on the road." — c4, k1, c5
+- Starter 연결: 1→c1 · 2→c1, c2, c3, c5
+- Easy 연결: 1→c1 · 2→c1, c2, c3, c5
+- Int2 연결: 1→c2, c3 · 2→c1 · 3→c4, k1, c5
 
 ## s2 — Jesus stays behind
 - 배경: bg-02
-- 등장: young-jesus idle [0.5, 0.75]; temple tall [0.75, 0.55]
+- 등장: young-jesus idle [0.5, 0.75]; temple tall [0.75, 0.55]; mary idle [0.12, 0.75]; joseph idle [0.35, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose young-jesus idle
   - c2: emphasise temple tall
   - c3: fx festival crowd sounds
+  - c4: enter mary from left, pose idle
+  - c5: enter joseph from left, pose idle
 - 문장 (Int1):
   1. "After the festival, the families started for home." — c3
-  2. "Mary and Joseph thought Jesus was with their friends." — c3
+  2. "Mary and Joseph thought Jesus was with their friends." — c3, c4, c5, k1
   3. "But Jesus had stayed behind in Jerusalem." — c1, c2
-- Starter 연결: 1→c3 · 2→c1, c2
-- Easy 연결: 1→c3 · 2→c1, c2
-- Int2 연결: 1→c3 · 2→c3 · 3→c1, c2
+- Starter 연결: 1→c3, k1 · 2→c1, c2
+- Easy 연결: 1→c3, k1 · 2→c1, c2
+- Int2 연결: 1→c3 · 2→c3, c4, c5, k1 · 3→c1, c2
 
 ## s3 — Searching for Jesus
 - 배경: bg-01
@@ -52,13 +56,14 @@
   - c1: enter mary from right, pose worried
   - c2: enter joseph from right, pose worried
   - c3: fx worried voices calling
+  - c4: react mary
 - 문장 (Int1):
   1. "That evening, Mary and Joseph looked for Jesus." — c1, c2
   2. "He was not with their friends or family." — c3
-  3. "Worried, they hurried back to Jerusalem to search." — c1, c2, k1
-- Starter 연결: 1→c1, c2, c3 · 2→c1, c2
-- Easy 연결: 1→c1, c2 · 2→c1, c2, k1
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c1, c2, k1
+  3. "Worried, they hurried back to Jerusalem to search." — c1, c2, k1, c4
+- Starter 연결: 1→c1, c2, c3 · 2→c1, c2, c4
+- Easy 연결: 1→c1, c2 · 2→c1, c2, k1, c4
+- Int2 연결: 1→c1, c2 · 2→c3 · 3→c1, c2, k1, c4
 
 ## s4 — Found in the temple
 - 배경: bg-03
@@ -79,17 +84,18 @@
 ## s5 — In my Father's house
 - 배경: bg-03
 - 등장: mary worried [0.35, 0.75]; young-jesus speak [0.55, 0.75]; joseph idle [0.75, 0.75]
+- 카메라: k1 zoom-in mary 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter mary from left, pose worried
   - c2: pose young-jesus speak
   - c3: pose mary smile
 - 문장 (Int1):
-  1. "'Son, why did you stay?' asked Mary, still worried." — c1
+  1. "'Son, why did you stay?' asked Mary, still worried." — c1, k1
   2. "Jesus answered, 'I must be in my Father's house.'" — c2
   3. "Mary kept all these words in her heart." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s6 — Growing up in Nazareth
 - 배경: bg-04

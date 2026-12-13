@@ -31,36 +31,38 @@
 
 ## s2 — Sent to Egypt
 - 배경: bg-02
-- 등장: brothers idle [0.35, 0.75]; joseph sad [0.55, 0.75]; jacob sad [0.15, 0.75]
+- 등장: brothers idle [0.35, 0.75]; joseph sad [0.55, 0.75]; jacob sad [0.15, 0.75]; coat colourful [0.88, 0.8]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: move joseph to [0.85, 0.75], pose walk
   - c2: pose jacob sad
   - c3: pose brothers sad
+  - c4: enter coat from fade
 - 문장 (Int1):
   1. "One day the brothers sent Joseph away to Egypt." — c1, k1
   2. "They told their father a wild animal hurt him." — c3
   3. "Jacob cried and cried for his lost son." — c2
 - Starter 연결: 1→c1 · 2→c1, k1
 - Easy 연결: 1→c1, k1 · 2→c2
-- Int2 연결: 1→c1, k1 · 2→c3 · 3→c2
+- Int2 연결: 1→c1, k1 · 2→c3, c4 · 3→c2
 
 ## s3 — God in prison
 - 배경: bg-03
-- 등장: joseph kneel [0.45, 0.75]; light glow [0.65, 0.35]
+- 등장: joseph kneel [0.45, 0.75]; light glow [0.65, 0.35]; pharaoh idle [0.12, 0.75]
 - 카메라: k1 zoom-in light 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose joseph sad
   - c2: enter light from fade
   - c3: emphasise light glow
   - c4: pose joseph kneel
+  - c5: enter pharaoh from left, pose idle
 - 문장 (Int1):
   1. "In Egypt, Joseph was put in prison." — c1
   2. "But God's light was with Joseph and helped him." — c2, c3
   3. "Joseph explained dreams for people in prison." — c4
 - Starter 연결: 1→c1 · 2→c2, c3
 - Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2, c3 · 3→c4
+- Int2 연결: 1→c1 · 2→c2, c3 · 3→c4, c5
 
 ## s4 — Pharaoh's dreams
 - 배경: bg-04

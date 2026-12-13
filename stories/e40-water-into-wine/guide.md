@@ -32,22 +32,25 @@
 
 ## s2 — The wine runs out
 - 배경: bg-01
-- 등장: mary speak [0.45, 0.75]; jesus idle [0.6, 0.75]; jars empty [0.8, 0.75]
+- 등장: mary speak [0.45, 0.75]; jesus idle [0.6, 0.75]; jars empty [0.8, 0.75]; groom idle [0.12, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose mary speak
   - c2: pose jesus idle
   - c3: emphasise jars empty
+  - c4: enter groom from left, pose idle
 - 문장 (Int1):
   1. "But during the feast, the wine ran out." — c3
-  2. "Mary came to Jesus and told him quietly." — c1
+  2. "Mary came to Jesus and told him quietly." — c1, k1
   3. "'They have no more wine,' she said." — c1, c2
-- Starter 연결: 1→c3 · 2→c1, c2
-- Easy 연결: 1→c3 · 2→c1, c2
-- Int2 연결: 1→c3 · 2→c3 · 3→c1, c2
+- Starter 연결: 1→c3, k1 · 2→c1, c2
+- Easy 연결: 1→c3, k1 · 2→c1, c2
+- Int2 연결: 1→c3 · 2→c3, c4, k1 · 3→c1, c2
 
 ## s3 — Fill the jars with water
 - 배경: bg-02
 - 등장: jesus speak [0.35, 0.75]; servants work [0.6, 0.75]; jars water [0.8, 0.75]
+- 카메라: k1 zoom-out jesus 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose jesus speak
   - c2: pose servants work
@@ -56,26 +59,27 @@
 - 문장 (Int1):
   1. "Nearby stood six big stone jars for water." — c3
   2. "'Fill the jars with water,' Jesus told the servants." — c1
-  3. "They filled every jar right to the top." — c2, c4
-- Starter 연결: 1→c1 · 2→c2, c4
-- Easy 연결: 1→c1 · 2→c2, c4
-- Int2 연결: 1→c3 · 2→c1 · 3→c2, c4
+  3. "They filled every jar right to the top." — c2, c4, k1
+- Starter 연결: 1→c1 · 2→c2, c4, k1
+- Easy 연결: 1→c1 · 2→c2, c4, k1
+- Int2 연결: 1→c3 · 2→c1 · 3→c2, c4, k1
 
 ## s4 — Take some to the master
 - 배경: bg-02
-- 등장: servants idle [0.45, 0.75]; master idle [0.7, 0.75]; cup full [0.58, 0.65]
+- 등장: servants idle [0.45, 0.75]; master idle [0.7, 0.75]; cup full [0.58, 0.65]; jesus idle [0.12, 0.75]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: pose servants idle
   - c2: enter master from right, pose idle
   - c3: emphasise cup full
+  - c4: enter jesus from left, pose idle
 - 문장 (Int1):
-  1. "Then Jesus said, 'Draw some out now.'" — c1
+  1. "Then Jesus said, 'Draw some out now.'" — c1, c4
   2. "'Take it to the master of the feast.'" — c2, c3, k1
   3. "The servants did exactly as Jesus said." — c1
-- Starter 연결: 1→c1 · 2→c1, c2
-- Easy 연결: 1→c1 · 2→c1, c2
-- Int2 연결: 1→c1, c2 · 2→c2, c3, k1 · 3→c1
+- Starter 연결: 1→c1 · 2→c1, c2, c4
+- Easy 연결: 1→c1, c4 · 2→c1, c2
+- Int2 연결: 1→c1, c2, c4 · 2→c2, c3, k1 · 3→c1
 
 ## s5 — The best wine
 - 배경: bg-01

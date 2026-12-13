@@ -29,17 +29,18 @@
 ## s2 — Wait for the gift
 - 배경: bg-01
 - 등장: jesus speak [0.4, 0.72]; friends listen [0.7, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jesus speak
   - c2: pose friends listen
   - c3: fx soft warm light in the room
 - 문장 (Int1):
   1. "'Do not leave Jerusalem yet,' Jesus told them." — c1
-  2. "'Wait for the gift my Father promised you.'" — c1, c2
+  2. "'Wait for the gift my Father promised you.'" — c1, c2, k1
   3. "'The Holy Spirit will come and give you power.'" — c1, c3
-- Starter 연결: 1→c1 · 2→c1, c3
-- Easy 연결: 1→c1 · 2→c1, c3
-- Int2 연결: 1→c1 · 2→c1, c3 · 3→c1, c2
+- Starter 연결: 1→c1, k1 · 2→c1, c3
+- Easy 연결: 1→c1, k1 · 2→c1, c3
+- Int2 연결: 1→c1 · 2→c1, c3, k1 · 3→c1, c2
 
 ## s3 — Jesus rises to heaven
 - 배경: bg-02
@@ -60,52 +61,55 @@
 
 ## s4 — The cloud hides him
 - 배경: bg-02
-- 등장: cloud covering [0.5, 0.3]; friends look-up [0.5, 0.82]
+- 등장: cloud covering [0.5, 0.3]; friends look-up [0.5, 0.82]; jesus speak [0.12, 0.82]
 - 카메라: k1 pan up 0.3
 - 연출:
   - c1: enter cloud from fade
   - c2: emphasise cloud covering
   - c3: pose friends look-up
   - c4: fx quiet wind on the hill
+  - c5: enter jesus from left, pose speak
 - 문장 (Int1):
-  1. "A bright cloud came and hid Jesus from sight." — c1, c2
+  1. "A bright cloud came and hid Jesus from sight." — c1, c2, c5
   2. "His friends stood still, looking up into the sky." — c3
   3. "They did not want to stop watching him." — c3, c4
-- Starter 연결: 1→c2 · 2→c3
-- Easy 연결: 1→c1, c2 · 2→c3, k1
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c3, c4
+- Starter 연결: 1→c2, c5 · 2→c3
+- Easy 연결: 1→c1, c2, c5 · 2→c3, k1
+- Int2 연결: 1→c1, c2, c5 · 2→c3 · 3→c3, c4
 
 ## s5 — Jesus will come again
 - 배경: bg-02
-- 등장: angels idle [0.35, 0.7]; friends look-up [0.68, 0.78]; cloud near [0.6, 0.25]
+- 등장: angels idle [0.35, 0.7]; friends look-up [0.68, 0.78]; cloud near [0.6, 0.25]; jesus speak [0.12, 0.74]
 - 카메라: k1 zoom-in angels 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter angels from fade, pose idle
   - c2: pose angels speak
   - c3: pose friends happy
+  - c4: enter jesus from left, pose speak
 - 문장 (Int1):
   1. "Suddenly, two angels in white stood beside them." — c1
   2. "'Why do you stand looking at the sky?'" — c2
-  3. "'Jesus will come back in the same way.'" — c2, c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2, k1
-- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3
+  3. "'Jesus will come back in the same way.'" — c2, c3, c4
+- Starter 연결: 1→c1 · 2→c2, c4
+- Easy 연결: 1→c1 · 2→c2, k1, c4
+- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3, c4
 
 ## s6 — Back to Jerusalem with joy
 - 배경: bg-03
-- 등장: friends happy [0.5, 0.75]
+- 등장: friends happy [0.5, 0.75]; jesus speak [0.12, 0.75]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: enter friends from left, pose happy
   - c2: pose friends pray
   - c3: pose friends happy
+  - c4: enter jesus from left, pose speak
 - 문장 (Int1):
   1. "The friends walked back to Jerusalem full of joy." — c1, k1
   2. "They prayed together while they waited for God's gift." — c2
-  3. "And they told everyone the good news about Jesus." — c3
+  3. "And they told everyone the good news about Jesus." — c3, c4
 - Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
+- Easy 연결: 1→c1 · 2→c2, c3, c4
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3, c4
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap Jesus.' · 대상: jesus · 반응: smile react

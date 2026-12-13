@@ -21,13 +21,14 @@
   - c1: enter esau from right, pose idle
   - c2: enter jacob from left, pose idle
   - c3: fx birds singing
+  - c4: react esau
 - 문장 (Int1):
   1. "Isaac and Rebekah had twin sons, Jacob and Esau." — c1, c2
   2. "Esau was a hunter who loved the fields." — c1
-  3. "Jacob was quiet and stayed near the tents." — c2
-- Starter 연결: 1→c1, c2 · 2→c1
-- Easy 연결: 1→c1, c2 · 2→c1, c2
-- Int2 연결: 1→c1, c2 · 2→c1 · 3→c2
+  3. "Jacob was quiet and stayed near the tents." — c2, c4
+- Starter 연결: 1→c1, c2 · 2→c1, c4
+- Easy 연결: 1→c1, c2 · 2→c1, c2, c4
+- Int2 연결: 1→c1, c2 · 2→c1 · 3→c2, c4
 
 ## s2 — A bowl of stew
 - 배경: bg-02
@@ -47,19 +48,20 @@
 
 ## s3 — The blessing
 - 배경: bg-03
-- 등장: jacob idle [0.45, 0.75]; isaac bless [0.65, 0.75]
+- 등장: jacob idle [0.45, 0.75]; isaac bless [0.65, 0.75]; esau idle [0.12, 0.75]
 - 카메라: k1 zoom-in isaac 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter jacob from left, pose idle
   - c2: pose isaac bless
   - c3: fx quiet tent
+  - c4: enter esau from left, pose idle
 - 문장 (Int1):
-  1. "Later, Jacob pretended to be his brother Esau." — c1
+  1. "Later, Jacob pretended to be his brother Esau." — c1, c4
   2. "Old Isaac could not see well." — c2
   3. "Isaac blessed Jacob with a wonderful blessing." — c2
 - Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2
+- Easy 연결: 1→c1, c4 · 2→c2
+- Int2 연결: 1→c1, c4 · 2→c2 · 3→c2
 
 ## s4 — Jacob runs away
 - 배경: bg-04
@@ -80,19 +82,20 @@
 
 ## s5 — Coming home
 - 배경: bg-04
-- 등장: jacob kneel [0.45, 0.75]; gift herd [0.7, 0.78]
+- 등장: jacob kneel [0.45, 0.75]; gift herd [0.7, 0.78]; esau idle [0.12, 0.75]
 - 카메라: k1 pan left 0.3
 - 연출:
   - c1: move jacob to [0.5, 0.75], pose walk
   - c2: emphasise gift herd
   - c3: pose jacob kneel
+  - c4: enter esau from left, pose idle
 - 문장 (Int1):
   1. "Many years passed, and Jacob became rich." — c1
   2. "God told Jacob to go back home." — c1
-  3. "Jacob sent gifts ahead, hoping Esau would forgive." — c2, c3
+  3. "Jacob sent gifts ahead, hoping Esau would forgive." — c2, c3, c4
 - Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Easy 연결: 1→c1 · 2→c2, c4
+- Int2 연결: 1→c1 · 2→c2, c4 · 3→c3
 
 ## s6 — Brothers again
 - 배경: bg-05

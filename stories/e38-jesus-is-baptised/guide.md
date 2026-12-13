@@ -20,45 +20,48 @@
   - c1: enter john from left, pose speak
   - c2: enter crowd from right, pose idle
   - c3: fx gentle river sounds
+  - c4: react john
 - 문장 (Int1):
   1. "John was baptising people in the River Jordan." — c1, c3
   2. "'Turn back to God,' he told the crowds." — c1, c2
-  3. "'Someone greater than me is coming soon.'" — c1, k1
-- Starter 연결: 1→c1 · 2→c1, c2
-- Easy 연결: 1→c1, c3 · 2→c1
-- Int2 연결: 1→c1, c3 · 2→c1, c2 · 3→c1, k1
+  3. "'Someone greater than me is coming soon.'" — c1, k1, c4
+- Starter 연결: 1→c1 · 2→c1, c2, c4
+- Easy 연결: 1→c1, c3 · 2→c1, c4
+- Int2 연결: 1→c1, c3 · 2→c1, c2 · 3→c1, k1, c4
 
 ## s2 — Jesus comes to John
 - 배경: bg-01
 - 등장: jesus walk [0.35, 0.75]; john idle [0.6, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter jesus from left, pose walk
   - c2: pose john idle
   - c3: pose jesus idle
 - 문장 (Int1):
   1. "One day, Jesus came from Galilee to the river." — c1
-  2. "'Please baptise me,' he said to John." — c2, c3
+  2. "'Please baptise me,' he said to John." — c2, c3, k1
   3. "John was surprised, but Jesus smiled." — c2
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2, c3 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1 · 2→c2, c3, k1 · 3→c2
 
 ## s3 — Baptised in the river
 - 배경: bg-02
-- 등장: jesus pray [0.45, 0.75]; john baptise [0.6, 0.75]; river splash [0.5, 0.85]
+- 등장: jesus pray [0.45, 0.75]; john baptise [0.6, 0.75]; river splash [0.5, 0.85]; light shine [0.12, 0.8]
 - 카메라: k1 zoom-in jesus 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose john baptise
   - c2: emphasise river splash
   - c3: pose jesus pray
   - c4: fx splashing water
+  - c5: enter light from fade
 - 문장 (Int1):
   1. "John baptised Jesus in the cool river water." — c1, c2
   2. "As Jesus came up, he prayed to his Father." — c3
   3. "Suddenly, heaven opened above him." — k1
 - Starter 연결: 1→c1, c2 · 2→c2, c4
 - Easy 연결: 1→c1, c2 · 2→c3
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→k1
+- Int2 연결: 1→c1, c2 · 2→c3 · 3→k1, c5
 
 ## s4 — The dove comes down
 - 배경: bg-02
@@ -79,18 +82,19 @@
 ## s5 — A voice from heaven
 - 배경: bg-02
 - 등장: jesus smile [0.45, 0.75]; dove descend [0.55, 0.4]; light shine [0.5, 0.3]; crowd idle [0.75, 0.75]
+- 카메라: k1 zoom-in jesus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: emphasise light shine
   - c2: pose jesus smile
   - c3: pose crowd idle
   - c4: fx a warm, gentle voice
 - 문장 (Int1):
-  1. "Then a voice spoke from heaven above." — c1, c4
+  1. "Then a voice spoke from heaven above." — c1, c4, k1
   2. "'You are my beloved Son,' God said." — c2
   3. "'I am very pleased with you.'" — c2
-- Starter 연결: 1→c1, c4 · 2→c2
-- Easy 연결: 1→c1, c4 · 2→c2
-- Int2 연결: 1→c1, c4 · 2→c2 · 3→c2
+- Starter 연결: 1→c1, c4, k1 · 2→c2
+- Easy 연결: 1→c1, c4, k1 · 2→c2
+- Int2 연결: 1→c1, c4, k1 · 2→c2 · 3→c2
 
 ## s6 — Jesus begins God's work
 - 배경: bg-03

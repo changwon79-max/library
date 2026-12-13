@@ -17,19 +17,20 @@
 
 ## s1 — God tells Noah
 - 배경: bg-01
-- 등장: noah idle [0.4, 0.75]; light glow [0.65, 0.35]
+- 등장: noah idle [0.4, 0.75]; light glow [0.65, 0.35]; ark building [0.12, 0.8]
 - 카메라: k1 zoom-in noah 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter light from fade
   - c2: pose noah kneel
   - c3: emphasise light glow
+  - c4: enter ark from fade
 - 문장 (Int1):
   1. "Long ago, people were unkind and hurt each other." — c3
   2. "God was sad, but Noah loved and obeyed God." — c2
-  3. "God said, 'Noah, build a great ark of wood.'" — c1, c3
+  3. "God said, 'Noah, build a great ark of wood.'" — c1, c3, c4
 - Starter 연결: 1→c1, c2 · 2→c2
-- Easy 연결: 1→c3 · 2→c1, c2
-- Int2 연결: 1→c3 · 2→c2 · 3→c1, c3
+- Easy 연결: 1→c3 · 2→c1, c2, c4
+- Int2 연결: 1→c3 · 2→c2 · 3→c1, c3, c4
 
 ## s2 — Building the ark
 - 배경: bg-02
@@ -50,19 +51,20 @@
 
 ## s3 — Rain and flood
 - 배경: bg-03
-- 등장: ark floating [0.5, 0.65]
+- 등장: ark floating [0.5, 0.65]; noah idle [0.12, 0.78]
 - 카메라: k1 pan left 0.3
 - 연출:
   - c1: fx heavy rain sounds
   - c2: move ark to [0.55, 0.6]
   - c3: fx gentle waves
+  - c4: enter noah from left, pose idle
 - 문장 (Int1):
   1. "Then rain poured from the sky for many days." — c1
   2. "Water covered the hills, but the ark floated safely." — c2, k1
-  3. "Inside, Noah's family and the animals were safe." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
+  3. "Inside, Noah's family and the animals were safe." — c3, c4
+- Starter 연결: 1→c1 · 2→c3, c4
+- Easy 연결: 1→c1 · 2→c3, c4
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3, c4
 
 ## s4 — Water goes down
 - 배경: bg-04
@@ -82,36 +84,39 @@
 
 ## s5 — The dove returns
 - 배경: bg-05
-- 등장: dove fly [0.4, 0.4]; branch fresh [0.6, 0.4]; ark resting [0.5, 0.7]
+- 등장: dove fly [0.4, 0.4]; branch fresh [0.6, 0.4]; ark resting [0.5, 0.7]; noah idle [0.12, 0.4]
 - 카메라: k1 pan left 0.3
 - 연출:
   - c1: enter dove from right, pose fly
   - c2: emphasise branch fresh
   - c3: pose dove perch
+  - c4: enter noah from left, pose idle
 - 문장 (Int1):
-  1. "Noah sent a dove out over the water." — c1
+  1. "Noah sent a dove out over the water." — c1, c4
   2. "The dove returned with a fresh olive branch." — c2
   3. "Noah knew the trees were growing again." — c3
 - Starter 연결: 1→c1, c2 · 2→c3
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Easy 연결: 1→c1, c4 · 2→c2
+- Int2 연결: 1→c1, c4 · 2→c2 · 3→c3
 
 ## s6 — The rainbow promise
 - 배경: bg-06
-- 등장: noah kneel [0.35, 0.75]; crowd smile [0.6, 0.75]; elephant walk [0.85, 0.8]; rainbow shine [0.5, 0.3]
+- 등장: noah kneel [0.35, 0.75]; crowd smile [0.6, 0.75]; elephant walk [0.85, 0.8]; rainbow shine [0.5, 0.3]; ark building [0.12, 0.8]; light glow [0.2, 0.8]
 - 카메라: k1 zoom-out rainbow 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose noah kneel
   - c2: enter rainbow from fade
   - c3: emphasise rainbow shine
   - c4: react crowd smile
+  - c5: enter ark from fade
+  - c6: enter light from fade
 - 문장 (Int1):
-  1. "At last everyone came out of the ark." — c4
+  1. "At last everyone came out of the ark." — c4, c5
   2. "Noah thanked God with a happy heart." — c1
   3. "God set a rainbow in the sky as his promise." — c2, c3, k1
 - Starter 연결: 1→c2, c3 · 2→c3
 - Easy 연결: 1→c2, c3 · 2→c3
-- Int2 연결: 1→c4 · 2→c1 · 3→c2, c3, k1
+- Int2 연결: 1→c4, c5 · 2→c1 · 3→c2, c3, k1, c6
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the elephant.' · 대상: elephant · 반응: walk react

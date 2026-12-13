@@ -15,32 +15,34 @@
 ## s1 — A great captain
 - 배경: bg-01
 - 등장: naaman idle [0.5, 0.75]
+- 카메라: k1 zoom-in naaman 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter naaman from left, pose idle
   - c2: idle naaman idle
   - c3: fx soft palace sounds
 - 문장 (Int1):
-  1. "Naaman was the great captain of Aram's army." — c1
+  1. "Naaman was the great captain of Aram's army." — c1, k1
   2. "He was brave and honoured by the king." — c2
   3. "But he had a sore disease on his skin." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s2 — A little girl speaks
 - 배경: bg-02
 - 등장: servant-girl speak [0.45, 0.75]; naaman idle [0.65, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose servant-girl speak
   - c2: idle naaman idle
   - c3: fx quiet house sounds
 - 문장 (Int1):
   1. "A little girl from Israel served Naaman's wife." — c1
-  2. "'If only my master went to the prophet,' she said." — c2
+  2. "'If only my master went to the prophet,' she said." — c2, k1
   3. "'The prophet in Samaria would heal him.'" — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## s3 — The journey to Israel
 - 배경: bg-03
@@ -61,48 +63,51 @@
 ## s4 — Elisha's message
 - 배경: bg-04
 - 등장: naaman idle [0.4, 0.75]; elisha idle [0.7, 0.75]; servants idle [0.25, 0.8]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: idle naaman idle
   - c2: idle elisha idle
   - c3: fx door opening softly
 - 문장 (Int1):
-  1. "Naaman stopped at Elisha's door with his chariots." — c1
+  1. "Naaman stopped at Elisha's door with his chariots." — c1, k1
   2. "Elisha sent a messenger out to him." — c2
   3. "'Wash seven times in the Jordan,' he said." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — Naaman is angry
 - 배경: bg-05
 - 등장: naaman angry [0.45, 0.75]; servants plead [0.65, 0.75]
+- 카메라: k1 zoom-in naaman 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose naaman angry
   - c2: pose servants plead
   - c3: fx horses stamping softly
 - 문장 (Int1):
-  1. "Naaman was angry and turned to go away." — c1
+  1. "Naaman was angry and turned to go away." — c1, k1
   2. "'Are not our rivers better?' he said." — c2
   3. "His servants pleaded, 'Please do this simple thing.'" — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s6 — Clean like a child
 - 배경: bg-06
-- 등장: naaman wash [0.5, 0.75]; river splashing [0.5, 0.88]; servants idle [0.75, 0.75]
+- 등장: naaman wash [0.5, 0.75]; river splashing [0.5, 0.88]; servants idle [0.75, 0.75]; elisha idle [0.12, 0.75]
 - 카메라: k1 zoom-in naaman 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose naaman wash
   - c2: emphasise river splashing
   - c3: pose naaman smile
+  - c4: enter elisha from left, pose idle
 - 문장 (Int1):
   1. "Naaman went down to the Jordan River." — c1
   2. "He dipped himself seven times in the water." — c2
   3. "His skin became clean, like a young child's." — c3, k1
 - Starter 연결: 1→c1 · 2→c2
 - Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Int2 연결: 1→c1 · 2→c2, c4 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the little girl.' · 대상: servant-girl · 반응: speak react

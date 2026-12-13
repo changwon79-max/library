@@ -15,37 +15,41 @@
 
 ## s1 — To the hill
 - 배경: bg-01
-- 등장: jesus idle [0.45, 0.7]; women watch [0.75, 0.78]; cross standing [0.45, 0.45]
+- 등장: jesus idle [0.45, 0.7]; women watch [0.75, 0.78]; cross standing [0.45, 0.45]; soldier idle [0.12, 0.74]
+- 카메라: k1 zoom-in jesus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter jesus from left, pose idle
   - c2: emphasise cross standing
   - c3: pose women watch
+  - c4: enter soldier from left, pose idle
 - 문장 (Int1):
-  1. "The soldiers led Jesus to a hill outside the city." — c1
+  1. "The soldiers led Jesus to a hill outside the city." — c1, c4, k1
   2. "There they put him on a wooden cross." — c2
   3. "Some women who loved Jesus watched sadly nearby." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, c4, k1 · 2→c2
+- Int2 연결: 1→c1, c4, k1 · 2→c2 · 3→c3
 
 ## s2 — Father, forgive them
 - 배경: bg-01
 - 등장: jesus pray [0.45, 0.7]; women sad [0.75, 0.78]; cross standing [0.45, 0.45]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jesus pray
   - c2: pose women sad
   - c3: fx quiet wind on the hill
 - 문장 (Int1):
   1. "Even on the cross, Jesus thought of others." — c1
-  2. "'Father, forgive them,' he prayed with love." — c2
+  2. "'Father, forgive them,' he prayed with love." — c2, k1
   3. "He also asked John to care for his mother." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## s3 — Darkness at midday
 - 배경: bg-01
 - 등장: jesus idle [0.45, 0.7]; women watch [0.75, 0.78]; cross standing [0.45, 0.45]
+- 카메라: k1 zoom-out jesus 1.3x → 1.0x 2000ms
 - 연출:
   - c1: fx darkness slowly covers the land
   - c2: pose women watch
@@ -53,55 +57,60 @@
 - 문장 (Int1):
   1. "At midday, something strange happened in the sky." — c1
   2. "Darkness covered the whole land." — c2
-  3. "It stayed dark for three long hours." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "It stayed dark for three long hours." — c3, k1
+- Starter 연결: 1→c1 · 2→c2, k1
+- Easy 연결: 1→c1 · 2→c2, k1
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1
 
 ## s4 — It is finished
 - 배경: bg-01
 - 등장: jesus bow-head [0.45, 0.7]; women sad [0.75, 0.78]; cross standing [0.45, 0.45]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose jesus pray
   - c2: pose jesus bow-head
   - c3: fx deep quiet, then gentle wind
 - 문장 (Int1):
-  1. "At last, Jesus spoke once more with love." — c1
+  1. "At last, Jesus spoke once more with love." — c1, k1
   2. "'It is finished,' he said." — c2
   3. "Then he bowed his head and died quietly." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — The curtain is torn
 - 배경: bg-02
 - 등장: curtain torn [0.5, 0.45]; soldier amazed [0.7, 0.78]
+- 카메라: k1 zoom-in soldier 1.0x → 1.3x 1800ms
 - 연출:
   - c1: emphasise curtain whole
   - c2: emphasise curtain torn
   - c3: pose soldier amazed
 - 문장 (Int1):
-  1. "In the temple, the great curtain tore in two." — c1
+  1. "In the temple, the great curtain tore in two." — c1, k1
   2. "It tore from the top to the bottom." — c2
   3. "A soldier said, 'Truly, this was God's Son.'" — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s6 — Laid in the tomb
 - 배경: bg-03
-- 등장: joseph gentle [0.4, 0.75]; women sad [0.7, 0.78]; tomb-stone closed [0.6, 0.55]
+- 등장: joseph gentle [0.4, 0.75]; women sad [0.7, 0.78]; tomb-stone closed [0.6, 0.55]; jesus idle [0.12, 0.77]; cross standing [0.88, 0.8]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter joseph from left, pose carry
   - c2: pose joseph gentle
   - c3: emphasise tomb-stone closed
+  - c4: enter jesus from left, pose idle
+  - c5: enter cross from fade
 - 문장 (Int1):
-  1. "A kind man named Joseph took Jesus' body down." — c1
-  2. "He wrapped it gently and laid it in a tomb." — c2
+  1. "A kind man named Joseph took Jesus' body down." — c1, c4
+  2. "He wrapped it gently and laid it in a tomb." — c2, k1
   3. "Then a big stone was rolled across the door." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, c4, k1 · 2→c2
+- Easy 연결: 1→c1, c4, k1 · 2→c2
+- Int2 연결: 1→c1, c4, c5 · 2→c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap the cross.' · 대상: cross · 반응: standing react

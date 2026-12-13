@@ -16,36 +16,39 @@
 ## s1 — Hear and obey
 - 배경: bg-01
 - 등장: jesus teach [0.35, 0.7]; crowd listen [0.65, 0.8]
+- 카메라: k1 zoom-in jesus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose jesus teach
   - c2: pose crowd listen
   - c3: fx quiet hillside breeze
 - 문장 (Int1):
-  1. "Jesus taught the people with kind words." — c1
+  1. "Jesus taught the people with kind words." — c1, k1
   2. "'Everyone who hears and obeys is wise,' he said." — c2
   3. "'Listen carefully to what I tell you.'" — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s2 — Built on the rock
 - 배경: bg-02
 - 등장: wise-man dig [0.4, 0.75]; rock-house building [0.65, 0.7]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter wise-man from left, pose dig
   - c2: pose wise-man build
   - c3: emphasise rock-house standing
 - 문장 (Int1):
   1. "A wise man built his house on rock." — c1
-  2. "He dug deep down to strong stone." — c2
+  2. "He dug deep down to strong stone." — c2, k1
   3. "His house stood firm and safe." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## s3 — Built on the sand
 - 배경: bg-03
 - 등장: foolish-man build [0.4, 0.75]; sand-house building [0.65, 0.7]
+- 카메라: k1 zoom-out foolish-man 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter foolish-man from right, pose build
   - c2: emphasise sand-house building
@@ -53,10 +56,10 @@
 - 문장 (Int1):
   1. "But a foolish man built on sand." — c1
   2. "He built quickly and did not dig deep." — c2
-  3. "His house looked fine, but was weak." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "His house looked fine, but was weak." — c3, k1
+- Starter 연결: 1→c1 · 2→c3, k1
+- Easy 연결: 1→c1 · 2→c3, k1
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1
 
 ## s4 — The storm comes
 - 배경: bg-04
@@ -77,32 +80,34 @@
 ## s5 — One stands, one falls
 - 배경: bg-04
 - 등장: rock-house standing [0.3, 0.7]; sand-house fallen [0.7, 0.8]; wise-man stand [0.3, 0.85]
+- 카메라: k1 zoom-in wise-man 1.0x → 1.3x 1800ms
 - 연출:
   - c1: emphasise rock-house standing
   - c2: pose wise-man stand
   - c3: emphasise sand-house fallen
 - 문장 (Int1):
-  1. "The house on the rock stood firm." — c1
+  1. "The house on the rock stood firm." — c1, k1
   2. "It did not fall in the storm." — c2
   3. "But the house on sand fell down." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s6 — Build on his words
 - 배경: bg-01
 - 등장: jesus smile [0.4, 0.75]; crowd listen [0.65, 0.8]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jesus teach
   - c2: pose crowd listen
   - c3: pose jesus smile
 - 문장 (Int1):
   1. "'Build your life on my words,' said Jesus." — c1
-  2. "'Hear them, obey them, and stand strong.'" — c2
+  2. "'Hear them, obey them, and stand strong.'" — c2, k1
   3. "Jesus' words are like solid rock." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap Jesus.' · 대상: jesus · 반응: teach react

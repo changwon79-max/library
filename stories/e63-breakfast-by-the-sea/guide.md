@@ -32,37 +32,39 @@
 
 ## s2 — A voice from the shore
 - 배경: bg-02
-- 등장: jesus idle [0.3, 0.72]; peter sad [0.68, 0.6]; friends idle [0.84, 0.6]; boat floating [0.75, 0.72]
+- 등장: jesus idle [0.3, 0.72]; peter sad [0.68, 0.6]; friends idle [0.84, 0.6]; boat floating [0.75, 0.72]; net empty [0.5, 0.8]
 - 카메라: k1 zoom-in jesus 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter jesus from fade, pose idle
   - c2: pose jesus speak
   - c3: idle friends idle
   - c4: fx soft morning waves
+  - c5: enter net from fade
 - 문장 (Int1):
   1. "Early in the morning, Jesus stood on the shore." — c1, c4
   2. "The friends did not know it was Jesus." — c3
-  3. "'Throw your net on the right side,' he called." — c2, k1
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1, c4 · 2→c3 · 3→c2, k1
+  3. "'Throw your net on the right side,' he called." — c2, k1, c5
+- Starter 연결: 1→c1 · 2→c2, c5
+- Easy 연결: 1→c1 · 2→c2, c5
+- Int2 연결: 1→c1, c4 · 2→c3 · 3→c2, k1, c5
 
 ## s3 — The net is full
 - 배경: bg-03
-- 등장: net full [0.55, 0.75]; friends pull [0.35, 0.6]; peter swim [0.72, 0.8]; boat floating [0.4, 0.72]
+- 등장: net full [0.55, 0.75]; friends pull [0.35, 0.6]; peter swim [0.72, 0.8]; boat floating [0.4, 0.72]; jesus idle [0.12, 0.7]
 - 카메라: k1 pan left 0.3
 - 연출:
   - c1: emphasise net full
   - c2: pose friends pull
   - c3: pose friends happy
   - c4: enter peter from pop, pose swim
+  - c5: enter jesus from left, pose idle
 - 문장 (Int1):
   1. "Suddenly, their net was full of many big fish." — c1, c2
-  2. "'It is Jesus!' one friend cried with joy." — c3
+  2. "'It is Jesus!' one friend cried with joy." — c3, c5
   3. "Peter jumped into the sea and swam to him." — c4, k1
-- Starter 연결: 1→c1 · 2→c4
-- Easy 연결: 1→c1 · 2→c4
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c4, k1
+- Starter 연결: 1→c1 · 2→c4, c5
+- Easy 연결: 1→c1 · 2→c4, c5
+- Int2 연결: 1→c1, c2 · 2→c3, c5 · 3→c4, k1
 
 ## s4 — Breakfast on the shore
 - 배경: bg-02

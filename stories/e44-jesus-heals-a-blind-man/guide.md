@@ -12,17 +12,19 @@
 
 ## s1 — By the road
 - 배경: bg-01
-- 등장: bartimaeus sit [0.4, 0.78]; cloak worn [0.4, 0.7]
+- 등장: bartimaeus sit [0.4, 0.78]; cloak worn [0.4, 0.7]; crowd walk [0.88, 0.78]
+- 카메라: k1 zoom-in bartimaeus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose bartimaeus sit
   - c2: fx distant footsteps and voices
+  - c3: enter crowd from right, pose walk
 - 문장 (Int1):
-  1. "Near Jericho, a blind man sat beside the road." — c1
+  1. "Near Jericho, a blind man sat beside the road." — c1, k1
   2. "His name was Bartimaeus, and he begged for coins." — c1
   3. "Every day he listened to people passing by." — c2
-- Starter 연결: 1→c1 · 2→c1
-- Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c1 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c1
+- Easy 연결: 1→c1, k1 · 2→c1
+- Int2 연결: 1→c1, k1 · 2→c1 · 3→c2, c3
 
 ## s2 — Jesus is passing
 - 배경: bg-01
@@ -43,16 +45,17 @@
 ## s3 — Shouting louder
 - 배경: bg-01
 - 등장: bartimaeus shout [0.4, 0.78]; crowd scold [0.65, 0.75]
+- 카메라: k1 zoom-out bartimaeus 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose crowd scold
   - c2: emphasise bartimaeus shout
 - 문장 (Int1):
   1. "Many people scolded him and told him to be quiet." — c1
   2. "But Bartimaeus would not stop calling for help." — c2
-  3. "He shouted even louder, 'Son of David, have mercy!'" — c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2
+  3. "He shouted even louder, 'Son of David, have mercy!'" — c2, k1
+- Starter 연결: 1→c1 · 2→c2, k1
+- Easy 연결: 1→c1 · 2→c2, k1
+- Int2 연결: 1→c1 · 2→c2 · 3→c2, k1
 
 ## s4 — Jesus calls him
 - 배경: bg-02
@@ -73,17 +76,18 @@
 ## s5 — I want to see
 - 배경: bg-02
 - 등장: jesus heal [0.55, 0.72]; bartimaeus sit [0.42, 0.76]
+- 카메라: k1 zoom-in jesus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose jesus idle
   - c2: pose bartimaeus sit
   - c3: pose jesus heal
 - 문장 (Int1):
-  1. "'What do you want me to do?' Jesus asked." — c1
+  1. "'What do you want me to do?' Jesus asked." — c1, k1
   2. "'Teacher, I want to see again,' Bartimaeus replied." — c2
   3. "'Go,' said Jesus, 'your faith has healed you.'" — c3
-- Starter 연결: 1→c2 · 2→c3
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c2, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s6 — Following with joy
 - 배경: bg-02

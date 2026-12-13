@@ -14,48 +14,54 @@
 
 ## s1 — Daniel the trusted helper
 - 배경: bg-01
-- 등장: daniel idle [0.45, 0.75]; king idle [0.65, 0.75]
+- 등장: daniel idle [0.45, 0.75]; king idle [0.65, 0.75]; officials idle [0.12, 0.75]
+- 카메라: k1 zoom-in daniel 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter daniel from left, pose idle
   - c2: pose king idle
   - c3: fx soft palace music
+  - c4: enter officials from left, pose idle
 - 문장 (Int1):
-  1. "Daniel was one of the king's best helpers." — c1
+  1. "Daniel was one of the king's best helpers." — c1, k1
   2. "He was honest and wise in everything." — c2
   3. "King Darius planned to honour him greatly." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, c4, k1 · 2→c2 · 3→c3
 
 ## s2 — A jealous plan
 - 배경: bg-02
-- 등장: officials whisper [0.5, 0.75]; king idle [0.75, 0.75]
+- 등장: officials whisper [0.5, 0.75]; king idle [0.75, 0.75]; daniel idle [0.12, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose officials whisper
   - c2: idle king idle
   - c3: fx quiet whispering
+  - c4: enter daniel from left, pose idle
 - 문장 (Int1):
-  1. "The other officials were jealous of Daniel." — c1
-  2. "They could find no fault in his work." — c2
+  1. "The other officials were jealous of Daniel." — c1, c4
+  2. "They could find no fault in his work." — c2, k1
   3. "So they made a law to trap him." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, c4, k1 · 2→c3
+- Int2 연결: 1→c1, c4 · 2→c2, k1 · 3→c3
 
 ## s3 — The law about prayer
 - 배경: bg-02
-- 등장: king worried [0.5, 0.75]; officials idle [0.72, 0.75]
+- 등장: king worried [0.5, 0.75]; officials idle [0.72, 0.75]; lion idle [0.12, 0.75]
+- 카메라: k1 zoom-out king 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose king worried
   - c2: idle officials idle
   - c3: fx scroll unrolling
+  - c4: enter lion from left, pose idle
 - 문장 (Int1):
   1. "'For thirty days, pray only to you, O king,' they said." — c1
   2. "King Darius signed the law with his seal." — c2
-  3. "Anyone who prayed to God would face lions." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "Anyone who prayed to God would face lions." — c3, c4, k1
+- Starter 연결: 1→c1 · 2→c2, k1
+- Easy 연결: 1→c1 · 2→c3, k1
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, c4, k1
 
 ## s4 — Daniel prays as always
 - 배경: bg-04
@@ -75,18 +81,20 @@
 
 ## s5 — Into the lions' den
 - 배경: bg-05
-- 등장: daniel idle [0.45, 0.75]; lion sleep [0.65, 0.8]; stone sealed [0.25, 0.65]
+- 등장: daniel idle [0.45, 0.75]; lion sleep [0.65, 0.8]; stone sealed [0.25, 0.65]; king idle [0.88, 0.78]
+- 카메라: k1 zoom-in daniel 1.0x → 1.3x 1800ms
 - 연출:
   - c1: move daniel to [0.5, 0.75], pose idle
   - c2: idle lion sleep
   - c3: emphasise stone sealed
+  - c4: enter king from right, pose idle
 - 문장 (Int1):
-  1. "The king sadly ordered Daniel into the den." — c1
+  1. "The king sadly ordered Daniel into the den." — c1, c4, k1
   2. "'May your God rescue you,' Darius said." — c2
   3. "A great stone sealed the entrance shut." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, c4, k1 · 2→c2 · 3→c3
 
 ## s6 — Safe in the morning
 - 배경: bg-05

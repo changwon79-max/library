@@ -13,31 +13,33 @@
 ## s1 — Ten men call out
 - 배경: bg-01
 - 등장: ten-men stand-far [0.7, 0.75]; jesus walk [0.35, 0.72]
+- 카메라: k1 zoom-in ten-men 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter jesus from left, pose walk
   - c2: pose ten-men stand-far
   - c3: pose ten-men call
 - 문장 (Int1):
-  1. "As Jesus entered a village, ten sick men met him." — c1, c2
+  1. "As Jesus entered a village, ten sick men met him." — c1, c2, k1
   2. "They stood at a distance and called out loudly." — c2
   3. "'Jesus, Master, have mercy on us!' they cried." — c3
-- Starter 연결: 1→c2 · 2→c3
-- Easy 연결: 1→c2 · 2→c3
-- Int2 연결: 1→c1, c2 · 2→c2 · 3→c3
+- Starter 연결: 1→c2, k1 · 2→c3
+- Easy 연결: 1→c2, k1 · 2→c3
+- Int2 연결: 1→c1, c2, k1 · 2→c2 · 3→c3
 
 ## s2 — Go to the priests
 - 배경: bg-01
 - 등장: jesus speak [0.4, 0.72]; ten-men walk [0.7, 0.75]; gate open [0.88, 0.7]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jesus speak
   - c2: move ten-men to [0.82, 0.75], pose walk
 - 문장 (Int1):
   1. "Jesus saw them and felt deep love for them." — c1
-  2. "'Go, show yourselves to the priests,' he said." — c1
+  2. "'Go, show yourselves to the priests,' he said." — c1, k1
   3. "The men obeyed and started walking to the village." — c2
-- Starter 연결: 1→c1 · 2→c1
-- Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c1 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c1
+- Easy 연결: 1→c1, k1 · 2→c1
+- Int2 연결: 1→c1 · 2→c1, k1 · 3→c2
 
 ## s3 — Healed on the way
 - 배경: bg-02
@@ -58,17 +60,18 @@
 ## s4 — One turns back
 - 배경: bg-02
 - 등장: thankful-man praise [0.45, 0.75]; ten-men walk [0.8, 0.78]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: move ten-men to [0.9, 0.78], pose walk
   - c2: move thankful-man to [0.3, 0.75], pose praise
   - c3: fx loud praise to God
 - 문장 (Int1):
-  1. "Nine men hurried on towards their homes happily." — c1
+  1. "Nine men hurried on towards their homes happily." — c1, k1
   2. "But one man saw he was healed." — c2
   3. "He turned back, praising God in a loud voice." — c2, c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c2, c3
 
 ## s5 — Thank you, Jesus
 - 배경: bg-01
@@ -88,18 +91,20 @@
 
 ## s6 — Go in peace
 - 배경: bg-01
-- 등장: jesus smile [0.55, 0.72]; thankful-man thank [0.42, 0.78]
+- 등장: jesus smile [0.55, 0.72]; thankful-man thank [0.42, 0.78]; ten-men stand-far [0.88, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jesus speak
   - c2: pose jesus smile
   - c3: pose thankful-man thank
+  - c4: enter ten-men from right, pose stand-far
 - 문장 (Int1):
   1. "'Were not all ten healed?' Jesus asked." — c1
-  2. "'Where are the other nine men now?'" — c1
+  2. "'Where are the other nine men now?'" — c1, k1
   3. "'Your faith has healed you. Go in peace.'" — c2, c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, c4 · 2→c1, k1 · 3→c2, c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap the ten men.' · 대상: ten-men · 반응: call react

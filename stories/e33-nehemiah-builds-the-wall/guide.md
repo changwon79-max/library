@@ -14,23 +14,25 @@
 
 ## s1 — Sad news about the wall
 - 배경: bg-01
-- 등장: nehemiah idle [0.5, 0.75]
+- 등장: nehemiah idle [0.5, 0.75]; king idle [0.12, 0.75]
 - 카메라: k1 zoom-in nehemiah 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter nehemiah from left, pose idle
   - c2: pose nehemiah pray
   - c3: fx quiet, sad music
+  - c4: enter king from left, pose idle
 - 문장 (Int1):
-  1. "Nehemiah worked for the king in a far land." — c1
+  1. "Nehemiah worked for the king in a far land." — c1, c4
   2. "One day he heard sad news about Jerusalem." — c1, k1
   3. "The city wall was broken, and the gates were burnt." — c2, c3
 - Starter 연결: 1→c1, c3 · 2→c3
 - Easy 연결: 1→c1, c3 · 2→c3
-- Int2 연결: 1→c1 · 2→c1, k1 · 3→c2, c3
+- Int2 연결: 1→c1, c4 · 2→c1, k1 · 3→c2, c3
 
 ## s2 — Nehemiah prays and asks the king
 - 배경: bg-01
 - 등장: nehemiah pray [0.4, 0.75]; king idle [0.65, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose nehemiah pray
   - c2: enter king from right, pose idle
@@ -38,11 +40,11 @@
   - c4: pose nehemiah smile
 - 문장 (Int1):
   1. "Nehemiah prayed to God day and night." — c1
-  2. "'Please help me rebuild the wall,' he prayed." — c1
+  2. "'Please help me rebuild the wall,' he prayed." — c1, k1
   3. "Then he bravely asked the king to let him go." — c2, c3, c4
-- Starter 연결: 1→c1 · 2→c2, c4
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3, c4
+- Starter 연결: 1→c1, k1 · 2→c2, c4
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1 · 2→c1, k1 · 3→c2, c3, c4
 
 ## s3 — Looking at the broken wall
 - 배경: bg-02
@@ -52,62 +54,66 @@
   - c1: enter nehemiah from left, pose idle
   - c2: emphasise wall broken
   - c3: fx quiet night sounds
+  - c4: react nehemiah
 - 문장 (Int1):
   1. "Nehemiah travelled a long way to Jerusalem." — c1, k1
   2. "At night, he quietly rode around the broken wall." — c1, c2, c3
-  3. "He saw stones and burnt gates everywhere." — c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1, k1 · 2→c2, c3
-- Int2 연결: 1→c1, k1 · 2→c1, c2, c3 · 3→c2
+  3. "He saw stones and burnt gates everywhere." — c2, c4
+- Starter 연결: 1→c1 · 2→c2, c4
+- Easy 연결: 1→c1, k1 · 2→c2, c3, c4
+- Int2 연결: 1→c1, k1 · 2→c1, c2, c3 · 3→c2, c4
 
 ## s4 — Everyone builds together
 - 배경: bg-02
 - 등장: nehemiah work [0.3, 0.75]; builders work [0.6, 0.75]; wall half [0.8, 0.7]; trowel held [0.45, 0.65]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose nehemiah work
   - c2: enter builders from right, pose work
   - c3: emphasise wall half
   - c4: fx happy building sounds
 - 문장 (Int1):
-  1. "'Let us build the wall together!' said Nehemiah." — c1
+  1. "'Let us build the wall together!' said Nehemiah." — c1, k1
   2. "Families worked side by side with stones and trowels." — c2, c4
   3. "Soon the wall was half finished." — c3
-- Starter 연결: 1→c1, c2 · 2→c3
-- Easy 연결: 1→c2, c4 · 2→c3
-- Int2 연결: 1→c1 · 2→c2, c4 · 3→c3
+- Starter 연결: 1→c1, c2, k1 · 2→c3
+- Easy 연결: 1→c2, c4, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2, c4 · 3→c3
 
 ## s5 — Enemies try to stop the work
 - 배경: bg-02
 - 등장: builders work [0.45, 0.75]; enemies idle [0.8, 0.75]; nehemiah pray [0.25, 0.75]
+- 카메라: k1 zoom-in builders 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter enemies from right, pose idle
   - c2: pose enemies angry
   - c3: pose nehemiah pray
   - c4: pose builders work
 - 문장 (Int1):
-  1. "Some enemies laughed at the builders." — c1, c2
+  1. "Some enemies laughed at the builders." — c1, c2, k1
   2. "'You will never finish!' they shouted." — c2
   3. "The people prayed to God and kept on building." — c3, c4
-- Starter 연결: 1→c1, c2 · 2→c3, c4
-- Easy 연결: 1→c1, c2 · 2→c3, c4
-- Int2 연결: 1→c1, c2 · 2→c2 · 3→c3, c4
+- Starter 연결: 1→c1, c2, k1 · 2→c3, c4
+- Easy 연결: 1→c1, c2, k1 · 2→c3, c4
+- Int2 연결: 1→c1, c2, k1 · 2→c2 · 3→c3, c4
 
 ## s6 — The wall is finished
 - 배경: bg-03
-- 등장: nehemiah smile [0.35, 0.75]; builders cheer [0.6, 0.75]; wall finished [0.85, 0.7]
+- 등장: nehemiah smile [0.35, 0.75]; builders cheer [0.6, 0.75]; wall finished [0.85, 0.7]; enemies idle [0.12, 0.75]
 - 카메라: k1 zoom-out nehemiah 1.3x → 1.0x 2000ms
 - 연출:
   - c1: emphasise wall finished
   - c2: pose builders cheer
   - c3: pose nehemiah smile
   - c4: fx joyful singing and cheering
+  - c5: enter enemies from left, pose idle
 - 문장 (Int1):
   1. "In only fifty-two days, the wall was finished!" — c1, k1
   2. "Everyone could see that God had helped them." — c3
   3. "The people sang with joy and thanked God." — c2, c4
 - Starter 연결: 1→c1 · 2→c2, c4
 - Easy 연결: 1→c1 · 2→c2, c4
-- Int2 연결: 1→c1, k1 · 2→c3 · 3→c2, c4
+- Int2 연결: 1→c1, k1 · 2→c3, c5 · 3→c2, c4
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap Nehemiah.' · 대상: nehemiah · 반응: pray react

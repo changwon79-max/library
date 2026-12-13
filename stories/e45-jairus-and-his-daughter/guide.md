@@ -14,18 +14,19 @@
 
 ## s1 — A father's plea
 - 배경: bg-01
-- 등장: jairus kneel [0.45, 0.78]; jesus idle [0.6, 0.72]
+- 등장: jairus kneel [0.45, 0.78]; jesus idle [0.6, 0.72]; crowd press [0.12, 0.75]
 - 카메라: k1 zoom-in jairus 1.0x → 1.3x 1200ms
 - 연출:
   - c1: enter jairus from left, pose kneel
   - c2: pose jesus idle
+  - c3: enter crowd from left, pose press
 - 문장 (Int1):
   1. "Jairus, a synagogue leader, fell at Jesus' feet." — c1
   2. "'My little daughter is very ill,' he pleaded." — c1
   3. "'Please come and heal her, so she will live.'" — c1, c2
 - Starter 연결: 1→c1 · 2→c1
 - Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c1 · 3→c2
+- Int2 연결: 1→c1, c3 · 2→c1 · 3→c2
 
 ## s2 — Hurrying to the house
 - 배경: bg-01
@@ -46,6 +47,7 @@
 ## s3 — Sad news
 - 배경: bg-01
 - 등장: jesus idle [0.5, 0.72]; jairus kneel [0.65, 0.78]
+- 카메라: k1 zoom-out jesus 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter jairus from right, pose hurry
   - c2: pose jairus kneel
@@ -53,25 +55,27 @@
 - 문장 (Int1):
   1. "Then a messenger came with very sad news." — c1
   2. "'Your daughter has died,' he told Jairus quietly." — c2
-  3. "Jesus said, 'Do not be afraid; only believe.'" — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "Jesus said, 'Do not be afraid; only believe.'" — c3, k1
+- Starter 연결: 1→c1 · 2→c3, k1
+- Easy 연결: 1→c1 · 2→c3, k1
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1
 
 ## s4 — Only sleeping
 - 배경: bg-02
-- 등장: crowd cry [0.65, 0.8]; jesus idle [0.4, 0.72]; door closed [0.25, 0.7]
+- 등장: crowd cry [0.65, 0.8]; jesus idle [0.4, 0.72]; door closed [0.25, 0.7]; jairus kneel [0.88, 0.76]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose crowd cry
   - c2: pose jesus idle
   - c3: pose crowd laugh
+  - c4: enter jairus from right, pose kneel
 - 문장 (Int1):
-  1. "At Jairus' house, people were crying and wailing." — c1
+  1. "At Jairus' house, people were crying and wailing." — c1, c4, k1
   2. "'Why are you crying?' Jesus asked them gently." — c2
   3. "'The child is not dead, but sleeping.'" — c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — Little girl, get up
 - 배경: bg-03
@@ -92,17 +96,18 @@
 ## s6 — Walking and joy
 - 배경: bg-03
 - 등장: girl walk [0.5, 0.78]; jairus amazed [0.68, 0.74]; jesus smile [0.35, 0.72]; bed empty [0.8, 0.85]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: move girl to [0.6, 0.78], pose walk
   - c2: react jairus amazed
   - c3: pose jesus smile
 - 문장 (Int1):
   1. "The girl stood up and walked around the room." — c1
-  2. "Everyone was completely amazed at what happened." — c2
+  2. "Everyone was completely amazed at what happened." — c2, k1
   3. "Jesus said, 'Give her something to eat.'" — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap Jairus.' · 대상: jairus · 반응: kneel react

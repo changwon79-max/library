@@ -13,32 +13,35 @@
 
 ## s1 — A rich man in Jericho
 - 배경: bg-01
-- 등장: zacchaeus stand [0.45, 0.78]; crowd stand [0.7, 0.8]
+- 등장: zacchaeus stand [0.45, 0.78]; crowd stand [0.7, 0.8]; jesus idle [0.12, 0.79]
+- 카메라: k1 zoom-in zacchaeus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose zacchaeus stand
   - c2: fx crowd gathering sounds
+  - c3: enter jesus from left, pose idle
 - 문장 (Int1):
-  1. "In Jericho lived a rich man named Zacchaeus." — c1
+  1. "In Jericho lived a rich man named Zacchaeus." — c1, k1
   2. "He collected taxes and had lots of money." — c1
-  3. "He wanted to see who Jesus was." — c1, c2
-- Starter 연결: 1→c1 · 2→c1
-- Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c1 · 3→c1, c2
+  3. "He wanted to see who Jesus was." — c1, c2, c3
+- Starter 연결: 1→c1, k1 · 2→c1
+- Easy 연결: 1→c1, k1 · 2→c1, c3
+- Int2 연결: 1→c1, k1 · 2→c1 · 3→c1, c2, c3
 
 ## s2 — Up the tree
 - 배경: bg-01
-- 등장: zacchaeus climb-tree [0.55, 0.5]; tree occupied [0.55, 0.65]; crowd stand [0.8, 0.82]
+- 등장: zacchaeus climb-tree [0.55, 0.5]; tree occupied [0.55, 0.65]; crowd stand [0.8, 0.82]; jesus idle [0.12, 0.66]
 - 카메라: k1 pan up 0.2
 - 연출:
   - c1: pose crowd stand
   - c2: move zacchaeus to [0.55, 0.45], pose climb-tree
+  - c3: enter jesus from left, pose idle
 - 문장 (Int1):
   1. "But Zacchaeus was short and could not see." — c1
   2. "The crowd stood tall in front of him." — c1
   3. "He ran ahead and climbed a sycamore tree." — c2
 - Starter 연결: 1→c1 · 2→c2
 - Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2
+- Int2 연결: 1→c1 · 2→c2, c3 · 3→c2
 
 ## s3 — Come down, Zacchaeus
 - 배경: bg-01
@@ -59,46 +62,49 @@
 ## s4 — A joyful welcome
 - 배경: bg-02
 - 등장: zacchaeus come-down [0.45, 0.78]; jesus idle [0.6, 0.75]; crowd grumble [0.82, 0.82]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: move zacchaeus to [0.45, 0.78], pose come-down
   - c2: pose jesus smile
   - c3: pose crowd grumble
 - 문장 (Int1):
-  1. "Zacchaeus climbed down as fast as he could." — c1
+  1. "Zacchaeus climbed down as fast as he could." — c1, k1
   2. "He welcomed Jesus into his house with joy." — c2
   3. "Some people grumbled, 'He eats with sinners.'" — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1, c2 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, c2, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — Sharing his money
 - 배경: bg-02
 - 등장: zacchaeus share [0.45, 0.78]; money-bag shared [0.58, 0.82]; jesus idle [0.68, 0.75]
+- 카메라: k1 zoom-in zacchaeus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose zacchaeus stand
   - c2: pose zacchaeus share
   - c3: emphasise money-bag shared
 - 문장 (Int1):
-  1. "At his house, Zacchaeus stood up bravely." — c1
+  1. "At his house, Zacchaeus stood up bravely." — c1, k1
   2. "'I give half my money to the poor.'" — c2
   3. "'Anyone I cheated, I will pay back four times.'" — c2, c3
-- Starter 연결: 1→c2 · 2→c2
-- Easy 연결: 1→c2 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3
+- Starter 연결: 1→c2, k1 · 2→c2
+- Easy 연결: 1→c2, k1 · 2→c2, c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c2, c3
 
 ## s6 — Found by love
 - 배경: bg-02
 - 등장: jesus smile [0.55, 0.75]; zacchaeus share [0.42, 0.78]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jesus smile
   - c2: react zacchaeus share
 - 문장 (Int1):
   1. "Jesus said, 'Today salvation has come to this house.'" — c1
-  2. "Zacchaeus was lost, but now he was found." — c2
+  2. "Zacchaeus was lost, but now he was found." — c2, k1
   3. "Jesus came to seek and save the lost." — c1
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c2 · 3→c1
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c1
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c1
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap Zacchaeus in the tree.' · 대상: zacchaeus · 반응: climb-tree react

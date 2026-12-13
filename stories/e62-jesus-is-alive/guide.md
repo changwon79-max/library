@@ -15,70 +15,75 @@
 
 ## s1 — Mary goes to the tomb
 - 배경: bg-01
-- 등장: mary walk [0.35, 0.75]
+- 등장: mary walk [0.35, 0.75]; jesus idle [0.88, 0.75]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: enter mary from left, pose walk
   - c2: pose mary sad
   - c3: fx quiet early morning, soft birdsong
+  - c4: enter jesus from right, pose idle
 - 문장 (Int1):
   1. "Very early on Sunday morning, Mary went to the tomb." — c1, k1
   2. "The sky was still dark and quiet." — c3
-  3. "She felt sad, because Jesus had died on Friday." — c2
+  3. "She felt sad, because Jesus had died on Friday." — c2, c4
 - Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1, k1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c1, k1
+- Easy 연결: 1→c1, k1, c4 · 2→c2
+- Int2 연결: 1→c1 · 2→c2, c4 · 3→c1, k1
 
 ## s2 — The empty tomb
 - 배경: bg-02
-- 등장: mary sad [0.3, 0.75]; stone rolled-away [0.75, 0.7]; cloth folded [0.55, 0.8]
+- 등장: mary sad [0.3, 0.75]; stone rolled-away [0.75, 0.7]; cloth folded [0.55, 0.8]; jesus idle [0.12, 0.75]
 - 카메라: k1 zoom-in stone 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter mary from left, pose walk
   - c2: emphasise stone rolled-away
   - c3: pose mary sad
   - c4: emphasise cloth folded
+  - c5: enter jesus from left, pose idle
 - 문장 (Int1):
   1. "When she arrived, the big stone had rolled away." — c1, c2
   2. "Mary bent down and looked into the tomb." — c3
-  3. "Jesus' body was not there, only the cloths." — c4
+  3. "Jesus' body was not there, only the cloths." — c4, c5
 - Starter 연결: 1→c2 · 2→c3, c4
 - Easy 연결: 1→c2, k1 · 2→c3, c4
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c4
+- Int2 연결: 1→c1, c2 · 2→c3 · 3→c4, c5
 
 ## s3 — The angel speaks
 - 배경: bg-02
-- 등장: angel idle [0.6, 0.65]; mary sad [0.3, 0.75]
+- 등장: angel idle [0.6, 0.65]; mary sad [0.3, 0.75]; jesus idle [0.88, 0.7]
 - 카메라: k1 zoom-in angel 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter angel from fade, pose idle
   - c2: pose angel speak
   - c3: pose mary sad
   - c4: fx soft warm light inside the tomb
+  - c5: enter jesus from right, pose idle
 - 문장 (Int1):
   1. "Inside, an angel in bright clothes was sitting there." — c1, c4
   2. "'Do not be afraid,' the angel said kindly." — c2
-  3. "'Jesus is not here. He is alive again!'" — c2, k1
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2, k1
-- Int2 연결: 1→c1, c4 · 2→c2 · 3→c2, k1
+  3. "'Jesus is not here. He is alive again!'" — c2, k1, c5
+- Starter 연결: 1→c1 · 2→c2, c5
+- Easy 연결: 1→c1 · 2→c2, k1, c5
+- Int2 연결: 1→c1, c4 · 2→c2 · 3→c2, k1, c5
 
 ## s4 — Mary runs with the news
 - 배경: bg-03
-- 등장: mary run [0.3, 0.75]; peter look [0.65, 0.75]; friends idle [0.82, 0.78]
+- 등장: mary run [0.3, 0.75]; peter look [0.65, 0.75]; friends idle [0.82, 0.78]; angel idle [0.12, 0.76]; jesus idle [0.5, 0.76]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: enter mary from left, pose run
   - c2: pose peter look
   - c3: idle friends idle
   - c4: pose mary happy
+  - c5: enter angel from left, pose idle
+  - c6: enter jesus from right, pose idle
 - 문장 (Int1):
   1. "Mary ran all the way to tell Peter." — c1, k1
   2. "The other friends listened with wide, surprised eyes." — c2, c3
-  3. "'The tomb is empty! Jesus is alive!' she cried." — c4
-- Starter 연결: 1→c1 · 2→c4
-- Easy 연결: 1→c1, k1 · 2→c4
-- Int2 연결: 1→c1, k1 · 2→c2, c3 · 3→c4
+  3. "'The tomb is empty! Jesus is alive!' she cried." — c4, c6
+- Starter 연결: 1→c1 · 2→c4, c6
+- Easy 연결: 1→c1, k1 · 2→c4, c6
+- Int2 연결: 1→c1, k1 · 2→c2, c3 · 3→c4, c5, c6
 
 ## s5 — Jesus calls her name
 - 배경: bg-01
@@ -100,20 +105,21 @@
 
 ## s6 — I have seen Jesus
 - 배경: bg-04
-- 등장: mary happy [0.35, 0.75]; peter look [0.62, 0.75]; friends happy [0.82, 0.78]
+- 등장: mary happy [0.35, 0.75]; peter look [0.62, 0.75]; friends happy [0.82, 0.78]; jesus idle [0.12, 0.76]
 - 카메라: k1 zoom-out mary 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter mary from left, pose run
   - c2: pose mary happy
   - c3: pose friends happy
   - c4: pose peter look
+  - c5: enter jesus from left, pose idle
 - 문장 (Int1):
-  1. "Mary hurried back to Jesus' friends with the news." — c1
+  1. "Mary hurried back to Jesus' friends with the news." — c1, c5
   2. "'I have seen Jesus with my own eyes!'" — c2
   3. "Their sad hearts filled with wonder and great joy." — c3, k1
-- Starter 연결: 1→c2 · 2→c3
-- Easy 연결: 1→c1, c2 · 2→c2
-- Int2 연결: 1→c1, c2 · 2→c2 · 3→c3, k1
+- Starter 연결: 1→c2, c5 · 2→c3
+- Easy 연결: 1→c1, c2 · 2→c2, c5
+- Int2 연결: 1→c1, c2, c5 · 2→c2 · 3→c3, k1
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the stone.' · 대상: stone · 반응: rolled-away react

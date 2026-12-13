@@ -15,17 +15,18 @@
 ## s1 — Hungry in the desert
 - 배경: bg-01
 - 등장: crowd idle [0.55, 0.8]; moses listen [0.35, 0.75]
+- 카메라: k1 zoom-in crowd 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose crowd idle
   - c2: idle moses listen
   - c3: fx hot wind blows
 - 문장 (Int1):
-  1. "God's people walked through the hot, empty desert." — c1, c3
+  1. "God's people walked through the hot, empty desert." — c1, c3, k1
   2. "Soon their food was gone, and they felt hungry." — c1
   3. "They cried to Moses, 'We need food to eat!'" — c1, c2
-- Starter 연결: 1→c1 · 2→c1, c2
-- Easy 연결: 1→c1, c3 · 2→c1, c2
-- Int2 연결: 1→c1, c3 · 2→c1 · 3→c1, c2
+- Starter 연결: 1→c1, k1 · 2→c1, c2
+- Easy 연결: 1→c1, c3, k1 · 2→c1, c2
+- Int2 연결: 1→c1, c3, k1 · 2→c1 · 3→c1, c2
 
 ## s2 — God promises bread
 - 배경: bg-01
@@ -46,6 +47,7 @@
 ## s3 — Quail in the evening
 - 배경: bg-01
 - 등장: crowd idle [0.5, 0.8]; quail landed [0.7, 0.85]
+- 카메라: k1 zoom-out crowd 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter quail from top
   - c2: pose crowd gather
@@ -53,10 +55,10 @@
 - 문장 (Int1):
   1. "That evening, many quail flew into the camp." — c1, c3
   2. "The birds landed all around the people's tents." — c1
-  3. "Everyone ate meat that night and felt full." — c2
-- Starter 연결: 1→c1, c3 · 2→c2
-- Easy 연결: 1→c1, c3 · 2→c2
-- Int2 연결: 1→c1, c3 · 2→c1 · 3→c2
+  3. "Everyone ate meat that night and felt full." — c2, k1
+- Starter 연결: 1→c1, c3 · 2→c2, k1
+- Easy 연결: 1→c1, c3 · 2→c2, k1
+- Int2 연결: 1→c1, c3 · 2→c1 · 3→c2, k1
 
 ## s4 — Manna in the morning
 - 배경: bg-02
@@ -76,33 +78,36 @@
 
 ## s5 — Gathering enough
 - 배경: bg-02
-- 등장: crowd gather [0.45, 0.8]; child gather [0.65, 0.78]; basket full [0.72, 0.85]
+- 등장: crowd gather [0.45, 0.8]; child gather [0.65, 0.78]; basket full [0.72, 0.85]; manna scattered [0.12, 0.8]
+- 카메라: k1 zoom-in crowd 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose crowd gather
   - c2: pose child gather
   - c3: emphasise basket full
+  - c4: enter manna from fade
 - 문장 (Int1):
-  1. "Each morning, families gathered manna into their baskets." — c1, c2
+  1. "Each morning, families gathered manna into their baskets." — c1, c2, c4, k1
   2. "God always gave enough for every single person." — c3
   3. "Before the rest day, they gathered twice as much." — c1, c3
-- Starter 연결: 1→c1, c2 · 2→c3
-- Easy 연결: 1→c1, c2 · 2→c3
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c1, c3
+- Starter 연결: 1→c1, c2, c4, k1 · 2→c3
+- Easy 연결: 1→c1, c2, c4, k1 · 2→c3
+- Int2 연결: 1→c1, c2, c4, k1 · 2→c3 · 3→c1, c3
 
 ## s6 — Trusting God daily
 - 배경: bg-01
 - 등장: crowd thank [0.5, 0.8]; moses speak [0.3, 0.75]; child smile [0.7, 0.78]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose crowd thank
   - c2: pose moses speak
   - c3: react child smile
 - 문장 (Int1):
   1. "Day after day, God fed his people in the desert." — c1
-  2. "They learned to trust him for each new morning." — c3
+  2. "They learned to trust him for each new morning." — c3, k1
   3. "God gives us what we need each day." — c2
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c3 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c3, k1 · 3→c2
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: predict, after s2 — 'What food will God send?' · 선택지: Manna from heaven / Fish from the sea · 정답: Manna from heaven · 힌트: God promised bread from heaven.

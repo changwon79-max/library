@@ -13,18 +13,20 @@
 
 ## s1 — Jesus prays alone
 - 배경: bg-01
-- 등장: jesus pray [0.3, 0.65]; boat calm [0.7, 0.8]
+- 등장: jesus pray [0.3, 0.65]; boat calm [0.7, 0.8]; disciples row [0.5, 0.65]
+- 카메라: k1 zoom-in jesus 1.0x → 1.3x 1800ms
 - 연출:
   - c1: move boat to [0.85, 0.8], pose calm
   - c2: pose jesus pray
   - c3: fx quiet evening breeze
+  - c4: enter disciples from right, pose row
 - 문장 (Int1):
-  1. "Jesus told his friends to sail across the lake." — c1
+  1. "Jesus told his friends to sail across the lake." — c1, k1
   2. "He stayed behind and went up the hill." — c2
   3. "There he prayed quietly as evening came." — c2, c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, c4, k1 · 2→c2 · 3→c2, c3
 
 ## s2 — Wind and waves
 - 배경: bg-02
@@ -61,17 +63,18 @@
 ## s4 — Peter steps out
 - 배경: bg-02
 - 등장: jesus walk-on-water [0.35, 0.72]; peter walk-on-water [0.6, 0.75]; boat rocking [0.8, 0.8]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose jesus idle
   - c2: move peter to [0.45, 0.74], pose walk-on-water
   - c3: fx gentle splashing steps
 - 문장 (Int1):
-  1. "Jesus said, 'Take courage! It is I.'" — c1
+  1. "Jesus said, 'Take courage! It is I.'" — c1, k1
   2. "'Lord, tell me to come,' said Peter." — c2
   3. "Peter stepped out and walked on the water." — c2, c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c2, c3
 
 ## s5 — Peter sinks
 - 배경: bg-02
@@ -91,19 +94,20 @@
 
 ## s6 — Calm and worship
 - 배경: bg-03
-- 등장: boat calm [0.5, 0.8]; jesus idle [0.45, 0.68]; disciples worship [0.62, 0.7]
+- 등장: boat calm [0.5, 0.8]; jesus idle [0.45, 0.68]; disciples worship [0.62, 0.7]; peter row [0.12, 0.69]
 - 카메라: k1 zoom-out boat 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose boat calm
   - c2: react disciples worship
   - c3: fx calm water sounds
+  - c4: enter peter from left, pose row
 - 문장 (Int1):
-  1. "Jesus and Peter climbed into the boat together." — c1
+  1. "Jesus and Peter climbed into the boat together." — c1, c4
   2. "At once the wind stopped and all was calm." — c1, c3
   3. "'Truly you are the Son of God,' they said." — c2
 - Starter 연결: 1→c1 · 2→c2
 - Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c3 · 3→c2
+- Int2 연결: 1→c1, c4 · 2→c3 · 3→c2
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the boat.' · 대상: boat · 반응: rocking react

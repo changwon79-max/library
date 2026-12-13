@@ -50,19 +50,21 @@
 
 ## s3 — Sun, moon and stars
 - 배경: bg-03
-- 등장: sun shine [0.3, 0.35]; moon shine [0.7, 0.3]; stars twinkle [0.5, 0.25]
+- 등장: sun shine [0.3, 0.35]; moon shine [0.7, 0.3]; stars twinkle [0.5, 0.25]; light glow [0.88, 0.8]
+- 카메라: k1 zoom-out sun 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter sun from top
   - c2: enter moon from fade
   - c3: enter stars from fade
   - c4: emphasise stars twinkle
+  - c5: enter light from fade
 - 문장 (Int1):
   1. "God put the sun in the sky for the day." — c1
   2. "He made the moon to shine at night." — c2
-  3. "Millions of stars twinkled all around the moon." — c3, c4
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3, c4
+  3. "Millions of stars twinkled all around the moon." — c3, c4, k1
+- Starter 연결: 1→c1 · 2→c2, c3, k1
+- Easy 연결: 1→c1 · 2→c2, c3, k1
+- Int2 연결: 1→c1 · 2→c2, c5 · 3→c3, c4, k1
 
 ## s4 — Birds and fish
 - 배경: bg-04
@@ -84,17 +86,18 @@
 ## s5 — Animals on the land
 - 배경: bg-05
 - 등장: lion idle [0.4, 0.75]
+- 카메라: k1 zoom-in lion 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter lion from left, pose walk
   - c2: pose lion idle
   - c3: fx soft animal sounds in the distance
 - 문장 (Int1):
-  1. "God made animals to walk on the land." — c1
+  1. "God made animals to walk on the land." — c1, k1
   2. "There were lions, elephants, sheep and many more." — c1, c3
   3. "Every animal was good in God's eyes." — c2
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c1, c2
-- Int2 연결: 1→c1 · 2→c1, c3 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c1, c2
+- Int2 연결: 1→c1, k1 · 2→c1, c3 · 3→c2
 
 ## s6 — Adam and Eve
 - 배경: bg-06

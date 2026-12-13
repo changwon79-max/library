@@ -15,18 +15,20 @@
 
 ## s1 — A sad time
 - 배경: bg-01
-- 등장: crowd idle [0.45, 0.8]; soldiers idle [0.75, 0.75]
+- 등장: crowd idle [0.45, 0.8]; soldiers idle [0.75, 0.75]; chariot stuck [0.12, 0.8]
+- 카메라: k1 zoom-in crowd 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose crowd idle
   - c2: enter soldiers from right, pose idle
   - c3: fx distant chariot wheels
+  - c4: enter chariot from fade
 - 문장 (Int1):
-  1. "God's people were suffering under a cruel king." — c1
-  2. "His general, Sisera, had many iron chariots." — c2, c3
+  1. "God's people were suffering under a cruel king." — c1, k1
+  2. "His general, Sisera, had many iron chariots." — c2, c3, c4
   3. "The people cried to God for help." — c1
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2, c3 · 3→c1
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1, k1 · 2→c2, c3, c4 · 3→c1
 
 ## s2 — Under the palm tree
 - 배경: bg-02
@@ -47,31 +49,33 @@
 ## s3 — God's message for Barak
 - 배경: bg-02
 - 등장: deborah speak [0.4, 0.75]; barak listen [0.65, 0.75]
+- 카메라: k1 zoom-out deborah 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter barak from right, pose listen
   - c2: pose deborah speak
 - 문장 (Int1):
   1. "Deborah sent for Barak and spoke God's message." — c1, c2
   2. "'Take ten thousand men to Mount Tabor,' she said." — c2
-  3. "'God will give Sisera's army into your hands.'" — c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1, c2 · 2→c2 · 3→c2
+  3. "'God will give Sisera's army into your hands.'" — c2, k1
+- Starter 연결: 1→c1 · 2→c2, k1
+- Easy 연결: 1→c1 · 2→c2, k1
+- Int2 연결: 1→c1, c2 · 2→c2 · 3→c2, k1
 
 ## s4 — Deborah goes too
 - 배경: bg-03
 - 등장: barak listen [0.4, 0.75]; deborah speak [0.6, 0.75]; crowd idle [0.8, 0.82]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose barak listen
   - c2: react deborah speak
   - c3: enter crowd from left, pose idle
 - 문장 (Int1):
-  1. "Barak answered, 'I will go if you go with me.'" — c1
+  1. "Barak answered, 'I will go if you go with me.'" — c1, k1
   2. "Deborah said, 'I will gladly go with you.'" — c2
   3. "Together they gathered the army on the mountain." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — The flooded river
 - 배경: bg-04
@@ -94,6 +98,7 @@
 ## s6 — A song of praise
 - 배경: bg-01
 - 등장: deborah sing [0.4, 0.75]; crowd sing [0.65, 0.82]; barak idle [0.25, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose deborah sing
   - c2: pose crowd sing
@@ -101,11 +106,11 @@
   - c4: fx joyful singing with tambourines
 - 문장 (Int1):
   1. "Deborah and Barak sang a joyful song to God." — c1, c2, c4
-  2. "'Praise God, who rescued his people!' they sang." — c1, c2
+  2. "'Praise God, who rescued his people!' they sang." — c1, c2, k1
   3. "Then the land enjoyed peace for many years." — c3
-- Starter 연결: 1→c1, c4 · 2→c3
-- Easy 연결: 1→c1, c2, c4 · 2→c3
-- Int2 연결: 1→c1, c2, c4 · 2→c1, c2 · 3→c3
+- Starter 연결: 1→c1, c4, k1 · 2→c3
+- Easy 연결: 1→c1, c2, c4, k1 · 2→c3
+- Int2 연결: 1→c1, c2, c4 · 2→c1, c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the palm tree.' · 대상: palm-tree · 반응: shade react

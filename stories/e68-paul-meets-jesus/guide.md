@@ -62,33 +62,35 @@
 ## s4 — Saul waits and prays
 - 배경: bg-02
 - 등장: saul pray [0.45, 0.75]; companions hold-hand [0.65, 0.75]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: enter companions from right, pose hold-hand
   - c2: pose saul pray
   - c3: fx quiet room, soft praying
 - 문장 (Int1):
-  1. "His friends led him by the hand." — c1
+  1. "His friends led him by the hand." — c1, k1
   2. "In Damascus, Saul waited and prayed for three days." — c2, c3
   3. "He did not eat or drink anything." — c2
-- Starter 연결: 1→c2 · 2→c1
-- Easy 연결: 1→c2 · 2→c1
-- Int2 연결: 1→c2 · 2→c1 · 3→c2, c3
+- Starter 연결: 1→c2, k1 · 2→c1
+- Easy 연결: 1→c2, k1 · 2→c1
+- Int2 연결: 1→c2, k1 · 2→c1 · 3→c2, c3
 
 ## s5 — Ananias is sent
 - 배경: bg-02
-- 등장: ananias idle [0.5, 0.75]
+- 등장: ananias idle [0.5, 0.75]; saul walk [0.12, 0.75]
 - 카메라: k1 zoom-in ananias 1.0x → 1.2x 1500ms
 - 연출:
   - c1: enter ananias from fade, pose idle
   - c2: pose ananias pray
   - c3: move ananias to [0.65, 0.75], pose idle
+  - c4: enter saul from left, pose walk
 - 문장 (Int1):
   1. "God spoke to a man named Ananias." — c1, c2, k1
-  2. "'Go and pray for Saul,' God said." — c2
+  2. "'Go and pray for Saul,' God said." — c2, c4
   3. "Ananias went, though he felt afraid." — c3
-- Starter 연결: 1→c3 · 2→c2
-- Easy 연결: 1→c1, k1 · 2→c2
-- Int2 연결: 1→c1 · 2→c1, c2, k1 · 3→c3
+- Starter 연결: 1→c3, c4 · 2→c2
+- Easy 연결: 1→c1, k1, c4 · 2→c2
+- Int2 연결: 1→c1 · 2→c1, c2, k1, c4 · 3→c3
 
 ## s6 — Saul can see again
 - 배경: bg-03

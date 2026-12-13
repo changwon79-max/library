@@ -16,19 +16,20 @@
 
 ## s1 — God tests Abraham
 - 배경: bg-01
-- 등장: abraham kneel [0.45, 0.75]; light glow [0.65, 0.35]
+- 등장: abraham kneel [0.45, 0.75]; light glow [0.65, 0.35]; isaac idle [0.12, 0.75]
 - 카메라: k1 zoom-in abraham 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter light from fade
   - c2: pose abraham kneel
   - c3: emphasise light glow
+  - c4: enter isaac from left, pose idle
 - 문장 (Int1):
   1. "God wanted to test Abraham's trust and love." — c1
-  2. "'Take Isaac, your only son, to the mountain,' God said." — c3
+  2. "'Take Isaac, your only son, to the mountain,' God said." — c3, c4
   3. "Abraham's heart was heavy, but he obeyed God." — c2
-- Starter 연결: 1→c1, c2 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1, c3 · 2→c2 · 3→c2
+- Starter 연결: 1→c1, c2 · 2→c3, c4
+- Easy 연결: 1→c1 · 2→c3, c4
+- Int2 연결: 1→c1, c3, c4 · 2→c2 · 3→c2
 
 ## s2 — The long journey
 - 배경: bg-02
@@ -99,20 +100,21 @@
 
 ## s6 — God provides
 - 배경: bg-04
-- 등장: abraham smile [0.4, 0.75]; isaac smile [0.55, 0.75]; altar stones [0.7, 0.72]
+- 등장: abraham smile [0.4, 0.75]; isaac smile [0.55, 0.75]; altar stones [0.7, 0.72]; ram idle [0.12, 0.75]
 - 카메라: k1 zoom-out abraham 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose abraham kneel
   - c2: pose isaac smile
   - c3: move abraham to [0.7, 0.75], pose walk
   - c4: move isaac to [0.82, 0.75], pose walk
+  - c5: enter ram from left, pose idle
 - 문장 (Int1):
-  1. "Abraham offered the ram instead of Isaac." — c1
+  1. "Abraham offered the ram instead of Isaac." — c1, c5
   2. "He named the place 'The Lord Will Provide.'" — c1
   3. "Father and son walked home together with joy." — c3, c4, k1
 - Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c1 · 3→c3, c4, k1
+- Easy 연결: 1→c1, c5 · 2→c1
+- Int2 연결: 1→c1, c5 · 2→c1 · 3→c3, c4, k1
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the donkey.' · 대상: donkey · 반응: walk react

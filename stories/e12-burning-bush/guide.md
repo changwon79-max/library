@@ -45,6 +45,7 @@
 ## s3 — Holy ground
 - 배경: bg-02
 - 등장: moses kneel [0.4, 0.75]; bush burning [0.65, 0.7]; sandals removed [0.45, 0.85]
+- 카메라: k1 zoom-out moses 1.3x → 1.0x 2000ms
 - 연출:
   - c1: emphasise bush burning
   - c2: pose moses listen
@@ -53,40 +54,42 @@
 - 문장 (Int1):
   1. "God called to him from the bush, 'Moses, Moses!'" — c1, c2
   2. "Moses answered, 'Here I am, Lord.'" — c2
-  3. "God said, 'Take off your sandals. This ground is holy.'" — c3, c4
-- Starter 연결: 1→c1, c2 · 2→c3, c4
-- Easy 연결: 1→c1, c2 · 2→c3, c4
-- Int2 연결: 1→c1 · 2→c1, c2 · 3→c3, c4
+  3. "God said, 'Take off your sandals. This ground is holy.'" — c3, c4, k1
+- Starter 연결: 1→c1, c2 · 2→c3, c4, k1
+- Easy 연결: 1→c1, c2 · 2→c3, c4, k1
+- Int2 연결: 1→c1 · 2→c1, c2 · 3→c3, c4, k1
 
 ## s4 — God sends Moses
 - 배경: bg-02
 - 등장: moses listen [0.4, 0.75]; bush burning [0.65, 0.7]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: emphasise bush burning
   - c2: idle moses listen
   - c3: fx gentle warm light grows
 - 문장 (Int1):
-  1. "God said, 'I have seen my people suffering in Egypt.'" — c1, c2
+  1. "God said, 'I have seen my people suffering in Egypt.'" — c1, c2, k1
   2. "'I have heard their cries, and I will rescue them.'" — c1, c3
   3. "'Now I am sending you to Pharaoh, Moses.'" — c2
-- Starter 연결: 1→c1, c2 · 2→c2
-- Easy 연결: 1→c1, c2 · 2→c2
-- Int2 연결: 1→c1, c2 · 2→c1, c3 · 3→c2
+- Starter 연결: 1→c1, c2, k1 · 2→c2
+- Easy 연결: 1→c1, c2, k1 · 2→c2
+- Int2 연결: 1→c1, c2, k1 · 2→c1, c3 · 3→c2
 
 ## s5 — Moses is afraid
 - 배경: bg-02
 - 등장: moses idle [0.4, 0.75]; bush burning [0.65, 0.7]
+- 카메라: k1 zoom-in moses 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose moses idle
   - c2: emphasise bush burning
   - c3: react moses listen
 - 문장 (Int1):
-  1. "Moses felt afraid and asked, 'Who am I, Lord?'" — c1
+  1. "Moses felt afraid and asked, 'Who am I, Lord?'" — c1, k1
   2. "He did not feel strong or brave enough." — c1
   3. "God promised, 'I will be with you, Moses.'" — c2, c3
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2, c3
+- Easy 연결: 1→c1, k1 · 2→c2, c3
+- Int2 연결: 1→c1, k1 · 2→c1 · 3→c2, c3
 
 ## s6 — Moses sets out
 - 배경: bg-03

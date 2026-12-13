@@ -49,50 +49,54 @@
 
 ## s3 — The princess finds him
 - 배경: bg-03
-- 등장: princess idle [0.4, 0.75]; basket floating [0.6, 0.72]; miriam watch [0.85, 0.75]
+- 등장: princess idle [0.4, 0.75]; basket floating [0.6, 0.72]; miriam watch [0.85, 0.75]; baby sleep [0.12, 0.75]; pharaoh idle [0.5, 0.75]
 - 카메라: k1 zoom-in basket 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter princess from left, pose idle
   - c2: pose basket opened
   - c3: fx baby crying softly
   - c4: pose miriam watch
+  - c5: enter baby from left, pose sleep
+  - c6: enter pharaoh from right, pose idle
 - 문장 (Int1):
   1. "His sister Miriam watched from far away." — c4
-  2. "Pharaoh's daughter came to wash in the river." — c1
-  3. "She saw the basket and heard the baby crying." — c2, c3
-- Starter 연결: 1→c1, c2 · 2→c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c4 · 2→c1 · 3→c2, c3
+  2. "Pharaoh's daughter came to wash in the river." — c1, c6
+  3. "She saw the basket and heard the baby crying." — c2, c3, c5
+- Starter 연결: 1→c1, c2 · 2→c3, c5
+- Easy 연결: 1→c1, c6 · 2→c2, c3
+- Int2 연결: 1→c4 · 2→c1, c6 · 3→c2, c3, c5
 
 ## s4 — Miriam helps
 - 배경: bg-03
-- 등장: princess smile [0.4, 0.75]; miriam walk [0.6, 0.75]; mother idle [0.8, 0.75]
+- 등장: princess smile [0.4, 0.75]; miriam walk [0.6, 0.75]; mother idle [0.8, 0.75]; baby sleep [0.12, 0.75]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: pose princess smile
   - c2: move miriam to [0.7, 0.75], pose walk
   - c3: enter mother from right, pose idle
+  - c4: enter baby from left, pose sleep
 - 문장 (Int1):
-  1. "The princess felt sorry for the little baby." — c1
+  1. "The princess felt sorry for the little baby." — c1, c4
   2. "Miriam asked, 'Shall I find a nurse for him?'" — c2
   3. "She brought the baby's own mother to the princess." — c3
-- Starter 연결: 1→c3 · 2→c1
-- Easy 연결: 1→c2 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c3, c4 · 2→c1
+- Easy 연결: 1→c2 · 2→c3, c4
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, c4
 
 ## s5 — Safe at home
 - 배경: bg-05
-- 등장: mother hold-baby [0.45, 0.75]; baby sleep [0.55, 0.65]; princess point [0.75, 0.75]
+- 등장: mother hold-baby [0.45, 0.75]; baby sleep [0.55, 0.65]; princess point [0.75, 0.75]; light glow [0.12, 0.8]
 - 카메라: k1 zoom-in baby 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose princess point
   - c2: pose mother hold-baby
   - c3: idle baby sleep
   - c4: fx gentle lullaby
+  - c5: enter light from fade
 - 문장 (Int1):
   1. "'Take this baby and care for him,' said the princess." — c1
   2. "So Moses' mother cared for him safely at home." — c2, c3
-  3. "God's light was protecting his people in a wonderful way." — c4
+  3. "God's light was protecting his people in a wonderful way." — c4, c5
 - Starter 연결: 1→c2, c3 · 2→c4
 - Easy 연결: 1→c1 · 2→c2
 - Int2 연결: 1→c1 · 2→c2, c3 · 3→c4

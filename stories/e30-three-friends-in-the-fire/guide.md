@@ -32,47 +32,52 @@
 ## s2 — Three friends stand
 - 배경: bg-01
 - 등장: shadrach stand [0.4, 0.75]; meshach stand [0.52, 0.75]; abednego stand [0.64, 0.75]; statue gold [0.82, 0.55]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose shadrach stand
   - c2: pose meshach stand
   - c3: pose abednego stand
 - 문장 (Int1):
   1. "But three friends did not bow down." — c1
-  2. "Shadrach, Meshach and Abednego stood up straight." — c2
+  2. "Shadrach, Meshach and Abednego stood up straight." — c2, k1
   3. "They would worship only the true God." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## s3 — The king is angry
 - 배경: bg-03
-- 등장: king angry [0.35, 0.75]; shadrach idle [0.58, 0.75]; meshach idle [0.68, 0.75]; abednego idle [0.78, 0.75]
+- 등장: king angry [0.35, 0.75]; shadrach idle [0.58, 0.75]; meshach idle [0.68, 0.75]; abednego idle [0.78, 0.75]; statue gold [0.12, 0.8]
+- 카메라: k1 zoom-out king 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose king angry
   - c2: idle shadrach idle
   - c3: idle meshach idle
+  - c4: enter statue from fade
 - 문장 (Int1):
   1. "The king was furious and called the friends." — c1
   2. "'Is it true you will not bow?' he asked." — c2
-  3. "'Our God is able to save us,' they answered." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "'Our God is able to save us,' they answered." — c3, k1
+- Starter 연결: 1→c1 · 2→c2, k1
+- Easy 연결: 1→c1 · 2→c3, k1
+- Int2 연결: 1→c1 · 2→c2, c4 · 3→c3, k1
 
 ## s4 — Into the furnace
 - 배경: bg-04
-- 등장: furnace hot [0.55, 0.6]; shadrach idle [0.35, 0.75]; meshach idle [0.45, 0.75]; abednego idle [0.65, 0.75]
+- 등장: furnace hot [0.55, 0.6]; shadrach idle [0.35, 0.75]; meshach idle [0.45, 0.75]; abednego idle [0.65, 0.75]; king idle [0.12, 0.75]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: emphasise furnace hot
   - c2: move shadrach to [0.5, 0.75], pose idle
   - c3: fx roaring fire sound
+  - c4: enter king from left, pose idle
 - 문장 (Int1):
-  1. "The king ordered the furnace seven times hotter." — c1
+  1. "The king ordered the furnace seven times hotter." — c1, c4, k1
   2. "The friends were tied and thrown inside." — c2
   3. "The flames roared up around them." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, c4, k1 · 2→c2 · 3→c3
 
 ## s5 — Four men in the fire
 - 배경: bg-04
@@ -93,17 +98,18 @@
 ## s6 — Not even smelling of smoke
 - 배경: bg-04
 - 등장: shadrach idle [0.4, 0.75]; meshach idle [0.52, 0.75]; abednego idle [0.64, 0.75]; king amazed [0.25, 0.75]; furnace open [0.82, 0.6]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter shadrach from right, pose idle
   - c2: pose king amazed
   - c3: emphasise furnace open
 - 문장 (Int1):
   1. "The king called them out of the furnace." — c1
-  2. "Their clothes were not burned at all." — c2
+  2. "Their clothes were not burned at all." — c2, k1
   3. "They did not even smell of smoke." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap the statue.' · 대상: statue · 반응: gold react

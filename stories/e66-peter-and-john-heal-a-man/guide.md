@@ -14,33 +14,35 @@
 ## s1 — Peter and John go to the temple
 - 배경: bg-01
 - 등장: peter walk [0.35, 0.75]; john walk [0.55, 0.75]; gate open [0.75, 0.6]
+- 카메라: k1 zoom-in peter 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter peter from left, pose walk
   - c2: enter john from left, pose walk
   - c3: move peter to [0.45, 0.75], pose idle
   - c4: move john to [0.6, 0.75], pose idle
 - 문장 (Int1):
-  1. "One afternoon, Peter and John went to the temple." — c1, c2
+  1. "One afternoon, Peter and John went to the temple." — c1, c2, k1
   2. "It was the time for prayer." — c3, c4
   3. "They walked together towards the temple gate." — c1, c2
-- Starter 연결: 1→c1, c2 · 2→c1
-- Easy 연결: 1→c1, c2 · 2→c3
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c1
+- Starter 연결: 1→c1, c2, k1 · 2→c1
+- Easy 연결: 1→c1, c2, k1 · 2→c3
+- Int2 연결: 1→c1, c2, k1 · 2→c3 · 3→c1
 
 ## s2 — A man at the gate
 - 배경: bg-01
 - 등장: beggar sit [0.5, 0.8]; gate open [0.75, 0.6]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter beggar from fade, pose sit
   - c2: pose beggar reach-out
   - c3: fx busy sounds at the temple gate
 - 문장 (Int1):
   1. "A beggar sat at the temple gate every day." — c1
-  2. "He had never been able to walk." — c1
+  2. "He had never been able to walk." — c1, k1
   3. "People carried him there to ask for money." — c2
-- Starter 연결: 1→c1 · 2→c1
-- Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c1 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c1
+- Easy 연결: 1→c1, k1 · 2→c1
+- Int2 연결: 1→c1 · 2→c1, k1 · 3→c2
 
 ## s3 — The man asks for money
 - 배경: bg-01
@@ -62,17 +64,18 @@
 ## s4 — In the name of Jesus
 - 배경: bg-01
 - 등장: peter speak [0.6, 0.75]; john idle [0.8, 0.75]; beggar sit [0.4, 0.8]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose peter speak
   - c2: pose beggar reach-out
   - c3: pose john idle
 - 문장 (Int1):
-  1. "'I have no silver or gold,' said Peter." — c1
+  1. "'I have no silver or gold,' said Peter." — c1, k1
   2. "'But I give you what I have.'" — c1
   3. "'In the name of Jesus, walk!'" — c1, c2
-- Starter 연결: 1→c1 · 2→c1
-- Easy 연결: 1→c1 · 2→c1, c2
-- Int2 연결: 1→c1 · 2→c1 · 3→c1, c2
+- Starter 연결: 1→c1, k1 · 2→c1
+- Easy 연결: 1→c1, k1 · 2→c1, c2
+- Int2 연결: 1→c1, k1 · 2→c1 · 3→c1, c2
 
 ## s5 — The man jumps up
 - 배경: bg-01

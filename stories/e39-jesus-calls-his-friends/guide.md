@@ -31,83 +31,92 @@
 
 ## s2 — No fish all night
 - 배경: bg-01
-- 등장: peter work [0.45, 0.75]; net empty [0.6, 0.8]; fishermen work [0.75, 0.75]
+- 등장: peter work [0.45, 0.75]; net empty [0.6, 0.8]; fishermen work [0.75, 0.75]; fish jump [0.12, 0.8]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose peter work
   - c2: emphasise net empty
   - c3: pose fishermen work
+  - c4: enter fish from fade
 - 문장 (Int1):
   1. "Peter and his friends had fished all night." — c1, c3
-  2. "They had caught nothing, not even one fish." — c2
+  2. "They had caught nothing, not even one fish." — c2, c4, k1
   3. "Now they were washing their empty nets." — c1, c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1, c3 · 2→c2 · 3→c1, c2
+- Starter 연결: 1→c1, k1 · 2→c2, c4
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, c3 · 2→c2, c4, k1 · 3→c1, c2
 
 ## s3 — Let down the nets
 - 배경: bg-02
-- 등장: jesus speak [0.4, 0.75]; peter idle [0.6, 0.75]; boat deep [0.5, 0.85]
+- 등장: jesus speak [0.4, 0.75]; peter idle [0.6, 0.75]; boat deep [0.5, 0.85]; net empty [0.12, 0.8]; fish jump [0.88, 0.8]
 - 카메라: k1 zoom-in jesus 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose jesus speak
   - c2: pose peter idle
   - c3: emphasise boat deep
+  - c4: enter net from fade
+  - c5: enter fish from fade
 - 문장 (Int1):
   1. "Jesus got into Peter's boat and sat down." — c3
   2. "'Go out into deep water,' he said." — c1, k1
-  3. "'Let down your nets for a catch.'" — c1
-- Starter 연결: 1→c1, c3 · 2→c1
-- Easy 연결: 1→c1, c3 · 2→c1
-- Int2 연결: 1→c3 · 2→c1, k1 · 3→c1
+  3. "'Let down your nets for a catch.'" — c1, c4
+- Starter 연결: 1→c1, c3 · 2→c1, c4
+- Easy 연결: 1→c1, c3 · 2→c1, c4
+- Int2 연결: 1→c3 · 2→c1, k1 · 3→c1, c4, c5
 
 ## s4 — A huge catch of fish
 - 배경: bg-02
-- 등장: peter amazed [0.4, 0.75]; net full [0.6, 0.8]; fish jump [0.7, 0.7]; fishermen cheer [0.8, 0.75]
+- 등장: peter amazed [0.4, 0.75]; net full [0.6, 0.8]; fish jump [0.7, 0.7]; fishermen cheer [0.8, 0.75]; jesus idle [0.12, 0.75]; boat shore [0.5, 0.8]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: emphasise net full
   - c2: pose peter amazed
   - c3: pose fishermen cheer
   - c4: fx splashing fish
+  - c5: enter jesus from left, pose idle
+  - c6: enter boat from fade
 - 문장 (Int1):
-  1. "Peter obeyed, and suddenly the nets were full!" — c1, c4
+  1. "Peter obeyed, and suddenly the nets were full!" — c1, c4, k1
   2. "There were so many fish, the nets began to break." — c1
-  3. "Peter called his friends in the other boat." — c3
-- Starter 연결: 1→c1, c4 · 2→c4
-- Easy 연결: 1→c1, c4 · 2→c3
-- Int2 연결: 1→c1, c4 · 2→c1 · 3→c3
+  3. "Peter called his friends in the other boat." — c3, c6
+- Starter 연결: 1→c1, c4, k1 · 2→c4
+- Easy 연결: 1→c1, c4, k1 · 2→c3
+- Int2 연결: 1→c1, c4, c5, k1 · 2→c1 · 3→c3, c6
 
 ## s5 — Do not be afraid
 - 배경: bg-02
-- 등장: peter kneel [0.45, 0.75]; jesus smile [0.65, 0.75]
+- 등장: peter kneel [0.45, 0.75]; jesus smile [0.65, 0.75]; boat shore [0.12, 0.8]
 - 카메라: k1 zoom-in peter 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose peter kneel
   - c2: pose jesus smile
   - c3: fx quiet, gentle waves
+  - c4: enter boat from fade
 - 문장 (Int1):
-  1. "Peter fell at Jesus' knees in the boat." — c1, k1
+  1. "Peter fell at Jesus' knees in the boat." — c1, k1, c4
   2. "'Lord, I am a sinful man,' he said." — c1
   3. "'Do not be afraid,' Jesus answered gently." — c2
 - Starter 연결: 1→c1, k1 · 2→c2
 - Easy 연결: 1→c1, k1 · 2→c2
-- Int2 연결: 1→c1, k1 · 2→c1 · 3→c2
+- Int2 연결: 1→c1, k1, c4 · 2→c1 · 3→c2
 
 ## s6 — Following Jesus
 - 배경: bg-03
-- 등장: jesus walk [0.35, 0.75]; peter idle [0.55, 0.75]; fishermen idle [0.75, 0.75]
+- 등장: jesus walk [0.35, 0.75]; peter idle [0.55, 0.75]; fishermen idle [0.75, 0.75]; boat shore [0.12, 0.8]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: move jesus to [0.55, 0.75], pose walk
   - c2: enter peter from left, pose idle
   - c3: enter fishermen from left, pose idle
   - c4: fx hopeful music
+  - c5: enter boat from fade
 - 문장 (Int1):
-  1. "They pulled their boats up onto the shore." — c2, c3
+  1. "They pulled their boats up onto the shore." — c2, c3, c5
   2. "Then they left everything and followed Jesus." — c1, k1
   3. "Jesus called ordinary fishermen to be his friends." — c4
-- Starter 연결: 1→c2, c3 · 2→c1, k1
+- Starter 연결: 1→c2, c3, c5 · 2→c1, k1
 - Easy 연결: 1→c2, c3 · 2→c1, k1
-- Int2 연결: 1→c2, c3 · 2→c1, k1 · 3→c4
+- Int2 연결: 1→c2, c3, c5 · 2→c1, k1 · 3→c4
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap Jesus.' · 대상: jesus · 반응: smile react

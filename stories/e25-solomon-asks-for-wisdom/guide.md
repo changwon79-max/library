@@ -15,17 +15,19 @@
 ## s1 — A young king
 - 배경: bg-01
 - 등장: solomon idle [0.5, 0.75]; crown worn [0.5, 0.45]
+- 카메라: k1 zoom-in solomon 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter solomon from left, pose idle
   - c2: emphasise crown worn
   - c3: fx soft palace music
+  - c4: react solomon
 - 문장 (Int1):
-  1. "Solomon became king of Israel after David." — c1
+  1. "Solomon became king of Israel after David." — c1, k1
   2. "He was young, but he loved God." — c2
-  3. "He wanted to lead God's people well." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "He wanted to lead God's people well." — c3, c4
+- Starter 연결: 1→c1, k1 · 2→c2, c4
+- Easy 연결: 1→c1, k1 · 2→c3, c4
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3, c4
 
 ## s2 — God speaks in a dream
 - 배경: bg-02
@@ -46,6 +48,7 @@
 ## s3 — Solomon asks for wisdom
 - 배경: bg-02
 - 등장: solomon pray [0.45, 0.75]; light glow [0.65, 0.35]
+- 카메라: k1 zoom-out solomon 1.3x → 1.0x 2000ms
 - 연출:
   - c1: idle solomon pray
   - c2: emphasise light glow
@@ -53,56 +56,59 @@
 - 문장 (Int1):
   1. "'Give me a wise heart to judge your people,' Solomon asked." — c1
   2. "He did not ask for riches or long life." — c2
-  3. "God was very pleased with his answer." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "God was very pleased with his answer." — c3, k1
+- Starter 연결: 1→c1 · 2→c2, k1
+- Easy 연결: 1→c1 · 2→c3, k1
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1
 
 ## s4 — Two mothers come
 - 배경: bg-04
 - 등장: solomon listen [0.3, 0.75]; mother-one hold-baby [0.55, 0.75]; mother-two argue [0.75, 0.75]; baby sleep [0.55, 0.6]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose solomon listen
   - c2: enter mother-one from right, pose hold-baby
   - c3: pose mother-two argue
 - 문장 (Int1):
-  1. "One day two mothers came before King Solomon." — c1
+  1. "One day two mothers came before King Solomon." — c1, k1
   2. "Each woman said, 'The living baby is mine.'" — c2
   3. "Solomon listened carefully to both of them." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — A wise test
 - 배경: bg-04
-- 등장: solomon idle [0.3, 0.75]; mother-one cry [0.55, 0.75]; mother-two idle [0.75, 0.75]
+- 등장: solomon idle [0.3, 0.75]; mother-one cry [0.55, 0.75]; mother-two idle [0.75, 0.75]; baby sleep [0.12, 0.75]
 - 카메라: k1 zoom-in mother-one 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose solomon idle
   - c2: pose mother-one cry
   - c3: idle mother-two idle
+  - c4: enter baby from left, pose sleep
 - 문장 (Int1):
-  1. "Solomon said, 'We will share the baby between you.'" — c1
+  1. "Solomon said, 'We will share the baby between you.'" — c1, c4
   2. "One mother cried, 'No! Give her the baby alive.'" — c2
   3. "The other mother did not care at all." — c3, k1
 - Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Easy 연결: 1→c1, c4 · 2→c3
+- Int2 연결: 1→c1, c4 · 2→c2 · 3→c3
 
 ## s6 — The true mother
 - 배경: bg-04
 - 등장: solomon smile [0.3, 0.75]; mother-one hold-baby [0.55, 0.75]; baby smile [0.55, 0.6]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose solomon smile
   - c2: pose mother-one hold-baby
   - c3: pose baby smile
 - 문장 (Int1):
   1. "'Give the baby to the first mother,' Solomon said." — c1
-  2. "'She is his true mother, because she loves him.'" — c2
+  2. "'She is his true mother, because she loves him.'" — c2, k1
   3. "All Israel heard and respected the king." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap Solomon.' · 대상: solomon · 반응: idle react

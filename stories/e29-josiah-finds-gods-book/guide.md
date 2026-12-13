@@ -15,17 +15,18 @@
 ## s1 — A young king who loved God
 - 배경: bg-01
 - 등장: josiah idle [0.5, 0.75]
+- 카메라: k1 zoom-in josiah 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter josiah from left, pose idle
   - c2: idle josiah idle
   - c3: fx soft palace music
 - 문장 (Int1):
-  1. "Josiah became king when he was only a boy." — c1
+  1. "Josiah became king when he was only a boy." — c1, k1
   2. "He loved God and wanted to do right." — c2
   3. "He did not follow the bad ways before him." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s2 — Repairing the temple
 - 배경: bg-02
@@ -62,32 +63,35 @@
 ## s4 — The king listens
 - 배경: bg-04
 - 등장: shaphan read [0.4, 0.75]; josiah listen [0.62, 0.75]; book open [0.47, 0.6]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose shaphan read
   - c2: pose josiah listen
   - c3: emphasise book open
 - 문장 (Int1):
-  1. "Shaphan read the book aloud to the king." — c1
+  1. "Shaphan read the book aloud to the king." — c1, k1
   2. "Josiah tore his clothes because he was sorry." — c2
   3. "God's people had not obeyed God's words." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s5 — Josiah promises to obey
 - 배경: bg-04
-- 등장: josiah pray [0.5, 0.75]; hilkiah idle [0.3, 0.75]; shaphan idle [0.7, 0.75]
+- 등장: josiah pray [0.5, 0.75]; hilkiah idle [0.3, 0.75]; shaphan idle [0.7, 0.75]; book hidden [0.88, 0.8]
+- 카메라: k1 zoom-in josiah 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose josiah pray
   - c2: idle hilkiah idle
   - c3: idle shaphan idle
+  - c4: enter book from fade
 - 문장 (Int1):
-  1. "Josiah sent messengers to ask God about the book." — c1
+  1. "Josiah sent messengers to ask God about the book." — c1, c4, k1
   2. "God saw the king's soft and sorry heart." — c2
   3. "Josiah promised to obey God completely." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, c4, k1 · 2→c2 · 3→c3
 
 ## s6 — The people promise too
 - 배경: bg-06

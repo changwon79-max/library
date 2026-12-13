@@ -35,18 +35,20 @@
 ## s2 — Put in prison
 - 배경: bg-02
 - 등장: paul walk [0.4, 0.75]; silas idle [0.55, 0.75]; jailer idle [0.75, 0.75]; chains fastened [0.45, 0.85]; prison-door closed [0.15, 0.6]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter paul from right, pose walk
   - c2: enter silas from right, pose idle
   - c3: emphasise chains fastened
   - c4: emphasise prison-door closed
+  - c5: react paul
 - 문장 (Int1):
   1. "The city leaders had Paul and Silas beaten." — c1, c2
-  2. "Then they put them in the inner prison." — c1, c2, c4
-  3. "Their feet were fastened in heavy wooden blocks." — c3
-- Starter 연결: 1→c1, c2 · 2→c4
-- Easy 연결: 1→c1, c2, c4 · 2→c3
-- Int2 연결: 1→c1, c2 · 2→c1, c2, c4 · 3→c3
+  2. "Then they put them in the inner prison." — c1, c2, c4, k1
+  3. "Their feet were fastened in heavy wooden blocks." — c3, c5
+- Starter 연결: 1→c1, c2, k1 · 2→c4, c5
+- Easy 연결: 1→c1, c2, c4, k1 · 2→c3, c5
+- Int2 연결: 1→c1, c2 · 2→c1, c2, c4, k1 · 3→c3, c5
 
 ## s3 — Singing at midnight
 - 배경: bg-02

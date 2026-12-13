@@ -13,40 +13,44 @@
 
 ## s1 — The younger son asks
 - 배경: bg-01
-- 등장: father idle [0.35, 0.75]; younger-son ask [0.6, 0.75]
+- 등장: father idle [0.35, 0.75]; younger-son ask [0.6, 0.75]; money given [0.88, 0.8]
 - 카메라: k1 zoom-in younger-son 1.0x → 1.2x 1500ms
 - 연출:
   - c1: enter father from left, pose idle
   - c2: enter younger-son from right, pose ask
   - c3: emphasise money given
+  - c4: enter money from fade
+  - c5: react father
 - 문장 (Int1):
   1. "A kind father lived with his two sons." — c1
   2. "The younger son said, 'Father, give me my share.'" — c2
-  3. "The father gave him money, though his heart was sad." — c3, k1
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1
+  3. "The father gave him money, though his heart was sad." — c3, k1, c4, c5
+- Starter 연결: 1→c1 · 2→c3, c4, c5
+- Easy 연결: 1→c1 · 2→c3, c4, c5
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1, c4, c5
 
 ## s2 — Money spent far away
 - 배경: bg-02
-- 등장: younger-son walk [0.5, 0.75]
+- 등장: younger-son walk [0.5, 0.75]; money given [0.12, 0.8]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: enter younger-son from left, pose walk
   - c2: emphasise money given
   - c3: pose younger-son sad
   - c4: emphasise money gone
+  - c5: enter money from fade
 - 문장 (Int1):
   1. "The son packed his things and travelled far away." — c1
-  2. "In the far country, he spent money on parties." — c2
+  2. "In the far country, he spent money on parties." — c2, c5
   3. "Soon all his money was gone." — c4, k1
-- Starter 연결: 1→c1 · 2→c4
-- Easy 연결: 1→c1 · 2→c4
-- Int2 연결: 1→c1 · 2→c2 · 3→c4, k1
+- Starter 연결: 1→c1 · 2→c4, c5
+- Easy 연결: 1→c1 · 2→c4, c5
+- Int2 연결: 1→c1 · 2→c2, c5 · 3→c4, k1
 
 ## s3 — Hungry among the pigs
 - 배경: bg-03
 - 등장: younger-son sad [0.5, 0.75]
+- 카메라: k1 zoom-out younger-son 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter younger-son from right, pose sad
   - c2: fx dry wind over the fields
@@ -54,10 +58,10 @@
 - 문장 (Int1):
   1. "Then hard times came, and food became scarce." — c1
   2. "He found work feeding pigs in the fields." — c2
-  3. "He was so hungry, even pig food looked good." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "He was so hungry, even pig food looked good." — c3, k1
+- Starter 연결: 1→c1 · 2→c3, k1
+- Easy 연결: 1→c1 · 2→c3, k1
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1
 
 ## s4 — Father runs to meet him
 - 배경: bg-04
@@ -96,6 +100,7 @@
 ## s6 — The older son outside
 - 배경: bg-01
 - 등장: older-son angry [0.6, 0.75]; father plead [0.35, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter older-son from right, pose angry
   - c2: pose older-son angry
@@ -103,11 +108,11 @@
   - c4: pose older-son listen
 - 문장 (Int1):
   1. "The older son came from the fields, hearing music." — c1
-  2. "He felt angry and would not go in." — c2
+  2. "He felt angry and would not go in." — c2, k1
   3. "'Please come,' said Father. 'Your brother is home.'" — c4
-- Starter 연결: 1→c1 · 2→c4
-- Easy 연결: 1→c1 · 2→c4
-- Int2 연결: 1→c1 · 2→c2 · 3→c4
+- Starter 연결: 1→c1, k1 · 2→c4
+- Easy 연결: 1→c1, k1 · 2→c4
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c4
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap the younger son.' · 대상: younger-son · 반응: ask react

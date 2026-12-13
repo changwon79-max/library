@@ -14,57 +14,61 @@
 ## s1 — One hundred sheep
 - 배경: bg-01
 - 등장: shepherd count [0.4, 0.75]; flock graze [0.65, 0.82]; staff held [0.42, 0.68]
+- 카메라: k1 zoom-in shepherd 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose shepherd count
   - c2: pose flock graze
 - 문장 (Int1):
-  1. "A shepherd had one hundred sheep on the hills." — c1
+  1. "A shepherd had one hundred sheep on the hills." — c1, k1
   2. "He knew each sheep and loved them all." — c1
   3. "Every evening he counted them into the fold." — c1
-- Starter 연결: 1→c1 · 2→c1
-- Easy 연결: 1→c1 · 2→c1
-- Int2 연결: 1→c1 · 2→c1 · 3→c1
+- Starter 연결: 1→c1, k1 · 2→c1
+- Easy 연결: 1→c1, k1 · 2→c1
+- Int2 연결: 1→c1, k1 · 2→c1 · 3→c1
 
 ## s2 — One wanders away
 - 배경: bg-02
-- 등장: lost-sheep wander [0.55, 0.78]
+- 등장: lost-sheep wander [0.55, 0.78]; flock graze [0.12, 0.78]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: move lost-sheep to [0.75, 0.78], pose wander
   - c2: pose lost-sheep lost
   - c3: fx soft wind on hills
+  - c4: enter flock from left, pose graze
 - 문장 (Int1):
   1. "One day, one little sheep wandered far away." — c1
   2. "It followed butterflies over the rocky hills." — c1
   3. "Soon the little sheep was completely lost." — c2
 - Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3
+- Easy 연결: 1→c1, c4 · 2→c2
+- Int2 연결: 1→c1, c4 · 2→c1 · 3→c2, c3
 
 ## s3 — One is missing
 - 배경: bg-01
 - 등장: shepherd count [0.45, 0.75]; flock rest [0.7, 0.85]; gate closed [0.85, 0.75]
+- 카메라: k1 zoom-out shepherd 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose shepherd count
   - c2: move shepherd to [0.3, 0.75], pose search
 - 문장 (Int1):
   1. "That evening the shepherd counted his sheep carefully." — c1
   2. "Ninety-nine... but one sheep was missing!" — c1
-  3. "He left the flock safely and went searching." — c2
-- Starter 연결: 1→c1 · 2→c1
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c1 · 3→c2
+  3. "He left the flock safely and went searching." — c2, k1
+- Starter 연결: 1→c1 · 2→c1, k1
+- Easy 연결: 1→c1 · 2→c2, k1
+- Int2 연결: 1→c1 · 2→c1 · 3→c2, k1
 
 ## s4 — Searching the hills
 - 배경: bg-02
-- 등장: shepherd search [0.45, 0.75]
+- 등장: shepherd search [0.45, 0.75]; staff held [0.88, 0.8]
 - 카메라: k1 pan left 0.3
 - 연출:
   - c1: move shepherd to [0.65, 0.75], pose search
   - c2: pose shepherd call
   - c3: fx shepherd calling, echo
+  - c4: enter staff from fade
 - 문장 (Int1):
-  1. "The shepherd searched over hills, staff in hand." — c1
+  1. "The shepherd searched over hills, staff in hand." — c1, c4
   2. "'Little sheep, where are you?' he called." — c2, c3
   3. "He listened carefully as darkness began to fall." — c2
 - Starter 연결: 1→c1 · 2→c2
@@ -90,17 +94,18 @@
 ## s6 — Rejoice with me
 - 배경: bg-03
 - 등장: shepherd rejoice [0.5, 0.75]; lost-sheep carried [0.5, 0.6]; flock rest [0.78, 0.85]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: move shepherd to [0.6, 0.75], pose carry-sheep
   - c2: pose shepherd rejoice
   - c3: fx joyful celebration
 - 문장 (Int1):
   1. "He carried the sheep home on his shoulders." — c1
-  2. "'Rejoice with me; my lost sheep is found!'" — c2, c3
+  2. "'Rejoice with me; my lost sheep is found!'" — c2, c3, k1
   3. "Heaven rejoices when one lost person is found." — c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2, c3 · 3→c2
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1 · 2→c2, c3, k1 · 3→c2
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the little sheep.' · 대상: lost-sheep · 반응: wander react

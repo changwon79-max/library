@@ -30,20 +30,22 @@
 ## s2 — Hannah's promise
 - 배경: bg-02
 - 등장: hannah pray [0.5, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: idle hannah pray
   - c2: fx soft warm light
 - 문장 (Int1):
   1. "'Lord, if you give me a son,' Hannah prayed." — c1
-  2. "'I will give him back to serve you always.'" — c1, c2
+  2. "'I will give him back to serve you always.'" — c1, c2, k1
   3. "Her lips moved, but no sound came out." — c1
-- Starter 연결: 1→c1 · 2→c1, c2
-- Easy 연결: 1→c1 · 2→c1, c2
-- Int2 연결: 1→c1 · 2→c1, c2 · 3→c1
+- Starter 연결: 1→c1, k1 · 2→c1, c2
+- Easy 연결: 1→c1, k1 · 2→c1, c2
+- Int2 연결: 1→c1 · 2→c1, c2, k1 · 3→c1
 
 ## s3 — Eli blesses Hannah
 - 배경: bg-02
 - 등장: eli speak [0.65, 0.75]; hannah idle [0.4, 0.75]
+- 카메라: k1 zoom-out eli 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter eli from right, pose idle
   - c2: pose eli speak
@@ -51,56 +53,59 @@
 - 문장 (Int1):
   1. "Eli the priest saw Hannah praying silently." — c1
   2. "She told him, 'I am pouring out my heart.'" — c3
-  3. "Eli said, 'Go in peace. God will answer you.'" — c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c3 · 3→c2
+  3. "Eli said, 'Go in peace. God will answer you.'" — c2, k1
+- Starter 연결: 1→c1 · 2→c2, k1
+- Easy 연결: 1→c1 · 2→c2, k1
+- Int2 연결: 1→c1 · 2→c3 · 3→c2, k1
 
 ## s4 — Samuel is born
 - 배경: bg-03
 - 등장: hannah smile [0.45, 0.75]; samuel sleep [0.58, 0.68]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: enter samuel from fade, pose sleep
   - c2: pose hannah smile
   - c3: fx gentle happy music
 - 문장 (Int1):
-  1. "God remembered Hannah and answered her heartfelt prayer." — c2, c3
+  1. "God remembered Hannah and answered her heartfelt prayer." — c2, c3, k1
   2. "She gave birth to a baby boy." — c1
   3. "She named him Samuel, because God had heard her." — c2
-- Starter 연결: 1→c2, c3 · 2→c1
-- Easy 연결: 1→c2, c3 · 2→c1
-- Int2 연결: 1→c2, c3 · 2→c1 · 3→c2
+- Starter 연결: 1→c2, c3, k1 · 2→c1
+- Easy 연결: 1→c2, c3, k1 · 2→c1
+- Int2 연결: 1→c2, c3, k1 · 2→c1 · 3→c2
 
 ## s5 — Given back to God
 - 배경: bg-01
 - 등장: hannah idle [0.35, 0.75]; samuel serve [0.55, 0.78]; eli bless [0.75, 0.75]; lamp glow [0.88, 0.55]
+- 카메라: k1 zoom-in hannah 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter hannah from left, pose idle
   - c2: pose samuel serve
   - c3: pose eli bless
   - c4: idle lamp glow
 - 문장 (Int1):
-  1. "When Samuel was old enough, Hannah took him to Shiloh." — c1
+  1. "When Samuel was old enough, Hannah took him to Shiloh." — c1, k1
   2. "She brought him to Eli at God's house." — c2, c4
   3. "'I prayed for this child,' she said thankfully." — c1, c3
-- Starter 연결: 1→c1, c2 · 2→c3
-- Easy 연결: 1→c1, c2 · 2→c3
-- Int2 연결: 1→c1 · 2→c2, c4 · 3→c1, c3
+- Starter 연결: 1→c1, c2, k1 · 2→c3
+- Easy 연결: 1→c1, c2, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2, c4 · 3→c1, c3
 
 ## s6 — A little coat each year
 - 배경: bg-02
 - 등장: hannah smile [0.4, 0.75]; samuel smile [0.6, 0.78]; coat small [0.52, 0.68]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter coat from fade
   - c2: pose samuel smile
   - c3: react hannah smile
 - 문장 (Int1):
   1. "Every year Hannah visited and brought a little coat." — c1
-  2. "Samuel grew taller and served God each day." — c2
+  2. "Samuel grew taller and served God each day." — c2, k1
   3. "God blessed Hannah with more children too." — c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: predict, after s2 — 'Will God answer Hannah?' · 선택지: Yes, God hears prayers / No, God is too busy · 정답: Yes, God hears prayers · 힌트: Hannah prayed with all her heart.

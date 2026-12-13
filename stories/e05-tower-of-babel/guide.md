@@ -18,13 +18,14 @@
 - 연출:
   - c1: enter crowd from left, pose idle
   - c2: fx gentle wind over the plain
+  - c3: react crowd
 - 문장 (Int1):
   1. "Long ago, all people spoke one language." — c1
   2. "They travelled together and settled on a plain." — c1, k1
-  3. "They said, 'This is a good place to live.'" — c2
-- Starter 연결: 1→c1 · 2→c1, k1
-- Easy 연결: 1→c1 · 2→c1, k1
-- Int2 연결: 1→c1 · 2→c1, k1 · 3→c2
+  3. "They said, 'This is a good place to live.'" — c2, c3
+- Starter 연결: 1→c1 · 2→c1, k1, c3
+- Easy 연결: 1→c1 · 2→c1, k1, c3
+- Int2 연결: 1→c1 · 2→c1, k1 · 3→c2, c3
 
 ## s2 — A proud plan
 - 배경: bg-02
@@ -44,19 +45,20 @@
 
 ## s3 — Building higher
 - 배경: bg-03
-- 등장: crowd build [0.35, 0.8]; tower growing [0.6, 0.6]
+- 등장: crowd build [0.35, 0.8]; tower growing [0.6, 0.6]; bricks stacked [0.88, 0.8]
 - 카메라: k1 zoom-out tower 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose crowd build
   - c2: pose tower tall
   - c3: fx bricks clinking
+  - c4: enter bricks from fade
 - 문장 (Int1):
-  1. "They made bricks and baked them hard." — c1, c3
+  1. "They made bricks and baked them hard." — c1, c3, c4
   2. "Higher and higher the tower grew." — c2
   3. "Soon it stood tall above the plain." — c2, k1
 - Starter 연결: 1→c1 · 2→c2, k1
-- Easy 연결: 1→c1, c3 · 2→c2
-- Int2 연결: 1→c1, c3 · 2→c2 · 3→c2, k1
+- Easy 연결: 1→c1, c3, c4 · 2→c2
+- Int2 연결: 1→c1, c3, c4 · 2→c2 · 3→c2, k1
 
 ## s4 — God comes down
 - 배경: bg-03

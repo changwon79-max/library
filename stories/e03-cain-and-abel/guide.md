@@ -80,19 +80,20 @@
 
 ## s5 — God asks Cain
 - 배경: bg-05
-- 등장: cain sad [0.45, 0.75]; light glow [0.65, 0.35]
+- 등장: cain sad [0.45, 0.75]; light glow [0.65, 0.35]; abel idle [0.12, 0.75]
 - 카메라: k1 zoom-in light 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter light from fade
   - c2: emphasise light glow
   - c3: pose cain sad
+  - c4: enter abel from left, pose idle
 - 문장 (Int1):
-  1. "God's light came, and God asked, 'Where is Abel?'" — c1, c2
+  1. "God's light came, and God asked, 'Where is Abel?'" — c1, c2, c4
   2. "Cain said he did not know where Abel was." — c3
   3. "But God knew everything Cain had done." — c2
-- Starter 연결: 1→c1, c2 · 2→c3
-- Easy 연결: 1→c1, c2 · 2→c3
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c2
+- Starter 연결: 1→c1, c2, c4 · 2→c3
+- Easy 연결: 1→c1, c2, c4 · 2→c3
+- Int2 연결: 1→c1, c2, c4 · 2→c3 · 3→c2
 
 ## s6 — God protects Cain
 - 배경: bg-06

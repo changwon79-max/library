@@ -31,6 +31,7 @@
 ## s2 — A sound like strong wind
 - 배경: bg-01
 - 등장: peter idle [0.35, 0.75]; disciple idle [0.6, 0.75]; wind swirl [0.5, 0.35]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter wind from top, pose swirl
   - c2: pose disciple amazed
@@ -38,11 +39,11 @@
   - c4: fx strong wind rushing through the house
 - 문장 (Int1):
   1. "Suddenly, a loud sound came from heaven." — c1, c4
-  2. "It sounded like a very strong wind." — c3
+  2. "It sounded like a very strong wind." — c3, k1
   3. "The sound filled the whole house." — c3, c2
-- Starter 연결: 1→c1, c4 · 2→c3
-- Easy 연결: 1→c1, c4 · 2→c3
-- Int2 연결: 1→c1, c4 · 2→c3 · 3→c2
+- Starter 연결: 1→c1, c4, k1 · 2→c3
+- Easy 연결: 1→c1, c4, k1 · 2→c3
+- Int2 연결: 1→c1, c4 · 2→c3, k1 · 3→c2
 
 ## s3 — Flames rest on each person
 - 배경: bg-01
@@ -64,18 +65,19 @@
 ## s4 — Many languages
 - 배경: bg-02
 - 등장: disciple speak [0.35, 0.75]; peter idle [0.5, 0.75]; crowd amazed [0.75, 0.75]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: enter crowd from left, pose idle
   - c2: pose disciple speak
   - c3: pose crowd amazed
   - c4: fx many voices speaking different languages
 - 문장 (Int1):
-  1. "They began to speak in many different languages." — c2, c4
+  1. "They began to speak in many different languages." — c2, c4, k1
   2. "People from many countries heard them." — c1
   3. "Each person heard words in their own language." — c3
-- Starter 연결: 1→c2 · 2→c3
-- Easy 연결: 1→c2 · 2→c3
-- Int2 연결: 1→c2, c4 · 2→c1 · 3→c3
+- Starter 연결: 1→c2, k1 · 2→c3
+- Easy 연결: 1→c2, k1 · 2→c3
+- Int2 연결: 1→c2, c4, k1 · 2→c1 · 3→c3
 
 ## s5 — Peter speaks to the crowd
 - 배경: bg-02

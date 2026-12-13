@@ -14,19 +14,21 @@
 
 ## s1 — Adam in the garden
 - 배경: bg-01
-- 등장: adam idle [0.4, 0.75]; tree fruit [0.7, 0.75]
+- 등장: adam idle [0.4, 0.75]; tree fruit [0.7, 0.75]; fruit whole [0.12, 0.8]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: enter adam from left, pose idle
   - c2: emphasise tree fruit
   - c3: fx birds singing softly
+  - c4: enter fruit from fade
+  - c5: react adam
 - 문장 (Int1):
   1. "Adam lived in a beautiful garden that God had made." — c1, k1
-  2. "There were trees with fruit and a river of water." — c3, k1
-  3. "God said, 'Do not eat fruit from that one tree.'" — c2
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1, k1 · 2→c2
-- Int2 연결: 1→c1, k1 · 2→c3 · 3→c2
+  2. "There were trees with fruit and a river of water." — c3, k1, c4
+  3. "God said, 'Do not eat fruit from that one tree.'" — c2, c5
+- Starter 연결: 1→c1 · 2→c2, c5
+- Easy 연결: 1→c1, k1 · 2→c2, c4, c5
+- Int2 연결: 1→c1, k1 · 2→c3 · 3→c2, c4, c5
 
 ## s2 — Eve comes
 - 배경: bg-02
@@ -47,24 +49,26 @@
 
 ## s3 — The snake talks
 - 배경: bg-03
-- 등장: eve idle [0.4, 0.75]; snake idle [0.65, 0.8]; tree fruit [0.8, 0.75]
+- 등장: eve idle [0.4, 0.75]; snake idle [0.65, 0.8]; tree fruit [0.8, 0.75]; fruit whole [0.12, 0.8]
 - 카메라: k1 zoom-in snake 1.0x → 1.3x 1500ms
 - 연출:
   - c1: enter snake from right, pose idle
   - c2: pose snake speak
   - c3: emphasise tree fruit
   - c4: pose eve idle
+  - c5: enter fruit from fade
 - 문장 (Int1):
   1. "One day, a snake spoke to Eve by the tree." — c1
   2. "'Did God really say not to eat?' it asked." — c2
-  3. "The fruit looked good, and Eve wanted to be wise." — c3
-- Starter 연결: 1→c1, c2 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "The fruit looked good, and Eve wanted to be wise." — c3, c5
+- Starter 연결: 1→c1, c2 · 2→c2, c3, c5
+- Easy 연결: 1→c1 · 2→c2, c3, c5
+- Int2 연결: 1→c1 · 2→c2, c5 · 3→c3
 
 ## s4 — Eating the fruit
 - 배경: bg-04
 - 등장: eve eat [0.4, 0.75]; adam idle [0.6, 0.75]; fruit whole [0.5, 0.6]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: pose eve eat
   - c2: move eve to [0.5, 0.75], pose idle
@@ -72,12 +76,12 @@
   - c4: pose eve sad
   - c5: emphasise fruit bitten
 - 문장 (Int1):
-  1. "Eve took some fruit and ate it." — c1, c5
+  1. "Eve took some fruit and ate it." — c1, c5, k1
   2. "She gave some to Adam, and he ate too." — c2
   3. "Suddenly they felt ashamed, so they hid from God." — c3, c4
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1, c5 · 2→c2
-- Int2 연결: 1→c1, c5 · 2→c3, c4 · 3→c3, c4
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, c5, k1 · 2→c2
+- Int2 연결: 1→c1, c5, k1 · 2→c3, c4 · 3→c3, c4
 
 ## s5 — God calls them
 - 배경: bg-05

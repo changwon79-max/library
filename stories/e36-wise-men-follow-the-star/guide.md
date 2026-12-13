@@ -31,23 +31,26 @@
 
 ## s2 — The long journey
 - 배경: bg-02
-- 등장: wise-men idle [0.4, 0.75]; camel walk [0.65, 0.75]; gifts carried [0.65, 0.6]
+- 등장: wise-men idle [0.4, 0.75]; camel walk [0.65, 0.75]; gifts carried [0.65, 0.6]; star shine [0.12, 0.8]
 - 카메라: k1 pan right 0.3
 - 연출:
   - c1: enter wise-men from left, pose idle
   - c2: enter camel from left, pose walk
   - c3: fx camel bells and footsteps
+  - c4: enter star from fade
+  - c5: react wise-men
 - 문장 (Int1):
   1. "The wise men packed precious gifts for the king." — c1
   2. "They travelled a long way on their camels." — c2, c3, k1
-  3. "The star went ahead of them." — c1
-- Starter 연결: 1→c1, c2 · 2→c2, c3
-- Easy 연결: 1→c1, c2 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c2, c3, k1 · 3→c1
+  3. "The star went ahead of them." — c1, c4, c5
+- Starter 연결: 1→c1, c2 · 2→c2, c3, c5
+- Easy 연결: 1→c1, c2 · 2→c2, c3, c5
+- Int2 연결: 1→c1 · 2→c2, c3, k1 · 3→c1, c4, c5
 
 ## s3 — Asking in Jerusalem
 - 배경: bg-03
 - 등장: wise-men idle [0.35, 0.75]; king-herod idle [0.65, 0.75]
+- 카메라: k1 zoom-out wise-men 1.3x → 1.0x 2000ms
 - 연출:
   - c1: enter wise-men from left, pose idle
   - c2: pose king-herod idle
@@ -55,10 +58,10 @@
 - 문장 (Int1):
   1. "At last they arrived in Jerusalem." — c1
   2. "'Where is the baby who is born king?' they asked." — c1, c2
-  3. "King Herod was troubled when he heard this." — c3
-- Starter 연결: 1→c1 · 2→c1, c2
-- Easy 연결: 1→c1 · 2→c1, c2
-- Int2 연결: 1→c1 · 2→c1, c2 · 3→c3
+  3. "King Herod was troubled when he heard this." — c3, k1
+- Starter 연결: 1→c1 · 2→c1, c2, k1
+- Easy 연결: 1→c1 · 2→c1, c2, k1
+- Int2 연결: 1→c1 · 2→c1, c2 · 3→c3, k1
 
 ## s4 — The star stops over the house
 - 배경: bg-04
@@ -94,19 +97,20 @@
 
 ## s6 — Home by another road
 - 배경: bg-02
-- 등장: wise-men idle [0.4, 0.75]; camel walk [0.65, 0.75]
+- 등장: wise-men idle [0.4, 0.75]; camel walk [0.65, 0.75]; king-herod idle [0.12, 0.75]
 - 카메라: k1 pan left 0.3
 - 연출:
   - c1: pose wise-men idle
   - c2: move camel to [0.2, 0.75], pose walk
   - c3: fx quiet night journey
+  - c4: enter king-herod from left, pose idle
 - 문장 (Int1):
   1. "That night, God warned them in a dream." — c1
   2. "'Do not go back to Herod,' God said." — c1
   3. "So they went home by another road." — c2, c3, k1
 - Starter 연결: 1→c1 · 2→c2, c3
 - Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3, k1
+- Int2 연결: 1→c1 · 2→c1, c4 · 3→c2, c3, k1
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap the star.' · 대상: star · 반응: shine react

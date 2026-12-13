@@ -20,17 +20,19 @@
   - c1: enter jonah from left, pose run
   - c2: enter boat from right
   - c3: fx seagulls and waves
+  - c4: react jonah
 - 문장 (Int1):
   1. "God said, 'Jonah, go to the city of Nineveh.'" — c1
   2. "But Jonah did not want to go." — c1
-  3. "He ran away and got on a boat." — c2, c3, k1
-- Starter 연결: 1→c1 · 2→c1, c2
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3, k1
+  3. "He ran away and got on a boat." — c2, c3, k1, c4
+- Starter 연결: 1→c1 · 2→c1, c2, c4
+- Easy 연결: 1→c1 · 2→c2, c3, c4
+- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3, k1, c4
 
 ## s2 — The great storm
 - 배경: bg-02
 - 등장: boat rock [0.5, 0.7]; sailors scared [0.4, 0.75]; jonah idle [0.65, 0.75]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: emphasise boat rock
   - c2: pose sailors scared
@@ -38,15 +40,16 @@
   - c4: fx loud wind and crashing waves
 - 문장 (Int1):
   1. "Then a great storm came on the sea." — c1, c4
-  2. "The waves crashed over the boat." — c1
+  2. "The waves crashed over the boat." — c1, k1
   3. "The sailors were frightened and prayed for help." — c2
-- Starter 연결: 1→c1, c4 · 2→c2
-- Easy 연결: 1→c1, c4 · 2→c2
-- Int2 연결: 1→c1, c4 · 2→c1 · 3→c2
+- Starter 연결: 1→c1, c4, k1 · 2→c2
+- Easy 연결: 1→c1, c4, k1 · 2→c2
+- Int2 연결: 1→c1, c4 · 2→c1, k1 · 3→c2
 
 ## s3 — Jonah in the sea
 - 배경: bg-02
 - 등장: jonah idle [0.4, 0.75]; sailors idle [0.65, 0.75]; boat sail [0.8, 0.7]
+- 카메라: k1 zoom-out jonah 1.3x → 1.0x 2000ms
 - 연출:
   - c1: pose jonah idle
   - c2: move jonah to [0.3, 0.85], pose idle
@@ -54,10 +57,10 @@
 - 문장 (Int1):
   1. "Jonah said, 'This storm is my fault.'" — c1
   2. "'Throw me into the sea, and it will stop.'" — c1
-  3. "They did, and the sea became calm." — c2, c3
-- Starter 연결: 1→c1 · 2→c2, c3
-- Easy 연결: 1→c1 · 2→c2, c3
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3
+  3. "They did, and the sea became calm." — c2, c3, k1
+- Starter 연결: 1→c1 · 2→c2, c3, k1
+- Easy 연결: 1→c1 · 2→c2, c3, k1
+- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3, k1
 
 ## s4 — The big fish
 - 배경: bg-03
@@ -78,17 +81,18 @@
 ## s5 — Jonah goes to Nineveh
 - 배경: bg-04
 - 등장: jonah idle [0.35, 0.75]; people idle [0.65, 0.75]; big-fish jump [0.85, 0.6]
+- 카메라: k1 zoom-in jonah 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose big-fish jump
   - c2: enter jonah from left, pose idle
   - c3: pose people pray
 - 문장 (Int1):
-  1. "The fish spat Jonah out onto dry land." — c1
+  1. "The fish spat Jonah out onto dry land." — c1, k1
   2. "God spoke to Jonah again, and this time he obeyed." — c2
   3. "He told Nineveh, 'Turn back to God!'" — c2, c3
-- Starter 연결: 1→c1 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3
+- Starter 연결: 1→c1, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c2, c3
 
 ## s6 — God loves Nineveh
 - 배경: bg-04

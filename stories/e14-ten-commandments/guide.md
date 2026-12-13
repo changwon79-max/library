@@ -30,6 +30,7 @@
 ## s2 — Thunder and cloud
 - 배경: bg-01
 - 등장: mountain smoky [0.5, 0.45]; cloud thick [0.5, 0.25]; crowd listen [0.5, 0.82]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: emphasise mountain smoky
   - c2: enter cloud from top
@@ -37,11 +38,11 @@
   - c4: fx soft thunder rumble
 - 문장 (Int1):
   1. "Thunder rumbled, and lightning flashed over the mountain top." — c1, c4
-  2. "A thick cloud covered the mountain like a blanket." — c2
+  2. "A thick cloud covered the mountain like a blanket." — c2, k1
   3. "God spoke to his people, and everyone listened." — c3
-- Starter 연결: 1→c1, c4 · 2→c3
-- Easy 연결: 1→c1, c2, c4 · 2→c3
-- Int2 연결: 1→c1, c4 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, c4, k1 · 2→c3
+- Easy 연결: 1→c1, c2, c4, k1 · 2→c3
+- Int2 연결: 1→c1, c4 · 2→c2, k1 · 3→c3
 
 ## s3 — Love God most
 - 배경: bg-02
@@ -62,17 +63,18 @@
 ## s4 — Love other people
 - 배경: bg-02
 - 등장: moses listen [0.45, 0.75]; cloud thick [0.65, 0.35]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: idle moses listen
   - c2: emphasise cloud thick
   - c3: react moses listen
 - 문장 (Int1):
-  1. "'Honour your father and mother,' God said." — c2
+  1. "'Honour your father and mother,' God said." — c2, k1
   2. "'Do not kill, steal, or tell lies.'" — c2
   3. "'Be faithful, and do not want others' things.'" — c2, c3
-- Starter 연결: 1→c2 · 2→c2
-- Easy 연결: 1→c2 · 2→c2
-- Int2 연결: 1→c2 · 2→c2 · 3→c2, c3
+- Starter 연결: 1→c2, k1 · 2→c2
+- Easy 연결: 1→c2, k1 · 2→c2
+- Int2 연결: 1→c2, k1 · 2→c2 · 3→c2, c3
 
 ## s5 — The stone tablets
 - 배경: bg-02
@@ -93,17 +95,18 @@
 ## s6 — We will obey
 - 배경: bg-01
 - 등장: crowd cheer [0.55, 0.8]; moses idle [0.35, 0.75]; tablets written [0.42, 0.6]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose crowd cheer
   - c2: idle moses idle
   - c3: emphasise tablets written
 - 문장 (Int1):
   1. "The people promised, 'We will do everything God says.'" — c1
-  2. "They knew God's rules were good for them." — c2
+  2. "They knew God's rules were good for them." — c2, k1
   3. "God's rules teach us to love God and people." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: predict, after s2 — 'What will God give his people?' · 선택지: Good rules to live by / A big treasure chest · 정답: Good rules to live by · 힌트: God wants to teach his people.

@@ -31,64 +31,74 @@
 
 ## s2 — A boy's small lunch
 - 배경: bg-02
-- 등장: jesus idle [0.35, 0.7]; andrew point [0.55, 0.72]; boy idle [0.7, 0.78]; bread little [0.7, 0.62]
+- 등장: jesus idle [0.35, 0.7]; andrew point [0.55, 0.72]; boy idle [0.7, 0.78]; bread little [0.7, 0.62]; fish two [0.12, 0.8]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter andrew from right, pose point
   - c2: enter boy from right, pose idle
   - c3: pose boy give-lunch
+  - c4: enter fish from fade
 - 문장 (Int1):
   1. "Andrew said, 'Here is a boy with five loaves.'" — c1, c2
-  2. "'He also has two fish,' Andrew added quietly." — c2
+  2. "'He also has two fish,' Andrew added quietly." — c2, c4, k1
   3. "The boy gave his lunch to Jesus gladly." — c3
-- Starter 연결: 1→c2 · 2→c2
-- Easy 연결: 1→c1, c2 · 2→c2
-- Int2 연결: 1→c1, c2 · 2→c1 · 3→c3
+- Starter 연결: 1→c2, k1 · 2→c2, c4
+- Easy 연결: 1→c1, c2, k1 · 2→c2, c4
+- Int2 연결: 1→c1, c2, c4 · 2→c1, k1 · 3→c3
 
 ## s3 — Jesus gives thanks
 - 배경: bg-02
-- 등장: jesus hold-bread [0.45, 0.7]; crowd sit [0.75, 0.82]
+- 등장: jesus hold-bread [0.45, 0.7]; crowd sit [0.75, 0.82]; bread little [0.12, 0.8]
 - 카메라: k1 zoom-in jesus 1.0x → 1.3x 1500ms
 - 연출:
   - c1: pose crowd sit
   - c2: pose jesus hold-bread
   - c3: pose jesus break-bread
+  - c4: enter bread from fade
 - 문장 (Int1):
   1. "Jesus told everyone to sit on the grass." — c1
   2. "He took the loaves and gave thanks to God." — c2
-  3. "Then he broke the bread and shared it out." — c3
-- Starter 연결: 1→c2 · 2→c3
-- Easy 연결: 1→c2 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+  3. "Then he broke the bread and shared it out." — c3, c4
+- Starter 연결: 1→c2 · 2→c3, c4
+- Easy 연결: 1→c2 · 2→c3, c4
+- Int2 연결: 1→c1 · 2→c2 · 3→c3, c4
 
 ## s4 — Everyone eats
 - 배경: bg-02
-- 등장: crowd eat [0.55, 0.8]; andrew carry-basket [0.3, 0.72]; bread plenty [0.45, 0.65]
+- 등장: crowd eat [0.55, 0.8]; andrew carry-basket [0.3, 0.72]; bread plenty [0.45, 0.65]; jesus idle [0.88, 0.76]; fish two [0.12, 0.8]; basket empty [0.65, 0.8]
+- 카메라: k1 pan left 0.25 2400ms
 - 연출:
   - c1: move andrew to [0.6, 0.72], pose carry-basket
   - c2: pose crowd eat
   - c3: emphasise bread plenty
+  - c4: enter jesus from right, pose idle
+  - c5: enter fish from fade
+  - c6: enter basket from fade
 - 문장 (Int1):
-  1. "Jesus' friends carried the food to every person." — c1
+  1. "Jesus' friends carried the food to every person." — c1, c4, k1
   2. "More than five thousand people ate that day." — c2
   3. "Everyone ate as much as they wanted." — c2, c3
-- Starter 연결: 1→c2 · 2→c2
-- Easy 연결: 1→c1 · 2→c2
-- Int2 연결: 1→c1 · 2→c2 · 3→c2, c3
+- Starter 연결: 1→c2, c5, k1 · 2→c2
+- Easy 연결: 1→c1, k1 · 2→c2
+- Int2 연결: 1→c1, c5, c6, k1 · 2→c2 · 3→c2, c3
 
 ## s5 — Twelve baskets left
 - 배경: bg-02
-- 등장: andrew carry-basket [0.4, 0.72]; basket full [0.65, 0.8]; jesus idle [0.25, 0.7]
+- 등장: andrew carry-basket [0.4, 0.72]; basket full [0.65, 0.8]; jesus idle [0.25, 0.7]; bread little [0.88, 0.8]; fish two [0.12, 0.8]
+- 카메라: k1 zoom-in andrew 1.0x → 1.3x 1800ms
 - 연출:
   - c1: pose jesus idle
   - c2: move andrew to [0.65, 0.72], pose carry-basket
   - c3: emphasise basket full
+  - c4: enter bread from fade
+  - c5: enter fish from fade
 - 문장 (Int1):
-  1. "When everyone finished, much food was left over." — c3
+  1. "When everyone finished, much food was left over." — c3, k1
   2. "Jesus said, 'Gather the pieces, so nothing is wasted.'" — c1
-  3. "They filled twelve baskets with the leftover bread." — c2, c3
-- Starter 연결: 1→c3 · 2→c3
-- Easy 연결: 1→c3 · 2→c2, c3
-- Int2 연결: 1→c3 · 2→c1 · 3→c2, c3
+  3. "They filled twelve baskets with the leftover bread." — c2, c3, c4
+- Starter 연결: 1→c3, k1 · 2→c3
+- Easy 연결: 1→c3, k1 · 2→c2, c3
+- Int2 연결: 1→c3, k1 · 2→c1 · 3→c2, c3, c4, c5
 
 ## s6 — Amazed and thankful
 - 배경: bg-01

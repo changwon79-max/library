@@ -30,6 +30,7 @@
 ## s2 — Planted and watered
 - 배경: bg-02
 - 등장: man plant [0.45, 0.75]; mustard-seed planted [0.6, 0.85]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: enter man from left, pose plant
   - c2: emphasise mustard-seed planted
@@ -37,11 +38,11 @@
   - c4: pose man watch
 - 문장 (Int1):
   1. "A man took the seed and planted it." — c1
-  2. "He covered it gently with soft soil." — c2
+  2. "He covered it gently with soft soil." — c2, k1
   3. "Then he watered it and waited patiently." — c4
-- Starter 연결: 1→c1 · 2→c4
-- Easy 연결: 1→c1 · 2→c4
-- Int2 연결: 1→c1 · 2→c2 · 3→c4
+- Starter 연결: 1→c1, k1 · 2→c4
+- Easy 연결: 1→c1, k1 · 2→c4
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c4
 
 ## s3 — A sprout appears
 - 배경: bg-02
@@ -78,32 +79,35 @@
 ## s5 — Birds find a home
 - 배경: bg-03
 - 등장: mustard-plant big [0.5, 0.65]; bird rest [0.6, 0.45]
+- 카메라: k1 zoom-in bird 1.0x → 1.3x 1800ms
 - 연출:
   - c1: enter bird from top, pose fly
   - c2: pose bird rest
   - c3: pose bird nest
 - 문장 (Int1):
-  1. "Birds came and rested in its branches." — c1
+  1. "Birds came and rested in its branches." — c1, k1
   2. "They built their nests in the shade." — c2
   3. "The big plant gave them a home." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1, k1 · 2→c2 · 3→c3
 
 ## s6 — Small faith grows
 - 배경: bg-01
-- 등장: jesus smile [0.4, 0.75]; mustard-plant big [0.7, 0.65]
+- 등장: jesus smile [0.4, 0.75]; mustard-plant big [0.7, 0.65]; mustard-seed tiny [0.12, 0.8]
+- 카메라: k1 pan right 0.25 2400ms
 - 연출:
   - c1: pose jesus teach
   - c2: pose jesus smile
   - c3: emphasise mustard-plant big
+  - c4: enter mustard-seed from fade
 - 문장 (Int1):
   1. "'Small beginnings can grow big,' said Jesus." — c1
-  2. "'Trust God, and your faith will grow.'" — c2
+  2. "'Trust God, and your faith will grow.'" — c2, k1
   3. "Like the seed, keep growing every day." — c3
-- Starter 연결: 1→c1 · 2→c3
-- Easy 연결: 1→c1 · 2→c3
-- Int2 연결: 1→c1 · 2→c2 · 3→c3
+- Starter 연결: 1→c1, k1 · 2→c3
+- Easy 연결: 1→c1, k1 · 2→c3
+- Int2 연결: 1→c1 · 2→c2, k1 · 3→c3, c4
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s1 — 'Tap the tiny seed.' · 대상: mustard-seed · 반응: tiny react
