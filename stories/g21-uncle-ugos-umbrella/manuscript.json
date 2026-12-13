@@ -1,0 +1,222 @@
+{
+  "story": {
+    "id": "uncle-ugos-umbrella",
+    "title": "Uncle Ugo's Umbrella",
+    "letter": "u",
+    "refrain": "Under the umbrella!",
+    "moral": "Share what you have with others.",
+    "interactionLevel": 2,
+    "actors": [
+      "uncle-ugo",
+      "friends"
+    ],
+    "targetWords": {
+      "starter": [
+        "uncle",
+        "umbrella",
+        "up",
+        "under"
+      ],
+      "easy": [
+        "uncle",
+        "umbrella",
+        "up",
+        "under",
+        "upset",
+        "umpire"
+      ],
+      "middle1": [
+        "uncle",
+        "umbrella",
+        "up",
+        "under",
+        "upset",
+        "until",
+        "umpire",
+        "upside-down"
+      ],
+      "middle2": [
+        "uncle",
+        "umbrella",
+        "up",
+        "under",
+        "upset",
+        "until",
+        "unhappy",
+        "umpire",
+        "upside-down"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A village path; Uncle Ugo the hornbill holding a huge striped umbrella.",
+        "sentences": {
+          "starter": [
+            "Uncle Ugo has an umbrella."
+          ],
+          "easy": [
+            "Uncle Ugo is a hornbill.",
+            "He has a huge umbrella."
+          ],
+          "middle1": [
+            "Uncle Ugo is an old hornbill with an umbrella.",
+            "He carries it up and down, even under the sun."
+          ],
+          "middle2": [
+            "Uncle Ugo is an old hornbill with an umbrella.",
+            "He carries his umbrella up and down the village, even under a sunny sky."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Other animals laughing at the umbrella on a sunny day; Uncle Ugo smiling.",
+        "sentences": {
+          "starter": [
+            "The animals laugh at it."
+          ],
+          "easy": [
+            "The other animals laugh at Uncle Ugo.",
+            "'Your umbrella is ugly!' they say.",
+            "Uncle Ugo is not upset."
+          ],
+          "middle1": [
+            "The other animals laugh at Uncle Ugo.",
+            "'Why do you need an umbrella? It is sunny!' they say.",
+            "Uncle Ugo is not upset."
+          ],
+          "middle2": [
+            "The other animals laugh at Uncle Ugo and his umbrella.",
+            "'Why do you need an umbrella? The sky is sunny!' they say.",
+            "But Uncle Ugo is not upset, and he just smiles."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Sudden heavy rain; animals running; Uncle Ugo opening his umbrella.",
+        "sentences": {
+          "starter": [
+            "Rain! Up goes the umbrella!",
+            "Under the umbrella!"
+          ],
+          "easy": [
+            "Suddenly, the rain comes down.",
+            "Up goes Uncle Ugo's umbrella!",
+            "Under the umbrella!"
+          ],
+          "middle1": [
+            "Suddenly, dark clouds come up, and the rain pours down.",
+            "Up goes Uncle Ugo's umbrella!",
+            "Under the umbrella!"
+          ],
+          "middle2": [
+            "Suddenly, dark clouds roll up, and heavy rain pours down on the village.",
+            "Up goes Uncle Ugo's umbrella, as wide as a roof!",
+            "Under the umbrella!"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Many wet animals crowding under the big umbrella; Uncle Ugo calling them.",
+        "sentences": {
+          "starter": [
+            "'Come under!' says Uncle Ugo.",
+            "Under the umbrella!"
+          ],
+          "easy": [
+            "'Come under, everyone!' calls Uncle Ugo.",
+            "The wet animals hurry under.",
+            "Under the umbrella!"
+          ],
+          "middle1": [
+            "'Come under, everyone!' calls Uncle Ugo.",
+            "The unhappy, wet animals hurry under it.",
+            "Under the umbrella!"
+          ],
+          "middle2": [
+            "'Come under, everyone! There is room for us all!' calls Uncle Ugo.",
+            "One by one, the unhappy, wet animals hurry under the umbrella.",
+            "Under the umbrella!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The rain stopping; animals thanking Uncle Ugo, everyone dry.",
+        "sentences": {
+          "starter": [
+            "Under the umbrella!",
+            "Thank you, Uncle Ugo!"
+          ],
+          "easy": [
+            "They all stay dry until the rain stops.",
+            "'Thank you, Uncle Ugo!' they say.",
+            "Under the umbrella!"
+          ],
+          "middle1": [
+            "They all stay snug and dry until the rain stops.",
+            "'Thank you, Uncle Ugo! We are sorry we laughed,' they say.",
+            "Under the umbrella!"
+          ],
+          "middle2": [
+            "Under the umbrella, they all stay snug until the rain stops.",
+            "'Thank you, Uncle Ugo! We are sorry that we laughed at your umbrella,' they say.",
+            "'An umbrella is best when we share it,' says Uncle Ugo.",
+            "Under the umbrella!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy village scene full of u-things: umbrellas, an umpire, an upside-down cup.",
+        "sentences": {
+          "starter": [
+            "Look! Umbrellas and an umpire."
+          ],
+          "easy": [
+            "Can you find umbrellas, an umpire and an upside-down cup?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with u.",
+            "There are umbrellas, an umpire and an upside-down cup."
+          ],
+          "middle2": [
+            "Look around the village and find things that begin with u.",
+            "Can you see umbrellas, an umpire, an upside-down cup and an uncle?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Uncle Ugo and friends dancing under the umbrella.",
+        "sentences": {
+          "starter": [
+            "U is for Uncle Ugo and umbrella.",
+            "Clap for U and u!"
+          ],
+          "easy": [
+            "U is for Uncle Ugo, U is for umbrella.",
+            "U is for up and under.",
+            "Clap for U and u!"
+          ],
+          "middle1": [
+            "U is for Uncle Ugo and his umbrella.",
+            "U is for up and under.",
+            "U is for upset and until.",
+            "Clap for U and u!"
+          ],
+          "middle2": [
+            "U is for Uncle Ugo and his umbrella.",
+            "U is for up and under.",
+            "U is for upset, until and unhappy.",
+            "U is for umpire and upside-down.",
+            "Clap for U and u!"
+          ]
+        }
+      }
+    ]
+  }
+}

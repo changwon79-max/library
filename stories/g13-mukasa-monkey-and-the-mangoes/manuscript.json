@@ -1,0 +1,225 @@
+{
+  "story": {
+    "id": "mukasa-monkey-and-the-mangoes",
+    "title": "Mukasa Monkey and the Mangoes",
+    "letter": "m",
+    "refrain": "Mukasa counts his mangoes.",
+    "moral": "Check your things carefully.",
+    "interactionLevel": 2,
+    "actors": [
+      "mukasa",
+      "mama-monkey",
+      "mouse"
+    ],
+    "targetWords": {
+      "starter": [
+        "monkey",
+        "mango",
+        "market",
+        "mouse"
+      ],
+      "easy": [
+        "monkey",
+        "mango",
+        "market",
+        "mouse",
+        "mat",
+        "mug"
+      ],
+      "middle1": [
+        "monkey",
+        "mango",
+        "market",
+        "mouse",
+        "Mama",
+        "mend",
+        "mat",
+        "mug"
+      ],
+      "middle2": [
+        "monkey",
+        "mango",
+        "market",
+        "mouse",
+        "Mama",
+        "mend",
+        "morning",
+        "mat",
+        "mug",
+        "map"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A big mango tree; Mukasa the monkey picking mangoes into a bag.",
+        "sentences": {
+          "starter": [
+            "Mukasa Monkey picks mangoes."
+          ],
+          "easy": [
+            "Mukasa Monkey lives in a mango tree.",
+            "One morning, he picks five mangoes."
+          ],
+          "middle1": [
+            "Mukasa Monkey lives in a mango tree.",
+            "One morning, he picks five big mangoes for the market."
+          ],
+          "middle2": [
+            "Mukasa Monkey lives at the top of a tall mango tree.",
+            "One morning, he picks five of the biggest, most delicious mangoes and puts them in a bag for the market."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A path to the market; Mukasa with the bag on his back, a small hole in the bottom.",
+        "sentences": {
+          "starter": [
+            "He goes to the market.",
+            "Mukasa counts his mangoes."
+          ],
+          "easy": [
+            "Mukasa walks to the market.",
+            "Mukasa counts his mangoes.",
+            "Five mangoes!"
+          ],
+          "middle1": [
+            "Mukasa walks along the path to the market.",
+            "Mukasa counts his mangoes.",
+            "'Five mangoes!' he says."
+          ],
+          "middle2": [
+            "Mukasa marches merrily along the muddy path to the market.",
+            "Mukasa counts his mangoes.",
+            "'One, two, three, four, five. Five marvellous mangoes!' he says."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The path; a mango dropping through the hole, a mouse munching it.",
+        "sentences": {
+          "starter": [
+            "A mouse munches a mango.",
+            "Mukasa counts his mangoes."
+          ],
+          "easy": [
+            "A mango drops out, and a mouse munches it.",
+            "Mukasa counts his mangoes.",
+            "Four mangoes!"
+          ],
+          "middle1": [
+            "A mango drops out of the bag.",
+            "A mouse munches it up.",
+            "Mukasa counts his mangoes."
+          ],
+          "middle2": [
+            "Without a sound, one mango drops out of the bag.",
+            "A mouse finds it and munches it up.",
+            "Mukasa counts his mangoes.",
+            "'Four mangoes? That is a mystery,' he mumbles."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The market; Mukasa holding up the bag with only one mango left.",
+        "sentences": {
+          "starter": [
+            "Only one mango is left!",
+            "There is a hole in the bag!"
+          ],
+          "easy": [
+            "More mangoes drop out on the way.",
+            "At the market, only one mango is left!"
+          ],
+          "middle1": [
+            "More mangoes drop out as Mukasa walks.",
+            "At the market, there is only one mango left!",
+            "Then he sees a hole in his bag."
+          ],
+          "middle2": [
+            "As Mukasa walks, more mangoes drop out one by one.",
+            "When he gets to the market, there is only one mango left!",
+            "Then Mukasa finds a big hole in the bottom of his bag."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Home; Mama Monkey mending the bag; next day Mukasa with five mangoes at the market.",
+        "sentences": {
+          "starter": [
+            "Mama mends the bag.",
+            "Mukasa counts his mangoes."
+          ],
+          "easy": [
+            "Mama Monkey mends the bag.",
+            "The next day, Mukasa checks it first.",
+            "Mukasa counts his mangoes."
+          ],
+          "middle1": [
+            "At home, Mama Monkey mends the bag.",
+            "The next morning, Mukasa checks it carefully.",
+            "Mukasa counts his mangoes."
+          ],
+          "middle2": [
+            "At home, Mama Monkey mends the bag with a needle and thread.",
+            "The next morning, Mukasa checks it carefully before he leaves.",
+            "Mukasa counts his mangoes.",
+            "Five mangoes make it all the way to the market!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy market full of m-things: mat, mug, map, milk, moon.",
+        "sentences": {
+          "starter": [
+            "Look! A mat, a mug and milk."
+          ],
+          "easy": [
+            "Can you find a mat, a mug, a map and milk?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with m.",
+            "There is a mat, a mug, a map and some milk."
+          ],
+          "middle2": [
+            "Look around the market and find things that begin with m.",
+            "Can you see a mat, a mug, a map, some milk and the moon?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Mukasa and Mama Monkey dancing with mangoes.",
+        "sentences": {
+          "starter": [
+            "M is for Mukasa, M is for mango.",
+            "Clap for M and m!"
+          ],
+          "easy": [
+            "M is for Mukasa, M is for monkey.",
+            "M is for mango and market.",
+            "Clap for M and m!"
+          ],
+          "middle1": [
+            "M is for Mukasa, the monkey.",
+            "M is for mango and market.",
+            "M is for mouse and Mama.",
+            "Clap for M and m!"
+          ],
+          "middle2": [
+            "M is for Mukasa, the monkey.",
+            "M is for mango, market and morning.",
+            "M is for mouse, Mama and mend.",
+            "M is for mat, mug and map.",
+            "Clap for M and m!"
+          ]
+        }
+      }
+    ]
+  }
+}

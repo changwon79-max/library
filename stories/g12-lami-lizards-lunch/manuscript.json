@@ -1,0 +1,221 @@
+{
+  "story": {
+    "id": "lami-lizards-lunch",
+    "title": "Lami Lizard's Lunch",
+    "letter": "l",
+    "refrain": "Lunch, lunch, lovely lunch!",
+    "moral": "Be kind and share with a friend in need.",
+    "interactionLevel": 2,
+    "actors": [
+      "lami",
+      "lila-leopard"
+    ],
+    "targetWords": {
+      "starter": [
+        "lizard",
+        "lunch",
+        "lost",
+        "leaf"
+      ],
+      "easy": [
+        "lizard",
+        "lunch",
+        "lemon",
+        "lost",
+        "leaf",
+        "lamp"
+      ],
+      "middle1": [
+        "lizard",
+        "lunch",
+        "lemon",
+        "lost",
+        "leopard",
+        "leaf",
+        "lamp",
+        "ladder"
+      ],
+      "middle2": [
+        "lizard",
+        "lunch",
+        "lemon",
+        "lost",
+        "leopard",
+        "laugh",
+        "leaf",
+        "lamp",
+        "ladder",
+        "lorry"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A school classroom; Lami the little lizard with a lunch box.",
+        "sentences": {
+          "starter": [
+            "Lami Lizard has a lunch box."
+          ],
+          "easy": [
+            "Lami is a little lizard.",
+            "She has a lovely lunch in her lunch box."
+          ],
+          "middle1": [
+            "Lami is a little green lizard at Leaf Lane School.",
+            "Every day, she brings a lovely lunch in her lunch box."
+          ],
+          "middle2": [
+            "Lami is a little green lizard who goes to Leaf Lane School.",
+            "Every day, she brings a lovely lunch of lemons, lettuce and lentils in her lunch box."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The school yard at lunchtime; children with lunch boxes under a big tree.",
+        "sentences": {
+          "starter": [
+            "It is lunchtime.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "easy": [
+            "At last, it is lunchtime.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "middle1": [
+            "At last, the bell rings for lunch.",
+            "Lunch, lunch, lovely lunch!",
+            "Lami opens her lunch box."
+          ],
+          "middle2": [
+            "At last, the bell rings loudly for lunch.",
+            "Lunch, lunch, lovely lunch!",
+            "Lami sits on a log and opens her lunch box."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Lila the leopard looking in an empty bag, sad.",
+        "sentences": {
+          "starter": [
+            "Lila Leopard is sad.",
+            "Her lunch is lost."
+          ],
+          "easy": [
+            "Then Lami sees her friend Lila Leopard.",
+            "Lila is sad, because her lunch is lost."
+          ],
+          "middle1": [
+            "Then Lami sees her friend Lila Leopard.",
+            "Lila looks in her bag, but her lunch is lost.",
+            "Her tummy rumbles loudly."
+          ],
+          "middle2": [
+            "Then Lami notices her friend Lila Leopard sitting alone.",
+            "Lila looks in her bag again and again, but her lunch is lost.",
+            "Her tummy rumbles loudly, and her lip begins to wobble."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Lami holding out half of her lunch to Lila.",
+        "sentences": {
+          "starter": [
+            "Lami gives Lila half.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "easy": [
+            "Lami looks at her lunch.",
+            "She gives half to Lila.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "middle1": [
+            "Lami looks at her lovely lunch.",
+            "Then she gives half of it to Lila.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "middle2": [
+            "Lami looks at her lovely lunch, and then she looks at Lila.",
+            "'Let us share. You can have half,' she says.",
+            "Lunch, lunch, lovely lunch!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Lami and Lila laughing and eating together on the log.",
+        "sentences": {
+          "starter": [
+            "Lami and Lila laugh.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "easy": [
+            "Lami and Lila eat and laugh together.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "middle1": [
+            "Lami and Lila eat together and laugh a lot.",
+            "Lila gives Lami a lemon sweet.",
+            "Lunch, lunch, lovely lunch!"
+          ],
+          "middle2": [
+            "Lami and Lila eat together on the log and laugh a lot.",
+            "Later, Lila gives Lami a lemon sweet to say thank you.",
+            "Lunch is lovelier when you share it with a friend.",
+            "Lunch, lunch, lovely lunch!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy school yard full of l-things: leaf, lamp, ladder, lorry, log.",
+        "sentences": {
+          "starter": [
+            "Look! A leaf, a lamp and a log."
+          ],
+          "easy": [
+            "Can you find a leaf, a lamp, a log and a ladder?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with l.",
+            "There is a leaf, a lamp, a log and a ladder."
+          ],
+          "middle2": [
+            "Look around the school yard and find things that begin with l.",
+            "Can you see a leaf, a lamp, a log, a ladder and a lorry?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Lami and Lila dancing in the school yard.",
+        "sentences": {
+          "starter": [
+            "L is for Lami, L is for lunch.",
+            "Clap for L and l!"
+          ],
+          "easy": [
+            "L is for Lami, L is for lizard.",
+            "L is for lunch and lemon.",
+            "Clap for L and l!"
+          ],
+          "middle1": [
+            "L is for Lami, the little lizard.",
+            "L is for lunch and lemon.",
+            "L is for Lila the leopard.",
+            "Clap for L and l!"
+          ],
+          "middle2": [
+            "L is for Lami, the little lizard.",
+            "L is for lunch, lemon and lost.",
+            "L is for Lila the leopard.",
+            "L is for leaf, lamp and ladder.",
+            "Clap for L and l!"
+          ]
+        }
+      }
+    ]
+  }
+}

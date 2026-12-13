@@ -1,0 +1,33 @@
+# G24 — Max Fox and the Six Boxes
+
+*G 시리즈 알파벳 이야기 · 목록 G_SERIES_LIST.md G24 · 글자 Xx · 후렴: "Six boxes for Max Fox!" · 교훈: Take good care of other people's things.*
+
+## 단계별 진행
+
+- [x] 1단계 원고 — Claude (manuscript.json 완성, 수준별 단어 수·문장 길이·후렴·글자 밀도 검증 통과, 2026-12-13)
+- [ ] 2단계 연출 가이드 — MU (guide.md)
+- [ ] 테마 + 이미지 — 디자인담당자
+- [ ] 코드 구현 — 코드담당자 (code/data.json)
+- [ ] 오디오 — 문장별 MP3
+- [ ] Won 승인 → 배포
+
+## 장면 (7장면, 모든 수준 공통)
+
+- s1: A post office; Max the fox with a cart and six boxes.
+- s2: Six boxes stacked on Max's cart.
+- s3: A box that rattles; Max wanting to peek, then putting it back.
+- s4: Max giving boxes to Ox, to a taxi driver, and to others; one box left.
+- s5: Max opening the last box, which is for him: a new toy fox; friends clapping.
+- s6: A busy village scene full of x-things: box, ox, taxi, axe, fox.
+- s7: Max and his friends cheering around the boxes.
+
+## 산출물 (이 폴더 안에)
+
+| 파일 | 담당 | 상태 |
+| --- | --- | --- |
+| `manuscript.json` | Claude | 완성 (검증 통과) |
+| `teacher.md` | Claude | 완성 |
+| `guide.md` | MU | 대기 |
+| `design/design.md` (+ 이미지) | 디자인담당자 | 대기 |
+| `code/` | 코드담당자 | 대기 |
+| `audio/` | 오디오담당자 | 대기 |

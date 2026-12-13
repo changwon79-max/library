@@ -1,0 +1,221 @@
+{
+  "story": {
+    "id": "yiga-and-the-yellow-yo-yo",
+    "title": "Yiga and the Yellow Yo-yo",
+    "letter": "y",
+    "refrain": "Yes, Yiga, yes!",
+    "moral": "Practise every day, and you will get better.",
+    "interactionLevel": 2,
+    "actors": [
+      "yiga",
+      "friends"
+    ],
+    "targetWords": {
+      "starter": [
+        "yellow",
+        "yo-yo",
+        "yes",
+        "yard"
+      ],
+      "easy": [
+        "yellow",
+        "yo-yo",
+        "yes",
+        "yard",
+        "young",
+        "yam"
+      ],
+      "middle1": [
+        "yellow",
+        "yo-yo",
+        "yes",
+        "yard",
+        "young",
+        "yesterday",
+        "yam",
+        "yoghurt"
+      ],
+      "middle2": [
+        "yellow",
+        "yo-yo",
+        "yes",
+        "yard",
+        "young",
+        "yesterday",
+        "yell",
+        "yam",
+        "yoghurt",
+        "yarn"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A yard behind a house; Yiga the young chimpanzee holding a yellow yo-yo.",
+        "sentences": {
+          "starter": [
+            "Yiga has a yellow yo-yo."
+          ],
+          "easy": [
+            "Yiga is a young chimpanzee.",
+            "She has a new yellow yo-yo."
+          ],
+          "middle1": [
+            "Yiga is a young chimpanzee.",
+            "Yesterday, she got a new yellow yo-yo."
+          ],
+          "middle2": [
+            "Yiga is a young chimpanzee who lives near the forest.",
+            "Yesterday, her uncle gave her a bright yellow yo-yo for her birthday."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Yiga in the yard; the yo-yo dropping to the ground.",
+        "sentences": {
+          "starter": [
+            "Yiga tries it in the yard.",
+            "It will not come up."
+          ],
+          "easy": [
+            "Yiga tries the yo-yo in the yard.",
+            "It goes down, but it will not come up."
+          ],
+          "middle1": [
+            "Yiga tries the yo-yo in the yard.",
+            "It goes down, but it does not come back up.",
+            "'Oh no!' she yells."
+          ],
+          "middle2": [
+            "Yiga takes her yo-yo into the yard and tries it.",
+            "It goes down, but it does not come back up.",
+            "'Why will you not work?' she yells."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Yiga practising day after day; the sun, then the moon, then the sun again.",
+        "sentences": {
+          "starter": [
+            "Yiga tries every day.",
+            "Yes, Yiga, yes!"
+          ],
+          "easy": [
+            "Yiga does not give up.",
+            "She tries again every day.",
+            "Yes, Yiga, yes!"
+          ],
+          "middle1": [
+            "Yiga does not give up.",
+            "Every day, she practises in the yard.",
+            "Yes, Yiga, yes!"
+          ],
+          "middle2": [
+            "Yiga does not give up, even when her arm is tired.",
+            "Every day, she practises in the yard from morning until evening.",
+            "Yes, Yiga, yes!"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The yo-yo coming up a little; Yiga smiling.",
+        "sentences": {
+          "starter": [
+            "The yo-yo comes up a little.",
+            "Yes, Yiga, yes!"
+          ],
+          "easy": [
+            "One day, the yo-yo comes up a little.",
+            "Yes, Yiga, yes!"
+          ],
+          "middle1": [
+            "One day, the yo-yo comes up a little way.",
+            "Yiga keeps going.",
+            "Yes, Yiga, yes!"
+          ],
+          "middle2": [
+            "One day, the yellow yo-yo comes up a little way.",
+            "Yiga smiles and keeps going.",
+            "Yes, Yiga, yes!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The yo-yo going up and down perfectly; friends cheering in the yard.",
+        "sentences": {
+          "starter": [
+            "Up and down it goes!",
+            "Yes, Yiga, yes!"
+          ],
+          "easy": [
+            "Then the yo-yo goes up and down, up and down!",
+            "Her friends yell, 'Yes!'",
+            "Yes, Yiga, yes!"
+          ],
+          "middle1": [
+            "At last, the yo-yo goes up and down, again and again!",
+            "Her friends cheer and yell, 'Yes!'",
+            "Yes, Yiga, yes!"
+          ],
+          "middle2": [
+            "At last, the yellow yo-yo zips up and down, again and again!",
+            "Her friends run into the yard and yell, 'Yes! You did it!'",
+            "Yes, Yiga, yes!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy yard scene full of y-things: yam, yoghurt, yarn, yacht, yellow flowers.",
+        "sentences": {
+          "starter": [
+            "Look! A yam, yoghurt and yarn."
+          ],
+          "easy": [
+            "Can you find a yam, some yoghurt and yellow yarn?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with y.",
+            "There is a yam, some yoghurt and yellow yarn."
+          ],
+          "middle2": [
+            "Look around the yard and find things that begin with y.",
+            "Can you see a yam, some yoghurt, yellow yarn and a toy yacht?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Yiga and her friends dancing with yo-yos.",
+        "sentences": {
+          "starter": [
+            "Y is for Yiga, Y is for yo-yo.",
+            "Clap for Y and y!"
+          ],
+          "easy": [
+            "Y is for Yiga, Y is for yellow.",
+            "Y is for yo-yo and yes.",
+            "Clap for Y and y!"
+          ],
+          "middle1": [
+            "Y is for Yiga, young and keen.",
+            "Y is for yellow, yo-yo and yes.",
+            "Y is for yard and yesterday.",
+            "Clap for Y and y!"
+          ],
+          "middle2": [
+            "Y is for Yiga, young and keen.",
+            "Y is for yellow, yo-yo and yes.",
+            "Y is for yard, yell and yesterday.",
+            "Y is for yam, yoghurt and yarn.",
+            "Clap for Y and y!"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "faith-fish-finds-a-friend",
+    "title": "Faith Fish Finds a Friend",
+    "letter": "f",
+    "refrain": "Faith Fish swims fast.",
+    "moral": "Be the first to say hello.",
+    "interactionLevel": 2,
+    "actors": [
+      "faith",
+      "frog",
+      "fireflies"
+    ],
+    "targetWords": {
+      "starter": [
+        "fish",
+        "frog",
+        "friend",
+        "flower"
+      ],
+      "easy": [
+        "fish",
+        "frog",
+        "friend",
+        "fast",
+        "flower",
+        "fan"
+      ],
+      "middle1": [
+        "fish",
+        "frog",
+        "friend",
+        "fast",
+        "fun",
+        "flower",
+        "fan",
+        "feather"
+      ],
+      "middle2": [
+        "fish",
+        "frog",
+        "friend",
+        "fast",
+        "fun",
+        "fireflies",
+        "flower",
+        "fan",
+        "feather",
+        "football"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A quiet lake with reeds; a little orange fish alone in the water.",
+        "sentences": {
+          "starter": [
+            "Faith is a fish."
+          ],
+          "easy": [
+            "Faith is a little orange fish.",
+            "She lives in a lake, but she has no friends."
+          ],
+          "middle1": [
+            "Faith is a little orange fish with fine, flat fins.",
+            "She lives in a lake, but she has no friends."
+          ],
+          "middle2": [
+            "Faith is a little orange fish with fine, flat fins and a friendly face.",
+            "She lives in a big lake, but she feels lonely because she has no friends."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The lake; a green frog sitting on a floating log.",
+        "sentences": {
+          "starter": [
+            "Faith sees Frog.",
+            "Frog is on a log."
+          ],
+          "easy": [
+            "One day, Faith sees Frog on a floating log.",
+            "She is too shy to say hello."
+          ],
+          "middle1": [
+            "One day, Faith sees Frog sitting on a floating log.",
+            "'I want a friend,' Faith thinks, but she feels shy."
+          ],
+          "middle2": [
+            "One fine morning, Faith sees Frog sitting on a floating log.",
+            "'I would like a friend,' she thinks, but her fins feel funny and shy.",
+            "Then she takes a deep breath."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Faith swimming quickly through the water towards the log.",
+        "sentences": {
+          "starter": [
+            "'Hello, friend!' says Faith.",
+            "Faith Fish swims fast."
+          ],
+          "easy": [
+            "Faith takes a deep breath.",
+            "Faith Fish swims fast.",
+            "'Hello, Frog!' she says."
+          ],
+          "middle1": [
+            "Faith Fish swims fast.",
+            "'Hello, Frog! Can I be your friend?' she asks.",
+            "Frog smiles a big, wide smile."
+          ],
+          "middle2": [
+            "Faith Fish swims fast.",
+            "'Hello, Frog! My name is Faith. Can I be your friend?' she asks.",
+            "Frog smiles a big, wide smile and says, 'Yes, of course!'"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Faith and Frog playing; Frog jumping, Faith flipping out of the water.",
+        "sentences": {
+          "starter": [
+            "Frog jumps, and Faith flips.",
+            "Faith Fish swims fast."
+          ],
+          "easy": [
+            "Frog jumps, and Faith flips.",
+            "Faith Fish swims fast.",
+            "It is fun!"
+          ],
+          "middle1": [
+            "Frog jumps high, and Faith flips in the air.",
+            "Faith Fish swims fast.",
+            "Having a friend is fun!"
+          ],
+          "middle2": [
+            "Frog jumps from log to log, and Faith flips her tail in the air.",
+            "Faith Fish swims fast.",
+            "They play all afternoon, and Faith finds that having a friend is fun."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Night on the lake; fireflies glowing over Faith and Frog.",
+        "sentences": {
+          "starter": [
+            "Fireflies come.",
+            "Faith Fish swims fast."
+          ],
+          "easy": [
+            "At night, the fireflies come to play too.",
+            "Faith Fish swims fast.",
+            "Now Faith has lots of friends."
+          ],
+          "middle1": [
+            "At night, the fireflies come and light up the lake.",
+            "Faith Fish swims fast.",
+            "Now Faith has a family of friends."
+          ],
+          "middle2": [
+            "At night, fireflies fly over the lake and fill it with tiny lights.",
+            "Frog introduces Faith to every firefly.",
+            "Faith Fish swims fast.",
+            "Now Faith has a family of friends, all because she said hello first."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy lake-side scene full of f-things: flower, fan, feather, flag, football, fork.",
+        "sentences": {
+          "starter": [
+            "Look! A flower, a fan and a flag."
+          ],
+          "easy": [
+            "Can you find a flower, a fan, a flag and a feather?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with f.",
+            "There is a flower, a fan, a flag and a feather."
+          ],
+          "middle2": [
+            "Look around the lake and find things that begin with f.",
+            "Can you see a flower, a fan, a flag, a feather and a football?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Faith, Frog and the fireflies cheering at the lake.",
+        "sentences": {
+          "starter": [
+            "F is for Faith, F is for fish.",
+            "Clap for F and f!"
+          ],
+          "easy": [
+            "F is for Faith, F is for fish.",
+            "F is for frog and friend.",
+            "Clap for F and f!"
+          ],
+          "middle1": [
+            "F is for Faith, fast and fine.",
+            "F is for fish, frog and friend.",
+            "F is for fun and fireflies.",
+            "Clap for F and f!"
+          ],
+          "middle2": [
+            "F is for Faith, fast and fine.",
+            "F is for fish, frog and friend.",
+            "F is for fun and fireflies.",
+            "F is for flower, fan and feather.",
+            "Clap for F and f!"
+          ]
+        }
+      }
+    ]
+  }
+}

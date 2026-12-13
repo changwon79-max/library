@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "gita-goat-and-the-groundnuts",
+    "title": "Gita Goat and the Groundnuts",
+    "letter": "g",
+    "refrain": "Gita Goat gobbles!",
+    "moral": "When you do something wrong, say sorry and make it right.",
+    "interactionLevel": 2,
+    "actors": [
+      "gita",
+      "granny-gazelle"
+    ],
+    "targetWords": {
+      "starter": [
+        "goat",
+        "groundnut",
+        "garden",
+        "gift"
+      ],
+      "easy": [
+        "goat",
+        "groundnut",
+        "garden",
+        "gift",
+        "gate",
+        "guitar"
+      ],
+      "middle1": [
+        "goat",
+        "groundnut",
+        "garden",
+        "gift",
+        "good",
+        "gate",
+        "guitar",
+        "gorilla"
+      ],
+      "middle2": [
+        "goat",
+        "groundnut",
+        "garden",
+        "gift",
+        "good",
+        "grass",
+        "gate",
+        "guitar",
+        "gorilla",
+        "goose"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A green hill with a gate; Gita the goat grazing.",
+        "sentences": {
+          "starter": [
+            "Gita is a goat."
+          ],
+          "easy": [
+            "Gita is a grey goat.",
+            "She is always hungry."
+          ],
+          "middle1": [
+            "Gita is a grey goat who lives on a green hill.",
+            "She is always hungry for something good."
+          ],
+          "middle2": [
+            "Gita is a grey goat with golden eyes who lives on a green hill.",
+            "She is always hungry, and she is always looking for something good to eat."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Granny Gazelle's garden of groundnut plants; the gate is open.",
+        "sentences": {
+          "starter": [
+            "Gita sees a garden.",
+            "Gita Goat gobbles!"
+          ],
+          "easy": [
+            "Gita goes through a gate into a garden.",
+            "It is full of groundnuts!",
+            "Gita Goat gobbles!"
+          ],
+          "middle1": [
+            "Gita goes through a gate into Granny Gazelle's garden.",
+            "It is full of good groundnuts!",
+            "Gita Goat gobbles!"
+          ],
+          "middle2": [
+            "One day, Gita goes through a gate into Granny Gazelle's garden.",
+            "The garden is full of groundnut plants, green and growing.",
+            "Gita Goat gobbles!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The garden with groundnut plants gone; Gita with a fat tummy.",
+        "sentences": {
+          "starter": [
+            "The garden is gone!",
+            "Gita Goat gobbles!"
+          ],
+          "easy": [
+            "Gita Goat gobbles!",
+            "Soon the garden is gone."
+          ],
+          "middle1": [
+            "Gita Goat gobbles!",
+            "She eats and eats until the groundnuts are gone.",
+            "Not one plant is left."
+          ],
+          "middle2": [
+            "Gita Goat gobbles!",
+            "She gulps and gobbles until every groundnut plant is gone.",
+            "Only bare ground is left where the garden grew."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Granny Gazelle crying in the empty garden; Gita looking guilty.",
+        "sentences": {
+          "starter": [
+            "Gita says sorry to Granny.",
+            "Gita helps in the garden."
+          ],
+          "easy": [
+            "Granny Gazelle comes and sees her garden.",
+            "She is very sad.",
+            "'I am sorry, Granny,' says Gita."
+          ],
+          "middle1": [
+            "Granny Gazelle comes to her garden and starts to cry.",
+            "Gita feels guilty.",
+            "'I am so sorry, Granny Gazelle,' she says."
+          ],
+          "middle2": [
+            "Granny Gazelle comes to her garden and begins to cry.",
+            "Gita feels guilty, and her tummy no longer feels so good.",
+            "'Granny Gazelle, I am so sorry. I will help you grow a new garden,' she says."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Gita digging and planting; later, a growing garden and Granny giving Gita a gift.",
+        "sentences": {
+          "starter": [
+            "Granny gives Gita groundnuts.",
+            "Gita Goat gobbles!"
+          ],
+          "easy": [
+            "Gita helps Granny dig and plant.",
+            "Granny gives Gita a gift of groundnuts!",
+            "Gita Goat gobbles!"
+          ],
+          "middle1": [
+            "Gita helps Granny dig, plant and water every day.",
+            "Soon the garden grows green again, and Granny gives Gita a gift of groundnuts.",
+            "Gita Goat gobbles!"
+          ],
+          "middle2": [
+            "Every day, Gita helps Granny dig, plant and carry water to the garden.",
+            "Soon the garden grows green and good again.",
+            "Granny gives Gita a gift of groundnuts, and this time she may eat them.",
+            "Gita Goat gobbles!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy hill scene full of g-things: gate, guitar, gorilla, goose, gift.",
+        "sentences": {
+          "starter": [
+            "Look! A gate, a goose and a gift."
+          ],
+          "easy": [
+            "Can you find a gate, a goose, a gift and a guitar?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with g.",
+            "There is a gate, a goose, a guitar and a gorilla."
+          ],
+          "middle2": [
+            "Look around the hill and find things that begin with g.",
+            "Can you see a gate, a goose, a gift, a guitar and a gorilla?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Gita and Granny Gazelle dancing in the green garden.",
+        "sentences": {
+          "starter": [
+            "G is for Gita, G is for goat.",
+            "Clap for G and g!"
+          ],
+          "easy": [
+            "G is for Gita, G is for goat.",
+            "G is for garden and groundnuts.",
+            "Clap for G and g!"
+          ],
+          "middle1": [
+            "G is for Gita, the grey goat.",
+            "G is for garden and groundnuts.",
+            "G is for gift and good.",
+            "Clap for G and g!"
+          ],
+          "middle2": [
+            "G is for Gita, the grey goat.",
+            "G is for garden, grass and groundnuts.",
+            "G is for gift and good.",
+            "G is for gate, guitar and goose.",
+            "Clap for G and g!"
+          ]
+        }
+      }
+    ]
+  }
+}

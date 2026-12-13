@@ -1,0 +1,219 @@
+{
+  "story": {
+    "id": "zawadi-zebra-zigzags-home",
+    "title": "Zawadi Zebra Zigzags Home",
+    "letter": "z",
+    "refrain": "Zigzag, zigzag, Zawadi!",
+    "moral": "Stay close to your family, and listen for them if you get lost.",
+    "interactionLevel": 2,
+    "actors": [
+      "zawadi",
+      "zebra-herd"
+    ],
+    "targetWords": {
+      "starter": [
+        "zebra",
+        "zigzag",
+        "zoom",
+        "zip"
+      ],
+      "easy": [
+        "zebra",
+        "zigzag",
+        "zoom",
+        "zip",
+        "zero",
+        "zebra crossing"
+      ],
+      "middle1": [
+        "zebra",
+        "zigzag",
+        "zoom",
+        "zip",
+        "zero",
+        "zebra crossing",
+        "zoo"
+      ],
+      "middle2": [
+        "zebra",
+        "zigzag",
+        "zoom",
+        "zip",
+        "zero",
+        "zone",
+        "zebra crossing",
+        "zoo"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Open plains at Lake Mburo; a herd of zebras; young Zawadi with bright stripes.",
+        "sentences": {
+          "starter": [
+            "Zawadi is a zebra."
+          ],
+          "easy": [
+            "Zawadi is a young zebra.",
+            "She lives with her herd by the lake."
+          ],
+          "middle1": [
+            "Zawadi is a young zebra with zigzag stripes.",
+            "She lives with her herd near Lake Mburo."
+          ],
+          "middle2": [
+            "Zawadi is a young zebra with bold black-and-white zigzag stripes.",
+            "She lives with her big zebra herd on the plains near Lake Mburo."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Zawadi zooming after a butterfly, far from the herd.",
+        "sentences": {
+          "starter": [
+            "Zawadi zooms after a butterfly.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "easy": [
+            "One day, Zawadi sees a butterfly.",
+            "She zooms after it, far away.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "middle1": [
+            "One day, Zawadi sees a beautiful butterfly.",
+            "She zooms after it, far away from her herd.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "middle2": [
+            "One day, Zawadi spots a beautiful butterfly with zigzag wings.",
+            "Without thinking, she zooms after it, far away from her zebra herd.",
+            "Zigzag, zigzag, Zawadi!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Evening; Zawadi alone among bushes, looking around, lost.",
+        "sentences": {
+          "starter": [
+            "Zawadi is lost!",
+            "She can see zero zebras."
+          ],
+          "easy": [
+            "The butterfly flies away.",
+            "Zawadi is lost, and she can see zero zebras."
+          ],
+          "middle1": [
+            "Soon the butterfly flies away.",
+            "Zawadi looks around, but she can see zero zebras.",
+            "She is lost!"
+          ],
+          "middle2": [
+            "Soon the butterfly zips away, and the sun sets.",
+            "Zawadi looks around, but she can see zero zebras anywhere.",
+            "She is lost, and she feels scared."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Zawadi hearing her herd calling; zigzagging through the bushes towards the sound.",
+        "sentences": {
+          "starter": [
+            "She hears her herd.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "easy": [
+            "Then she hears her herd calling her name.",
+            "She zigzags through the bushes.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "middle1": [
+            "Then she hears her herd calling, 'Zawadi! Zawadi!'",
+            "She zigzags through the bushes towards the sound.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "middle2": [
+            "Then, from far away, she hears her herd calling, 'Zawadi! Zawadi!'",
+            "She listens carefully and zigzags through the thick bushes towards the sound.",
+            "Zigzag, zigzag, Zawadi!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The herd together at sunset; Zawadi's mother nuzzling her.",
+        "sentences": {
+          "starter": [
+            "Zawadi is home!",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "easy": [
+            "At last, Zawadi is home!",
+            "Her mother nuzzles her.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "middle1": [
+            "At last, Zawadi zooms back to her herd.",
+            "Her mother nuzzles her, and Zawadi stays close.",
+            "Zigzag, zigzag, Zawadi!"
+          ],
+          "middle2": [
+            "At last, Zawadi zooms back into the middle of her herd.",
+            "Her mother nuzzles her softly, and Zawadi promises to stay close from now on.",
+            "Zigzag, zigzag, Zawadi!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy scene full of z-things: zip, zebra crossing, zigzag path, zoo gate.",
+        "sentences": {
+          "starter": [
+            "Look! A zip and a zebra crossing."
+          ],
+          "easy": [
+            "Can you find a zip, a zigzag and a zebra crossing?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with z.",
+            "There is a zip, a zigzag path and a zebra crossing."
+          ],
+          "middle2": [
+            "Look around and find things that begin with z.",
+            "Can you see a zip, a zigzag path, a zebra crossing and a zoo?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Zawadi and the zebra herd dancing on the plain.",
+        "sentences": {
+          "starter": [
+            "Z is for Zawadi, Z is for zebra.",
+            "Clap for Z and z!"
+          ],
+          "easy": [
+            "Z is for Zawadi, Z is for zebra.",
+            "Z is for zigzag and zoom.",
+            "Clap for Z and z!"
+          ],
+          "middle1": [
+            "Z is for Zawadi, the zebra.",
+            "Z is for zigzag and zoom.",
+            "Z is for zip and zero.",
+            "Clap for Z and z!"
+          ],
+          "middle2": [
+            "Z is for Zawadi, the zebra.",
+            "Z is for zigzag, zoom and zone.",
+            "Z is for zip and zero.",
+            "Z is for zebra crossing and zoo.",
+            "Clap for Z and z!"
+          ]
+        }
+      }
+    ]
+  }
+}

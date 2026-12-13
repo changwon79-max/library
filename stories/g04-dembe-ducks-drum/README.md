@@ -1,0 +1,33 @@
+# G04 — Dembe Duck's Drum
+
+*G 시리즈 알파벳 이야기 · 목록 G_SERIES_LIST.md G04 · 글자 Dd · 후렴: "Dembe digs and digs." · 교훈: Look carefully, and you will find what you lost.*
+
+## 단계별 진행
+
+- [x] 1단계 원고 — Claude (manuscript.json 완성, 수준별 단어 수·문장 길이·후렴·글자 밀도 검증 통과, 2026-12-13)
+- [ ] 2단계 연출 가이드 — MU (guide.md)
+- [ ] 테마 + 이미지 — 디자인담당자
+- [ ] 코드 구현 — 코드담당자 (code/data.json)
+- [ ] 오디오 — 문장별 MP3
+- [ ] Won 승인 → 배포
+
+## 장면 (7장면, 모든 수준 공통)
+
+- s1: A pond beside a little house; Dembe the duck with a red drum.
+- s2: Dembe's house; an empty spot where the drum should be.
+- s3: A dusty ditch beside the road; Dembe digging with her feet.
+- s4: The pond; Dembe diving under the water.
+- s5: Dembe's own house; the drum under her desk, a dog pointing at it.
+- s6: A busy school yard full of d-things: desk, doll, dish, door, doughnut, dog.
+- s7: Dance day; Dembe drumming while everyone dances.
+
+## 산출물 (이 폴더 안에)
+
+| 파일 | 담당 | 상태 |
+| --- | --- | --- |
+| `manuscript.json` | Claude | 완성 (검증 통과) |
+| `teacher.md` | Claude | 완성 |
+| `guide.md` | MU | 대기 |
+| `design/design.md` (+ 이미지) | 디자인담당자 | 대기 |
+| `code/` | 코드담당자 | 대기 |
+| `audio/` | 오디오담당자 | 대기 |

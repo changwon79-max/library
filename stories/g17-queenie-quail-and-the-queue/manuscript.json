@@ -1,0 +1,221 @@
+{
+  "story": {
+    "id": "queenie-quail-and-the-queue",
+    "title": "Queenie Quail and the Queue",
+    "letter": "q",
+    "refrain": "Queenie, wait your turn!",
+    "moral": "Wait for your turn.",
+    "interactionLevel": 2,
+    "actors": [
+      "queenie",
+      "friends"
+    ],
+    "targetWords": {
+      "starter": [
+        "quail",
+        "queue",
+        "quick",
+        "queen"
+      ],
+      "easy": [
+        "quail",
+        "queue",
+        "quick",
+        "quiet",
+        "queen",
+        "quilt"
+      ],
+      "middle1": [
+        "quail",
+        "queue",
+        "quick",
+        "quiet",
+        "quickly",
+        "quarrel",
+        "queen",
+        "quarter"
+      ],
+      "middle2": [
+        "quail",
+        "queue",
+        "quick",
+        "quiet",
+        "quickly",
+        "quarrel",
+        "question",
+        "queen",
+        "quarter"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A school yard; Queenie the quail running quickly.",
+        "sentences": {
+          "starter": [
+            "Queenie Quail is quick."
+          ],
+          "easy": [
+            "Queenie is a quick little quail.",
+            "She hates to queue."
+          ],
+          "middle1": [
+            "Queenie is a quick little quail.",
+            "She is always quick, and she hates to queue."
+          ],
+          "middle2": [
+            "Queenie is a quick little quail who is quite quick at everything.",
+            "She always rushes, and she hates to queue."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A queue of pupils with cups for porridge; Queenie pushing to the front.",
+        "sentences": {
+          "starter": [
+            "Queenie goes to the front.",
+            "Queenie, wait your turn!"
+          ],
+          "easy": [
+            "At break, there is a queue for porridge.",
+            "Queenie runs to the front.",
+            "Queenie, wait your turn!"
+          ],
+          "middle1": [
+            "At break, there is a long queue for porridge.",
+            "Queenie quickly runs to the front.",
+            "Queenie, wait your turn!"
+          ],
+          "middle2": [
+            "At break time, there is a long queue for porridge.",
+            "Queenie quickly squeezes past everyone to the front.",
+            "Queenie, wait your turn!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A queue for the swing; Queenie jumping in front again.",
+        "sentences": {
+          "starter": [
+            "Queenie is quick at the swing.",
+            "Queenie, wait your turn!"
+          ],
+          "easy": [
+            "Then there is a queue for the swing.",
+            "Queenie is quick again.",
+            "Queenie, wait your turn!"
+          ],
+          "middle1": [
+            "Then there is a queue for the swing.",
+            "Queenie jumps in at the front again.",
+            "Queenie, wait your turn!"
+          ],
+          "middle2": [
+            "After that, there is a queue for the swing.",
+            "Quick as a flash, Queenie jumps in at the front again.",
+            "Queenie, wait your turn!"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Queenie in a hurry, spilling her porridge; friends quarrelling.",
+        "sentences": {
+          "starter": [
+            "Queenie spills her porridge!",
+            "Queenie, wait your turn!"
+          ],
+          "easy": [
+            "Queenie rushes and spills her porridge.",
+            "Her friends quarrel with her.",
+            "Queenie, wait your turn!"
+          ],
+          "middle1": [
+            "In her hurry, Queenie spills her porridge.",
+            "Her friends start a quarrel.",
+            "Queenie, wait your turn!"
+          ],
+          "middle2": [
+            "Rushing back too quickly, Queenie trips and spills her porridge.",
+            "Her friends are cross, and a quick quarrel begins.",
+            "Queenie, wait your turn!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Queenie standing quietly at the back of the queue; friends smiling.",
+        "sentences": {
+          "starter": [
+            "Now Queenie waits.",
+            "She is quiet in the queue."
+          ],
+          "easy": [
+            "Queenie goes to the back of the queue.",
+            "She waits quietly in the queue."
+          ],
+          "middle1": [
+            "Queenie goes quietly to the back of the queue.",
+            "The queue moves quickly, and soon she has porridge.",
+            "Her friends smile at her."
+          ],
+          "middle2": [
+            "This time, Queenie goes quietly to the back of the queue.",
+            "The queue moves quite quickly.",
+            "Soon she has a cup of porridge, and her friends smile at her."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy school scene full of qu-things: a queen, a quarter of an orange, a quiver.",
+        "sentences": {
+          "starter": [
+            "Look! A queen and a quail."
+          ],
+          "easy": [
+            "Can you find a queen, a quail and a quilt?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with qu.",
+            "There is a queen, a quail, a quilt and a quarter of an orange."
+          ],
+          "middle2": [
+            "Look around the school and find things that begin with qu.",
+            "Can you see a queen, a quail, a quilt, a quiver and a quarter of an orange?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Queenie and her friends in a neat queue, cheering.",
+        "sentences": {
+          "starter": [
+            "Q is for Queenie, Q is for quail.",
+            "Clap for Q and q!"
+          ],
+          "easy": [
+            "Q is for Queenie, Q is for quail.",
+            "Q is for queue and quick.",
+            "Clap for Q and q!"
+          ],
+          "middle1": [
+            "Q is for Queenie, the quail.",
+            "Q is for queue, quick and quiet.",
+            "Q is for queen and quarter.",
+            "Clap for Q and q!"
+          ],
+          "middle2": [
+            "Q is for Queenie, the quail.",
+            "Q is for queue, quick and quiet.",
+            "Q is for quarrel and question.",
+            "Q is for queen and quarter.",
+            "Clap for Q and q!"
+          ]
+        }
+      }
+    ]
+  }
+}

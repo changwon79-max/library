@@ -1,0 +1,224 @@
+{
+  "story": {
+    "id": "robi-rhino-waits-for-rain",
+    "title": "Robi Rhino Waits for Rain",
+    "letter": "r",
+    "refrain": "Rain, rain, will you come?",
+    "moral": "Use water carefully and share it.",
+    "interactionLevel": 2,
+    "actors": [
+      "robi",
+      "rat",
+      "roan"
+    ],
+    "targetWords": {
+      "starter": [
+        "rhino",
+        "rain",
+        "river",
+        "rock"
+      ],
+      "easy": [
+        "rhino",
+        "rain",
+        "river",
+        "rock",
+        "red",
+        "rope"
+      ],
+      "middle1": [
+        "rhino",
+        "rain",
+        "river",
+        "rock",
+        "red",
+        "rope",
+        "radio",
+        "ruler"
+      ],
+      "middle2": [
+        "rhino",
+        "rain",
+        "river",
+        "rock",
+        "red",
+        "rope",
+        "radio",
+        "ruler",
+        "rest",
+        "run"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A sanctuary by a river; Robi the rhino resting under a tree.",
+        "sentences": {
+          "starter": [
+            "Robi is a rhino."
+          ],
+          "easy": [
+            "Robi is a big grey rhino.",
+            "He lives by a river."
+          ],
+          "middle1": [
+            "Robi is a big grey rhino.",
+            "He lives in a rhino sanctuary by a river."
+          ],
+          "middle2": [
+            "Robi is a big grey rhino with a round body and a rough horn.",
+            "He lives in a rhino sanctuary beside a wide river in Uganda."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The river running low; dry red ground; Robi looking at the sky.",
+        "sentences": {
+          "starter": [
+            "There is no rain.",
+            "Rain, rain, will you come?"
+          ],
+          "easy": [
+            "For many days, there is no rain.",
+            "The river runs low, and the red ground gets hard.",
+            "Rain, rain, will you come?"
+          ],
+          "middle1": [
+            "For many days, there is no rain at all.",
+            "The river gets lower, and the red ground cracks.",
+            "Rain, rain, will you come?"
+          ],
+          "middle2": [
+            "For days and days, not a single drop of rain falls.",
+            "The river runs lower and lower, and the red ground gets hard and rough.",
+            "Rain, rain, will you come?"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A rock pool with a little water; Robi carefully saving it.",
+        "sentences": {
+          "starter": [
+            "Robi finds a rock pool.",
+            "Rain, rain, will you come?"
+          ],
+          "easy": [
+            "Robi finds a little water in a rock pool.",
+            "He drinks a little and saves the rest.",
+            "Rain, rain, will you come?"
+          ],
+          "middle1": [
+            "Robi finds a rock pool with a little water.",
+            "He drinks only a little and saves the rest.",
+            "Rain, rain, will you come?"
+          ],
+          "middle2": [
+            "Robi finds a rock pool with a little water left in it.",
+            "He takes only a small drink and carefully saves the rest.",
+            "Rain, rain, will you come?"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Rat and Roan arriving thirsty; Robi sharing the rock pool.",
+        "sentences": {
+          "starter": [
+            "Robi shares with Rat and Roan.",
+            "Rain, rain, will you come?"
+          ],
+          "easy": [
+            "Rat and Roan come, and they are thirsty.",
+            "Robi shares the water with them."
+          ],
+          "middle1": [
+            "Rat and Roan run to Robi.",
+            "'We are so thirsty,' they say.",
+            "Robi shares the water with them."
+          ],
+          "middle2": [
+            "Rat and Roan antelope come running to Robi.",
+            "'Robi, we are really thirsty,' they say.",
+            "Robi shares the rock pool with them, and they all drink a little.",
+            "Rain, rain, will you come?"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Rain pouring down; the river rising; Robi, Rat and Roan rejoicing.",
+        "sentences": {
+          "starter": [
+            "Then the rain comes!",
+            "The river runs again."
+          ],
+          "easy": [
+            "Then, at last, the rain comes!",
+            "The river runs again, and they rejoice.",
+            "Rain, rain, will you come?"
+          ],
+          "middle1": [
+            "Then, at last, the rain comes roaring down!",
+            "The river rises, and Robi, Rat and Roan rejoice.",
+            "Rain, rain, will you come?"
+          ],
+          "middle2": [
+            "Then, at last, the rain comes roaring down from the sky.",
+            "The river rises and runs again, and Robi, Rat and Roan roll in the mud and rejoice.",
+            "Sharing the water kept them all safe."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy riverside scene full of r-things: rope, radio, ruler, rose, rocket.",
+        "sentences": {
+          "starter": [
+            "Look! A rope, a radio and a rose."
+          ],
+          "easy": [
+            "Can you find a rope, a radio, a rose and a ruler?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with r.",
+            "There is a rope, a radio, a rose and a ruler."
+          ],
+          "middle2": [
+            "Look around the river and find things that begin with r.",
+            "Can you see a rope, a radio, a rose, a ruler and a red rocket?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Robi, Rat and Roan dancing in the rain.",
+        "sentences": {
+          "starter": [
+            "R is for Robi, R is for rain.",
+            "Clap for R and r!"
+          ],
+          "easy": [
+            "R is for Robi, R is for rhino.",
+            "R is for rain and river.",
+            "Clap for R and r!"
+          ],
+          "middle1": [
+            "R is for Robi, the rhino.",
+            "R is for rain, river and rock.",
+            "R is for Rat and Roan.",
+            "Clap for R and r!"
+          ],
+          "middle2": [
+            "R is for Robi, the rhino.",
+            "R is for rain, river and rock.",
+            "R is for Rat, Roan and rest.",
+            "R is for rope, radio and ruler.",
+            "Clap for R and r!"
+          ]
+        }
+      }
+    ]
+  }
+}

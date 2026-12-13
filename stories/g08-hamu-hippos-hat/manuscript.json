@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "hamu-hippos-hat",
+    "title": "Hamu Hippo's Hat",
+    "letter": "h",
+    "refrain": "Has anyone seen my hat?",
+    "moral": "Slow down and look carefully.",
+    "interactionLevel": 2,
+    "actors": [
+      "hamu",
+      "hen",
+      "hare",
+      "hornbill"
+    ],
+    "targetWords": {
+      "starter": [
+        "hippo",
+        "hat",
+        "hen",
+        "hut"
+      ],
+      "easy": [
+        "hippo",
+        "hat",
+        "hen",
+        "hare",
+        "hut",
+        "head"
+      ],
+      "middle1": [
+        "hippo",
+        "hat",
+        "hen",
+        "hare",
+        "hut",
+        "hay",
+        "hill",
+        "head"
+      ],
+      "middle2": [
+        "hippo",
+        "hat",
+        "hen",
+        "hare",
+        "hut",
+        "hay",
+        "hill",
+        "hornbill",
+        "head",
+        "honey"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A riverbank on a hot day; Hamu the hippo wearing a big straw hat.",
+        "sentences": {
+          "starter": [
+            "Hamu Hippo has a hat."
+          ],
+          "easy": [
+            "Hamu Hippo has a big straw hat.",
+            "It keeps her head cool in the hot sun."
+          ],
+          "middle1": [
+            "Hamu Hippo has a huge straw hat.",
+            "She wears it every day to keep her head cool."
+          ],
+          "middle2": [
+            "Hamu Hippo has a huge straw hat with a red ribbon.",
+            "She wears it every hot day to keep the sun off her head."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A hen house; Hamu hurrying up to a hen.",
+        "sentences": {
+          "starter": [
+            "Hamu asks Hen.",
+            "Has anyone seen my hat?"
+          ],
+          "easy": [
+            "One day, Hamu cannot find her hat.",
+            "She hurries to Hen.",
+            "Has anyone seen my hat?"
+          ],
+          "middle1": [
+            "One hot morning, Hamu cannot find her hat.",
+            "She hurries to the hen house.",
+            "Has anyone seen my hat?"
+          ],
+          "middle2": [
+            "One hot morning, Hamu looks for her hat, but she cannot find it.",
+            "In a hurry, she runs to the hen house.",
+            "Has anyone seen my hat?"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A hut with hay inside; Hamu searching the hay, Hare watching.",
+        "sentences": {
+          "starter": [
+            "Hamu looks in the hut.",
+            "Has anyone seen my hat?"
+          ],
+          "easy": [
+            "Hen shakes her head.",
+            "Hamu hunts in the hay by the hut.",
+            "Has anyone seen my hat?"
+          ],
+          "middle1": [
+            "Hen shakes her head.",
+            "Hamu hunts in the hay behind the hut and asks Hare.",
+            "Has anyone seen my hat?"
+          ],
+          "middle2": [
+            "'No, I have not,' says Hen, shaking her head.",
+            "Hamu hunts through the hay behind the hut, and then she asks Hare.",
+            "Has anyone seen my hat?"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A high hill; Hamu, hot and huffing, meets Hornbill in a tree.",
+        "sentences": {
+          "starter": [
+            "Hamu runs up the hill.",
+            "Has anyone seen my hat?"
+          ],
+          "easy": [
+            "Hare shakes his head.",
+            "Hamu huffs up the hill to Hornbill.",
+            "Has anyone seen my hat?"
+          ],
+          "middle1": [
+            "Hare shakes his head too.",
+            "Hot and huffing, Hamu climbs the hill to Hornbill.",
+            "Has anyone seen my hat?"
+          ],
+          "middle2": [
+            "Hare shakes his head too.",
+            "Hot, huffing and very unhappy, Hamu climbs the high hill to see Hornbill.",
+            "Has anyone seen my hat?"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Hornbill laughing; Hamu feeling the hat on her own head, everyone laughing.",
+        "sentences": {
+          "starter": [
+            "Ha, ha! It is on your head!"
+          ],
+          "easy": [
+            "Hornbill laughs, 'Ha, ha, ha!'",
+            "'Your hat is on your head, Hamu!'"
+          ],
+          "middle1": [
+            "Hornbill laughs, 'Ha, ha, ha!'",
+            "'Hamu, your hat is on your head!'",
+            "Hamu feels her head and laughs too."
+          ],
+          "middle2": [
+            "Hornbill laughs so hard that he nearly falls off the branch.",
+            "'Ha, ha, ha! Hamu, your hat is on your head!'",
+            "Hamu feels the top of her head, and then she laughs too."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy farm scene full of h-things: house, horse, hammer, honey, hen.",
+        "sentences": {
+          "starter": [
+            "Look! A house, a horse and honey."
+          ],
+          "easy": [
+            "Can you find a house, a horse, a hammer and honey?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with h.",
+            "There is a house, a horse, a hammer and honey."
+          ],
+          "middle2": [
+            "Look around the farm and find things that begin with h.",
+            "Can you see a house, a horse, a hammer, a helicopter and some honey?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Hamu, Hen, Hare and Hornbill dancing on the hill, all wearing hats.",
+        "sentences": {
+          "starter": [
+            "H is for Hamu, H is for hat.",
+            "Clap for H and h!"
+          ],
+          "easy": [
+            "H is for Hamu, H is for hippo.",
+            "H is for hat and head.",
+            "Clap for H and h!"
+          ],
+          "middle1": [
+            "H is for Hamu, the hippo.",
+            "H is for hat, head and hill.",
+            "H is for hen and hare.",
+            "Clap for H and h!"
+          ],
+          "middle2": [
+            "H is for Hamu, the hippo.",
+            "H is for hat, head and hill.",
+            "H is for hen, hare and hornbill.",
+            "H is for hut, hay and honey.",
+            "Clap for H and h!"
+          ]
+        }
+      }
+    ]
+  }
+}

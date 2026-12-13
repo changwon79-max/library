@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "dembe-ducks-drum",
+    "title": "Dembe Duck's Drum",
+    "letter": "d",
+    "refrain": "Dembe digs and digs.",
+    "moral": "Look carefully, and you will find what you lost.",
+    "interactionLevel": 2,
+    "actors": [
+      "dembe",
+      "dog"
+    ],
+    "targetWords": {
+      "starter": [
+        "duck",
+        "drum",
+        "dig",
+        "dog"
+      ],
+      "easy": [
+        "duck",
+        "drum",
+        "dig",
+        "dance",
+        "dog",
+        "door"
+      ],
+      "middle1": [
+        "duck",
+        "drum",
+        "dig",
+        "dance",
+        "ditch",
+        "dog",
+        "door",
+        "desk"
+      ],
+      "middle2": [
+        "duck",
+        "drum",
+        "dig",
+        "dance",
+        "ditch",
+        "dust",
+        "dog",
+        "door",
+        "desk",
+        "doll"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A pond beside a little house; Dembe the duck with a red drum.",
+        "sentences": {
+          "starter": [
+            "Dembe Duck has a drum.",
+            "Today is dance day."
+          ],
+          "easy": [
+            "Dembe Duck has a red drum.",
+            "She plays it every day."
+          ],
+          "middle1": [
+            "Dembe Duck has a little red drum.",
+            "Every day, she drums by the pond: dum, dum, dum!"
+          ],
+          "middle2": [
+            "Dembe Duck has a little red drum that she loves very much.",
+            "Every day, she drums beside the pond, and the ducklings dance: dum, dum, dum!"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Dembe's house; an empty spot where the drum should be.",
+        "sentences": {
+          "starter": [
+            "Dembe's drum is gone!",
+            "Dembe digs and digs."
+          ],
+          "easy": [
+            "Today is dance day at school.",
+            "But Dembe's drum is gone!",
+            "Dembe digs and digs."
+          ],
+          "middle1": [
+            "Today is dance day, and Dembe must drum for the dancers.",
+            "But her drum is gone!",
+            "Dembe digs and digs."
+          ],
+          "middle2": [
+            "Today is the big dance day, and Dembe must drum for all the dancers.",
+            "But when she looks for her drum, it is gone!",
+            "'Dear me, where did my drum go?' Dembe quacks.",
+            "Dembe digs and digs."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A dusty ditch beside the road; Dembe digging with her feet.",
+        "sentences": {
+          "starter": [
+            "Dembe looks in the ditch.",
+            "Dembe digs and digs."
+          ],
+          "easy": [
+            "Dembe looks in the dusty ditch.",
+            "Dembe digs and digs."
+          ],
+          "middle1": [
+            "Dembe looks in the dusty ditch by the road.",
+            "She finds dust and dry leaves, but no drum.",
+            "Dembe digs and digs."
+          ],
+          "middle2": [
+            "Dembe runs to the dusty ditch beside the road.",
+            "She digs deep, but she finds only dust, dry leaves and a dented dish.",
+            "Dembe digs and digs."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The pond; Dembe diving under the water.",
+        "sentences": {
+          "starter": [
+            "Dembe dives in the pond.",
+            "Dembe digs and digs."
+          ],
+          "easy": [
+            "Then Dembe dives deep into the pond.",
+            "There is no drum down there.",
+            "Dembe digs and digs."
+          ],
+          "middle1": [
+            "Then Dembe dives deep into the pond.",
+            "She finds a doll and a door key, but no drum.",
+            "Dembe digs and digs."
+          ],
+          "middle2": [
+            "Then Dembe dives down into the deep, dark pond.",
+            "She finds a doll and an old door key, but there is still no drum.",
+            "Dembe digs and digs."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Dembe's own house; the drum under her desk, a dog pointing at it.",
+        "sentences": {
+          "starter": [
+            "Dog finds the drum!",
+            "It is under the desk."
+          ],
+          "easy": [
+            "Dembe's friend Dog comes to help.",
+            "He points under the desk, and there is the drum!"
+          ],
+          "middle1": [
+            "Dembe's friend Dog comes to the door.",
+            "'Did you look under your desk?' he asks.",
+            "And there is the drum!"
+          ],
+          "middle2": [
+            "Dembe's friend Dog comes to the door and sees her dusty, damp feathers.",
+            "'Did you look under your own desk?' Dog asks.",
+            "Dembe looks down, and there is her drum, right where she left it!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy school yard full of d-things: desk, doll, dish, door, doughnut, dog.",
+        "sentences": {
+          "starter": [
+            "Look! A desk, a doll and a dish."
+          ],
+          "easy": [
+            "Can you find a desk, a doll, a dish and a door?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with d.",
+            "There is a desk, a doll, a dish and a door."
+          ],
+          "middle2": [
+            "Look around the school yard and find things that begin with d.",
+            "Can you see a desk, a doll, a dish, a door and a doughnut?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Dance day; Dembe drumming while everyone dances.",
+        "sentences": {
+          "starter": [
+            "D is for Dembe, D is for drum.",
+            "Clap for D and d!"
+          ],
+          "easy": [
+            "D is for Dembe, D is for duck.",
+            "D is for drum and dance.",
+            "Clap for D and d!"
+          ],
+          "middle1": [
+            "D is for Dembe and her drum.",
+            "D is for duck and dance.",
+            "D is for dig, dive and dog.",
+            "Clap for D and d!"
+          ],
+          "middle2": [
+            "D is for Dembe and her drum.",
+            "D is for duck and dance day.",
+            "D is for dig, dive and ditch.",
+            "D is for desk, doll and dog.",
+            "Clap for D and d!"
+          ]
+        }
+      }
+    ]
+  }
+}

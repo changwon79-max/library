@@ -1,0 +1,33 @@
+# G02 — Baraka Baboon's Bananas
+
+*G 시리즈 알파벳 이야기 · 목록 G_SERIES_LIST.md G02 · 글자 Bb · 후렴: "Bananas for Baraka!" · 교훈: Sharing makes everyone happy.*
+
+## 단계별 진행
+
+- [x] 1단계 원고 — Claude (manuscript.json 완성, 수준별 단어 수·문장 길이·후렴·글자 밀도 검증 통과, 2026-12-13)
+- [ ] 2단계 연출 가이드 — MU (guide.md)
+- [ ] 테마 + 이미지 — 디자인담당자
+- [ ] 코드 구현 — 코드담당자 (code/data.json)
+- [ ] 오디오 — 문장별 MP3
+- [ ] Won 승인 → 배포
+
+## 장면 (7장면, 모든 수준 공통)
+
+- s1: A banana farm with big green leaves; a baboon on a branch.
+- s2: Under the banana plants; a huge bunch of yellow bananas.
+- s3: Baraka sitting with banana skins all around him, holding his belly.
+- s4: The next day on the farm path; Baraka carrying a basket of bananas to friends.
+- s5: A wooden bench under a big tree; four friends eating bananas together.
+- s6: A busy farm scene full of b-things: ball, bus, bicycle, bucket, boat, bird.
+- s7: Baraka and his friends dancing on the bench.
+
+## 산출물 (이 폴더 안에)
+
+| 파일 | 담당 | 상태 |
+| --- | --- | --- |
+| `manuscript.json` | Claude | 완성 (검증 통과) |
+| `teacher.md` | Claude | 완성 |
+| `guide.md` | MU | 대기 |
+| `design/design.md` (+ 이미지) | 디자인담당자 | 대기 |
+| `code/` | 코드담당자 | 대기 |
+| `audio/` | 오디오담당자 | 대기 |

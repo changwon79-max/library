@@ -1,0 +1,221 @@
+{
+  "story": {
+    "id": "paska-pigs-pumpkin",
+    "title": "Paska Pig's Pumpkin",
+    "letter": "p",
+    "refrain": "Paska pats her pumpkin.",
+    "moral": "Take care of something every day, and it will grow.",
+    "interactionLevel": 2,
+    "actors": [
+      "paska",
+      "pupils"
+    ],
+    "targetWords": {
+      "starter": [
+        "pig",
+        "pumpkin",
+        "plant",
+        "pot"
+      ],
+      "easy": [
+        "pig",
+        "pumpkin",
+        "plant",
+        "pupil",
+        "pot",
+        "pen"
+      ],
+      "middle1": [
+        "pig",
+        "pumpkin",
+        "plant",
+        "pupil",
+        "pat",
+        "pot",
+        "pen",
+        "parrot"
+      ],
+      "middle2": [
+        "pig",
+        "pumpkin",
+        "plant",
+        "pupil",
+        "pat",
+        "patient",
+        "pot",
+        "pen",
+        "parrot",
+        "pineapple"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A school garden; Paska the pink pig planting a seed.",
+        "sentences": {
+          "starter": [
+            "Paska Pig plants a pumpkin seed."
+          ],
+          "easy": [
+            "Paska is a pink pig.",
+            "She plants a pumpkin seed in the school garden."
+          ],
+          "middle1": [
+            "Paska is a pink pig and a pupil at Palm Tree School.",
+            "One day, she plants a pumpkin seed in the school garden."
+          ],
+          "middle2": [
+            "Paska is a plump pink pig and a pupil at Palm Tree School.",
+            "One day, she plants a tiny pumpkin seed in a patch of the school garden."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The garden patch; a small green plant; Paska with a watering pot.",
+        "sentences": {
+          "starter": [
+            "Paska gives it water.",
+            "Paska pats her pumpkin."
+          ],
+          "easy": [
+            "Every day, Paska pours water on the plant.",
+            "Paska pats her pumpkin."
+          ],
+          "middle1": [
+            "Every day, Paska pours water on the plant.",
+            "She pulls out the weeds.",
+            "Paska pats her pumpkin."
+          ],
+          "middle2": [
+            "Every day, Paska pours water on the little plant from her pot.",
+            "She pulls out the weeds and picks off the pests.",
+            "Paska pats her pumpkin."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Hot sun; the plant drooping; other pupils playing, Paska still working.",
+        "sentences": {
+          "starter": [
+            "Paska is patient.",
+            "Paska pats her pumpkin."
+          ],
+          "easy": [
+            "Some days it is hot, but Paska does not stop.",
+            "Paska pats her pumpkin."
+          ],
+          "middle1": [
+            "The other pupils play, but Paska is patient.",
+            "She keeps caring for her plant.",
+            "Paska pats her pumpkin."
+          ],
+          "middle2": [
+            "On hot days, the other pupils play in the shade, but Paska is patient.",
+            "She keeps caring for her plant, even when it is hard work.",
+            "Paska pats her pumpkin."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The garden; an enormous orange pumpkin; pupils pointing in surprise.",
+        "sentences": {
+          "starter": [
+            "The pumpkin is big!",
+            "Paska pats her pumpkin."
+          ],
+          "easy": [
+            "The plant grows and grows.",
+            "Soon there is a big, round pumpkin!",
+            "Paska pats her pumpkin."
+          ],
+          "middle1": [
+            "The plant grows bigger and bigger.",
+            "Soon there is a big, round, orange pumpkin!",
+            "Paska pats her pumpkin."
+          ],
+          "middle2": [
+            "Slowly, the plant grows bigger and spreads across the patch.",
+            "Then, one day, there is a perfect, round, orange pumpkin!",
+            "All the pupils point and shout, 'Look at Paska's pumpkin!'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The school kitchen; a big pot of pumpkin soup shared with all the pupils.",
+        "sentences": {
+          "starter": [
+            "Paska makes pumpkin soup.",
+            "All the pupils eat!"
+          ],
+          "easy": [
+            "Paska makes pumpkin soup in a big pot.",
+            "She shares it with all the pupils."
+          ],
+          "middle1": [
+            "Paska makes pumpkin soup in a big pot.",
+            "She shares a plate with every pupil.",
+            "'Perfect!' they say."
+          ],
+          "middle2": [
+            "Paska and her teacher make pumpkin soup in a big pot.",
+            "Paska proudly passes a plate to every pupil in the school.",
+            "'This is the best soup ever!' they say.",
+            "Paska pats her pumpkin."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy classroom full of p-things: pen, pencil, paper, parrot, pineapple.",
+        "sentences": {
+          "starter": [
+            "Look! A pen, a pot and a parrot."
+          ],
+          "easy": [
+            "Can you find a pen, a pot, a parrot and paper?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with p.",
+            "There is a pen, a pot, a parrot and some paper."
+          ],
+          "middle2": [
+            "Look around the classroom and find things that begin with p.",
+            "Can you see a pen, a pencil, a pot, a parrot and a pineapple?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Paska and the pupils dancing round the pumpkin.",
+        "sentences": {
+          "starter": [
+            "P is for Paska, P is for pig.",
+            "Clap for P and p!"
+          ],
+          "easy": [
+            "P is for Paska, P is for pig.",
+            "P is for pumpkin and plant.",
+            "Clap for P and p!"
+          ],
+          "middle1": [
+            "P is for Paska, the pink pig.",
+            "P is for pumpkin and plant.",
+            "P is for pupil and pat.",
+            "Clap for P and p!"
+          ],
+          "middle2": [
+            "P is for Paska, the pink pig.",
+            "P is for pumpkin, plant and patient.",
+            "P is for pupil, pat and pot.",
+            "P is for pen, parrot and pineapple.",
+            "Clap for P and p!"
+          ]
+        }
+      }
+    ]
+  }
+}

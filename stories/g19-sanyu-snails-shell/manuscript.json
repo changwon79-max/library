@@ -1,0 +1,226 @@
+{
+  "story": {
+    "id": "sanyu-snails-shell",
+    "title": "Sanyu Snail's Shell",
+    "letter": "s",
+    "refrain": "Sanyu's shell is small.",
+    "moral": "Be happy with who you are.",
+    "interactionLevel": 2,
+    "actors": [
+      "sanyu",
+      "sunbird",
+      "squirrel"
+    ],
+    "targetWords": {
+      "starter": [
+        "snail",
+        "shell",
+        "small",
+        "storm"
+      ],
+      "easy": [
+        "snail",
+        "shell",
+        "small",
+        "storm",
+        "safe",
+        "sun"
+      ],
+      "middle1": [
+        "snail",
+        "shell",
+        "small",
+        "storm",
+        "safe",
+        "snug",
+        "sun",
+        "sock"
+      ],
+      "middle2": [
+        "snail",
+        "shell",
+        "small",
+        "storm",
+        "safe",
+        "snug",
+        "super",
+        "sun",
+        "sock",
+        "spoon"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A garden path after rain; Sanyu the snail with a small striped shell.",
+        "sentences": {
+          "starter": [
+            "Sanyu is a snail.",
+            "Sanyu's shell is small."
+          ],
+          "easy": [
+            "Sanyu is a slow little snail.",
+            "Sanyu's shell is small."
+          ],
+          "middle1": [
+            "Sanyu is a slow little snail with a striped shell.",
+            "Sanyu's shell is small.",
+            "She wishes it was bigger."
+          ],
+          "middle2": [
+            "Sanyu is a slow little snail with a striped, spiral shell.",
+            "Sanyu's shell is small.",
+            "She sighs and wishes it was big and splendid."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Sanyu looking sadly at Squirrel's big bushy tail and Sunbird's shiny feathers.",
+        "sentences": {
+          "starter": [
+            "Sanyu is sad.",
+            "Sanyu's shell is small."
+          ],
+          "easy": [
+            "Squirrel has a big tail, and Sunbird has shiny feathers.",
+            "Sanyu's shell is small.",
+            "Sanyu feels sad."
+          ],
+          "middle1": [
+            "Squirrel has a soft, bushy tail.",
+            "Sunbird has shiny, sparkling feathers.",
+            "Sanyu's shell is small."
+          ],
+          "middle2": [
+            "Squirrel has a soft, bushy tail, and Sunbird has shiny, sparkling feathers.",
+            "'Everyone is special except me,' Sanyu says sadly.",
+            "Sanyu's shell is small."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Dark clouds and strong wind; a storm starting; animals running.",
+        "sentences": {
+          "starter": [
+            "A storm starts!",
+            "The wind is strong."
+          ],
+          "easy": [
+            "Suddenly, a storm starts.",
+            "The sky goes dark, and the wind is strong."
+          ],
+          "middle1": [
+            "Suddenly, a storm starts.",
+            "The sky turns dark, and strong winds blow.",
+            "Squirrel and Sunbird search for somewhere safe."
+          ],
+          "middle2": [
+            "Suddenly, a storm sweeps across the garden.",
+            "The sky turns dark, and strong winds shake the trees.",
+            "Squirrel and Sunbird search for somewhere safe to hide."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Sanyu tucked inside her shell, snug under a small stone.",
+        "sentences": {
+          "starter": [
+            "Sanyu's shell is small.",
+            "Sanyu is safe and snug in it."
+          ],
+          "easy": [
+            "Sanyu's shell is small.",
+            "Sanyu slides into her shell.",
+            "She is safe and snug under a stone."
+          ],
+          "middle1": [
+            "Sanyu's shell is small.",
+            "Sanyu slides inside and fits under a stone.",
+            "She is safe and snug."
+          ],
+          "middle2": [
+            "Sanyu's shell is small.",
+            "Sanyu simply slides into her small shell and squeezes under a stone.",
+            "She is safe and snug, and the storm cannot reach her.",
+            "Squirrel and Sunbird are soaking wet."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The sun shining again; Sanyu smiling, friends admiring her shell.",
+        "sentences": {
+          "starter": [
+            "The sun comes out.",
+            "Sanyu smiles."
+          ],
+          "easy": [
+            "Soon the sun shines again.",
+            "'A small shell is super!' says Sanyu, and she smiles."
+          ],
+          "middle1": [
+            "Soon the sun shines again.",
+            "Sanyu slides out and smiles.",
+            "'My small shell is super!' she says."
+          ],
+          "middle2": [
+            "Soon the storm stops, and the sun shines again.",
+            "Sanyu slides out with a smile.",
+            "'My small shell is super, because it is just right for me,' she says."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy garden scene full of s-things: sun, sock, spoon, star, sandal.",
+        "sentences": {
+          "starter": [
+            "Look! A sun, a sock and a spoon."
+          ],
+          "easy": [
+            "Can you find a sun, a sock, a spoon and a star?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with s.",
+            "There is a sun, a sock, a spoon and a star."
+          ],
+          "middle2": [
+            "Look around the garden and find things that begin with s.",
+            "Can you see a sun, a sock, a spoon, a star and a sandal?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Sanyu, Squirrel and Sunbird celebrating in the sunshine.",
+        "sentences": {
+          "starter": [
+            "S is for Sanyu, S is for snail.",
+            "Clap for S and s!"
+          ],
+          "easy": [
+            "S is for Sanyu, S is for snail.",
+            "S is for shell and storm.",
+            "Clap for S and s!"
+          ],
+          "middle1": [
+            "S is for Sanyu, the snail.",
+            "S is for shell, small and storm.",
+            "S is for safe, snug and sun.",
+            "Clap for S and s!"
+          ],
+          "middle2": [
+            "S is for Sanyu, the snail.",
+            "S is for shell, small and storm.",
+            "S is for safe, snug and super.",
+            "S is for sun, sock and spoon.",
+            "Clap for S and s!"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "story": {
+    "id": "kato-kobs-kite",
+    "title": "Kato Kob's Kite",
+    "letter": "k",
+    "refrain": "Keep going, Kato!",
+    "moral": "Friends help each other.",
+    "interactionLevel": 2,
+    "actors": [
+      "kato",
+      "kingfisher",
+      "kudu"
+    ],
+    "targetWords": {
+      "starter": [
+        "kob",
+        "kite",
+        "kick",
+        "key"
+      ],
+      "easy": [
+        "kob",
+        "kite",
+        "kick",
+        "kingfisher",
+        "key",
+        "kettle"
+      ],
+      "middle1": [
+        "kob",
+        "kite",
+        "kick",
+        "kingfisher",
+        "kudu",
+        "key",
+        "kettle",
+        "kitten"
+      ],
+      "middle2": [
+        "kob",
+        "kite",
+        "kick",
+        "kingfisher",
+        "kudu",
+        "keep",
+        "key",
+        "kettle",
+        "kitten",
+        "king"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A wide grassy plain; Kato the kob holding a red kite.",
+        "sentences": {
+          "starter": [
+            "Kato Kob has a kite."
+          ],
+          "easy": [
+            "Kato is a kob.",
+            "He makes a red kite with a long tail."
+          ],
+          "middle1": [
+            "Kato is a young kob who lives on the plains.",
+            "Kato makes a kite with a long, kinked tail."
+          ],
+          "middle2": [
+            "Kato is a young kob who lives on the wide plains of Uganda.",
+            "Kato makes a kite with a long, kinked tail, and he cannot wait to fly it."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Kato running fast, the kite rising into the sky.",
+        "sentences": {
+          "starter": [
+            "Kato runs and kicks.",
+            "Keep going, Kato!"
+          ],
+          "easy": [
+            "Kato runs and kicks up the dust.",
+            "Keep going, Kato!",
+            "The kite flies high."
+          ],
+          "middle1": [
+            "Kato runs and kicks up the dust.",
+            "Keep going, Kato!",
+            "The kite climbs high into the sky."
+          ],
+          "middle2": [
+            "Kato kicks off and runs, kicking up the dust behind him.",
+            "Keep going, Kato!",
+            "The kite climbs high, and Kato keeps running."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A tall tree; the kite stuck in the top branches, Kato jumping below.",
+        "sentences": {
+          "starter": [
+            "The kite is stuck in a tree!",
+            "Keep going, Kato!"
+          ],
+          "easy": [
+            "Oh no! The kite gets stuck in a tall tree.",
+            "Kato jumps and jumps.",
+            "Keep going, Kato!"
+          ],
+          "middle1": [
+            "Oh no! The kite gets stuck at the top of a tall tree.",
+            "Kato kicks and kicks, but the kite is too high.",
+            "Keep going, Kato!"
+          ],
+          "middle2": [
+            "Suddenly, the kite gets caught at the top of a tall tree.",
+            "Kato kicks and kicks, but the kite is too high.",
+            "Keep going, Kato!"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Kingfisher pecking the string free; Kudu pulling the branch down.",
+        "sentences": {
+          "starter": [
+            "Kingfisher and Kudu help."
+          ],
+          "easy": [
+            "Kingfisher flies up and pecks the string.",
+            "Kudu pulls the branch down with his horns."
+          ],
+          "middle1": [
+            "Kingfisher flies up and pecks the string free.",
+            "Kudu hooks the branch with his horns and pulls it down.",
+            "The kite falls into Kato's arms."
+          ],
+          "middle2": [
+            "Kingfisher flies up and carefully pecks the string free.",
+            "Kudu hooks the branch with his curly horns and pulls it down.",
+            "The kite drops softly into Kato's arms."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "All three friends flying the kite together, taking turns.",
+        "sentences": {
+          "starter": [
+            "Now they all fly the kite.",
+            "Keep going, Kato!"
+          ],
+          "easy": [
+            "Now Kato, Kingfisher and Kudu take turns.",
+            "They all fly the kite.",
+            "Keep going, Kato!"
+          ],
+          "middle1": [
+            "Kato thanks his kind friends.",
+            "Now Kato, Kingfisher and Kudu take turns with the kite.",
+            "Keep going, Kato!"
+          ],
+          "middle2": [
+            "'Thank you, kind friends!' says Kato.",
+            "Now Kato, Kingfisher and Kudu take turns to fly the kite until the sun goes down.",
+            "Keep going, Kato!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy village scene full of k-things: key, kettle, kitten, king.",
+        "sentences": {
+          "starter": [
+            "Look! A key, a kettle and a kitten."
+          ],
+          "easy": [
+            "Can you find a key, a kettle, a kitten and a king?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with k.",
+            "There is a key, a kettle, a kitten and a king."
+          ],
+          "middle2": [
+            "Look around the village and find things that begin with k.",
+            "Can you see a key, a kettle, a kitten, a king and a kitchen?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Kato, Kingfisher and Kudu cheering with the kite.",
+        "sentences": {
+          "starter": [
+            "K is for Kato, K is for kite.",
+            "Clap for K and k!"
+          ],
+          "easy": [
+            "K is for Kato, K is for kob.",
+            "K is for kite and kick.",
+            "Clap for K and k!"
+          ],
+          "middle1": [
+            "K is for Kato, the kob.",
+            "K is for kite and kick.",
+            "K is for kingfisher and kudu.",
+            "Clap for K and k!"
+          ],
+          "middle2": [
+            "K is for Kato, the kob.",
+            "K is for kite, kick and keep.",
+            "K is for kingfisher and kudu.",
+            "K is for key, kettle and kitten.",
+            "Clap for K and k!"
+          ]
+        }
+      }
+    ]
+  }
+}

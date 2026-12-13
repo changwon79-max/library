@@ -1,0 +1,219 @@
+{
+  "story": {
+    "id": "wasswa-warthogs-wash-day",
+    "title": "Wasswa Warthog's Wash Day",
+    "letter": "w",
+    "refrain": "Wash, Wasswa, wash!",
+    "moral": "Keep yourself clean.",
+    "interactionLevel": 2,
+    "actors": [
+      "wasswa",
+      "mama-warthog"
+    ],
+    "targetWords": {
+      "starter": [
+        "warthog",
+        "wash",
+        "water",
+        "wet"
+      ],
+      "easy": [
+        "warthog",
+        "wash",
+        "water",
+        "wet",
+        "window",
+        "watch"
+      ],
+      "middle1": [
+        "warthog",
+        "wash",
+        "water",
+        "wet",
+        "wallow",
+        "window",
+        "watch",
+        "wheel"
+      ],
+      "middle2": [
+        "warthog",
+        "wash",
+        "water",
+        "wet",
+        "wallow",
+        "well",
+        "window",
+        "watch",
+        "wheel",
+        "web"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A muddy waterhole; Wasswa the warthog rolling in mud.",
+        "sentences": {
+          "starter": [
+            "Wasswa is a wet, muddy warthog."
+          ],
+          "easy": [
+            "Wasswa is a warthog.",
+            "He loves to wallow in the mud."
+          ],
+          "middle1": [
+            "Wasswa is a young warthog with a wiggly tail.",
+            "He loves to wallow in warm, wet mud."
+          ],
+          "middle2": [
+            "Wasswa is a young warthog with a wiggly tail and two white tusks.",
+            "More than anything, he loves to wallow in warm, wet mud at the waterhole."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Wasswa's home; Mama Warthog at the window pointing at the muddy Wasswa.",
+        "sentences": {
+          "starter": [
+            "Mama says, 'Wash for school!'",
+            "Wash, Wasswa, wash!"
+          ],
+          "easy": [
+            "It is a school day.",
+            "Mama Warthog looks at Wasswa.",
+            "Wash, Wasswa, wash!"
+          ],
+          "middle1": [
+            "It is a school day, and Wasswa is covered in mud.",
+            "Mama Warthog looks out of the window.",
+            "Wash, Wasswa, wash!"
+          ],
+          "middle2": [
+            "It is Wednesday, a school day, and Wasswa is covered in mud from his ears to his tail.",
+            "Mama Warthog watches him from the window.",
+            "Wash, Wasswa, wash!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Wasswa walking to the well with a bucket, grumbling.",
+        "sentences": {
+          "starter": [
+            "Wasswa walks to the well."
+          ],
+          "easy": [
+            "Wasswa walks slowly to the well.",
+            "He does not want to wash."
+          ],
+          "middle1": [
+            "Wasswa walks slowly to the well with a bucket.",
+            "'I want to stay muddy,' he whines."
+          ],
+          "middle2": [
+            "Wasswa walks very slowly to the well with a bucket.",
+            "'Why do I have to wash? I want to stay muddy,' he whines."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Wasswa washing with water and soap; bubbles everywhere.",
+        "sentences": {
+          "starter": [
+            "He washes with water.",
+            "Wash, Wasswa, wash!"
+          ],
+          "easy": [
+            "He washes with water and soap.",
+            "Soon he is wet and clean.",
+            "Wash, Wasswa, wash!"
+          ],
+          "middle1": [
+            "He washes his face, his ears and his tail.",
+            "Soon he is wet, warm and clean.",
+            "Wash, Wasswa, wash!"
+          ],
+          "middle2": [
+            "He washes his face, his ears, his tusks and his wiggly tail with water and soap.",
+            "Soon the mud is gone, and Wasswa feels wonderful.",
+            "Wash, Wasswa, wash!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Wasswa clean at school; friends saying he looks wonderful; later he winks at a mud puddle.",
+        "sentences": {
+          "starter": [
+            "Wasswa is clean for school.",
+            "Wash, Wasswa, wash!"
+          ],
+          "easy": [
+            "At school, his friends say he looks wonderful.",
+            "Wasswa is happy.",
+            "Wash, Wasswa, wash!"
+          ],
+          "middle1": [
+            "At school, everyone says Wasswa looks wonderful.",
+            "After school, he wallows again, and then he washes again.",
+            "Wash, Wasswa, wash!"
+          ],
+          "middle2": [
+            "At school, his friends say, 'Wow, Wasswa, you look wonderful!'",
+            "After school, he wallows in the mud once more, but then he washes again before supper.",
+            "Wash, Wasswa, wash!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy village scene full of w-things: window, watch, wheel, web, whistle.",
+        "sentences": {
+          "starter": [
+            "Look! A window, a watch and a wheel."
+          ],
+          "easy": [
+            "Can you find a window, a watch, a wheel and a web?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with w.",
+            "There is a window, a watch, a wheel and a web."
+          ],
+          "middle2": [
+            "Look around the village and find things that begin with w.",
+            "Can you see a window, a watch, a wheel, a web and a whistle?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Wasswa and Mama Warthog dancing with bubbles.",
+        "sentences": {
+          "starter": [
+            "W is for Wasswa, W is for wash.",
+            "Clap for W and w!"
+          ],
+          "easy": [
+            "W is for Wasswa, W is for warthog.",
+            "W is for wash and water.",
+            "Clap for W and w!"
+          ],
+          "middle1": [
+            "W is for Wasswa, the warthog.",
+            "W is for wash, water and wet.",
+            "W is for wallow and well.",
+            "Clap for W and w!"
+          ],
+          "middle2": [
+            "W is for Wasswa, the warthog.",
+            "W is for wash, water and wet.",
+            "W is for wallow, well and wonderful.",
+            "W is for window, watch and wheel.",
+            "Clap for W and w!"
+          ]
+        }
+      }
+    ]
+  }
+}

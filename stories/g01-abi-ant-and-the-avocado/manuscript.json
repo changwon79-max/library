@@ -1,0 +1,220 @@
+{
+  "story": {
+    "id": "abi-ant-and-the-avocado",
+    "title": "Abi Ant and the Avocado",
+    "letter": "a",
+    "refrain": "Abi Ant, you can!",
+    "moral": "When we work together, we can do big things.",
+    "interactionLevel": 2,
+    "actors": [
+      "abi",
+      "ants"
+    ],
+    "targetWords": {
+      "starter": [
+        "ant",
+        "avocado",
+        "anthill",
+        "apple"
+      ],
+      "easy": [
+        "ant",
+        "avocado",
+        "anthill",
+        "apple",
+        "axe",
+        "arrow"
+      ],
+      "middle1": [
+        "ant",
+        "avocado",
+        "anthill",
+        "active",
+        "apple",
+        "axe",
+        "arrow",
+        "ambulance"
+      ],
+      "middle2": [
+        "ant",
+        "avocado",
+        "anthill",
+        "active",
+        "apple",
+        "axe",
+        "arrow",
+        "ambulance",
+        "acrobat"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A tall red anthill at the edge of a garden.",
+        "sentences": {
+          "starter": [
+            "Abi Ant lives in an anthill."
+          ],
+          "easy": [
+            "Abi Ant lives in an anthill with all her ant family."
+          ],
+          "middle1": [
+            "Abi Ant lives in a tall anthill at the edge of a garden.",
+            "She is small, but she is always active."
+          ],
+          "middle2": [
+            "Abi Ant lives in a tall red anthill at the edge of a busy garden.",
+            "She is the smallest ant, but she is always active and full of ideas."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Under an avocado tree, a big green avocado on the ground.",
+        "sentences": {
+          "starter": [
+            "Abi finds an avocado.",
+            "Abi Ant, you can!"
+          ],
+          "easy": [
+            "One day, Abi finds a big avocado.",
+            "She wants to take it back to the anthill.",
+            "Abi Ant, you can!"
+          ],
+          "middle1": [
+            "One day, Abi finds an avocado under an avocado tree.",
+            "'I will take it back to the anthill,' she says.",
+            "Abi Ant, you can!"
+          ],
+          "middle2": [
+            "One day, Abi finds a fat green avocado under an avocado tree.",
+            "'I will take this avocado all the way back to the anthill,' she announces.",
+            "Abi Ant, you can!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The same tree; Abi pulls the avocado, which does not move.",
+        "sentences": {
+          "starter": [
+            "The avocado is too big.",
+            "Abi asks the ants."
+          ],
+          "easy": [
+            "Abi pulls, but the avocado does not move.",
+            "So Abi asks the other ants for help."
+          ],
+          "middle1": [
+            "Abi pulls and pulls, but the avocado is too heavy.",
+            "'I am alone, and it is too big,' Abi sighs.",
+            "Then she has an idea and asks the other ants."
+          ],
+          "middle2": [
+            "Abi pulls and pushes with all her strength, but the avocado does not move at all.",
+            "'I am alone, and this avocado is enormous,' she sighs.",
+            "Then Abi has an idea, and she runs to ask the other ants for help."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A path through the grass; a long line of ants pushing the avocado.",
+        "sentences": {
+          "starter": [
+            "All the ants push and push.",
+            "Abi Ant, you can!"
+          ],
+          "easy": [
+            "The ants line up and push again and again.",
+            "Abi Ant, you can!"
+          ],
+          "middle1": [
+            "The ants stand in a line and push again and again.",
+            "Slowly, the avocado begins to roll.",
+            "Abi Ant, you can!"
+          ],
+          "middle2": [
+            "The ants arrive and stand in a long line behind the avocado.",
+            "They push again and again, and slowly the avocado begins to roll.",
+            "Abi Ant, you can!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The door of the anthill; the ants eating avocado together.",
+        "sentences": {
+          "starter": [
+            "The avocado is at the anthill!",
+            "Abi Ant, you can!"
+          ],
+          "easy": [
+            "At last, the avocado rolls into the anthill!",
+            "All the ants eat avocado for supper.",
+            "Abi Ant, you can!"
+          ],
+          "middle1": [
+            "At last, the avocado arrives at the anthill!",
+            "All the ants eat avocado, and Abi is very happy.",
+            "Abi Ant, you can!"
+          ],
+          "middle2": [
+            "At last, the avocado arrives at the door of the anthill!",
+            "All the ants eat avocado for supper, and there is enough for everyone.",
+            "'Together we can do anything,' Abi says with a smile.",
+            "Abi Ant, you can!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy garden scene full of a-things: apple, axe, arrow, ambulance, acrobat.",
+        "sentences": {
+          "starter": [
+            "Look! An apple, an axe and an arrow."
+          ],
+          "easy": [
+            "Can you find an apple, an axe, an arrow and an ambulance?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with a.",
+            "There is an apple, an axe, an arrow and an ambulance."
+          ],
+          "middle2": [
+            "Look around the garden and find things that begin with a.",
+            "Can you see an apple, an axe, an arrow, an ambulance and an acrobat?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Abi and the ants cheering on top of the anthill.",
+        "sentences": {
+          "starter": [
+            "A is for Abi, A is for ant.",
+            "Clap for A and a!"
+          ],
+          "easy": [
+            "A is for Abi and A is for ant.",
+            "A is for apple and avocado.",
+            "Clap for A and a!"
+          ],
+          "middle1": [
+            "A is for Abi, active and quick.",
+            "A is for ant and anthill too.",
+            "A is for apple and avocado.",
+            "Clap for A and a!"
+          ],
+          "middle2": [
+            "A is for Abi, active and quick.",
+            "A is for ant and anthill too.",
+            "A is for apple, axe and arrow.",
+            "A is for avocado and animal.",
+            "Clap for A and a!"
+          ]
+        }
+      }
+    ]
+  }
+}

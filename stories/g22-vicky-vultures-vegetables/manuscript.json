@@ -1,0 +1,219 @@
+{
+  "story": {
+    "id": "vicky-vultures-vegetables",
+    "title": "Vicky Vulture's Vegetables",
+    "letter": "v",
+    "refrain": "Vicky's vegetables are very good!",
+    "moral": "Do not judge someone before you know them.",
+    "interactionLevel": 2,
+    "actors": [
+      "vicky",
+      "villagers"
+    ],
+    "targetWords": {
+      "starter": [
+        "vulture",
+        "vegetable",
+        "valley",
+        "van"
+      ],
+      "easy": [
+        "vulture",
+        "vegetable",
+        "valley",
+        "village",
+        "van",
+        "vase"
+      ],
+      "middle1": [
+        "vulture",
+        "vegetable",
+        "valley",
+        "village",
+        "visit",
+        "van",
+        "vase",
+        "violin"
+      ],
+      "middle2": [
+        "vulture",
+        "vegetable",
+        "valley",
+        "village",
+        "visit",
+        "very",
+        "van",
+        "vase",
+        "violin",
+        "vet"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A green valley; Vicky the vulture beside her vegetable garden.",
+        "sentences": {
+          "starter": [
+            "Vicky is a vulture in a valley."
+          ],
+          "easy": [
+            "Vicky is a vulture.",
+            "She lives in a green valley."
+          ],
+          "middle1": [
+            "Vicky is a vulture who lives in a green valley.",
+            "The animals in the village are afraid of vultures."
+          ],
+          "middle2": [
+            "Vicky is a vulture who lives alone in a quiet green valley.",
+            "The animals in the village below are very afraid of vultures, so nobody ever visits her."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Vicky's garden full of vegetables; Vicky watering them.",
+        "sentences": {
+          "starter": [
+            "Vicky grows vegetables.",
+            "Vicky's vegetables are very good!"
+          ],
+          "easy": [
+            "Vicky grows lots of vegetables in the valley.",
+            "Vicky's vegetables are very good!"
+          ],
+          "middle1": [
+            "Vicky grows vegetables in her valley garden.",
+            "She grows beans, cabbages and carrots.",
+            "Vicky's vegetables are very good!"
+          ],
+          "middle2": [
+            "In her valley garden, Vicky grows a vast variety of vegetables.",
+            "There are beans, cabbages, carrots and green peppers.",
+            "Vicky's vegetables are very good!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The village; dry, empty market stalls; hungry animals.",
+        "sentences": {
+          "starter": [
+            "The village has no food."
+          ],
+          "easy": [
+            "One year, the village has no vegetables.",
+            "The animals are hungry."
+          ],
+          "middle1": [
+            "One dry year, the village has very few vegetables.",
+            "The animals are hungry and worried."
+          ],
+          "middle2": [
+            "One dry year, there are very few vegetables in the village market.",
+            "The animals are hungry, and the village is very worried."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Vicky arriving in the village with a van full of vegetables; animals nervous.",
+        "sentences": {
+          "starter": [
+            "Vicky brings vegetables in a van.",
+            "Vicky's vegetables are very good!"
+          ],
+          "easy": [
+            "Vicky drives her van to the village.",
+            "It is full of vegetables.",
+            "Vicky's vegetables are very good!"
+          ],
+          "middle1": [
+            "Vicky drives a van full of vegetables to the village.",
+            "At first, the animals hide, but then they taste them.",
+            "Vicky's vegetables are very good!"
+          ],
+          "middle2": [
+            "Vicky drives her van, full of vegetables, all the way to the village.",
+            "At first, the animals hide, but then they very carefully taste the vegetables.",
+            "Vicky's vegetables are very good!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Animals visiting Vicky's valley garden, helping and smiling.",
+        "sentences": {
+          "starter": [
+            "Now everyone visits Vicky.",
+            "Vicky's vegetables are very good!"
+          ],
+          "easy": [
+            "Now the animals visit Vicky every week.",
+            "She is their friend.",
+            "Vicky's vegetables are very good!"
+          ],
+          "middle1": [
+            "Vicky's vegetables are very good!",
+            "Now the village animals visit Vicky every week.",
+            "They know vultures can be very kind."
+          ],
+          "middle2": [
+            "Vicky's vegetables are very good!",
+            "Now the village animals visit Vicky in her valley every week.",
+            "'We were wrong about vultures,' they say.",
+            "Vicky smiles, because now she has a village of friends."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy village scene full of v-things: van, vase, violin, vest, vet.",
+        "sentences": {
+          "starter": [
+            "Look! A van, a vase and a vest."
+          ],
+          "easy": [
+            "Can you find a van, a vase, a vest and a violin?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with v.",
+            "There is a van, a vase, a vest and a violin."
+          ],
+          "middle2": [
+            "Look around the village and find things that begin with v.",
+            "Can you see a van, a vase, a vest, a violin and a vet?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Vicky and the villagers dancing among the vegetables.",
+        "sentences": {
+          "starter": [
+            "V is for Vicky, V is for vulture.",
+            "Clap for V and v!"
+          ],
+          "easy": [
+            "V is for Vicky, V is for vulture.",
+            "V is for vegetable and valley.",
+            "Clap for V and v!"
+          ],
+          "middle1": [
+            "V is for Vicky, the vulture.",
+            "V is for vegetable and valley.",
+            "V is for village and visit.",
+            "Clap for V and v!"
+          ],
+          "middle2": [
+            "V is for Vicky, the vulture.",
+            "V is for vegetable and valley.",
+            "V is for village, visit and very.",
+            "V is for van, vase and violin.",
+            "Clap for V and v!"
+          ]
+        }
+      }
+    ]
+  }
+}

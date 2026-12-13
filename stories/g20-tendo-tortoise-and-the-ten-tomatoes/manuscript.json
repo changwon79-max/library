@@ -1,0 +1,222 @@
+{
+  "story": {
+    "id": "tendo-tortoise-and-the-ten-tomatoes",
+    "title": "Tendo Tortoise and the Ten Tomatoes",
+    "letter": "t",
+    "refrain": "Ten tomatoes, Tendo!",
+    "moral": "When you have a job, do it carefully.",
+    "interactionLevel": 2,
+    "actors": [
+      "tendo",
+      "granny-tumu",
+      "toad"
+    ],
+    "targetWords": {
+      "starter": [
+        "tortoise",
+        "tomato",
+        "ten",
+        "tin"
+      ],
+      "easy": [
+        "tortoise",
+        "tomato",
+        "ten",
+        "tin",
+        "toad",
+        "table"
+      ],
+      "middle1": [
+        "tortoise",
+        "tomato",
+        "ten",
+        "tin",
+        "toad",
+        "tumble",
+        "table",
+        "tap"
+      ],
+      "middle2": [
+        "tortoise",
+        "tomato",
+        "ten",
+        "tin",
+        "toad",
+        "tumble",
+        "tidy",
+        "table",
+        "tap",
+        "taxi"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "Tendo the tortoise at home with a tin of ten red tomatoes.",
+        "sentences": {
+          "starter": [
+            "Tendo Tortoise has ten tomatoes in a tin."
+          ],
+          "easy": [
+            "Tendo Tortoise has ten tomatoes in a tin.",
+            "They are for Granny Tumu."
+          ],
+          "middle1": [
+            "Tendo Tortoise has ten red tomatoes in a tin.",
+            "He must take them to Granny Tumu at the market."
+          ],
+          "middle2": [
+            "Tendo Tortoise has ten tasty red tomatoes in a tin.",
+            "He must take them to Granny Tumu, who sells tomatoes at the town market."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "A path through tall grass towards the town; Tendo setting off.",
+        "sentences": {
+          "starter": [
+            "Tendo goes to town.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "easy": [
+            "Tendo sets off to town.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "middle1": [
+            "Tendo sets off slowly to town.",
+            "He counts the tomatoes as he goes.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "middle2": [
+            "Tendo sets off slowly along the path to town.",
+            "He counts the tomatoes again and again as he walks.",
+            "Ten tomatoes, Tendo!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Toad sitting by the path, asking for a tomato.",
+        "sentences": {
+          "starter": [
+            "Toad wants a tomato.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "easy": [
+            "Toad asks for a tomato.",
+            "'These are for Granny Tumu,' says Tendo.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "middle1": [
+            "Toad sees the tin and asks for a tomato.",
+            "'Sorry, Toad. These are for Granny Tumu,' says Tendo.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "middle2": [
+            "Toad sees the tin and asks, 'Can I have just one tomato?'",
+            "'Sorry, Toad. They are for Granny Tumu to sell,' Tendo tells him.",
+            "Ten tomatoes, Tendo!"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A tree root on the path; tomatoes tumbling out of the tin; Tendo picking them up.",
+        "sentences": {
+          "starter": [
+            "Tendo trips, and the tomatoes tumble."
+          ],
+          "easy": [
+            "Tendo trips, and the tomatoes tumble!",
+            "He picks them all up.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "middle1": [
+            "Tendo trips on a tree root, and the tomatoes tumble out.",
+            "He picks them up one by one.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "middle2": [
+            "Then Tendo trips on a twisted tree root, and the tomatoes tumble into the grass.",
+            "He takes his time and picks them up one by one.",
+            "Ten tomatoes, Tendo!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "The town market; Granny Tumu's table; Granny counting ten tomatoes.",
+        "sentences": {
+          "starter": [
+            "Granny counts ten.",
+            "Ten tomatoes, Tendo!"
+          ],
+          "easy": [
+            "At the market, Granny counts the tomatoes.",
+            "There are ten!",
+            "She gives Tendo tea."
+          ],
+          "middle1": [
+            "At the market, Granny Tumu counts the tomatoes on her table.",
+            "There are ten!",
+            "She thanks Tendo and gives him tea."
+          ],
+          "middle2": [
+            "At last, Tendo reaches the market, and Granny Tumu counts the tomatoes on her table.",
+            "There are exactly ten!",
+            "'Thank you, Tendo. You took good care of them,' she says, and she gives him tea and toast."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy town scene full of t-things: table, tap, taxi, tent, toothbrush.",
+        "sentences": {
+          "starter": [
+            "Look! A table, a tap and a taxi."
+          ],
+          "easy": [
+            "Can you find a table, a tap, a taxi and a tent?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with t.",
+            "There is a table, a tap, a taxi and a tent."
+          ],
+          "middle2": [
+            "Look around the town and find things that begin with t.",
+            "Can you see a table, a tap, a taxi, a tent and a toothbrush?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Tendo and Granny Tumu cheering at the market.",
+        "sentences": {
+          "starter": [
+            "T is for Tendo, T is for ten.",
+            "Clap for T and t!"
+          ],
+          "easy": [
+            "T is for Tendo, T is for tortoise.",
+            "T is for tomato and ten.",
+            "Clap for T and t!"
+          ],
+          "middle1": [
+            "T is for Tendo, the tortoise.",
+            "T is for tomato, ten and tin.",
+            "T is for toad and tumble.",
+            "Clap for T and t!"
+          ],
+          "middle2": [
+            "T is for Tendo, the tortoise.",
+            "T is for tomato, ten and tin.",
+            "T is for toad, tumble and tidy.",
+            "T is for table, tap and taxi.",
+            "Clap for T and t!"
+          ]
+        }
+      }
+    ]
+  }
+}

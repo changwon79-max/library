@@ -1,0 +1,33 @@
+# G21 — Uncle Ugo's Umbrella
+
+*G 시리즈 알파벳 이야기 · 목록 G_SERIES_LIST.md G21 · 글자 Uu · 후렴: "Under the umbrella!" · 교훈: Share what you have with others.*
+
+## 단계별 진행
+
+- [x] 1단계 원고 — Claude (manuscript.json 완성, 수준별 단어 수·문장 길이·후렴·글자 밀도 검증 통과, 2026-12-13)
+- [ ] 2단계 연출 가이드 — MU (guide.md)
+- [ ] 테마 + 이미지 — 디자인담당자
+- [ ] 코드 구현 — 코드담당자 (code/data.json)
+- [ ] 오디오 — 문장별 MP3
+- [ ] Won 승인 → 배포
+
+## 장면 (7장면, 모든 수준 공통)
+
+- s1: A village path; Uncle Ugo the hornbill holding a huge striped umbrella.
+- s2: Other animals laughing at the umbrella on a sunny day; Uncle Ugo smiling.
+- s3: Sudden heavy rain; animals running; Uncle Ugo opening his umbrella.
+- s4: Many wet animals crowding under the big umbrella; Uncle Ugo calling them.
+- s5: The rain stopping; animals thanking Uncle Ugo, everyone dry.
+- s6: A busy village scene full of u-things: umbrellas, an umpire, an upside-down cup.
+- s7: Uncle Ugo and friends dancing under the umbrella.
+
+## 산출물 (이 폴더 안에)
+
+| 파일 | 담당 | 상태 |
+| --- | --- | --- |
+| `manuscript.json` | Claude | 완성 (검증 통과) |
+| `teacher.md` | Claude | 완성 |
+| `guide.md` | MU | 대기 |
+| `design/design.md` (+ 이미지) | 디자인담당자 | 대기 |
+| `code/` | 코드담당자 | 대기 |
+| `audio/` | 오디오담당자 | 대기 |

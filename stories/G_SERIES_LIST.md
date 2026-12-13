@@ -1,6 +1,6 @@
-# G 시리즈 알파벳 이야기 26편 — 계획안 (초안)
+# G 시리즈 알파벳 이야기 26편 — 확정 목록
 
-*상태: 초안 — Won 승인 대기. 원고는 아직 쓰지 않음. (2026-12-13)*
+*상태: 목록 확정 (Won 승인 2026-12-13). 원고 26/26 완료·검증 통과 (Claude, 2026-12-13, `stories/reader/tools/verify_alpha.py`). 다음: 연출 가이드.*
 *시리즈 구분: A 이솝 · B 탈무드 · C 아프리카 전래동화 · D 일상생활 · E 성경 이야기 · F More Bible Stories · **G 알파벳 이야기***
 
 ## 1. AlphaTales에서 살릴 것: 목적과 장점
@@ -49,11 +49,11 @@ AlphaTales와 다르게 하는 것:
 | G02 | B b | Baraka Baboon's Bananas | 개코원숭이 Baraka | 바나나를 혼자 다 먹으려다 배탈이 나고, 다음엔 나눔 | Bananas for Baraka! | 나누면 더 좋다 |
 | G03 | C c | Cato Crane and the Cassava Cake | 관두루미 Cato (우간다 국조) | 할머니 생일에 카사바 케이크를 만들다 실수를 거듭하지만 끝까지 해냄 | Cato can! Cato can! | 포기하지 않기 |
 | G04 | D d | Dembe Duck's Drum | 오리 Dembe | 잃어버린 북을 찾아 연못·도랑·덤불을 뒤짐 | Dembe digs and digs. | 차분히 찾으면 찾는다 |
-| G05 | E e | Etyang Elephant and the Egg | 코끼리 Etyang | 길에서 알을 발견해 조심조심 엄마 새에게 돌려줌 | Egg, egg, keep it safe! | 작은 것을 아끼기 |
+| G05 | E e | Etyang Elephant and the Egg | 코끼리 Etyang | 길에서 알을 발견해 조심조심 엄마 새에게 돌려줌 | Egg, egg, Etyang's egg! | 작은 것을 아끼기 |
 | G06 | F f | Faith Fish Finds a Friend | 물고기 Faith | 외로운 물고기가 개구리·새와 친구가 됨 | Faith Fish swims fast. | 먼저 다가가기 |
 | G07 | G g | Gita Goat and the Groundnuts | 염소 Gita | 남의 땅콩밭을 먹어 치운 뒤 사과하고 밭 일을 도움 | Gita Goat gobbles! | 잘못하면 사과하기 |
 | G08 | H h | Hamu Hippo's Hat | 하마 Hamu | 모자를 잃어 온 동네를 찾다 머리 위에 있던 걸 앎 | Has anyone seen my hat? | 서두르지 말기 (유머) |
-| G09 | I i | Imani Impala and the Insects | 임팔라 Imani | 벌레가 무서웠는데 벌레들이 밭을 돕는 걸 보고 친해짐 | Itchy, itchy insects! | 겉모습으로 판단하지 않기 |
+| G09 | I i | Imani Impala and the Insects | 임팔라 Imani | 벌레가 무서웠는데 벌레들이 밭을 돕는 걸 보고 친해짐 | Insects, insects, in the grass! | 겉모습으로 판단하지 않기 |
 | G10 | J j | Juma Jackal's Jackfruit Juice | 자칼 Juma | 잭프루트 주스를 팔다 정직하게 거스름돈을 돌려줌 | Jolly juice! Jackfruit juice! | 정직 |
 | G11 | K k | Kato Kob's Kite | 우간다 코브 Kato | 연이 나무에 걸리자 친구들이 차례로 도움 | Keep going, Kato! | 도움 주고받기 |
 | G12 | L l | Lami Lizard's Lunch | 도마뱀 Lami | 점심을 잃어버린 친구에게 자기 도시락을 나눔 | Lunch, lunch, lovely lunch! | 친절 |
@@ -68,7 +68,7 @@ AlphaTales와 다르게 하는 것:
 | G21 | U u | Uncle Ugo's Umbrella | 코뿔새 Ugo 삼촌 | 큰 우산 하나로 비 맞는 동물들을 모두 씌워 줌 | Under the umbrella! | 함께 쓰기 |
 | G22 | V v | Vicky Vulture's Vegetables | 독수리 Vicky | 모두가 무섭다던 독수리가 채소밭을 가꾸고 이웃과 나눔 | Vicky's vegetables are very good! | 편견 갖지 않기 |
 | G23 | W w | Wasswa Warthog's Wash Day | 혹멧돼지 Wasswa | 진흙을 좋아하지만 학교 가는 날 깨끗이 씻음 (유머) | Wash, Wasswa, wash! | 깨끗한 습관 |
-| G24 | X x (끝소리) | Max Fox and the Six Boxes | 여우 Max | 상자 여섯 개를 친구에게 배달하며 하나씩 열어 봄 | Six boxes for Max Fox! | 남의 물건 아끼기 |
+| G24 | X x (끝소리) | Max Fox and the Six Boxes | 여우 Max | 상자 여섯 개를 배달하며 열어 보고 싶어도 참음, 마지막 상자는 친구들이 Max에게 준 선물 | Six boxes for Max Fox! | 남의 물건 아끼기 |
 | G25 | Y y | Yiga and the Yellow Yo-yo | 어린 침팬지 Yiga | 요요를 배우다 계속 실패하지만 날마다 연습해 성공 | Yes, Yiga, yes! | 연습하면 는다 |
 | G26 | Z z | Zawadi Zebra Zigzags Home | 얼룩말 Zawadi (음부로 호수) | 길을 잃었다가 친구들의 소리를 따라 지그재그로 집에 옴 | Zigzag, zigzag, Zawadi! | 친구 믿기 |
 
@@ -84,7 +84,7 @@ AlphaTales와 다르게 하는 것:
 - s6 찾기 장면은 그 글자 단어 6~8개가 또렷이 보이는 한 장. 그림 안에 글자는 넣지 않음(가이드 규칙).
 - 26편이 한 시리즈로 보이게 표지마다 큰 대문자·소문자 자리를 같은 위치에 둠(글자는 표지 생성기에서 얹음).
 
-## 5. 확정이 필요한 것 (Won)
+## 5. 확정 사항 (Won 승인 2026-12-13, 이 계획안 그대로)
 
 1. 26편 목록·주인공 이름 이대로 갈지.
 2. s6 찾기 장면과 s7 Cheer를 모든 편에 넣을지 (편당 7장면), 편마다 후렴 한 줄을 모든 수준에 같게 둘지.
@@ -92,6 +92,16 @@ AlphaTales와 다르게 하는 것:
 4. 서가 이름: "ABC Stories" / "Alphabet Animals" 중 택일.
 5. 교사 메모를 책 상세 화면에 보일지, `teacher.md` 파일로만 둘지.
 6. 폴더 이름 규칙: `stories/g01-abi-ant-and-the-avocado/` 식 (기존과 같음).
+
+## 원고 작성 메모 (2026-12-13, Claude)
+
+- 폴더: `stories/g01-abi-ant-and-the-avocado/` … `stories/g26-zawadi-zebra-zigzags-home/`. 편마다 `manuscript.json`, `README.md`, `teacher.md`(교사 메모).
+- `manuscript.json`에는 기존 칸 외에 `letter`(글자), `refrain`(후렴)을 넣음. convert.py는 이 칸을 쓰지 않으므로 변환에 영향 없음.
+- 7장면 고정: s1 소개, s2~s5 이야기, s6 찾기 장면, s7 Cheer. 후렴은 모든 수준에서 같은 문장으로 3번 이상 나옴.
+- Cheer 틀: "X is for …" 줄 + 마지막 줄 "Clap for X and x!" (AlphaTales의 "Hooray for …" 틀은 쓰지 않음). X는 "X is in …".
+- 글자 밀도(그 글자로 시작하는 내용어 비율): 기준 50%, Q·X·Z는 해당 단어가 적어서 40%. X는 x가 들어간 단어(box, fox, six)로 셈.
+- 모음은 짧은 소리 단어만 목표 단어로 고름(after·ask·afternoon 같은 긴 a, unicorn 같은 긴 u는 목표 단어에서 뺌).
+- 연출 가이드에 부탁: s6 찾기 장면은 Quiz 켬일 때 `tap-scene` 하나, 그림에는 `teacher.md`의 찾기 목록 물건이 또렷이 보이게. s1에는 인터랙션 없음.
 
 ## 6. 진행 순서
 

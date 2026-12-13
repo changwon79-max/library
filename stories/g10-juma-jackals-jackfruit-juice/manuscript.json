@@ -1,0 +1,225 @@
+{
+  "story": {
+    "id": "juma-jackals-jackfruit-juice",
+    "title": "Juma Jackal's Jackfruit Juice",
+    "letter": "j",
+    "refrain": "Jolly juice! Jackfruit juice!",
+    "moral": "Always be honest.",
+    "interactionLevel": 2,
+    "actors": [
+      "juma",
+      "jamila-giraffe",
+      "customers"
+    ],
+    "targetWords": {
+      "starter": [
+        "jackal",
+        "jackfruit",
+        "juice",
+        "jug"
+      ],
+      "easy": [
+        "jackal",
+        "jackfruit",
+        "juice",
+        "jug",
+        "jar",
+        "jacket"
+      ],
+      "middle1": [
+        "jackal",
+        "jackfruit",
+        "juice",
+        "jug",
+        "jar",
+        "jacket",
+        "jumper",
+        "jeep"
+      ],
+      "middle2": [
+        "jackal",
+        "jackfruit",
+        "juice",
+        "jug",
+        "jar",
+        "jacket",
+        "jumper",
+        "jeep",
+        "jelly",
+        "just"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A roadside stall under a jackfruit tree; Juma the jackal with jugs of juice.",
+        "sentences": {
+          "starter": [
+            "Juma Jackal makes juice.",
+            "Jolly juice! Jackfruit juice!"
+          ],
+          "easy": [
+            "Juma Jackal makes jackfruit juice.",
+            "He sells it at his stall.",
+            "Jolly juice! Jackfruit juice!"
+          ],
+          "middle1": [
+            "Juma Jackal makes jackfruit juice in big jugs.",
+            "He sells it at his stall by the road.",
+            "Jolly juice! Jackfruit juice!"
+          ],
+          "middle2": [
+            "Juma Jackal makes sweet jackfruit juice in big jugs and jars.",
+            "Every day, he sells it at his little stall by the busy road.",
+            "Jolly juice! Jackfruit juice!"
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The stall; Juma calling out, holding up a jug.",
+        "sentences": {
+          "starter": [
+            "Juma sells juice.",
+            "Jolly juice! Jackfruit juice!"
+          ],
+          "easy": [
+            "'Come and buy my juice!' calls Juma.",
+            "Jolly juice! Jackfruit juice!"
+          ],
+          "middle1": [
+            "'Come and buy my juice!' calls Juma.",
+            "Jolly juice! Jackfruit juice!",
+            "It is a hot day."
+          ],
+          "middle2": [
+            "'Come and try my juice!' Juma calls to everyone who passes.",
+            "Jolly juice! Jackfruit juice!",
+            "It is a hot day, and many animals are thirsty."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Jamila the giraffe paying with coins; one coin too many on the table.",
+        "sentences": {
+          "starter": [
+            "Jamila buys a jug of juice.",
+            "She gives too much money."
+          ],
+          "easy": [
+            "Jamila Giraffe buys a jug of juice.",
+            "She gives Juma too much money and walks away."
+          ],
+          "middle1": [
+            "Jamila Giraffe buys a jug of jackfruit juice.",
+            "She gives Juma too much money by mistake.",
+            "Then she walks away."
+          ],
+          "middle2": [
+            "Jamila Giraffe stops and buys a jug of jackfruit juice.",
+            "In a hurry, she gives Juma too much money by mistake.",
+            "Then she walks away down the road."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Juma running after Jamila with the extra coin.",
+        "sentences": {
+          "starter": [
+            "Juma runs after Jamila.",
+            "He gives the money back."
+          ],
+          "easy": [
+            "Juma could keep the money, but he runs after Jamila.",
+            "'This is yours,' he says."
+          ],
+          "middle1": [
+            "Juma looks at the extra money.",
+            "He could keep it, but he jogs after Jamila.",
+            "'Jamila, this is yours!' he says."
+          ],
+          "middle2": [
+            "Juma looks at the extra money and thinks for just a moment.",
+            "He could keep it, but he jumps up and jogs after Jamila.",
+            "'Jamila, you gave me too much. This is yours!' he says."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "A long queue of animals at Juma's stall; Jamila telling her friends.",
+        "sentences": {
+          "starter": [
+            "Jamila tells her friends.",
+            "Jolly juice! Jackfruit juice!"
+          ],
+          "easy": [
+            "Jamila tells all her friends about honest Juma.",
+            "Jolly juice! Jackfruit juice!",
+            "Now many animals come to his stall."
+          ],
+          "middle1": [
+            "Jamila tells all her friends about honest Juma.",
+            "Jolly juice! Jackfruit juice!",
+            "Now his stall is the busiest on the road."
+          ],
+          "middle2": [
+            "Jamila tells all her friends about honest Juma and his jolly juice.",
+            "Jolly juice! Jackfruit juice!",
+            "Now Juma's stall is the busiest on the road, and every jug is empty by lunch."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy market scene full of j-things: jar, jacket, jumper, jeep, jelly.",
+        "sentences": {
+          "starter": [
+            "Look! A jar, a jeep and a jacket."
+          ],
+          "easy": [
+            "Can you find a jar, a jeep, a jacket and a jumper?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with j.",
+            "There is a jar, a jeep, a jacket and a jumper."
+          ],
+          "middle2": [
+            "Look around the market and find things that begin with j.",
+            "Can you see a jar, a jeep, a jacket, a jumper and some jelly?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Juma, Jamila and friends dancing by the stall.",
+        "sentences": {
+          "starter": [
+            "J is for Juma, J is for juice.",
+            "Clap for J and j!"
+          ],
+          "easy": [
+            "J is for Juma, J is for jackal.",
+            "J is for jackfruit and juice.",
+            "Clap for J and j!"
+          ],
+          "middle1": [
+            "J is for Juma, the jackal.",
+            "J is for jackfruit, juice and jug.",
+            "J is for jar and jeep.",
+            "Clap for J and j!"
+          ],
+          "middle2": [
+            "J is for Juma, the jackal.",
+            "J is for jackfruit, juice and jug.",
+            "J is for jar, jeep and jelly.",
+            "J is for jacket and jumper.",
+            "Clap for J and j!"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "nalus-noisy-nest",
+    "title": "Nalu's Noisy Nest",
+    "letter": "n",
+    "refrain": "Noisy, noisy nest!",
+    "moral": "A noisy family can be a happy family.",
+    "interactionLevel": 2,
+    "actors": [
+      "nalu",
+      "neighbours",
+      "chicks"
+    ],
+    "targetWords": {
+      "starter": [
+        "nest",
+        "noisy",
+        "neat",
+        "nut"
+      ],
+      "easy": [
+        "nest",
+        "noisy",
+        "nap",
+        "night",
+        "nut",
+        "net"
+      ],
+      "middle1": [
+        "nest",
+        "noisy",
+        "nap",
+        "night",
+        "neighbour",
+        "nut",
+        "net",
+        "nail"
+      ],
+      "middle2": [
+        "nest",
+        "noisy",
+        "nap",
+        "night",
+        "neighbour",
+        "neat",
+        "nut",
+        "net",
+        "nail",
+        "necklace"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A tree by the River Nile hung with woven nests; Nalu the yellow weaver bird.",
+        "sentences": {
+          "starter": [
+            "Nalu has a neat nest."
+          ],
+          "easy": [
+            "Nalu is a yellow weaver bird.",
+            "She has a neat nest near the Nile."
+          ],
+          "middle1": [
+            "Nalu is a little yellow weaver bird.",
+            "She weaves a neat nest in a tree near the River Nile."
+          ],
+          "middle2": [
+            "Nalu is a little yellow weaver bird with a needle-sharp beak.",
+            "She weaves a neat, round nest in a tree near the River Nile."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Night; the neighbours' nests full of chirping chicks, Nalu awake.",
+        "sentences": {
+          "starter": [
+            "Her neighbours are noisy.",
+            "Noisy, noisy nest!"
+          ],
+          "easy": [
+            "At night, Nalu's neighbours are very noisy.",
+            "Noisy, noisy nest!",
+            "Nalu cannot nap."
+          ],
+          "middle1": [
+            "At night, the neighbours' nests are very noisy.",
+            "Noisy, noisy nest!",
+            "Nalu cannot nap at all."
+          ],
+          "middle2": [
+            "Every night, the nests next door are full of noise.",
+            "Noisy, noisy nest!",
+            "Nalu cannot nap, and she gets more and more cross."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Nalu flying to the next nest, frowning.",
+        "sentences": {
+          "starter": [
+            "Nalu says, 'Not so noisy!'"
+          ],
+          "easy": [
+            "Nalu flies next door.",
+            "'Not so noisy, please!' she says."
+          ],
+          "middle1": [
+            "Nalu flies to the next nest.",
+            "'Not so noisy, please!' she snaps.",
+            "But the noise does not stop."
+          ],
+          "middle2": [
+            "One night, Nalu flies to the nest next door.",
+            "'Not so noisy, please! I need my nap!' she snaps.",
+            "But the noise never stops."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Nalu's own nest; eggs hatching, new chicks with open beaks.",
+        "sentences": {
+          "starter": [
+            "Nalu's eggs hatch.",
+            "Noisy, noisy nest!"
+          ],
+          "easy": [
+            "Then Nalu's own eggs hatch.",
+            "Now she has new chicks.",
+            "Noisy, noisy nest!"
+          ],
+          "middle1": [
+            "Then Nalu's own eggs hatch, and out come nine new chicks!",
+            "They need food night and day.",
+            "Noisy, noisy nest!"
+          ],
+          "middle2": [
+            "Not long after, Nalu's own eggs hatch, and out come nine new chicks.",
+            "They need food at noon, at night and in the middle of the night.",
+            "Noisy, noisy nest!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Nalu smiling, feeding her chicks; the neighbours waving from their nests.",
+        "sentences": {
+          "starter": [
+            "Nalu is happy now.",
+            "Noisy, noisy nest!"
+          ],
+          "easy": [
+            "Nalu smiles at her chicks.",
+            "Noisy, noisy nest!",
+            "Nalu does not mind."
+          ],
+          "middle1": [
+            "Nalu smiles at her noisy chicks.",
+            "Now she knows why her neighbours were so noisy.",
+            "Noisy, noisy nest!"
+          ],
+          "middle2": [
+            "Nalu smiles at her nine noisy chicks and gives them each a nibble.",
+            "Now she understands her neighbours, and she never minds the noise.",
+            "Noisy, noisy nest!",
+            "A noisy nest is a happy nest."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy riverside scene full of n-things: nut, net, nail, necklace, nose.",
+        "sentences": {
+          "starter": [
+            "Look! A nut, a net and a nail."
+          ],
+          "easy": [
+            "Can you find a nut, a net, a nail and a necklace?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with n.",
+            "There is a nut, a net, a nail and a necklace."
+          ],
+          "middle2": [
+            "Look around the river and find things that begin with n.",
+            "Can you see a nut, a net, a nail, a necklace and nine nests?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Nalu and her nine chicks cheering in the nest.",
+        "sentences": {
+          "starter": [
+            "N is for Nalu, N is for nest.",
+            "Clap for N and n!"
+          ],
+          "easy": [
+            "N is for Nalu, N is for nest.",
+            "N is for noisy and nap.",
+            "Clap for N and n!"
+          ],
+          "middle1": [
+            "N is for Nalu and her nest.",
+            "N is for noisy, nap and night.",
+            "N is for nine new chicks.",
+            "Clap for N and n!"
+          ],
+          "middle2": [
+            "N is for Nalu and her nest.",
+            "N is for noisy, nap and night.",
+            "N is for neighbours, neat and nine.",
+            "N is for nut, net and nail.",
+            "Clap for N and n!"
+          ]
+        }
+      }
+    ]
+  }
+}

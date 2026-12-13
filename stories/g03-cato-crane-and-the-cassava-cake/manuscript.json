@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "cato-crane-and-the-cassava-cake",
+    "title": "Cato Crane and the Cassava Cake",
+    "letter": "c",
+    "refrain": "Cato can! Cato can!",
+    "moral": "Keep trying, and you can do it.",
+    "interactionLevel": 2,
+    "actors": [
+      "cato",
+      "granny-crane"
+    ],
+    "targetWords": {
+      "starter": [
+        "crane",
+        "cake",
+        "cassava",
+        "cup"
+      ],
+      "easy": [
+        "crane",
+        "cake",
+        "cassava",
+        "cook",
+        "cup",
+        "cat"
+      ],
+      "middle1": [
+        "crane",
+        "cake",
+        "cassava",
+        "cook",
+        "cut",
+        "candle",
+        "cup",
+        "cat"
+      ],
+      "middle2": [
+        "crane",
+        "cake",
+        "cassava",
+        "cook",
+        "cut",
+        "candle",
+        "crack",
+        "cup",
+        "cat",
+        "cow"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A small kitchen hut; Cato the crested crane with his golden crown.",
+        "sentences": {
+          "starter": [
+            "Cato is a crested crane."
+          ],
+          "easy": [
+            "Cato is a crested crane with a golden crown.",
+            "He can cook!"
+          ],
+          "middle1": [
+            "Cato is a crested crane with a crown of golden feathers.",
+            "He likes to cook in his little kitchen."
+          ],
+          "middle2": [
+            "Cato is a crested crane with a crown of golden feathers on his head.",
+            "He loves to cook, and his little kitchen is full of cups and cooking pots."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The kitchen table with cassava, a cup of sugar and a bowl.",
+        "sentences": {
+          "starter": [
+            "Cato will cook a cassava cake.",
+            "Cato can! Cato can!"
+          ],
+          "easy": [
+            "It is Granny Crane's birthday.",
+            "Cato wants to cook a cassava cake.",
+            "Cato can! Cato can!"
+          ],
+          "middle1": [
+            "It is Granny Crane's birthday today.",
+            "Cato will cook her a cassava cake with candles.",
+            "Cato can! Cato can!"
+          ],
+          "middle2": [
+            "Today is Granny Crane's birthday, and Cato wants to give her a special present.",
+            "'I will cook a cassava cake with candles on the top,' he says.",
+            "Cato can! Cato can!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "The cooking fire; a burnt black cake in the pan.",
+        "sentences": {
+          "starter": [
+            "The cake gets black!",
+            "Cato can! Cato can!"
+          ],
+          "easy": [
+            "Cato cooks the cake, but it gets too hot.",
+            "The cake comes out black!",
+            "Cato can! Cato can!"
+          ],
+          "middle1": [
+            "Cato cooks the first cake, but the fire is too hot.",
+            "The cake comes out black and crispy.",
+            "Cato can! Cato can!"
+          ],
+          "middle2": [
+            "Cato cooks the first cake, but he forgets to check the fire.",
+            "The cake comes out black, crispy and completely burnt.",
+            "Cato coughs and cleans the pan, and then he begins again.",
+            "Cato can! Cato can!"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The kitchen table; a cake with a big crack across the top.",
+        "sentences": {
+          "starter": [
+            "The cake has a crack!",
+            "Cato can! Cato can!"
+          ],
+          "easy": [
+            "The next cake has a big crack in it.",
+            "Cato does not give up.",
+            "Cato can! Cato can!"
+          ],
+          "middle1": [
+            "The second cake comes out with a big crack.",
+            "Cato is cross, but he does not give up.",
+            "Cato can! Cato can!"
+          ],
+          "middle2": [
+            "The second cake comes out with a big crack right across the middle.",
+            "Cato is cross, but he counts to ten and calmly cuts more cassava.",
+            "Cato can! Cato can!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Granny Crane's house; a perfect cake with candles, Granny clapping.",
+        "sentences": {
+          "starter": [
+            "The cake is good!",
+            "Granny claps."
+          ],
+          "easy": [
+            "The third cake is perfect!",
+            "Cato carries it to Granny, and she claps."
+          ],
+          "middle1": [
+            "The third cake is soft, sweet and perfect.",
+            "Cato carries it carefully to Granny Crane.",
+            "She claps and cuts a piece for everyone."
+          ],
+          "middle2": [
+            "The third cake comes out soft, sweet and perfect, with no crack at all.",
+            "Cato carefully carries it to Granny Crane and lights the candles.",
+            "Granny claps her wings and cuts a big piece for everyone."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy village scene full of c-things: cup, cat, cow, car, candle, carrot.",
+        "sentences": {
+          "starter": [
+            "Look! A cup, a cat and a cow."
+          ],
+          "easy": [
+            "Can you find a cup, a cat, a cow and a car?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with c.",
+            "There is a cup, a cat, a cow and a car."
+          ],
+          "middle2": [
+            "Look around the village and find things that begin with c.",
+            "Can you see a cup, a cat, a cow, a car and a carrot?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Cato and Granny Crane dancing with the cake.",
+        "sentences": {
+          "starter": [
+            "C is for Cato, C is for cake.",
+            "Clap for C and c!"
+          ],
+          "easy": [
+            "C is for Cato, C is for crane.",
+            "C is for cake and cassava.",
+            "Clap for C and c!"
+          ],
+          "middle1": [
+            "C is for Cato and his crown.",
+            "C is for cake and cassava.",
+            "C is for cup, cat and cow.",
+            "Clap for C and c!"
+          ],
+          "middle2": [
+            "C is for Cato and his crown.",
+            "C is for cake, cassava and candles.",
+            "C is for cup, cat and cow.",
+            "C is for cook, cut and clap.",
+            "Clap for C and c!"
+          ]
+        }
+      }
+    ]
+  }
+}

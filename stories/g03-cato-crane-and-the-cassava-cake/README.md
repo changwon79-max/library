@@ -1,0 +1,33 @@
+# G03 — Cato Crane and the Cassava Cake
+
+*G 시리즈 알파벳 이야기 · 목록 G_SERIES_LIST.md G03 · 글자 Cc · 후렴: "Cato can! Cato can!" · 교훈: Keep trying, and you can do it.*
+
+## 단계별 진행
+
+- [x] 1단계 원고 — Claude (manuscript.json 완성, 수준별 단어 수·문장 길이·후렴·글자 밀도 검증 통과, 2026-12-13)
+- [ ] 2단계 연출 가이드 — MU (guide.md)
+- [ ] 테마 + 이미지 — 디자인담당자
+- [ ] 코드 구현 — 코드담당자 (code/data.json)
+- [ ] 오디오 — 문장별 MP3
+- [ ] Won 승인 → 배포
+
+## 장면 (7장면, 모든 수준 공통)
+
+- s1: A small kitchen hut; Cato the crested crane with his golden crown.
+- s2: The kitchen table with cassava, a cup of sugar and a bowl.
+- s3: The cooking fire; a burnt black cake in the pan.
+- s4: The kitchen table; a cake with a big crack across the top.
+- s5: Granny Crane's house; a perfect cake with candles, Granny clapping.
+- s6: A busy village scene full of c-things: cup, cat, cow, car, candle, carrot.
+- s7: Cato and Granny Crane dancing with the cake.
+
+## 산출물 (이 폴더 안에)
+
+| 파일 | 담당 | 상태 |
+| --- | --- | --- |
+| `manuscript.json` | Claude | 완성 (검증 통과) |
+| `teacher.md` | Claude | 완성 |
+| `guide.md` | MU | 대기 |
+| `design/design.md` (+ 이미지) | 디자인담당자 | 대기 |
+| `code/` | 코드담당자 | 대기 |
+| `audio/` | 오디오담당자 | 대기 |

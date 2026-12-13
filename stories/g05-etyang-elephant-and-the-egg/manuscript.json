@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "etyang-elephant-and-the-egg",
+    "title": "Etyang Elephant and the Egg",
+    "letter": "e",
+    "refrain": "Egg, egg, Etyang's egg!",
+    "moral": "Take care of small things.",
+    "interactionLevel": 2,
+    "actors": [
+      "etyang",
+      "mother-bird",
+      "chick"
+    ],
+    "targetWords": {
+      "starter": [
+        "elephant",
+        "egg",
+        "envelope",
+        "engine"
+      ],
+      "easy": [
+        "elephant",
+        "egg",
+        "edge",
+        "every",
+        "envelope",
+        "engine"
+      ],
+      "middle1": [
+        "elephant",
+        "egg",
+        "edge",
+        "empty",
+        "end",
+        "every",
+        "envelope",
+        "engine"
+      ],
+      "middle2": [
+        "elephant",
+        "egg",
+        "edge",
+        "empty",
+        "end",
+        "every",
+        "envelope",
+        "engine",
+        "elbow"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A red dirt path through tall grass; Etyang the young elephant walking.",
+        "sentences": {
+          "starter": [
+            "Etyang is an elephant."
+          ],
+          "easy": [
+            "Etyang is a young elephant.",
+            "Every day, he walks on the red path."
+          ],
+          "middle1": [
+            "Etyang is a young elephant with big ears.",
+            "Every evening, he walks along the red path."
+          ],
+          "middle2": [
+            "Etyang is a young elephant with enormous ears and a long, gentle trunk.",
+            "Every evening, he walks along the red path to the end of the grassland."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "The edge of the path; a small speckled egg in the grass.",
+        "sentences": {
+          "starter": [
+            "Etyang sees an egg.",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "easy": [
+            "At the edge of the path, Etyang sees an egg.",
+            "It is small and speckled.",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "middle1": [
+            "At the edge of the path, Etyang spots a small egg.",
+            "'Whose egg is this?' he asks.",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "middle2": [
+            "At the edge of the path, Etyang spots a small speckled egg in the grass.",
+            "'Whose egg is this, and why is it alone?' he wonders.",
+            "Egg, egg, Etyang's egg!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Etyang carrying the egg gently in his curled trunk, stepping carefully.",
+        "sentences": {
+          "starter": [
+            "Etyang lifts the egg.",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "easy": [
+            "Etyang lifts the egg very gently with his trunk.",
+            "He steps slowly so the egg will not break.",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "middle1": [
+            "Etyang lifts the egg gently with the end of his trunk.",
+            "He steps slowly and carefully, so the egg will not crack.",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "middle2": [
+            "Etyang curls the end of his trunk and lifts the egg very gently.",
+            "Every step is slow and careful, because an egg can crack so easily.",
+            "Egg, egg, Etyang's egg!"
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "A tall tree with an empty nest; a worried mother bird.",
+        "sentences": {
+          "starter": [
+            "A bird has an empty nest.",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "easy": [
+            "Etyang finds a tree with an empty nest.",
+            "A mother bird is crying beside it."
+          ],
+          "middle1": [
+            "Etyang finds a tall tree with an empty nest.",
+            "A mother bird sits on a branch, crying.",
+            "'My egg fell out!' she says."
+          ],
+          "middle2": [
+            "Soon Etyang finds a tall tree with an empty nest at the end of a branch.",
+            "A mother bird sits beside it, crying softly.",
+            "'My egg fell out when the wind blew,' she explains."
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Etyang placing the egg in the nest; the egg hatching, a chick peeping out.",
+        "sentences": {
+          "starter": [
+            "Etyang puts the egg back.",
+            "A chick pops out!"
+          ],
+          "easy": [
+            "Etyang puts the egg back in the nest.",
+            "Then the egg cracks, and out comes a chick!",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "middle1": [
+            "Etyang stretches up and puts the egg back in the nest.",
+            "Then the egg cracks, and a tiny chick pops out!",
+            "Egg, egg, Etyang's egg!"
+          ],
+          "middle2": [
+            "Etyang stretches up high and sets the egg safely back in the nest.",
+            "Just then, the egg cracks, and a tiny chick pops out its head.",
+            "'Thank you, Etyang!' sings the mother bird.",
+            "Egg, egg, Etyang's egg!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy grassland scene full of e-things: eggs, an envelope, an engine, elephants.",
+        "sentences": {
+          "starter": [
+            "Look! Eggs, an envelope and an engine."
+          ],
+          "easy": [
+            "Can you find eggs, elephants, an envelope and an engine?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with e.",
+            "There are eggs, elephants, an envelope and an engine."
+          ],
+          "middle2": [
+            "Look around the grassland and find things that begin with e.",
+            "Can you see eggs, elephants, an envelope, an engine and an elephant's elbow?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Etyang, the mother bird and the chick celebrating by the tree.",
+        "sentences": {
+          "starter": [
+            "E is for Etyang, E is for egg.",
+            "Clap for E and e!"
+          ],
+          "easy": [
+            "E is for Etyang, E is for egg.",
+            "E is for elephant and envelope.",
+            "Clap for E and e!"
+          ],
+          "middle1": [
+            "E is for Etyang and his egg.",
+            "E is for elephant and edge.",
+            "E is for envelope and engine.",
+            "Clap for E and e!"
+          ],
+          "middle2": [
+            "E is for Etyang and his egg.",
+            "E is for elephant, edge and end.",
+            "E is for empty and every.",
+            "E is for envelope, engine and elbow.",
+            "Clap for E and e!"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "story": {
+    "id": "baraka-baboons-bananas",
+    "title": "Baraka Baboon's Bananas",
+    "letter": "b",
+    "refrain": "Bananas for Baraka!",
+    "moral": "Sharing makes everyone happy.",
+    "interactionLevel": 2,
+    "actors": [
+      "baraka",
+      "bird",
+      "buffalo",
+      "bushbuck"
+    ],
+    "targetWords": {
+      "starter": [
+        "baboon",
+        "banana",
+        "bird",
+        "bus"
+      ],
+      "easy": [
+        "baboon",
+        "banana",
+        "bunch",
+        "belly",
+        "bird",
+        "ball"
+      ],
+      "middle1": [
+        "baboon",
+        "banana",
+        "bunch",
+        "belly",
+        "buffalo",
+        "bench",
+        "ball",
+        "bicycle"
+      ],
+      "middle2": [
+        "baboon",
+        "banana",
+        "bunch",
+        "belly",
+        "buffalo",
+        "bushbuck",
+        "bench",
+        "ball",
+        "bicycle",
+        "bucket"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A banana farm with big green leaves; a baboon on a branch.",
+        "sentences": {
+          "starter": [
+            "Baraka is a big baboon."
+          ],
+          "easy": [
+            "Baraka is a big brown baboon.",
+            "He lives beside a banana farm."
+          ],
+          "middle1": [
+            "Baraka is a big brown baboon with a bushy tail.",
+            "He lives beside a banana farm near the river."
+          ],
+          "middle2": [
+            "Baraka is a big brown baboon with a bushy tail and bright eyes.",
+            "He lives in a tall tree beside a busy banana farm near the river."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Under the banana plants; a huge bunch of yellow bananas.",
+        "sentences": {
+          "starter": [
+            "Baraka finds a big bunch.",
+            "Bananas for Baraka!"
+          ],
+          "easy": [
+            "One morning, Baraka finds a big bunch of bananas.",
+            "'They are all for me!' he says.",
+            "Bananas for Baraka!"
+          ],
+          "middle1": [
+            "One morning, Baraka finds a big bunch of bright yellow bananas.",
+            "'These bananas are all for me!' he boasts.",
+            "Bananas for Baraka!"
+          ],
+          "middle2": [
+            "One bright morning, Baraka finds a big bunch of bananas behind the banana plants.",
+            "'These beautiful bananas are all for me, and nobody else!' he boasts.",
+            "Bananas for Baraka!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Baraka sitting with banana skins all around him, holding his belly.",
+        "sentences": {
+          "starter": [
+            "Baraka eats and eats.",
+            "His belly hurts!"
+          ],
+          "easy": [
+            "Baraka eats banana after banana after banana.",
+            "Soon his belly is big and it hurts badly."
+          ],
+          "middle1": [
+            "Baraka eats banana after banana until the bunch is gone.",
+            "His belly is big and round, and it hurts badly.",
+            "'Bad Baraka,' he moans."
+          ],
+          "middle2": [
+            "Baraka eats banana after banana after banana, until only brown skins are left.",
+            "His belly becomes big and round, and it begins to hurt badly.",
+            "'I was a bit too greedy,' he moans, rubbing his belly."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "The next day on the farm path; Baraka carrying a basket of bananas to friends.",
+        "sentences": {
+          "starter": [
+            "The next day, Baraka brings bananas.",
+            "Bananas for Baraka!"
+          ],
+          "easy": [
+            "The next day, Baraka finds another bunch.",
+            "This time he brings it to his friends.",
+            "Bananas for Baraka!"
+          ],
+          "middle1": [
+            "The next day, Baraka finds another bunch of bananas.",
+            "This time, he carries the bunch to Bird, Buffalo and Bushbuck.",
+            "Bananas for Baraka!"
+          ],
+          "middle2": [
+            "The next day, Baraka finds another big bunch of bananas by the banana farm.",
+            "This time, he carries the bunch to his best friends, Bird, Buffalo and Bushbuck.",
+            "Bananas for Baraka!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "A wooden bench under a big tree; four friends eating bananas together.",
+        "sentences": {
+          "starter": [
+            "Bird, Buffalo and Bushbuck eat too.",
+            "Bananas for Baraka!"
+          ],
+          "easy": [
+            "Bird, Buffalo and Bushbuck sit on a bench with Baraka.",
+            "They all eat bananas, and nobody has a bad belly.",
+            "Bananas for Baraka!"
+          ],
+          "middle1": [
+            "The friends sit on a bench and share the bananas.",
+            "'Sharing is best,' Baraka says.",
+            "Bananas for Baraka!"
+          ],
+          "middle2": [
+            "The friends sit together on a long bench and share every banana.",
+            "Nobody has a bad belly this time, and Baraka feels better than before.",
+            "'Bananas are best when we share them,' Baraka says with a big smile.",
+            "Bananas for Baraka!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy farm scene full of b-things: ball, bus, bicycle, bucket, boat, bird.",
+        "sentences": {
+          "starter": [
+            "Look! A ball, a bus and a bird."
+          ],
+          "easy": [
+            "Can you find a ball, a bus, a bird and a bicycle?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with b.",
+            "There is a ball, a bus, a bicycle and a bucket."
+          ],
+          "middle2": [
+            "Look around the banana farm and find things that begin with b.",
+            "Can you see a ball, a bus, a bicycle, a bucket and a blue boat?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Baraka and his friends dancing on the bench.",
+        "sentences": {
+          "starter": [
+            "B is for Baraka and banana.",
+            "Clap for B and b!"
+          ],
+          "easy": [
+            "B is for Baraka, B is for baboon.",
+            "B is for banana and bird.",
+            "Clap for B and b!"
+          ],
+          "middle1": [
+            "B is for Baraka, big and brown.",
+            "B is for banana, bunch and belly.",
+            "B is for bird and buffalo.",
+            "Clap for B and b!"
+          ],
+          "middle2": [
+            "B is for Baraka, big and brown.",
+            "B is for banana, bunch and belly.",
+            "B is for bird, buffalo and bushbuck.",
+            "B is for ball, bus and bicycle.",
+            "Clap for B and b!"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "story": {
+    "id": "imani-impala-and-the-insects",
+    "title": "Imani Impala and the Insects",
+    "letter": "i",
+    "refrain": "Insects, insects, in the grass!",
+    "moral": "Do not judge others by how they look.",
+    "interactionLevel": 2,
+    "actors": [
+      "imani",
+      "insects"
+    ],
+    "targetWords": {
+      "starter": [
+        "impala",
+        "insect",
+        "ink",
+        "inside"
+      ],
+      "easy": [
+        "impala",
+        "insect",
+        "ink",
+        "igloo",
+        "in",
+        "inside"
+      ],
+      "middle1": [
+        "impala",
+        "insect",
+        "itchy",
+        "ink",
+        "igloo",
+        "inside",
+        "important",
+        "in"
+      ],
+      "middle2": [
+        "impala",
+        "insect",
+        "itchy",
+        "ink",
+        "igloo",
+        "iguana",
+        "inside",
+        "important",
+        "in"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A grassy plain; Imani the impala with curved horns.",
+        "sentences": {
+          "starter": [
+            "Imani is an impala."
+          ],
+          "easy": [
+            "Imani is an impala.",
+            "She does not like insects."
+          ],
+          "middle1": [
+            "Imani is an impala with long, thin legs.",
+            "She is afraid of insects."
+          ],
+          "middle2": [
+            "Imani is an impala who lives in a big herd of impalas.",
+            "She is quick and clever, but insects frighten her."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Long grass full of insects: bees, beetles, ladybirds; Imani jumping away.",
+        "sentences": {
+          "starter": [
+            "Insects are in the grass.",
+            "Insects, insects, in the grass!"
+          ],
+          "easy": [
+            "There are insects in the grass.",
+            "Insects, insects, in the grass!"
+          ],
+          "middle1": [
+            "One day, there are insects in the long grass.",
+            "'They will make me itchy!' cries Imani.",
+            "Insects, insects, in the grass!"
+          ],
+          "middle2": [
+            "One day, Imani finds insects in the long grass.",
+            "'Insects are icky, and they make me itchy!' she cries.",
+            "Insects, insects, in the grass!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Imani hiding inside a hollow tree, peeping out.",
+        "sentences": {
+          "starter": [
+            "Imani hides inside a tree.",
+            "Insects, insects, in the grass!"
+          ],
+          "easy": [
+            "Imani runs and hides inside a big tree.",
+            "Insects, insects, in the grass!"
+          ],
+          "middle1": [
+            "Imani runs and hides inside a hollow tree.",
+            "Insects, insects, in the grass!",
+            "She will not come out."
+          ],
+          "middle2": [
+            "Imani runs away and hides inside a hollow tree.",
+            "Insects, insects, in the grass!",
+            "Imani is sure insects are bad, so she stays inside."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "From inside the tree, Imani sees bees on flowers and ladybirds on leaves in a garden.",
+        "sentences": {
+          "starter": [
+            "Imani sees insects help.",
+            "Insects, insects, in the grass!"
+          ],
+          "easy": [
+            "From the tree, Imani watches the insects.",
+            "The bees help the flowers grow.",
+            "Insects, insects, in the grass!"
+          ],
+          "middle1": [
+            "From inside the tree, Imani watches the insects.",
+            "The bees visit the flowers, and the ladybirds clean the leaves.",
+            "Insects, insects, in the grass!"
+          ],
+          "middle2": [
+            "From inside the tree, Imani quietly watches the insects.",
+            "Insects are busy in the garden: bees visit flowers, and ladybirds eat pests.",
+            "'Insects are important,' Imani thinks.",
+            "Insects, insects, in the grass!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Imani out in the sunshine with insects around her, smiling.",
+        "sentences": {
+          "starter": [
+            "Insects are important!",
+            "Imani is not afraid."
+          ],
+          "easy": [
+            "'Insects are important!' says Imani.",
+            "She is not afraid any more."
+          ],
+          "middle1": [
+            "Imani comes out of the tree.",
+            "'Insects are important,' she says.",
+            "Now Imani is not afraid of insects."
+          ],
+          "middle2": [
+            "Imani steps out of the hollow tree and into the sunshine.",
+            "'Insects are important, and they are interesting too,' she says.",
+            "Now Imani is friends with the insects, and the grass is not itchy at all."
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy scene full of i-things: insects, ink, an igloo, an iguana.",
+        "sentences": {
+          "starter": [
+            "Look! Insects, ink and an igloo."
+          ],
+          "easy": [
+            "Can you find insects, ink and an igloo?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with i.",
+            "There are insects, ink, an igloo and an iguana."
+          ],
+          "middle2": [
+            "Look around and find things that begin with i.",
+            "Can you see insects, ink, an igloo and an iguana in this picture?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Imani and the insects dancing in the grass.",
+        "sentences": {
+          "starter": [
+            "I is for Imani, I is for insect.",
+            "Clap for I and i!"
+          ],
+          "easy": [
+            "I is for Imani, I is for impala.",
+            "I is for insect and ink.",
+            "Clap for I and i!"
+          ],
+          "middle1": [
+            "I is for Imani, the impala.",
+            "I is for insect and itchy.",
+            "I is for ink and igloo.",
+            "Clap for I and i!"
+          ],
+          "middle2": [
+            "I is for Imani, the impala.",
+            "I is for insect, itchy and important.",
+            "I is for ink and igloo.",
+            "I is for iguana, in and inside.",
+            "Clap for I and i!"
+          ]
+        }
+      }
+    ]
+  }
+}

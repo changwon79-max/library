@@ -753,3 +753,4 @@
 - 2026-12-13: E 시리즈 70편 연출 점검·보강 (guide.md만 수정, 대본·오디오 그대로) — 카메라 없는 장면에 카메라 추가, 본문에 나오는데 안 보이던 인물·사물 등장, 움직임 없는 장면에 반응 추가. 도구: reader/tools/review_guides.py, improve_guides.py
 - 2026-12-13 v1.5.26: E 시리즈 70편 책으로 연결 — convert.py로 code/data.json 생성, 번들 재빌드, 서가 "Bible Stories"(E01–E70, 4수준) 추가 (books/storybooks-e.js, 표지 sb-e01~70). 140회 읽기 테스트(starter/middle2) 오류 0. 문장당 큐 3개 한도에 맞춰 guide 연결 일부 조정
 - 2026-12-13 — Claude — G 시리즈 — 계획안 `stories/G_SERIES_LIST.md` 올림(알파벳 26편·4수준·7장면, AlphaTales 구조 참고·내용은 창작). Won 승인 대기.
+- 2026-12-13 — Claude — G01–G26 — 원고 26편 완료 (manuscript.json·README.md·teacher.md, 4수준·7장면, 후렴·Cheer 포함). 검증기 `reader/tools/verify_alpha.py` 추가, ALL PASS. 목록 확정 반영(G_SERIES_LIST.md). 다음: 연출 가이드(MU).

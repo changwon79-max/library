@@ -1,0 +1,223 @@
+{
+  "story": {
+    "id": "opio-ostrich-and-the-orange",
+    "title": "Opio Ostrich and the Orange",
+    "letter": "o",
+    "refrain": "On and on, Opio!",
+    "moral": "Good ideas from friends can help us.",
+    "interactionLevel": 2,
+    "actors": [
+      "opio",
+      "otter",
+      "ox"
+    ],
+    "targetWords": {
+      "starter": [
+        "ostrich",
+        "orange",
+        "on",
+        "ox"
+      ],
+      "easy": [
+        "ostrich",
+        "orange",
+        "on",
+        "off",
+        "ox",
+        "otter"
+      ],
+      "middle1": [
+        "ostrich",
+        "orange",
+        "on",
+        "off",
+        "ox",
+        "otter",
+        "octopus",
+        "olive"
+      ],
+      "middle2": [
+        "ostrich",
+        "orange",
+        "on",
+        "off",
+        "ox",
+        "otter",
+        "octopus",
+        "olive",
+        "odd"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "An orange orchard; Opio the ostrich looking up at an orange tree.",
+        "sentences": {
+          "starter": [
+            "Opio is an ostrich."
+          ],
+          "easy": [
+            "Opio is an ostrich with a long neck.",
+            "He loves oranges."
+          ],
+          "middle1": [
+            "Opio is an ostrich with a long, long neck.",
+            "Oranges are his favourite food."
+          ],
+          "middle2": [
+            "Opio is an ostrich with an odd, long neck.",
+            "Of all the foods on offer, oranges are his favourite."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "One big orange at the very top of the tree; Opio stretching up.",
+        "sentences": {
+          "starter": [
+            "Opio wants an orange.",
+            "On and on, Opio!"
+          ],
+          "easy": [
+            "One orange is at the top of the tree.",
+            "Opio stretches his neck.",
+            "On and on, Opio!"
+          ],
+          "middle1": [
+            "One big orange hangs at the top of the tree.",
+            "Opio stretches his neck up and up.",
+            "On and on, Opio!"
+          ],
+          "middle2": [
+            "One big, round orange hangs at the very top of the tree.",
+            "Opio stretches his neck up, up and up.",
+            "On and on, Opio!"
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "Opio on tiptoe, still too short; the orange out of reach.",
+        "sentences": {
+          "starter": [
+            "It is too high!",
+            "On and on, Opio!"
+          ],
+          "easy": [
+            "The orange is still too high.",
+            "On and on, Opio!",
+            "Oh dear!"
+          ],
+          "middle1": [
+            "But the orange is still too high.",
+            "On and on, Opio!",
+            "'Oh dear, oh dear!' says Opio."
+          ],
+          "middle2": [
+            "But even on tiptoe, the orange is still too high.",
+            "On and on, Opio!",
+            "'Oh dear, this is an odd problem for an ostrich,' says Opio."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Otter by the pond, pointing at Ox; Ox walking to the tree.",
+        "sentences": {
+          "starter": [
+            "Otter has an idea.",
+            "Ox can help!"
+          ],
+          "easy": [
+            "Otter has an idea.",
+            "'Ox can shake the tree!' she says."
+          ],
+          "middle1": [
+            "Otter comes out of the pond.",
+            "'I have an idea,' she says.",
+            "'Ox can shake the tree!'"
+          ],
+          "middle2": [
+            "Otter pops out of the pond and watches Opio.",
+            "'I have an idea,' she says.",
+            "'Ox is strong. He can shake the tree for you!'"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Ox shaking the tree; oranges falling off; three friends sharing them.",
+        "sentences": {
+          "starter": [
+            "Ox shakes the tree, and oranges drop.",
+            "On and on, Opio!"
+          ],
+          "easy": [
+            "Ox shakes the tree, and lots of oranges drop off.",
+            "On and on, Opio!",
+            "Opio shares with Otter and Ox."
+          ],
+          "middle1": [
+            "Ox shakes the tree, and the oranges drop off.",
+            "Opio shares them with Otter and Ox.",
+            "On and on, Opio!"
+          ],
+          "middle2": [
+            "Ox shakes the trunk, and orange after orange drops off the tree.",
+            "Opio shares them with Otter and Ox, and they eat until they are full.",
+            "'Thank you for your good idea,' Opio tells Otter.",
+            "On and on, Opio!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy orchard and pond full of o-things: ox, otter, octopus toy, olives.",
+        "sentences": {
+          "starter": [
+            "Look! An ox, an otter and an olive."
+          ],
+          "easy": [
+            "Can you find an ox, an otter, an olive and an octopus?"
+          ],
+          "middle1": [
+            "Look around and find things that begin with o.",
+            "There is an ox, an otter, an olive and an octopus."
+          ],
+          "middle2": [
+            "Look around the orchard and find things that begin with o.",
+            "Can you see an ox, an otter, some olives and an octopus?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Opio, Otter and Ox cheering with oranges.",
+        "sentences": {
+          "starter": [
+            "O is for Opio, O is for orange.",
+            "Clap for O and o!"
+          ],
+          "easy": [
+            "O is for Opio, O is for ostrich.",
+            "O is for orange and ox.",
+            "Clap for O and o!"
+          ],
+          "middle1": [
+            "O is for Opio, the ostrich.",
+            "O is for orange, on and off.",
+            "O is for otter and ox.",
+            "Clap for O and o!"
+          ],
+          "middle2": [
+            "O is for Opio, the ostrich.",
+            "O is for orange, on and off.",
+            "O is for otter, ox and odd.",
+            "O is for octopus and olive.",
+            "Clap for O and o!"
+          ]
+        }
+      }
+    ]
+  }
+}

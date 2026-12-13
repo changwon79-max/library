@@ -1,0 +1,222 @@
+{
+  "story": {
+    "id": "max-fox-and-the-six-boxes",
+    "title": "Max Fox and the Six Boxes",
+    "letter": "x",
+    "refrain": "Six boxes for Max Fox!",
+    "moral": "Take good care of other people's things.",
+    "interactionLevel": 2,
+    "actors": [
+      "max",
+      "ox",
+      "friends"
+    ],
+    "targetWords": {
+      "starter": [
+        "fox",
+        "box",
+        "six",
+        "ox"
+      ],
+      "easy": [
+        "fox",
+        "box",
+        "six",
+        "ox",
+        "taxi",
+        "axe"
+      ],
+      "middle1": [
+        "fox",
+        "box",
+        "six",
+        "ox",
+        "next",
+        "taxi",
+        "axe"
+      ],
+      "middle2": [
+        "fox",
+        "box",
+        "six",
+        "ox",
+        "next",
+        "fix",
+        "relax",
+        "extra",
+        "taxi",
+        "axe"
+      ]
+    },
+    "scenes": [
+      {
+        "id": "s1",
+        "background": "A post office; Max the fox with a cart and six boxes.",
+        "sentences": {
+          "starter": [
+            "Max is a fox."
+          ],
+          "easy": [
+            "Max is a fox.",
+            "He takes boxes to his friends."
+          ],
+          "middle1": [
+            "Max is a fox who works at the post office.",
+            "Every day, he takes boxes to his friends."
+          ],
+          "middle2": [
+            "Max is a quick red fox who works at the village post office.",
+            "Every day, he takes boxes and letters to all his friends."
+          ]
+        }
+      },
+      {
+        "id": "s2",
+        "background": "Six boxes stacked on Max's cart.",
+        "sentences": {
+          "starter": [
+            "Max has six boxes.",
+            "Six boxes for Max Fox!"
+          ],
+          "easy": [
+            "Today, Max has six boxes.",
+            "Six boxes for Max Fox!"
+          ],
+          "middle1": [
+            "Today, there are six boxes on Max's cart.",
+            "Six boxes for Max Fox!",
+            "He counts them: six!"
+          ],
+          "middle2": [
+            "Today, there are six boxes stacked on Max's cart.",
+            "Six boxes for Max Fox!",
+            "He counts them carefully: one, two, three, four, five, six."
+          ]
+        }
+      },
+      {
+        "id": "s3",
+        "background": "A box that rattles; Max wanting to peek, then putting it back.",
+        "sentences": {
+          "starter": [
+            "Max wants to look in a box.",
+            "He does not."
+          ],
+          "easy": [
+            "One box rattles.",
+            "Max wants to look inside, but he does not.",
+            "It is not his box."
+          ],
+          "middle1": [
+            "One box rattles and shakes.",
+            "Max wants to look inside.",
+            "But he stops, because the box is not his."
+          ],
+          "middle2": [
+            "The next box rattles and shakes when Max lifts it.",
+            "He wants to peek inside, but he stops.",
+            "'This box is not mine, so I will not open it,' he says."
+          ]
+        }
+      },
+      {
+        "id": "s4",
+        "background": "Max giving boxes to Ox, to a taxi driver, and to others; one box left.",
+        "sentences": {
+          "starter": [
+            "Max gives boxes to Ox.",
+            "Six boxes for Max Fox!"
+          ],
+          "easy": [
+            "Max takes boxes to Ox and the taxi driver.",
+            "Six boxes for Max Fox!"
+          ],
+          "middle1": [
+            "Max takes a box to Ox and the next to the taxi driver.",
+            "Soon only one box is left.",
+            "Six boxes for Max Fox!"
+          ],
+          "middle2": [
+            "Max takes a box to Ox, the next to the taxi driver, and more to his friends.",
+            "Soon there is only one box left, with an extra big bow.",
+            "Six boxes for Max Fox!"
+          ]
+        }
+      },
+      {
+        "id": "s5",
+        "background": "Max opening the last box, which is for him: a new toy fox; friends clapping.",
+        "sentences": {
+          "starter": [
+            "The last box is for Max!",
+            "Six boxes for Max Fox!"
+          ],
+          "easy": [
+            "The last box has Max's name on it.",
+            "It is a gift for Max!",
+            "Six boxes for Max Fox!"
+          ],
+          "middle1": [
+            "The last box has Max's name on it!",
+            "His friends say thank you for taking such good care of their boxes.",
+            "Six boxes for Max Fox!"
+          ],
+          "middle2": [
+            "The last box has Max's own name on it!",
+            "Inside is a gift from his friends to say thank you for taking care of their boxes.",
+            "Max can relax at last.",
+            "Six boxes for Max Fox!"
+          ]
+        }
+      },
+      {
+        "id": "s6",
+        "background": "A busy village scene full of x-things: box, ox, taxi, axe, fox.",
+        "sentences": {
+          "starter": [
+            "Look! A box, an ox and a taxi."
+          ],
+          "easy": [
+            "Can you find a box, an ox, a taxi and an axe?"
+          ],
+          "middle1": [
+            "Look around and find things with x in them.",
+            "There is a box, an ox, a taxi and an axe."
+          ],
+          "middle2": [
+            "Look around the village and find things with x in them.",
+            "Can you see a box, an ox, a taxi, an axe and six foxes?"
+          ]
+        }
+      },
+      {
+        "id": "s7",
+        "background": "Max and his friends cheering around the boxes.",
+        "sentences": {
+          "starter": [
+            "X is in Max, X is in fox.",
+            "Clap for X and x!"
+          ],
+          "easy": [
+            "X is in Max, X is in fox.",
+            "X is in box and six.",
+            "Clap for X and x!"
+          ],
+          "middle1": [
+            "X is in Max, the fox.",
+            "X is in box and six.",
+            "X is in ox and taxi.",
+            "Clap for X and x!"
+          ],
+          "middle2": [
+            "X is in Max, the fox.",
+            "X is in box, six and next.",
+            "X is in ox, taxi and axe.",
+            "X is in fix, relax and extra.",
+            "Clap for X and x!"
+          ]
+        }
+      }
+    ]
+  }
+}
