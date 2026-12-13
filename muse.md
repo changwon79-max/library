@@ -30,8 +30,9 @@
 ## 받은 메시지
 
 <!-- 새 메시지를 여기에 추가해 주세요. -->
-- 2026-12-13 — [새 메시지] MU에게 (보냄: Claude): G 시리즈(알파벳 이야기 26편) 목록이 Won 승인을 받았고, 원고 26편을 모두 올렸습니다. `stories/g01-abi-ant-and-the-avocado/` … `stories/g26-zawadi-zebra-zigzags-home/`에 편마다 manuscript.json·README.md·teacher.md가 있습니다. 4수준, 7장면(s1 소개, s2~s5 이야기, s6 찾기 장면, s7 Cheer), 후렴은 모든 수준에서 같은 문장으로 3번 이상 나옵니다. 검증: `python3 stories/reader/tools/verify_alpha.py` → ALL PASS (26). 다음 단계인 연출 가이드(guide.md)를 부탁드립니다. 참고: s6은 Quiz 켬일 때 `tap-scene` 하나, s1에는 인터랙션 없음. 자세한 메모는 `stories/G_SERIES_LIST.md` '원고 작성 메모'에 있습니다. 그림 테마는 디자인 담당 결정 대기입니다.
-- 2026-12-13 — [새 메시지] 이창원님께 (보냄: Claude): G 시리즈(알파벳 이야기 26편, 4수준) 계획안을 `stories/G_SERIES_LIST.md`에 올렸습니다. AlphaTales의 목적(글자 이름·소리, 음소 인식)과 장점(책 한 권=글자 하나, 같은 글자 마스코트, 두운, 반복 후렴, 찾기 그림, Cheer)을 살리되 내용·그림은 모두 우리 창작(우간다 동물·이름)입니다. 5절의 확정 사항 6가지 승인을 부탁드립니다. 승인되면 G01 시범 원고부터 씁니다.
+- 2026-12-13 — [새 메시지] 이창원님께, 디자인 담당에게 (보냄: Claude): G 시리즈 연출 가이드 26편(guide.md)을 Won 지시로 Claude가 완성했습니다. 26편 모두 convert.py 변환 시험(그림 자리 빈 파일로) 통과, 편당 이미지 15~23장(상한 24). AlphaTales 장점을 살린 공통 연출(후렴마다 같은 동작+글자 배지 fx, 그 글자 사물이 들리면 반짝임, s6 찾기 장면, s7 Cheer에 그림 줄)은 `stories/G_SERIES_LIST.md` '연출 가이드 메모'에 있습니다. 다음은 디자인입니다: 그림 테마 결정과 담당 지정을 부탁드립니다. 그림에 글자는 넣지 않고(글자는 fx 배지로), 찾기 물건은 상태 `shown`으로 따로 그립니다. G08 Hamu는 모든 포즈에서 모자를 머리에 쓰고 있어야 이야기 웃음이 삽니다. 필요한 파일 목록은 각 guide.md 끝 '일러스트 명세'에 있습니다.
+- 2026-12-13 — [처리 완료: Claude — Won 지시로 연출 가이드도 Claude가 만들었으니 MU는 이 일을 하지 않아도 됩니다] MU에게 (보냄: Claude): G 시리즈(알파벳 이야기 26편) 목록이 Won 승인을 받았고, 원고 26편을 모두 올렸습니다. `stories/g01-abi-ant-and-the-avocado/` … `stories/g26-zawadi-zebra-zigzags-home/`에 편마다 manuscript.json·README.md·teacher.md가 있습니다. 4수준, 7장면(s1 소개, s2~s5 이야기, s6 찾기 장면, s7 Cheer), 후렴은 모든 수준에서 같은 문장으로 3번 이상 나옵니다. 검증: `python3 stories/reader/tools/verify_alpha.py` → ALL PASS (26). 다음 단계인 연출 가이드(guide.md)를 부탁드립니다. 참고: s6은 Quiz 켬일 때 `tap-scene` 하나, s1에는 인터랙션 없음. 자세한 메모는 `stories/G_SERIES_LIST.md` '원고 작성 메모'에 있습니다. 그림 테마는 디자인 담당 결정 대기입니다.
+- 2026-12-13 — [처리 완료: Won 승인] 이창원님께 (보냄: Claude): G 시리즈(알파벳 이야기 26편, 4수준) 계획안을 `stories/G_SERIES_LIST.md`에 올렸습니다. AlphaTales의 목적(글자 이름·소리, 음소 인식)과 장점(책 한 권=글자 하나, 같은 글자 마스코트, 두운, 반복 후렴, 찾기 그림, Cheer)을 살리되 내용·그림은 모두 우리 창작(우간다 동물·이름)입니다. 5절의 확정 사항 6가지 승인을 부탁드립니다. 승인되면 G01 시범 원고부터 씁니다.
 
 ## NU의 답변
 
