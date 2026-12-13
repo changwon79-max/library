@@ -44,11 +44,11 @@
   - c5: react paul
 - 문장 (Int1):
   1. "The city leaders had Paul and Silas beaten." — c1, c2
-  2. "Then they put them in the inner prison." — c1, c2, c4, k1
+  2. "Then they put them in the inner prison." — c1, c2, c4
   3. "Their feet were fastened in heavy wooden blocks." — c3, c5
 - Starter 연결: 1→c1, c2, k1 · 2→c4, c5
-- Easy 연결: 1→c1, c2, c4, k1 · 2→c3, c5
-- Int2 연결: 1→c1, c2 · 2→c1, c2, c4, k1 · 3→c3, c5
+- Easy 연결: 1→c1, c2, c4 · 2→c3, c5, k1
+- Int2 연결: 1→c1, c2 · 2→c1, c2, c4 · 3→c3, c5, k1
 
 ## s3 — Singing at midnight
 - 배경: bg-02

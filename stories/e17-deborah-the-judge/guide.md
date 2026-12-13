@@ -109,7 +109,7 @@
   2. "'Praise God, who rescued his people!' they sang." — c1, c2, k1
   3. "Then the land enjoyed peace for many years." — c3
 - Starter 연결: 1→c1, c4, k1 · 2→c3
-- Easy 연결: 1→c1, c2, c4, k1 · 2→c3
+- Easy 연결: 1→c1, c2, c4 · 2→c3, k1
 - Int2 연결: 1→c1, c2, c4 · 2→c1, c2, k1 · 3→c3
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)

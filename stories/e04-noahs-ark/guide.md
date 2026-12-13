@@ -116,7 +116,7 @@
   3. "God set a rainbow in the sky as his promise." — c2, c3, k1
 - Starter 연결: 1→c2, c3 · 2→c3
 - Easy 연결: 1→c2, c3 · 2→c3
-- Int2 연결: 1→c4, c5 · 2→c1 · 3→c2, c3, k1, c6
+- Int2 연결: 1→c4, c5 · 2→c1, c6 · 3→c2, c3, k1
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: tap, after s2 — 'Tap the elephant.' · 대상: elephant · 반응: walk react

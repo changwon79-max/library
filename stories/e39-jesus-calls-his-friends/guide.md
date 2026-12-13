@@ -81,7 +81,7 @@
   3. "Peter called his friends in the other boat." — c3, c6
 - Starter 연결: 1→c1, c4, k1 · 2→c4
 - Easy 연결: 1→c1, c4, k1 · 2→c3
-- Int2 연결: 1→c1, c4, c5, k1 · 2→c1 · 3→c3, c6
+- Int2 연결: 1→c1, c4, c5 · 2→c1, k1 · 3→c3, c6
 
 ## s5 — Do not be afraid
 - 배경: bg-02

@@ -86,12 +86,12 @@
   - c3: emphasise basket full
   - c4: enter manna from fade
 - 문장 (Int1):
-  1. "Each morning, families gathered manna into their baskets." — c1, c2, c4, k1
+  1. "Each morning, families gathered manna into their baskets." — c1, c2, c4
   2. "God always gave enough for every single person." — c3
   3. "Before the rest day, they gathered twice as much." — c1, c3
-- Starter 연결: 1→c1, c2, c4, k1 · 2→c3
-- Easy 연결: 1→c1, c2, c4, k1 · 2→c3
-- Int2 연결: 1→c1, c2, c4, k1 · 2→c3 · 3→c1, c3
+- Starter 연결: 1→c1, c2, c4 · 2→c3, k1
+- Easy 연결: 1→c1, c2, c4 · 2→c3, k1
+- Int2 연결: 1→c1, c2, c4 · 2→c3, k1 · 3→c1, c3
 
 ## s6 — Trusting God daily
 - 배경: bg-01

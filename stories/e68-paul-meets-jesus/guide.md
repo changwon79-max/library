@@ -90,7 +90,7 @@
   3. "Ananias went, though he felt afraid." — c3
 - Starter 연결: 1→c3, c4 · 2→c2
 - Easy 연결: 1→c1, k1, c4 · 2→c2
-- Int2 연결: 1→c1 · 2→c1, c2, k1, c4 · 3→c3
+- Int2 연결: 1→c1 · 2→c1, c2, k1 · 3→c3, c4
 
 ## s6 — Saul can see again
 - 배경: bg-03

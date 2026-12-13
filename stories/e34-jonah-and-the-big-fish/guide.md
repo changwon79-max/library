@@ -24,10 +24,10 @@
 - 문장 (Int1):
   1. "God said, 'Jonah, go to the city of Nineveh.'" — c1
   2. "But Jonah did not want to go." — c1
-  3. "He ran away and got on a boat." — c2, c3, k1, c4
+  3. "He ran away and got on a boat." — c2, c3, k1
 - Starter 연결: 1→c1 · 2→c1, c2, c4
 - Easy 연결: 1→c1 · 2→c2, c3, c4
-- Int2 연결: 1→c1 · 2→c1 · 3→c2, c3, k1, c4
+- Int2 연결: 1→c1 · 2→c1, c4 · 3→c2, c3, k1
 
 ## s2 — The great storm
 - 배경: bg-02

@@ -30,7 +30,7 @@
   3. "He saw what God will do one day." — c3, c6
 - Starter 연결: 1→c1, c4 · 2→c1, c2, c6
 - Easy 연결: 1→c1, k1, c4 · 2→c1, c2, c6
-- Int2 연결: 1→c1, k1, c4 · 2→c1, c2 · 3→c2, c3, c5, c6
+- Int2 연결: 1→c1, k1, c4 · 2→c1, c2, c6 · 3→c2, c3, c5
 
 ## s2 — A new heaven and earth
 - 배경: bg-02

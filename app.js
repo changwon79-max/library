@@ -37,6 +37,7 @@
   const TALMUD = "Talmud Stories";
   const AFRICAN = "African Folk Tales";
   const EVERYDAY = "Everyday Stories";
+  const GOSPEL = "Bible Stories";
   const BIBLE = "More Bible Stories";
   // story-book collections (stories/a.., b.., c.., d.. folders)
   const SB_SETS = {
@@ -44,9 +45,10 @@
     talmud: { cat: TALMUD, emoji: "📜", shift: 4, blurb: "A Talmud story in four reading levels. Lesson: " },
     african: { cat: AFRICAN, emoji: "🥁", shift: 2, blurb: "An African folk tale in four reading levels. Lesson: " },
     everyday: { cat: EVERYDAY, emoji: "🏡", shift: 6, blurb: "A story from Akello's everyday life, in four reading levels. Lesson: " },
+    gospel: { cat: GOSPEL, emoji: "✝️", shift: 3, blurb: "A Bible story in four reading levels. " },
     bible: { cat: BIBLE, emoji: "✝️", shift: 1, blurb: "A Bible story in two reading levels. " }
   };
-  const SB_CATS = [FABLES, TALMUD, AFRICAN, EVERYDAY, BIBLE];
+  const SB_CATS = [FABLES, TALMUD, AFRICAN, EVERYDAY, GOSPEL, BIBLE];
   const SB_LEVELS = [
     { key: "starter", label: "Starter", hint: "Very short sentences" },
     { key: "easy", label: "Easy", hint: "Short sentences" },
@@ -97,7 +99,7 @@
         sc.arNum = Number(m[0]) / Number(m[1]);
       });
       const cast = (sb.cast || []).slice(0, 2);
-      const set = SB_SETS[sb.collection] || SB_SETS[({ A: "aesop", B: "talmud", C: "african", D: "everyday" })[sb.no.charAt(0)]] || SB_SETS.aesop;
+      const set = SB_SETS[sb.collection] || SB_SETS[({ A: "aesop", B: "talmud", C: "african", D: "everyday", E: "gospel" })[sb.no.charAt(0)]] || SB_SETS.aesop;
       const book = {
         id: sb.id, folder: sb.folder, title: sb.title, author: set.cat + " · " + sb.no,
         level: set.cat, emoji: set.emoji || SB_EMOJI[n] || "📖", color: SB_COLORS[(n + set.shift) % SB_COLORS.length],
@@ -782,6 +784,7 @@
     { cat: TALMUD, n: 0, tag: "Illustrated", name: "Talmud Stories", note: "Wisdom stories · four reading levels in every book" },
     { cat: AFRICAN, n: 0, tag: "Illustrated", name: "African Folk Tales", note: "Tales from Africa · four reading levels in every book" },
     { cat: EVERYDAY, n: 0, tag: "Illustrated", name: "Everyday Stories", note: "Akello's life in Soroti · four reading levels in every book" },
+    { cat: GOSPEL, n: 0, tag: "Illustrated", name: "Bible Stories", note: "70 stories from Genesis to Revelation · four reading levels in every book" },
     { cat: BIBLE, n: 0, tag: "Illustrated", name: "More Bible Stories", note: "From the Bible picture app · two reading levels in every book" },
     { cat: "Reference", n: 0, tag: "Look it up", name: "Reference", note: "Dictionaries, atlases and fact books" }
   ];
@@ -1062,6 +1065,7 @@
     const talmud = S.books.filter(function (b) { return b.category === TALMUD; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const african = S.books.filter(function (b) { return b.category === AFRICAN; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const everyday = S.books.filter(function (b) { return b.category === EVERYDAY; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
+    const gospel = S.books.filter(function (b) { return b.category === GOSPEL; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const bible = S.books.filter(function (b) { return b.category === BIBLE; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const ebooks = S.books.filter(function (b) { return isEbook(b) && SB_CATS.indexOf(b.category) < 0; }).sort(function (a, b) { return readCount(b.id) - readCount(a.id) || byTitle(a, b); });
     const paper = paperBooks().slice().sort(function (a, b) {
@@ -1077,6 +1081,7 @@
       (talmud.length ? shelf("rowTalmud", "Talmud Stories", "Wisdom stories from the Talmud. Choose your reading level on the book page.", talmud, 'data-cat="' + esc(TALMUD) + '"') : "") +
       (african.length ? shelf("rowAfrican", "African Folk Tales", "Folk tales from across Africa. Choose your reading level on the book page.", african, 'data-cat="' + esc(AFRICAN) + '"') : "") +
       (everyday.length ? shelf("rowEveryday", "Everyday Stories", "Akello's days at home and school in Soroti. Choose your reading level on the book page.", everyday, 'data-cat="' + esc(EVERYDAY) + '"') : "") +
+      (gospel.length ? shelf("rowGospel", "Bible Stories", "70 Bible stories, from Creation to Jesus coming again. Choose your reading level on the book page.", gospel, 'data-cat="' + esc(GOSPEL) + '"') : "") +
       (bible.length ? shelf("rowBible", "More Bible Stories", "Stories from the Bible picture app. Choose your reading level on the book page.", bible, 'data-cat="' + esc(BIBLE) + '"') : "") +
       shelf("rowRead", "More stories to read now", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
       levelTiles() +

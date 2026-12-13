@@ -80,7 +80,7 @@
   3. "Everyone ate as much as they wanted." — c2, c3
 - Starter 연결: 1→c2, c5, k1 · 2→c2
 - Easy 연결: 1→c1, k1 · 2→c2
-- Int2 연결: 1→c1, c5, c6, k1 · 2→c2 · 3→c2, c3
+- Int2 연결: 1→c1, c5, c6 · 2→c2, k1 · 3→c2, c3
 
 ## s5 — Twelve baskets left
 - 배경: bg-02
@@ -98,7 +98,7 @@
   3. "They filled twelve baskets with the leftover bread." — c2, c3, c4
 - Starter 연결: 1→c3, k1 · 2→c3
 - Easy 연결: 1→c3, k1 · 2→c2, c3
-- Int2 연결: 1→c3, k1 · 2→c1 · 3→c2, c3, c4, c5
+- Int2 연결: 1→c3, k1 · 2→c1, c5 · 3→c2, c3, c4
 
 ## s6 — Amazed and thankful
 - 배경: bg-01

@@ -87,7 +87,7 @@
   - c4: pose ruth gather
   - c5: enter grain from fade
 - 문장 (Int1):
-  1. "Boaz made sure Ruth took home plenty of grain." — c1, c4, c5, k1
+  1. "Boaz made sure Ruth took home plenty of grain." — c1, c4, c5
   2. "Naomi thanked God for his kindness to them." — c2
   3. "Later, Boaz married Ruth, just as Naomi had hoped." — c3
 - Starter 연결: 1→c1, c5, k1 · 2→c3

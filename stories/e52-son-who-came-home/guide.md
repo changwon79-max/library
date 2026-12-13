@@ -24,10 +24,10 @@
 - 문장 (Int1):
   1. "A kind father lived with his two sons." — c1
   2. "The younger son said, 'Father, give me my share.'" — c2
-  3. "The father gave him money, though his heart was sad." — c3, k1, c4, c5
+  3. "The father gave him money, though his heart was sad." — c3, k1, c4
 - Starter 연결: 1→c1 · 2→c3, c4, c5
 - Easy 연결: 1→c1 · 2→c3, c4, c5
-- Int2 연결: 1→c1 · 2→c2 · 3→c3, k1, c4, c5
+- Int2 연결: 1→c1 · 2→c2, c5 · 3→c3, k1, c4
 
 ## s2 — Money spent far away
 - 배경: bg-02

@@ -111,12 +111,12 @@
   - c6: enter gideon from left, pose idle
   - c7: enter trumpet from fade
 - 문장 (Int1):
-  1. "Suddenly they blew trumpets and smashed the clay jars." — c1, c2, c5, c7
+  1. "Suddenly they blew trumpets and smashed the clay jars." — c1, c2, c5
   2. "'A sword for the Lord and for Gideon!' they shouted." — c3, c6, k1
   3. "The enemy woke in panic and ran away." — c4
 - Starter 연결: 1→c2, c5, k1 · 2→c4
-- Easy 연결: 1→c1, c2, c7, k1 · 2→c4
-- Int2 연결: 1→c1, c2, c5, c6, c7 · 2→c3, k1 · 3→c4
+- Easy 연결: 1→c1, c2, c7 · 2→c4, k1
+- Int2 연결: 1→c1, c2, c5 · 2→c3, k1, c7 · 3→c4
 
 ## 인터랙션 (4개, 전부 건너뛰기 가능)
 - i1: predict, after s3 — 'Can God win with a small army?' · 선택지: Yes, God is powerful / No, big armies always win · 정답: Yes, God is powerful · 힌트: God gave Gideon a sign.

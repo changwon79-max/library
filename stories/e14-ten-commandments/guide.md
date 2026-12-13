@@ -41,7 +41,7 @@
   2. "A thick cloud covered the mountain like a blanket." — c2, k1
   3. "God spoke to his people, and everyone listened." — c3
 - Starter 연결: 1→c1, c4, k1 · 2→c3
-- Easy 연결: 1→c1, c2, c4, k1 · 2→c3
+- Easy 연결: 1→c1, c2, c4 · 2→c3, k1
 - Int2 연결: 1→c1, c4 · 2→c2, k1 · 3→c3
 
 ## s3 — Love God most

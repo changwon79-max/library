@@ -26,8 +26,8 @@
   1. "Every year, Jesus' family went to Jerusalem for the festival." — c2, c3
   2. "When Jesus was twelve years old, they went again." — c1
   3. "Many families travelled together, singing on the road." — c4, k1, c5
-- Starter 연결: 1→c1 · 2→c1, c2, c3, c5
-- Easy 연결: 1→c1 · 2→c1, c2, c3, c5
+- Starter 연결: 1→c1, c5 · 2→c1, c2, c3
+- Easy 연결: 1→c1, c5 · 2→c1, c2, c3
 - Int2 연결: 1→c2, c3 · 2→c1 · 3→c4, k1, c5
 
 ## s2 — Jesus stays behind
@@ -42,11 +42,11 @@
   - c5: enter joseph from left, pose idle
 - 문장 (Int1):
   1. "After the festival, the families started for home." — c3
-  2. "Mary and Joseph thought Jesus was with their friends." — c3, c4, c5, k1
+  2. "Mary and Joseph thought Jesus was with their friends." — c3, c4, c5
   3. "But Jesus had stayed behind in Jerusalem." — c1, c2
 - Starter 연결: 1→c3, k1 · 2→c1, c2
 - Easy 연결: 1→c3, k1 · 2→c1, c2
-- Int2 연결: 1→c3 · 2→c3, c4, c5, k1 · 3→c1, c2
+- Int2 연결: 1→c3 · 2→c3, c4, c5 · 3→c1, c2, k1
 
 ## s3 — Searching for Jesus
 - 배경: bg-01
@@ -60,10 +60,10 @@
 - 문장 (Int1):
   1. "That evening, Mary and Joseph looked for Jesus." — c1, c2
   2. "He was not with their friends or family." — c3
-  3. "Worried, they hurried back to Jerusalem to search." — c1, c2, k1, c4
+  3. "Worried, they hurried back to Jerusalem to search." — c1, c2, k1
 - Starter 연결: 1→c1, c2, c3 · 2→c1, c2, c4
-- Easy 연결: 1→c1, c2 · 2→c1, c2, k1, c4
-- Int2 연결: 1→c1, c2 · 2→c3 · 3→c1, c2, k1, c4
+- Easy 연결: 1→c1, c2, c4 · 2→c1, c2, k1
+- Int2 연결: 1→c1, c2 · 2→c3, c4 · 3→c1, c2, k1
 
 ## s4 — Found in the temple
 - 배경: bg-03
