@@ -56,9 +56,10 @@
 - 접근성: 버튼 최소 48px, 글자 크기 A−/A+, Less motion(이동 즉시 전환, 카메라 고정, 깜빡임 없음; 기기의 '동작 줄이기' 설정이면 처음부터 켜짐), Sound 켜기/끄기, 모든 그림 alt text.
 - 오디오(가이드 §6): 문장별 자리 `stories/<id>/audio/<storyid>_<level>_sNN.mp3` (NN = 그 수준에서 이야기 처음부터 센 문장 번호). `build.py`가 실제 있는 파일만 목록에 넣고, 리더는 있는 파일만 재생. 없으면 글만.
 
-## 성경 이야기 (E 시리즈, 1~39번)
+## 성경 그림 앱 이야기 (F 시리즈, 1~39번)
 
-- 원본: `grace39237-sys/bible-stories-for-kids`(글·그림·소리). 변환: `python3 stories/reader/tools/convert_bible.py <그 저장소 경로>` → `stories/e02-…` ~ `e39-…`, `books/storybooks-e.js`, `books/covers/sb-eNN.webp`. 다시 돌리면 전부 새로 만듦(손으로 고친 것은 사라짐).
+- (E 시리즈 = 도서관 자체 성경 70편, 원고+연출 가이드로 만드는 별도 시리즈. 이 F 시리즈와 다름.)
+- 원본: `grace39237-sys/bible-stories-for-kids`(글·그림·소리). 변환: `python3 stories/reader/tools/convert_bible.py <그 저장소 경로>` → `stories/f01-…` ~ `f39-…`, `books/storybooks-f.js`, `books/covers/sb-fNN.webp`. 다시 돌리면 전부 새로 만듦(손으로 고친 것은 사라짐).
 - 쉬운 버전(KG) = `starter`, 어려운 버전(Elementary) = `middle1`. 두 버전은 쪽 수와 그림이 달라서 장면마다 한 수준에만 속함(리더가 다른 수준의 장면은 건너뜀. 수준을 바꾸면 같은 위치쯤의 쪽으로 이동).
 - 소리: 원본은 문단 하나에 mp3 하나 → 문장 수만큼 조용한 지점에서 잘라 문장별 mp3로 만듦.
 - 동작·카메라: 글에서 만듦(처음 이름이 나오면 걸어/내려/튀어 들어옴, 다시 나오면 반응, 걷는 동사면 몇 걸음, 카메라 확대·이동·되돌리기). 퀴즈는 원본 3문제를 수준마다 장면 사이에 넣음.

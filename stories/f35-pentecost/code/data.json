@@ -1,0 +1,2498 @@
+{
+ "id": "f35-pentecost",
+ "title": "Pentecost",
+ "moral": "You can read this story in the Bible: Acts 2:1–47.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "man_green_k1": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.505,
+   "poses": {
+    "idle": "cut-1-man-green.webp"
+   }
+  },
+  "man_teal_k1": {
+   "name": "Man teal",
+   "kind": "character",
+   "size": 0.366,
+   "poses": {
+    "idle": "cut-1-man-teal.webp"
+   }
+  },
+  "man_grey_k1": {
+   "name": "Man grey",
+   "kind": "character",
+   "size": 0.317,
+   "poses": {
+    "idle": "cut-1-man-grey.webp"
+   }
+  },
+  "peter_k1": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.593,
+   "poses": {
+    "idle": "cut-1-peter.webp"
+   }
+  },
+  "man_yellow_k1": {
+   "name": "Man yellow",
+   "kind": "character",
+   "size": 0.405,
+   "poses": {
+    "idle": "cut-1-man-yellow.webp"
+   }
+  },
+  "man_greenbeard_k1": {
+   "name": "Man greenbeard",
+   "kind": "character",
+   "size": 0.494,
+   "poses": {
+    "idle": "cut-1-man-greenbeard.webp"
+   }
+  },
+  "lamp_k1": {
+   "name": "Lamp",
+   "kind": "prop",
+   "size": 0.077,
+   "poses": {
+    "idle": "cut-1-lamp.webp"
+   }
+  },
+  "peter_k2": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.913,
+   "poses": {
+    "idle": "cut-2-peter.webp"
+   }
+  },
+  "man_teal_k2": {
+   "name": "Man teal",
+   "kind": "character",
+   "size": 0.4,
+   "poses": {
+    "idle": "cut-2-man-teal.webp"
+   }
+  },
+  "man_gold_k2": {
+   "name": "Man gold",
+   "kind": "character",
+   "size": 0.375,
+   "poses": {
+    "idle": "cut-2-man-gold.webp"
+   }
+  },
+  "woman_green_k2": {
+   "name": "Woman green",
+   "kind": "character",
+   "size": 0.324,
+   "poses": {
+    "idle": "cut-2-woman-green.webp"
+   }
+  },
+  "man_green_k2": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.521,
+   "poses": {
+    "idle": "cut-2-man-green.webp"
+   }
+  },
+  "flame_k2": {
+   "name": "Flame",
+   "kind": "prop",
+   "size": 0.079,
+   "poses": {
+    "idle": "cut-flame.webp"
+   }
+  },
+  "peter_k3": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.422,
+   "poses": {
+    "idle": "cut-3-peter.webp"
+   }
+  },
+  "man_teal_k3": {
+   "name": "Man teal",
+   "kind": "character",
+   "size": 0.348,
+   "poses": {
+    "idle": "cut-3-man-teal.webp"
+   }
+  },
+  "man_gold_k3": {
+   "name": "Man gold",
+   "kind": "character",
+   "size": 0.277,
+   "poses": {
+    "idle": "cut-3-man-gold.webp"
+   }
+  },
+  "man_purple_k3": {
+   "name": "Man purple",
+   "kind": "character",
+   "size": 0.288,
+   "poses": {
+    "idle": "cut-3-man-purple.webp"
+   }
+  },
+  "woman_pink_k3": {
+   "name": "Woman pink",
+   "kind": "character",
+   "size": 0.381,
+   "poses": {
+    "idle": "cut-3-woman-pink.webp"
+   }
+  },
+  "oldman_k3": {
+   "name": "Oldman",
+   "kind": "character",
+   "size": 0.349,
+   "poses": {
+    "idle": "cut-3-oldman.webp"
+   }
+  },
+  "woman_pink2_k3": {
+   "name": "Woman pink",
+   "kind": "character",
+   "size": 0.483,
+   "poses": {
+    "idle": "cut-3-woman-pink2.webp"
+   }
+  },
+  "woman_yellow_k3": {
+   "name": "Woman yellow",
+   "kind": "character",
+   "size": 0.335,
+   "poses": {
+    "idle": "cut-3-woman-yellow.webp"
+   }
+  },
+  "flame_k3": {
+   "name": "Flame",
+   "kind": "prop",
+   "size": 0.072,
+   "poses": {
+    "idle": "cut-flame.webp"
+   }
+  },
+  "woman_white_k4": {
+   "name": "Woman white",
+   "kind": "character",
+   "size": 0.457,
+   "poses": {
+    "idle": "cut-4-woman-white.webp"
+   }
+  },
+  "girl_yellow_k4": {
+   "name": "Girl yellow",
+   "kind": "character",
+   "size": 0.398,
+   "poses": {
+    "idle": "cut-4-girl-yellow.webp"
+   }
+  },
+  "man_purple_k4": {
+   "name": "Man purple",
+   "kind": "character",
+   "size": 0.365,
+   "poses": {
+    "idle": "cut-4-man-purple.webp"
+   }
+  },
+  "girl_green_k4": {
+   "name": "Girl green",
+   "kind": "character",
+   "size": 0.428,
+   "poses": {
+    "idle": "cut-4-girl-green.webp"
+   }
+  },
+  "girl_purple_k4": {
+   "name": "Girl purple",
+   "kind": "character",
+   "size": 0.297,
+   "poses": {
+    "idle": "cut-4-girl-purple.webp"
+   }
+  },
+  "woman_child_k4": {
+   "name": "Woman child",
+   "kind": "character",
+   "size": 0.336,
+   "poses": {
+    "idle": "cut-4-woman-child.webp"
+   }
+  },
+  "oldman_blue_k4": {
+   "name": "Oldman blue",
+   "kind": "character",
+   "size": 0.267,
+   "poses": {
+    "idle": "cut-4-oldman-blue.webp"
+   }
+  },
+  "girl_pink_k4": {
+   "name": "Girl pink",
+   "kind": "character",
+   "size": 0.336,
+   "poses": {
+    "idle": "cut-4-girl-pink.webp"
+   }
+  },
+  "table_k4": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.276,
+   "poses": {
+    "idle": "cut-4-table.webp"
+   }
+  },
+  "peter_k5": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.567,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "john_k5": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.424,
+   "poses": {
+    "idle": "cut-5-john.webp"
+   }
+  },
+  "listener_yellow_k5": {
+   "name": "Listener yellow",
+   "kind": "character",
+   "size": 0.176,
+   "poses": {
+    "idle": "cut-5-listener-yellow.webp"
+   }
+  },
+  "listener_purple_k5": {
+   "name": "Listener purple",
+   "kind": "character",
+   "size": 0.312,
+   "poses": {
+    "idle": "cut-5-listener-purple.webp"
+   }
+  },
+  "listener_tan_k5": {
+   "name": "Listener tan",
+   "kind": "character",
+   "size": 0.353,
+   "poses": {
+    "idle": "cut-5-listener-tan.webp"
+   }
+  },
+  "listener_blue_k5": {
+   "name": "Listener blue",
+   "kind": "character",
+   "size": 0.262,
+   "poses": {
+    "idle": "cut-5-listener-blue.webp"
+   }
+  },
+  "listener_green_k5": {
+   "name": "Listener green",
+   "kind": "character",
+   "size": 0.286,
+   "poses": {
+    "idle": "cut-5-listener-green.webp"
+   }
+  },
+  "listener_greenboy_k5": {
+   "name": "Listener greenboy",
+   "kind": "character",
+   "size": 0.264,
+   "poses": {
+    "idle": "cut-5-listener-greenboy.webp"
+   }
+  },
+  "listener_pink_k5": {
+   "name": "Listener pink",
+   "kind": "character",
+   "size": 0.366,
+   "poses": {
+    "idle": "cut-5-listener-pink.webp"
+   }
+  },
+  "listener_oldman_k5": {
+   "name": "Listener oldman",
+   "kind": "character",
+   "size": 0.262,
+   "poses": {
+    "idle": "cut-5-listener-oldman.webp"
+   }
+  },
+  "oldwoman_k6": {
+   "name": "Oldwoman",
+   "kind": "character",
+   "size": 0.278,
+   "poses": {
+    "idle": "cut-6-oldwoman.webp"
+   }
+  },
+  "woman_pink_k6": {
+   "name": "Woman pink",
+   "kind": "character",
+   "size": 0.268,
+   "poses": {
+    "idle": "cut-6-woman-pink.webp"
+   }
+  },
+  "girl_cream_k6": {
+   "name": "Girl cream",
+   "kind": "character",
+   "size": 0.222,
+   "poses": {
+    "idle": "cut-6-girl-cream.webp"
+   }
+  },
+  "man_green_k6": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.325,
+   "poses": {
+    "idle": "cut-6-man-green.webp"
+   }
+  },
+  "girl_pool_k6": {
+   "name": "Girl pool",
+   "kind": "character",
+   "size": 0.185,
+   "poses": {
+    "idle": "cut-6-girl-pool.webp"
+   }
+  },
+  "man_pouring_k6": {
+   "name": "Man pouring",
+   "kind": "character",
+   "size": 0.627,
+   "poses": {
+    "idle": "cut-6-man-pouring.webp"
+   }
+  },
+  "woman_bread_k6": {
+   "name": "Woman bread",
+   "kind": "prop",
+   "size": 0.208,
+   "poses": {
+    "idle": "cut-6-woman-bread.webp"
+   }
+  },
+  "man_yellow_k6": {
+   "name": "Man yellow",
+   "kind": "character",
+   "size": 0.372,
+   "poses": {
+    "idle": "cut-6-man-yellow.webp"
+   }
+  },
+  "table_k6": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.246,
+   "poses": {
+    "idle": "cut-6-table.webp"
+   }
+  },
+  "man_green_e1": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.505,
+   "poses": {
+    "idle": "cut-1-man-green.webp"
+   }
+  },
+  "man_teal_e1": {
+   "name": "Man teal",
+   "kind": "character",
+   "size": 0.366,
+   "poses": {
+    "idle": "cut-1-man-teal.webp"
+   }
+  },
+  "man_grey_e1": {
+   "name": "Man grey",
+   "kind": "character",
+   "size": 0.317,
+   "poses": {
+    "idle": "cut-1-man-grey.webp"
+   }
+  },
+  "peter_e1": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.593,
+   "poses": {
+    "idle": "cut-1-peter.webp"
+   }
+  },
+  "man_yellow_e1": {
+   "name": "Man yellow",
+   "kind": "character",
+   "size": 0.405,
+   "poses": {
+    "idle": "cut-1-man-yellow.webp"
+   }
+  },
+  "man_greenbeard_e1": {
+   "name": "Man greenbeard",
+   "kind": "character",
+   "size": 0.494,
+   "poses": {
+    "idle": "cut-1-man-greenbeard.webp"
+   }
+  },
+  "lamp_e1": {
+   "name": "Lamp",
+   "kind": "prop",
+   "size": 0.077,
+   "poses": {
+    "idle": "cut-1-lamp.webp"
+   }
+  },
+  "peter_e2": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.913,
+   "poses": {
+    "idle": "cut-2-peter.webp"
+   }
+  },
+  "man_teal_e2": {
+   "name": "Man teal",
+   "kind": "character",
+   "size": 0.4,
+   "poses": {
+    "idle": "cut-2-man-teal.webp"
+   }
+  },
+  "man_gold_e2": {
+   "name": "Man gold",
+   "kind": "character",
+   "size": 0.375,
+   "poses": {
+    "idle": "cut-2-man-gold.webp"
+   }
+  },
+  "woman_green_e2": {
+   "name": "Woman green",
+   "kind": "character",
+   "size": 0.324,
+   "poses": {
+    "idle": "cut-2-woman-green.webp"
+   }
+  },
+  "man_green_e2": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.521,
+   "poses": {
+    "idle": "cut-2-man-green.webp"
+   }
+  },
+  "flame_e2": {
+   "name": "Flame",
+   "kind": "prop",
+   "size": 0.079,
+   "poses": {
+    "idle": "cut-flame.webp"
+   }
+  },
+  "woman_white_e3": {
+   "name": "Woman white",
+   "kind": "character",
+   "size": 0.457,
+   "poses": {
+    "idle": "cut-4-woman-white.webp"
+   }
+  },
+  "girl_yellow_e3": {
+   "name": "Girl yellow",
+   "kind": "character",
+   "size": 0.398,
+   "poses": {
+    "idle": "cut-4-girl-yellow.webp"
+   }
+  },
+  "man_purple_e3": {
+   "name": "Man purple",
+   "kind": "character",
+   "size": 0.365,
+   "poses": {
+    "idle": "cut-4-man-purple.webp"
+   }
+  },
+  "girl_green_e3": {
+   "name": "Girl green",
+   "kind": "character",
+   "size": 0.428,
+   "poses": {
+    "idle": "cut-4-girl-green.webp"
+   }
+  },
+  "girl_purple_e3": {
+   "name": "Girl purple",
+   "kind": "character",
+   "size": 0.297,
+   "poses": {
+    "idle": "cut-4-girl-purple.webp"
+   }
+  },
+  "woman_child_e3": {
+   "name": "Woman child",
+   "kind": "character",
+   "size": 0.336,
+   "poses": {
+    "idle": "cut-4-woman-child.webp"
+   }
+  },
+  "oldman_blue_e3": {
+   "name": "Oldman blue",
+   "kind": "character",
+   "size": 0.267,
+   "poses": {
+    "idle": "cut-4-oldman-blue.webp"
+   }
+  },
+  "girl_pink_e3": {
+   "name": "Girl pink",
+   "kind": "character",
+   "size": 0.336,
+   "poses": {
+    "idle": "cut-4-girl-pink.webp"
+   }
+  },
+  "table_e3": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.276,
+   "poses": {
+    "idle": "cut-4-table.webp"
+   }
+  },
+  "peter_e4": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.567,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "john_e4": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.424,
+   "poses": {
+    "idle": "cut-5-john.webp"
+   }
+  },
+  "listener_yellow_e4": {
+   "name": "Listener yellow",
+   "kind": "character",
+   "size": 0.176,
+   "poses": {
+    "idle": "cut-5-listener-yellow.webp"
+   }
+  },
+  "listener_purple_e4": {
+   "name": "Listener purple",
+   "kind": "character",
+   "size": 0.312,
+   "poses": {
+    "idle": "cut-5-listener-purple.webp"
+   }
+  },
+  "listener_tan_e4": {
+   "name": "Listener tan",
+   "kind": "character",
+   "size": 0.353,
+   "poses": {
+    "idle": "cut-5-listener-tan.webp"
+   }
+  },
+  "listener_blue_e4": {
+   "name": "Listener blue",
+   "kind": "character",
+   "size": 0.262,
+   "poses": {
+    "idle": "cut-5-listener-blue.webp"
+   }
+  },
+  "listener_green_e4": {
+   "name": "Listener green",
+   "kind": "character",
+   "size": 0.286,
+   "poses": {
+    "idle": "cut-5-listener-green.webp"
+   }
+  },
+  "listener_greenboy_e4": {
+   "name": "Listener greenboy",
+   "kind": "character",
+   "size": 0.264,
+   "poses": {
+    "idle": "cut-5-listener-greenboy.webp"
+   }
+  },
+  "listener_pink_e4": {
+   "name": "Listener pink",
+   "kind": "character",
+   "size": 0.366,
+   "poses": {
+    "idle": "cut-5-listener-pink.webp"
+   }
+  },
+  "listener_oldman_e4": {
+   "name": "Listener oldman",
+   "kind": "character",
+   "size": 0.262,
+   "poses": {
+    "idle": "cut-5-listener-oldman.webp"
+   }
+  },
+  "oldwoman_e5": {
+   "name": "Oldwoman",
+   "kind": "character",
+   "size": 0.278,
+   "poses": {
+    "idle": "cut-6-oldwoman.webp"
+   }
+  },
+  "woman_pink_e5": {
+   "name": "Woman pink",
+   "kind": "character",
+   "size": 0.268,
+   "poses": {
+    "idle": "cut-6-woman-pink.webp"
+   }
+  },
+  "girl_cream_e5": {
+   "name": "Girl cream",
+   "kind": "character",
+   "size": 0.222,
+   "poses": {
+    "idle": "cut-6-girl-cream.webp"
+   }
+  },
+  "man_green_e5": {
+   "name": "Man green",
+   "kind": "character",
+   "size": 0.325,
+   "poses": {
+    "idle": "cut-6-man-green.webp"
+   }
+  },
+  "girl_pool_e5": {
+   "name": "Girl pool",
+   "kind": "character",
+   "size": 0.185,
+   "poses": {
+    "idle": "cut-6-girl-pool.webp"
+   }
+  },
+  "man_pouring_e5": {
+   "name": "Man pouring",
+   "kind": "character",
+   "size": 0.627,
+   "poses": {
+    "idle": "cut-6-man-pouring.webp"
+   }
+  },
+  "woman_bread_e5": {
+   "name": "Woman bread",
+   "kind": "prop",
+   "size": 0.208,
+   "poses": {
+    "idle": "cut-6-woman-bread.webp"
+   }
+  },
+  "man_yellow_e5": {
+   "name": "Man yellow",
+   "kind": "character",
+   "size": 0.372,
+   "poses": {
+    "idle": "cut-6-man-yellow.webp"
+   }
+  },
+  "table_e5": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.246,
+   "poses": {
+    "idle": "cut-6-table.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Jesus' friends were waiting in Jerusalem.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "man_green_k1",
+     "pose": "idle",
+     "at": [
+      0.145,
+      0.882
+     ]
+    },
+    {
+     "actor": "man_teal_k1",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.783
+     ]
+    },
+    {
+     "actor": "man_grey_k1",
+     "pose": "idle",
+     "at": [
+      0.415,
+      0.659
+     ]
+    },
+    {
+     "actor": "peter_k1",
+     "pose": "idle",
+     "at": [
+      0.505,
+      0.927
+     ]
+    },
+    {
+     "actor": "man_yellow_k1",
+     "pose": "idle",
+     "at": [
+      0.685,
+      0.813
+     ]
+    },
+    {
+     "actor": "man_greenbeard_k1",
+     "pose": "idle",
+     "at": [
+      0.845,
+      0.867
+     ]
+    },
+    {
+     "actor": "lamp_k1",
+     "pose": "idle",
+     "at": [
+      0.05,
+      0.459
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "man_green_k1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus' friends were waiting in Jerusalem.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_starter_s01.mp3"
+     },
+     {
+      "text": "Jesus had told them to wait.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s02.mp3"
+     },
+     {
+      "text": "\"God will send you a gift,\" He had said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_starter_s03.mp3"
+     },
+     {
+      "text": "So they waited together in one house.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s04.mp3"
+     },
+     {
+      "text": "They prayed together every day.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s05.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "One morning, a sound came from heaven.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k2",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.97
+     ]
+    },
+    {
+     "actor": "man_teal_k2",
+     "pose": "idle",
+     "at": [
+      0.41,
+      0.85
+     ]
+    },
+    {
+     "actor": "man_gold_k2",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.828
+     ]
+    },
+    {
+     "actor": "woman_green_k2",
+     "pose": "idle",
+     "at": [
+      0.675,
+      0.842
+     ]
+    },
+    {
+     "actor": "man_green_k2",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.961
+     ]
+    },
+    {
+     "actor": "flame_k2",
+     "pose": "idle",
+     "at": [
+      0.205,
+      0.32
+     ]
+    },
+    {
+     "actor": "flame_k2",
+     "pose": "idle",
+     "at": [
+      0.375,
+      0.35
+     ]
+    },
+    {
+     "actor": "flame_k2",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.39
+     ]
+    },
+    {
+     "actor": "flame_k2",
+     "pose": "idle",
+     "at": [
+      0.675,
+      0.44
+     ]
+    },
+    {
+     "actor": "flame_k2",
+     "pose": "idle",
+     "at": [
+      0.805,
+      0.43
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "flame_k2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "flame_k2",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "emphasise",
+     "actor": "flame_k2",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "flame_k2",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "flame_k2",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "flame_k2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One morning, a sound came from heaven.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_starter_s06.mp3"
+     },
+     {
+      "text": "It was like a strong wind!",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s07.mp3"
+     },
+     {
+      "text": "It filled the whole house.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_starter_s08.mp3"
+     },
+     {
+      "text": "Then little flames of fire came and rested on each friend.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5"
+      ],
+      "audio": "f35-pentecost_starter_s09.mp3"
+     },
+     {
+      "text": "The Holy Spirit had come!",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f35-pentecost_starter_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "The friends began to speak in many languages.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k3",
+     "pose": "idle",
+     "at": [
+      0.165,
+      0.801
+     ]
+    },
+    {
+     "actor": "man_teal_k3",
+     "pose": "idle",
+     "at": [
+      0.285,
+      0.754
+     ]
+    },
+    {
+     "actor": "man_gold_k3",
+     "pose": "idle",
+     "at": [
+      0.395,
+      0.708
+     ]
+    },
+    {
+     "actor": "man_purple_k3",
+     "pose": "idle",
+     "at": [
+      0.495,
+      0.704
+     ]
+    },
+    {
+     "actor": "woman_pink_k3",
+     "pose": "idle",
+     "at": [
+      0.635,
+      0.79
+     ]
+    },
+    {
+     "actor": "oldman_k3",
+     "pose": "idle",
+     "at": [
+      0.715,
+      0.764
+     ]
+    },
+    {
+     "actor": "woman_pink2_k3",
+     "pose": "idle",
+     "at": [
+      0.795,
+      0.862
+     ]
+    },
+    {
+     "actor": "woman_yellow_k3",
+     "pose": "idle",
+     "at": [
+      0.885,
+      0.807
+     ]
+    },
+    {
+     "actor": "flame_k3",
+     "pose": "idle",
+     "at": [
+      0.175,
+      0.266
+     ]
+    },
+    {
+     "actor": "flame_k3",
+     "pose": "idle",
+     "at": [
+      0.285,
+      0.266
+     ]
+    },
+    {
+     "actor": "flame_k3",
+     "pose": "idle",
+     "at": [
+      0.385,
+      0.276
+     ]
+    },
+    {
+     "actor": "flame_k3",
+     "pose": "idle",
+     "at": [
+      0.485,
+      0.286
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "man_teal_k3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The friends began to speak in many languages.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_starter_s11.mp3"
+     },
+     {
+      "text": "They spoke the languages of far-away lands.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_starter_s12.mp3"
+     },
+     {
+      "text": "It was the Holy Spirit helping them!",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f35-pentecost_starter_s13.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Many people had come to Jerusalem for a feast.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "woman_white_k4",
+     "pose": "idle",
+     "at": [
+      0.055,
+      0.729
+     ]
+    },
+    {
+     "actor": "girl_yellow_k4",
+     "pose": "idle",
+     "at": [
+      0.135,
+      0.769
+     ]
+    },
+    {
+     "actor": "man_purple_k4",
+     "pose": "idle",
+     "at": [
+      0.265,
+      0.732
+     ]
+    },
+    {
+     "actor": "girl_green_k4",
+     "pose": "idle",
+     "at": [
+      0.355,
+      0.824
+     ]
+    },
+    {
+     "actor": "girl_purple_k4",
+     "pose": "idle",
+     "at": [
+      0.455,
+      0.769
+     ]
+    },
+    {
+     "actor": "woman_child_k4",
+     "pose": "idle",
+     "at": [
+      0.555,
+      0.798
+     ]
+    },
+    {
+     "actor": "oldman_blue_k4",
+     "pose": "idle",
+     "at": [
+      0.655,
+      0.733
+     ]
+    },
+    {
+     "actor": "girl_pink_k4",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.778
+     ]
+    },
+    {
+     "actor": "table_k4",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.958
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "girl_yellow_k4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "woman_white_k4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Many people had come to Jerusalem for a feast.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_starter_s14.mp3"
+     },
+     {
+      "text": "They heard the friends speaking.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s15.mp3"
+     },
+     {
+      "text": "\"How can this be?\" they said.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s16.mp3"
+     },
+     {
+      "text": "\"We hear them speak in our own language!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_starter_s17.mp3"
+     },
+     {
+      "text": "They were so amazed!",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s18.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Then Peter stood up.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_k5",
+     "pose": "idle",
+     "at": [
+      0.365,
+      0.704
+     ]
+    },
+    {
+     "actor": "john_k5",
+     "pose": "idle",
+     "at": [
+      0.515,
+      0.612
+     ]
+    },
+    {
+     "actor": "listener_yellow_k5",
+     "pose": "idle",
+     "at": [
+      0.09,
+      0.888
+     ]
+    },
+    {
+     "actor": "listener_purple_k5",
+     "pose": "idle",
+     "at": [
+      0.15,
+      0.966
+     ]
+    },
+    {
+     "actor": "listener_tan_k5",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_blue_k5",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_green_k5",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_greenboy_k5",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_pink_k5",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_oldman_k5",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.961
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "peter_k5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then Peter stood up.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f35-pentecost_starter_s19.mp3"
+     },
+     {
+      "text": "He told the people about Jesus.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s20.mp3"
+     },
+     {
+      "text": "He said, \"Jesus died for us, and God raised Him up. He is alive! Turn to God, and He will forgive you.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_starter_s21.mp3"
+     },
+     {
+      "text": "The people said, \"God is great! God is wonderful!\"",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "The people believed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "oldwoman_k6",
+     "pose": "idle",
+     "at": [
+      0.105,
+      0.739
+     ]
+    },
+    {
+     "actor": "woman_pink_k6",
+     "pose": "idle",
+     "at": [
+      0.205,
+      0.694
+     ]
+    },
+    {
+     "actor": "girl_cream_k6",
+     "pose": "idle",
+     "at": [
+      0.255,
+      0.711
+     ]
+    },
+    {
+     "actor": "man_green_k6",
+     "pose": "idle",
+     "at": [
+      0.325,
+      0.652
+     ]
+    },
+    {
+     "actor": "girl_pool_k6",
+     "pose": "idle",
+     "at": [
+      0.475,
+      0.683
+     ]
+    },
+    {
+     "actor": "man_pouring_k6",
+     "pose": "idle",
+     "at": [
+      0.615,
+      0.793
+     ]
+    },
+    {
+     "actor": "woman_bread_k6",
+     "pose": "idle",
+     "at": [
+      0.775,
+      0.674
+     ]
+    },
+    {
+     "actor": "man_yellow_k6",
+     "pose": "idle",
+     "at": [
+      0.895,
+      0.836
+     ]
+    },
+    {
+     "actor": "table_k6",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.923
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "oldwoman_k6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The people believed.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_starter_s23.mp3"
+     },
+     {
+      "text": "That day, about three thousand people were baptized.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s24.mp3"
+     },
+     {
+      "text": "They were so happy!",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s25.mp3"
+     },
+     {
+      "text": "They shared their food.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_starter_s26.mp3"
+     },
+     {
+      "text": "They prayed together every day.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s27.mp3"
+     },
+     {
+      "text": "The church had begun.",
+      "cues": [],
+      "audio": "f35-pentecost_starter_s28.mp3"
+     },
+     {
+      "text": "God was with His people.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f35-pentecost_starter_s29.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "After Jesus went up to heaven, His disciples waited in Jerusalem, just as He had told them.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "man_green_e1",
+     "pose": "idle",
+     "at": [
+      0.145,
+      0.882
+     ]
+    },
+    {
+     "actor": "man_teal_e1",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.783
+     ]
+    },
+    {
+     "actor": "man_grey_e1",
+     "pose": "idle",
+     "at": [
+      0.415,
+      0.659
+     ]
+    },
+    {
+     "actor": "peter_e1",
+     "pose": "idle",
+     "at": [
+      0.505,
+      0.927
+     ]
+    },
+    {
+     "actor": "man_yellow_e1",
+     "pose": "idle",
+     "at": [
+      0.685,
+      0.813
+     ]
+    },
+    {
+     "actor": "man_greenbeard_e1",
+     "pose": "idle",
+     "at": [
+      0.845,
+      0.867
+     ]
+    },
+    {
+     "actor": "lamp_e1",
+     "pose": "idle",
+     "at": [
+      0.05,
+      0.459
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "man_green_e1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "After Jesus went up to heaven, His disciples waited in Jerusalem, just as He had told them.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_middle1_s01.mp3"
+     },
+     {
+      "text": "They stayed together in one house, and they prayed together every day, waiting for the gift God had promised.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_middle1_s02.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "One morning, on the day of Pentecost, a sound came from heaven like a strong, rushing wind.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_e2",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.97
+     ]
+    },
+    {
+     "actor": "man_teal_e2",
+     "pose": "idle",
+     "at": [
+      0.41,
+      0.85
+     ]
+    },
+    {
+     "actor": "man_gold_e2",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.828
+     ]
+    },
+    {
+     "actor": "woman_green_e2",
+     "pose": "idle",
+     "at": [
+      0.675,
+      0.842
+     ]
+    },
+    {
+     "actor": "man_green_e2",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.961
+     ]
+    },
+    {
+     "actor": "flame_e2",
+     "pose": "idle",
+     "at": [
+      0.205,
+      0.32
+     ]
+    },
+    {
+     "actor": "flame_e2",
+     "pose": "idle",
+     "at": [
+      0.375,
+      0.35
+     ]
+    },
+    {
+     "actor": "flame_e2",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.39
+     ]
+    },
+    {
+     "actor": "flame_e2",
+     "pose": "idle",
+     "at": [
+      0.675,
+      0.44
+     ]
+    },
+    {
+     "actor": "flame_e2",
+     "pose": "idle",
+     "at": [
+      0.805,
+      0.43
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "flame_e2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "flame_e2",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "emphasise",
+     "actor": "flame_e2",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "flame_e2",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "flame_e2",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "flame_e2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One morning, on the day of Pentecost, a sound came from heaven like a strong, rushing wind.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_middle1_s03.mp3"
+     },
+     {
+      "text": "It filled the whole house where they were sitting.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s04.mp3"
+     },
+     {
+      "text": "Then something like little flames of fire appeared and rested on each of them.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "f35-pentecost_middle1_s05.mp3"
+     },
+     {
+      "text": "They were all filled with the Holy Spirit, and they began to speak in other languages, just as the Spirit helped them.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f35-pentecost_middle1_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-4.webp",
+   "alt": "Many people from far-away lands had come to Jerusalem for the feast, and they heard the sound.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "woman_white_e3",
+     "pose": "idle",
+     "at": [
+      0.055,
+      0.729
+     ]
+    },
+    {
+     "actor": "girl_yellow_e3",
+     "pose": "idle",
+     "at": [
+      0.135,
+      0.769
+     ]
+    },
+    {
+     "actor": "man_purple_e3",
+     "pose": "idle",
+     "at": [
+      0.265,
+      0.732
+     ]
+    },
+    {
+     "actor": "girl_green_e3",
+     "pose": "idle",
+     "at": [
+      0.355,
+      0.824
+     ]
+    },
+    {
+     "actor": "girl_purple_e3",
+     "pose": "idle",
+     "at": [
+      0.455,
+      0.769
+     ]
+    },
+    {
+     "actor": "woman_child_e3",
+     "pose": "idle",
+     "at": [
+      0.555,
+      0.798
+     ]
+    },
+    {
+     "actor": "oldman_blue_e3",
+     "pose": "idle",
+     "at": [
+      0.655,
+      0.733
+     ]
+    },
+    {
+     "actor": "girl_pink_e3",
+     "pose": "idle",
+     "at": [
+      0.735,
+      0.778
+     ]
+    },
+    {
+     "actor": "table_e3",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.958
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "girl_yellow_e3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Many people from far-away lands had come to Jerusalem for the feast, and they heard the sound.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_middle1_s07.mp3"
+     },
+     {
+      "text": "They crowded around in wonder.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s08.mp3"
+     },
+     {
+      "text": "\"How can this be?\" they asked.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_middle1_s09.mp3"
+     },
+     {
+      "text": "\"Each of us hears them speaking in our own language! We hear them telling the wonderful works of God!\"",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s10.mp3"
+     },
+     {
+      "text": "They were amazed, and they did not know what to think.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f35-pentecost_middle1_s11.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-5.webp",
+   "alt": "Then Peter stood up with the other disciples and spoke to the crowd in a loud voice.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "peter_e4",
+     "pose": "idle",
+     "at": [
+      0.365,
+      0.704
+     ]
+    },
+    {
+     "actor": "john_e4",
+     "pose": "idle",
+     "at": [
+      0.515,
+      0.612
+     ]
+    },
+    {
+     "actor": "listener_yellow_e4",
+     "pose": "idle",
+     "at": [
+      0.09,
+      0.888
+     ]
+    },
+    {
+     "actor": "listener_purple_e4",
+     "pose": "idle",
+     "at": [
+      0.15,
+      0.966
+     ]
+    },
+    {
+     "actor": "listener_tan_e4",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_blue_e4",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_green_e4",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_greenboy_e4",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_pink_e4",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.97
+     ]
+    },
+    {
+     "actor": "listener_oldman_e4",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.961
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "peter_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "john_e4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "peter_e4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Peter stood up with the other disciples and spoke to the crowd in a loud voice.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f35-pentecost_middle1_s12.mp3"
+     },
+     {
+      "text": "He told them about Jesus: how He had died on the cross, and how God had raised Him from the dead.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s13.mp3"
+     },
+     {
+      "text": "\"Jesus is alive!\"",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s14.mp3"
+     },
+     {
+      "text": "Peter said.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f35-pentecost_middle1_s15.mp3"
+     },
+     {
+      "text": "\"Turn away from your sins and turn to God, and He will forgive you.\"",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-6.webp",
+   "alt": "The people listened, and many of them believed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "oldwoman_e5",
+     "pose": "idle",
+     "at": [
+      0.105,
+      0.739
+     ]
+    },
+    {
+     "actor": "woman_pink_e5",
+     "pose": "idle",
+     "at": [
+      0.205,
+      0.694
+     ]
+    },
+    {
+     "actor": "girl_cream_e5",
+     "pose": "idle",
+     "at": [
+      0.255,
+      0.711
+     ]
+    },
+    {
+     "actor": "man_green_e5",
+     "pose": "idle",
+     "at": [
+      0.325,
+      0.652
+     ]
+    },
+    {
+     "actor": "girl_pool_e5",
+     "pose": "idle",
+     "at": [
+      0.475,
+      0.683
+     ]
+    },
+    {
+     "actor": "man_pouring_e5",
+     "pose": "idle",
+     "at": [
+      0.615,
+      0.793
+     ]
+    },
+    {
+     "actor": "woman_bread_e5",
+     "pose": "idle",
+     "at": [
+      0.775,
+      0.674
+     ]
+    },
+    {
+     "actor": "man_yellow_e5",
+     "pose": "idle",
+     "at": [
+      0.895,
+      0.836
+     ]
+    },
+    {
+     "actor": "table_e5",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.923
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "oldwoman_e5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The people listened, and many of them believed.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f35-pentecost_middle1_s17.mp3"
+     },
+     {
+      "text": "That very day about three thousand people were baptized.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s18.mp3"
+     },
+     {
+      "text": "They joined the church, and they were full of joy.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s19.mp3"
+     },
+     {
+      "text": "The believers met together every day.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s20.mp3"
+     },
+     {
+      "text": "They shared their food with one another.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f35-pentecost_middle1_s21.mp3"
+     },
+     {
+      "text": "They prayed together and praised God.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s22.mp3"
+     },
+     {
+      "text": "And every day, more people believed in Jesus and joined them.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s23.mp3"
+     },
+     {
+      "text": "The Holy Spirit had come, and the church had begun.",
+      "cues": [],
+      "audio": "f35-pentecost_middle1_s24.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What came down on Jesus' friends?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Rain",
+    "The Holy Spirit",
+    "Snow",
+    "A storm"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "What did the friends begin to do?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Speak in many languages",
+    "Sing songs",
+    "Build a house",
+    "Go home"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "How many people believed that day?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "About three thousand",
+    "About three hundred",
+    "About thirty",
+    "About three"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e1",
+   "prompt": "What came down on Jesus' friends?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Rain",
+    "The Holy Spirit",
+    "Snow",
+    "A storm"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What did the friends begin to do?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Speak in many languages",
+    "Sing songs",
+    "Build a house",
+    "Go home"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "How many people believed that day?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "About three thousand",
+    "About three hundred",
+    "About thirty",
+    "About three"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Acts 2:1–47",
+ "testament": "new"
+}

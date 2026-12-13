@@ -1,0 +1,1944 @@
+{
+ "id": "f08-moses-and-the-burning-bush",
+ "title": "Moses and the Burning Bush",
+ "moral": "You can read this story in the Bible: Exodus 1:6–22; Exodus 2:1–15; Exodus 3:1–15; Exodus 4:1–17.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "workers_k1": {
+   "name": "Workers",
+   "kind": "character",
+   "size": 0.309,
+   "poses": {
+    "idle": "cut-1-workers.webp"
+   }
+  },
+  "pharaoh_k1": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.327,
+   "poses": {
+    "idle": "cut-1-pharaoh.webp"
+   }
+  },
+  "workers_k2": {
+   "name": "Workers",
+   "kind": "character",
+   "size": 0.364,
+   "poses": {
+    "idle": "cut-2-workers.webp"
+   }
+  },
+  "children_k2": {
+   "name": "Children",
+   "kind": "character",
+   "size": 0.173,
+   "poses": {
+    "idle": "cut-2-children.webp"
+   }
+  },
+  "pharaoh_k2": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.4,
+   "poses": {
+    "idle": "cut-2-pharaoh.webp"
+   }
+  },
+  "jochebed_k3": {
+   "name": "Jochebed",
+   "kind": "character",
+   "size": 0.193,
+   "poses": {
+    "idle": "cut-3-jochebed.webp"
+   }
+  },
+  "miriam_k3": {
+   "name": "Miriam",
+   "kind": "character",
+   "size": 0.223,
+   "poses": {
+    "idle": "cut-3-miriam.webp"
+   }
+  },
+  "basket_k3": {
+   "name": "Basket",
+   "kind": "prop",
+   "size": 0.112,
+   "poses": {
+    "idle": "cut-3-basket.webp"
+   }
+  },
+  "daughter_k3": {
+   "name": "Daughter",
+   "kind": "character",
+   "size": 0.258,
+   "poses": {
+    "idle": "cut-3-daughter.webp"
+   }
+  },
+  "moses_k4": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-4-moses.webp"
+   }
+  },
+  "sheep_k4": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.329,
+   "poses": {
+    "idle": "cut-4-sheep.webp"
+   }
+  },
+  "moses_k5": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.556,
+   "poses": {
+    "idle": "cut-5-moses.webp"
+   }
+  },
+  "bush_k5": {
+   "name": "Bush",
+   "kind": "prop",
+   "size": 0.425,
+   "poses": {
+    "idle": "cut-5-bush.webp"
+   }
+  },
+  "sheep_k5": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.117,
+   "poses": {
+    "idle": "cut-5-sheep.webp"
+   }
+  },
+  "moses_k6": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.399,
+   "poses": {
+    "idle": "cut-6-moses.webp"
+   }
+  },
+  "pharaoh_k6": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.29,
+   "poses": {
+    "idle": "cut-6-pharaoh.webp"
+   }
+  },
+  "sheep1_k6": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.204,
+   "poses": {
+    "idle": "cut-6-sheep1.webp"
+   }
+  },
+  "sheep2_k6": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.103,
+   "poses": {
+    "idle": "cut-6-sheep2.webp"
+   }
+  },
+  "workers_e1": {
+   "name": "Workers",
+   "kind": "character",
+   "size": 0.309,
+   "poses": {
+    "idle": "cut-1-workers.webp"
+   }
+  },
+  "pharaoh_e1": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.327,
+   "poses": {
+    "idle": "cut-1-pharaoh.webp"
+   }
+  },
+  "workers_e2": {
+   "name": "Workers",
+   "kind": "character",
+   "size": 0.364,
+   "poses": {
+    "idle": "cut-2-workers.webp"
+   }
+  },
+  "children_e2": {
+   "name": "Children",
+   "kind": "character",
+   "size": 0.173,
+   "poses": {
+    "idle": "cut-2-children.webp"
+   }
+  },
+  "pharaoh_e2": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.4,
+   "poses": {
+    "idle": "cut-2-pharaoh.webp"
+   }
+  },
+  "jochebed_e3": {
+   "name": "Jochebed",
+   "kind": "character",
+   "size": 0.193,
+   "poses": {
+    "idle": "cut-3-jochebed.webp"
+   }
+  },
+  "miriam_e3": {
+   "name": "Miriam",
+   "kind": "character",
+   "size": 0.223,
+   "poses": {
+    "idle": "cut-3-miriam.webp"
+   }
+  },
+  "basket_e3": {
+   "name": "Basket",
+   "kind": "prop",
+   "size": 0.112,
+   "poses": {
+    "idle": "cut-3-basket.webp"
+   }
+  },
+  "daughter_e3": {
+   "name": "Daughter",
+   "kind": "character",
+   "size": 0.258,
+   "poses": {
+    "idle": "cut-3-daughter.webp"
+   }
+  },
+  "moses_e4": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-4-moses.webp"
+   }
+  },
+  "sheep_e4": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.329,
+   "poses": {
+    "idle": "cut-4-sheep.webp"
+   }
+  },
+  "moses_e5": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.556,
+   "poses": {
+    "idle": "cut-5-moses.webp"
+   }
+  },
+  "bush_e5": {
+   "name": "Bush",
+   "kind": "prop",
+   "size": 0.425,
+   "poses": {
+    "idle": "cut-5-bush.webp"
+   }
+  },
+  "sheep_e5": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.117,
+   "poses": {
+    "idle": "cut-5-sheep.webp"
+   }
+  },
+  "moses_e6": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.399,
+   "poses": {
+    "idle": "cut-6-moses.webp"
+   }
+  },
+  "pharaoh_e6": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.29,
+   "poses": {
+    "idle": "cut-6-pharaoh.webp"
+   }
+  },
+  "sheep1_e6": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.204,
+   "poses": {
+    "idle": "cut-6-sheep1.webp"
+   }
+  },
+  "sheep2_e6": {
+   "name": "Sheep",
+   "kind": "character",
+   "size": 0.103,
+   "poses": {
+    "idle": "cut-6-sheep2.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, God's people lived in Egypt.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "workers_k1",
+     "pose": "idle",
+     "at": [
+      0.18,
+      0.754
+     ]
+    },
+    {
+     "actor": "pharaoh_k1",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.684
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "pharaoh_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "pharaoh_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "pharaoh_k1",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Long ago, God's people lived in Egypt.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s01.mp3"
+     },
+     {
+      "text": "They were called Israelites.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s02.mp3"
+     },
+     {
+      "text": "The king was Pharaoh.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s03.mp3"
+     },
+     {
+      "text": "Pharaoh was not kind.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s04.mp3"
+     },
+     {
+      "text": "He made the people work hard.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s05.mp3"
+     },
+     {
+      "text": "They built big stones.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s06.mp3"
+     },
+     {
+      "text": "They were sad.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Pharaoh said, \"Make more bricks! Work harder!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "workers_k2",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.732
+     ]
+    },
+    {
+     "actor": "children_k2",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.907
+     ]
+    },
+    {
+     "actor": "pharaoh_k2",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "pharaoh_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "workers_k2",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Pharaoh said, \"Make more bricks! Work harder!\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s08.mp3"
+     },
+     {
+      "text": "The people cried to God.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s09.mp3"
+     },
+     {
+      "text": "God heard their cries.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s10.mp3"
+     },
+     {
+      "text": "He had a plan to save them.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s11.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "A baby boy was born.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jochebed_k3",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.647
+     ]
+    },
+    {
+     "actor": "miriam_k3",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.662
+     ]
+    },
+    {
+     "actor": "basket_k3",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.836
+     ]
+    },
+    {
+     "actor": "daughter_k3",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.749
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "basket_k3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "basket_k3",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "miriam_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "daughter_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jochebed_k3",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "basket_k3",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A baby boy was born.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s12.mp3"
+     },
+     {
+      "text": "His mother put him in a basket.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s13.mp3"
+     },
+     {
+      "text": "She put the basket in the river.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s14.mp3"
+     },
+     {
+      "text": "His big sister Miriam watched.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s15.mp3"
+     },
+     {
+      "text": "Pharaoh's daughter found the baby.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s16.mp3"
+     },
+     {
+      "text": "She said, \"I will take care of him.\"",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s17.mp3"
+     },
+     {
+      "text": "She called him Moses.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s18.mp3"
+     },
+     {
+      "text": "Moses grew up in the king's house.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "One day Moses saw a man hurt an Israelite.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_k4",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.802
+     ]
+    },
+    {
+     "actor": "sheep_k4",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.885
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "moses_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "sheep_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "moses_k4",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One day Moses saw a man hurt an Israelite.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s20.mp3"
+     },
+     {
+      "text": "Moses was angry.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s21.mp3"
+     },
+     {
+      "text": "He ran away to a far land.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s22.mp3"
+     },
+     {
+      "text": "There he took care of sheep.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s23.mp3"
+     },
+     {
+      "text": "He lived there for many years.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s24.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "One day Moses saw a bush.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_k5",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.858
+     ]
+    },
+    {
+     "actor": "bush_k5",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.812
+     ]
+    },
+    {
+     "actor": "sheep_k5",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.358
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "bush_k5",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "emphasise",
+     "actor": "bush_k5",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "moses_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "move",
+     "actor": "moses_k5",
+     "to": [
+      0.31,
+      0.858
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c6": {
+     "do": "emphasise",
+     "actor": "bush_k5",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "moses_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "move",
+     "actor": "moses_k5",
+     "to": [
+      0.4,
+      0.858
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "moses_k5",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One day Moses saw a bush.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s25.mp3"
+     },
+     {
+      "text": "The bush was on fire!",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s26.mp3"
+     },
+     {
+      "text": "But it did not burn up.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s27.mp3"
+     },
+     {
+      "text": "Moses went to see.",
+      "cues": [
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s28.mp3"
+     },
+     {
+      "text": "Then God spoke from the bush.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s29.mp3"
+     },
+     {
+      "text": "God said, \"Moses, take off your shoes. This is holy ground. I will send you to Pharaoh. Tell him, 'Let my people go!'\"",
+      "cues": [
+       "c7",
+       "c8",
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s30.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Moses said, \"I cannot speak well.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_k6",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.819
+     ]
+    },
+    {
+     "actor": "pharaoh_k6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.695
+     ]
+    },
+    {
+     "actor": "sheep1_k6",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.97
+     ]
+    },
+    {
+     "actor": "sheep2_k6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.932
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "moses_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "moses_k6",
+     "to": [
+      0.46,
+      0.819
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "pharaoh_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "moses_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "pharaoh_k6",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Moses said, \"I cannot speak well.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s31.mp3"
+     },
+     {
+      "text": "God said, \"Do not be afraid. I will help you. I will be with you.\"",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_starter_s32.mp3"
+     },
+     {
+      "text": "So Moses went to Pharaoh.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s33.mp3"
+     },
+     {
+      "text": "God was with Moses.",
+      "cues": [
+       "c5",
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_starter_s34.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, God's people lived in Egypt.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "workers_e1",
+     "pose": "idle",
+     "at": [
+      0.18,
+      0.754
+     ]
+    },
+    {
+     "actor": "pharaoh_e1",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.684
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "pharaoh_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "pharaoh_e1",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Long ago, God's people lived in Egypt.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s01.mp3"
+     },
+     {
+      "text": "They were called Israelites, and there were very many of them.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s02.mp3"
+     },
+     {
+      "text": "The king was Pharaoh, and he was afraid of them.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s03.mp3"
+     },
+     {
+      "text": "So he was not kind.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s04.mp3"
+     },
+     {
+      "text": "He made the Israelites work hard.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s05.mp3"
+     },
+     {
+      "text": "Day after day they built bricks and great stones for Pharaoh's cities, and they were very sad.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Pharaoh said, \"Make more bricks! Work harder!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "workers_e2",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.732
+     ]
+    },
+    {
+     "actor": "children_e2",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.907
+     ]
+    },
+    {
+     "actor": "pharaoh_e2",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "pharaoh_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "workers_e2",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Pharaoh said, \"Make more bricks! Work harder!\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s07.mp3"
+     },
+     {
+      "text": "The people groaned under the heavy work, and they cried out to God.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s08.mp3"
+     },
+     {
+      "text": "God heard their cries, and He had a plan to save them.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s09.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then a baby boy was born to an Israelite mother.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jochebed_e3",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.647
+     ]
+    },
+    {
+     "actor": "miriam_e3",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.662
+     ]
+    },
+    {
+     "actor": "basket_e3",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.836
+     ]
+    },
+    {
+     "actor": "daughter_e3",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.749
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "basket_e3",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "miriam_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "daughter_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jochebed_e3",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "basket_e3",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then a baby boy was born to an Israelite mother.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s10.mp3"
+     },
+     {
+      "text": "She loved him so much.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s11.mp3"
+     },
+     {
+      "text": "To keep him safe, she put him in a basket and laid the basket in the river among the tall reeds.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s12.mp3"
+     },
+     {
+      "text": "His big sister Miriam watched from nearby.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s13.mp3"
+     },
+     {
+      "text": "Soon Pharaoh's daughter came down to the river and found the baby.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s14.mp3"
+     },
+     {
+      "text": "She said, \"I will take care of him.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s15.mp3"
+     },
+     {
+      "text": "She called him Moses, and he grew up in the king's palace.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "One day Moses saw an Egyptian hurting an Israelite.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_e4",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.802
+     ]
+    },
+    {
+     "actor": "sheep_e4",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.885
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "moses_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "moses_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "moses_e4",
+     "to": [
+      0.44,
+      0.802
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "sheep_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "moses_e4",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day Moses saw an Egyptian hurting an Israelite.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s17.mp3"
+     },
+     {
+      "text": "Moses was angry, and the Egyptian died.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s18.mp3"
+     },
+     {
+      "text": "When Pharaoh heard about it, Moses had to run away.",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s19.mp3"
+     },
+     {
+      "text": "He went to a far land called Midian, where he took care of sheep for many years.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s20.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "One day, when Moses was grown, he saw a bush on fire.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_e5",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.858
+     ]
+    },
+    {
+     "actor": "bush_e5",
+     "pose": "idle",
+     "at": [
+      0.8,
+      0.812
+     ]
+    },
+    {
+     "actor": "sheep_e5",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.358
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "bush_e5",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "emphasise",
+     "actor": "bush_e5",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "moses_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "move",
+     "actor": "moses_e5",
+     "to": [
+      0.31,
+      0.858
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c6": {
+     "do": "emphasise",
+     "actor": "bush_e5",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "moses_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "moses_e5",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day, when Moses was grown, he saw a bush on fire.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s21.mp3"
+     },
+     {
+      "text": "The bush was burning, but it did not burn up!",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s22.mp3"
+     },
+     {
+      "text": "Moses went closer to see.",
+      "cues": [
+       "c4",
+       "c5"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s23.mp3"
+     },
+     {
+      "text": "Then God spoke to him from the bush.",
+      "cues": [
+       "c6",
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s24.mp3"
+     },
+     {
+      "text": "\"Moses, take off your shoes,\" God said.",
+      "cues": [
+       "c7"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s25.mp3"
+     },
+     {
+      "text": "\"This is holy ground. I have seen my people's suffering, and I will send you to Pharaoh. Tell him, 'Let my people go!'\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Moses was afraid.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_e6",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.819
+     ]
+    },
+    {
+     "actor": "pharaoh_e6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.695
+     ]
+    },
+    {
+     "actor": "sheep1_e6",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.97
+     ]
+    },
+    {
+     "actor": "sheep2_e6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.932
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "moses_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "moses_e6",
+     "to": [
+      0.46,
+      0.819
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "pharaoh_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "moses_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "pharaoh_e6",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Moses was afraid.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s27.mp3"
+     },
+     {
+      "text": "\"I cannot speak well,\" he said.",
+      "cues": [],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s28.mp3"
+     },
+     {
+      "text": "But God said, \"Do not be afraid. I will help you, and I will be with you.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s29.mp3"
+     },
+     {
+      "text": "So Moses went back to Egypt, to speak to Pharaoh.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s30.mp3"
+     },
+     {
+      "text": "And God was with Moses.",
+      "cues": [
+       "c5",
+       "k3"
+      ],
+      "audio": "f08-moses-and-the-burning-bush_middle1_s31.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What was special about the bush?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "It was very big",
+    "It was on fire but did not burn up",
+    "It had fruit",
+    "It glowed"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "What did God tell Moses to do?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Build a boat",
+    "Save His people from Egypt",
+    "Climb a mountain",
+    "Write a book"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What name did God give for Himself?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Lord",
+    "I AM",
+    "King",
+    "Father"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What was special about the bush?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "It was very big",
+    "It was on fire but did not burn up",
+    "It had fruit",
+    "It glowed"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "What did God tell Moses to do?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Build a boat",
+    "Save His people from Egypt",
+    "Climb a mountain",
+    "Write a book"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What name did God give for Himself?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Lord",
+    "I AM",
+    "King",
+    "Father"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Exodus 1:6–22; Exodus 2:1–15; Exodus 3:1–15; Exodus 4:1–17",
+ "testament": "old"
+}

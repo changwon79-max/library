@@ -1,0 +1,1404 @@
+{
+ "id": "f39-the-new-heaven-and-the-new-earth",
+ "title": "The New Heaven and the New Earth",
+ "moral": "You can read this story in the Bible: Revelation 21:1–27; Revelation 22:1–5.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "john_k1": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.892,
+   "poses": {
+    "idle": "cut-1-john.webp"
+   }
+  },
+  "lamp_k1": {
+   "name": "Lamp",
+   "kind": "prop",
+   "size": 0.242,
+   "poses": {
+    "idle": "cut-1-lamp.webp"
+   }
+  },
+  "oldman_child_k4": {
+   "name": "Oldman child",
+   "kind": "character",
+   "size": 0.608,
+   "poses": {
+    "idle": "cut-4-oldman-child.webp"
+   }
+  },
+  "boys_k4": {
+   "name": "Boys",
+   "kind": "character",
+   "size": 0.473,
+   "poses": {
+    "idle": "cut-4-boys.webp"
+   }
+  },
+  "woman_girl_k4": {
+   "name": "Woman girl",
+   "kind": "character",
+   "size": 0.566,
+   "poses": {
+    "idle": "cut-4-woman-girl.webp"
+   }
+  },
+  "tree_k6": {
+   "name": "Tree",
+   "kind": "prop",
+   "size": 0.784,
+   "poses": {
+    "idle": "cut-6-tree.webp"
+   }
+  },
+  "group_farleft_k7": {
+   "name": "Group farleft",
+   "kind": "character",
+   "size": 0.143,
+   "poses": {
+    "idle": "cut-7-group-farleft.webp"
+   }
+  },
+  "group_left_k7": {
+   "name": "Group left",
+   "kind": "character",
+   "size": 0.275,
+   "poses": {
+    "idle": "cut-7-group-left.webp"
+   }
+  },
+  "group_centre_k7": {
+   "name": "Group centre",
+   "kind": "character",
+   "size": 0.143,
+   "poses": {
+    "idle": "cut-7-group-centre.webp"
+   }
+  },
+  "group_right_k7": {
+   "name": "Group right",
+   "kind": "character",
+   "size": 0.38,
+   "poses": {
+    "idle": "cut-7-group-right.webp"
+   }
+  },
+  "john_k8": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.95,
+   "poses": {
+    "idle": "cut-8-john.webp"
+   }
+  },
+  "john_e1": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.892,
+   "poses": {
+    "idle": "cut-1-john.webp"
+   }
+  },
+  "lamp_e1": {
+   "name": "Lamp",
+   "kind": "prop",
+   "size": 0.242,
+   "poses": {
+    "idle": "cut-1-lamp.webp"
+   }
+  },
+  "oldman_child_e4": {
+   "name": "Oldman child",
+   "kind": "character",
+   "size": 0.608,
+   "poses": {
+    "idle": "cut-4-oldman-child.webp"
+   }
+  },
+  "boys_e4": {
+   "name": "Boys",
+   "kind": "character",
+   "size": 0.473,
+   "poses": {
+    "idle": "cut-4-boys.webp"
+   }
+  },
+  "woman_girl_e4": {
+   "name": "Woman girl",
+   "kind": "character",
+   "size": 0.566,
+   "poses": {
+    "idle": "cut-4-woman-girl.webp"
+   }
+  },
+  "group_farleft_e6": {
+   "name": "Group farleft",
+   "kind": "character",
+   "size": 0.143,
+   "poses": {
+    "idle": "cut-7-group-farleft.webp"
+   }
+  },
+  "group_left_e6": {
+   "name": "Group left",
+   "kind": "character",
+   "size": 0.275,
+   "poses": {
+    "idle": "cut-7-group-left.webp"
+   }
+  },
+  "group_centre_e6": {
+   "name": "Group centre",
+   "kind": "character",
+   "size": 0.143,
+   "poses": {
+    "idle": "cut-7-group-centre.webp"
+   }
+  },
+  "group_right_e6": {
+   "name": "Group right",
+   "kind": "character",
+   "size": 0.38,
+   "poses": {
+    "idle": "cut-7-group-right.webp"
+   }
+  },
+  "john_e7": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.95,
+   "poses": {
+    "idle": "cut-8-john.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "John was an old man.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_k1",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.97
+     ]
+    },
+    {
+     "actor": "lamp_k1",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.721
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "john_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "john_k1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "John was an old man.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s01.mp3"
+     },
+     {
+      "text": "He loved Jesus very much.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s02.mp3"
+     },
+     {
+      "text": "One day, God showed John a wonderful vision.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s03.mp3"
+     },
+     {
+      "text": "It was a picture of the future!",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "John saw a new heaven and a new earth.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "John saw a new heaven and a new earth.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s05.mp3"
+     },
+     {
+      "text": "The old world was gone.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s06.mp3"
+     },
+     {
+      "text": "Everything was made new!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then John saw a beautiful city.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then John saw a beautiful city.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s08.mp3"
+     },
+     {
+      "text": "It came down from heaven.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s09.mp3"
+     },
+     {
+      "text": "It was called the New Jerusalem.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s10.mp3"
+     },
+     {
+      "text": "It shone like gold and jewels.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s11.mp3"
+     },
+     {
+      "text": "It was beautiful, like a bride on her wedding day.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "A loud voice said, \"Look! God will live with His people now. He will wipe away every tear from their eyes. There will be no more sadness. No",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "oldman_child_k4",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.97
+     ]
+    },
+    {
+     "actor": "boys_k4",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.97
+     ]
+    },
+    {
+     "actor": "woman_girl_k4",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "boys_k4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "oldman_child_k4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A loud voice said, \"Look! God will live with His people now. He will wipe away every tear from their eyes. There will be no more sadness. No more pain. No more death.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s13.mp3"
+     },
+     {
+      "text": "All the old bad things are gone!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s14.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "In the city, there is a river.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "In the city, there is a river.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s15.mp3"
+     },
+     {
+      "text": "It is the river of life.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s16.mp3"
+     },
+     {
+      "text": "The water is clear and bright.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s17.mp3"
+     },
+     {
+      "text": "It flows from God's throne.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s18.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "There is a tree by the river.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "tree_k6",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.792
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "tree_k6",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "tree_k6",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "tree_k6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "There is a tree by the river.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s19.mp3"
+     },
+     {
+      "text": "It is the tree of life.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s20.mp3"
+     },
+     {
+      "text": "It gives fruit all year round.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s21.mp3"
+     },
+     {
+      "text": "Its leaves make people well.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "There is no night in the city.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "group_farleft_k7",
+     "pose": "idle",
+     "at": [
+      0.16,
+      0.782
+     ]
+    },
+    {
+     "actor": "group_left_k7",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.938
+     ]
+    },
+    {
+     "actor": "group_centre_k7",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.781
+     ]
+    },
+    {
+     "actor": "group_right_k7",
+     "pose": "idle",
+     "at": [
+      0.74,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "group_left_k7",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "There is no night in the city.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s23.mp3"
+     },
+     {
+      "text": "The sun is not needed.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s24.mp3"
+     },
+     {
+      "text": "God Himself is the light!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s25.mp3"
+     },
+     {
+      "text": "His light shines always.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k8",
+   "title": "Page 8",
+   "background": "bg-8.webp",
+   "alt": "Jesus said, \"I am coming soon!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_k8",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_k8",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "john_k8",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "john_k8",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus said, \"I am coming soon!\"",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s27.mp3"
+     },
+     {
+      "text": "John said, \"Yes, Lord Jesus, come!\"",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_starter_s28.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "John was now an old man, but he still loved Jesus very much.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_e1",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.97
+     ]
+    },
+    {
+     "actor": "lamp_e1",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.721
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "john_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "john_e1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "John was now an old man, but he still loved Jesus very much.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s01.mp3"
+     },
+     {
+      "text": "One day, while John was praying, God showed him a wonderful vision.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s02.mp3"
+     },
+     {
+      "text": "It was a picture of the future — of what God will do one day!",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "John saw a new heaven and a new earth.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "John saw a new heaven and a new earth.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s04.mp3"
+     },
+     {
+      "text": "The first heaven and the first earth had passed away.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s05.mp3"
+     },
+     {
+      "text": "Everything was made new!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then John saw a holy city coming down from heaven.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then John saw a holy city coming down from heaven.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s07.mp3"
+     },
+     {
+      "text": "It was the New Jerusalem.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s08.mp3"
+     },
+     {
+      "text": "It shone with the glory of God, bright like gold and jewels.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s09.mp3"
+     },
+     {
+      "text": "The walls were made of jasper, and the gates were made of pearl.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s10.mp3"
+     },
+     {
+      "text": "The streets were made of pure gold, clear like glass.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s11.mp3"
+     },
+     {
+      "text": "The city was beautiful, like a bride dressed for her wedding day.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then John heard a loud voice from the throne.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "oldman_child_e4",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.97
+     ]
+    },
+    {
+     "actor": "boys_e4",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.97
+     ]
+    },
+    {
+     "actor": "woman_girl_e4",
+     "pose": "idle",
+     "at": [
+      0.86,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "boys_e4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "oldman_child_e4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then John heard a loud voice from the throne.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s13.mp3"
+     },
+     {
+      "text": "\"Look!\" the voice said.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s14.mp3"
+     },
+     {
+      "text": "\"God will live with His people now. He will wipe away every tear from their eyes. There will be no more death. No more sadness. No more crying. No more pain. All the old things are gone!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s15.mp3"
+     },
+     {
+      "text": "I am making everything new!\"",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "In the middle of the city, there is a river.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.2,
+     "ms": 3800,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "from": 1.0,
+     "to": 1.22,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "In the middle of the city, there is a river.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s17.mp3"
+     },
+     {
+      "text": "It is the river of life.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s18.mp3"
+     },
+     {
+      "text": "The water is clear as crystal, and it flows from the throne of God.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s19.mp3"
+     },
+     {
+      "text": "On both sides of the river stands the tree of life.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s20.mp3"
+     },
+     {
+      "text": "It bears twelve kinds of fruit, one for each month.",
+      "cues": [],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s21.mp3"
+     },
+     {
+      "text": "Its leaves are for the healing of the nations.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-7.webp",
+   "alt": "There is no night in the city.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "group_farleft_e6",
+     "pose": "idle",
+     "at": [
+      0.16,
+      0.782
+     ]
+    },
+    {
+     "actor": "group_left_e6",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.938
+     ]
+    },
+    {
+     "actor": "group_centre_e6",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.781
+     ]
+    },
+    {
+     "actor": "group_right_e6",
+     "pose": "idle",
+     "at": [
+      0.74,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "group_farleft_e6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "There is no night in the city.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s23.mp3"
+     },
+     {
+      "text": "The people do not need the light of a lamp or the sun, for the Lord God gives them light.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s24.mp3"
+     },
+     {
+      "text": "And they will live with Him for ever and ever.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s25.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Page 7",
+   "background": "bg-8.webp",
+   "alt": "Jesus said, \"Behold, I am coming soon!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_e7",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_e7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "john_e7",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Jesus said, \"Behold, I am coming soon!\"",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s26.mp3"
+     },
+     {
+      "text": "And John said, \"Amen. Come, Lord Jesus!\"",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "f39-the-new-heaven-and-the-new-earth_middle1_s27.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What did John see?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A new heaven and a new earth",
+    "A big storm",
+    "A dark cave",
+    "A tall mountain"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What will God wipe away?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Every tear",
+    "Every star",
+    "Every tree",
+    "Every river"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k6",
+   "prompt": "What flows in the city?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "The river of life",
+    "A river of fire",
+    "A river of sand",
+    "A river of ice"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What did John see?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A new heaven and a new earth",
+    "A big storm",
+    "A dark cave",
+    "A tall mountain"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What will God wipe away?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Every tear",
+    "Every star",
+    "Every tree",
+    "Every river"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e5",
+   "prompt": "What flows in the city?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "The river of life",
+    "A river of fire",
+    "A river of sand",
+    "A river of ice"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Revelation 21:1–27; Revelation 22:1–5",
+ "testament": "new"
+}

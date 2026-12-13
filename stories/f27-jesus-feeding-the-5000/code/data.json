@@ -1,0 +1,1912 @@
+{
+ "id": "f27-jesus-feeding-the-5000",
+ "title": "Jesus Feeding the 5000",
+ "moral": "You can read this story in the Bible: Mark 6:30–44; John 6:8–9.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "jesus_k1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.596,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "disciple1_k1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.313,
+   "poses": {
+    "idle": "cut-1-disciple1.webp"
+   }
+  },
+  "disciple2_k1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.322,
+   "poses": {
+    "idle": "cut-1-disciple2.webp"
+   }
+  },
+  "disciple3_k1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.305,
+   "poses": {
+    "idle": "cut-1-disciple3.webp"
+   }
+  },
+  "disciple4_k1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.258,
+   "poses": {
+    "idle": "cut-1-disciple4.webp"
+   }
+  },
+  "jesus_k2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.449,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "philip_k2": {
+   "name": "Philip",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-2-philip.webp"
+   }
+  },
+  "boy_k3": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-3-boy.webp"
+   }
+  },
+  "andrew_k3": {
+   "name": "Andrew",
+   "kind": "character",
+   "size": 0.797,
+   "poses": {
+    "idle": "cut-3-andrew.webp"
+   }
+  },
+  "jesus_k3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.628,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "jesus_k4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.792,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "disciple1_k4": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.424,
+   "poses": {
+    "idle": "cut-4-disciple1.webp"
+   }
+  },
+  "disciple2_k4": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.48,
+   "poses": {
+    "idle": "cut-4-disciple2.webp"
+   }
+  },
+  "disciple3_k4": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.404,
+   "poses": {
+    "idle": "cut-4-disciple3.webp"
+   }
+  },
+  "andrew_k5": {
+   "name": "Andrew",
+   "kind": "character",
+   "size": 0.509,
+   "poses": {
+    "idle": "cut-5-andrew.webp"
+   }
+  },
+  "philip_k5": {
+   "name": "Philip",
+   "kind": "character",
+   "size": 0.516,
+   "poses": {
+    "idle": "cut-5-philip.webp"
+   }
+  },
+  "family_k5": {
+   "name": "Family",
+   "kind": "character",
+   "size": 0.306,
+   "poses": {
+    "idle": "cut-5-family.webp"
+   }
+  },
+  "children_k5": {
+   "name": "Children",
+   "kind": "character",
+   "size": 0.152,
+   "poses": {
+    "idle": "cut-5-children.webp"
+   }
+  },
+  "andrew_k6": {
+   "name": "Andrew",
+   "kind": "character",
+   "size": 0.456,
+   "poses": {
+    "idle": "cut-6-andrew.webp"
+   }
+  },
+  "disciple_grey_k6": {
+   "name": "Disciple grey",
+   "kind": "character",
+   "size": 0.292,
+   "poses": {
+    "idle": "cut-6-disciple-grey.webp"
+   }
+  },
+  "disciple_blue_k6": {
+   "name": "Disciple blue",
+   "kind": "character",
+   "size": 0.335,
+   "poses": {
+    "idle": "cut-6-disciple-blue.webp"
+   }
+  },
+  "disciple_green_k6": {
+   "name": "Disciple green",
+   "kind": "character",
+   "size": 0.298,
+   "poses": {
+    "idle": "cut-6-disciple-green.webp"
+   }
+  },
+  "baskets_k6": {
+   "name": "Baskets",
+   "kind": "character",
+   "size": 0.089,
+   "poses": {
+    "idle": "cut-6-baskets.webp"
+   }
+  },
+  "jesus_e1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.596,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "disciple1_e1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.313,
+   "poses": {
+    "idle": "cut-1-disciple1.webp"
+   }
+  },
+  "disciple2_e1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.322,
+   "poses": {
+    "idle": "cut-1-disciple2.webp"
+   }
+  },
+  "disciple3_e1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.305,
+   "poses": {
+    "idle": "cut-1-disciple3.webp"
+   }
+  },
+  "disciple4_e1": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.258,
+   "poses": {
+    "idle": "cut-1-disciple4.webp"
+   }
+  },
+  "jesus_e2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.449,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "philip_e2": {
+   "name": "Philip",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-2-philip.webp"
+   }
+  },
+  "boy_e3": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-3-boy.webp"
+   }
+  },
+  "andrew_e3": {
+   "name": "Andrew",
+   "kind": "character",
+   "size": 0.797,
+   "poses": {
+    "idle": "cut-3-andrew.webp"
+   }
+  },
+  "jesus_e3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.628,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "jesus_e4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.792,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "disciple1_e4": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.424,
+   "poses": {
+    "idle": "cut-4-disciple1.webp"
+   }
+  },
+  "disciple2_e4": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.48,
+   "poses": {
+    "idle": "cut-4-disciple2.webp"
+   }
+  },
+  "disciple3_e4": {
+   "name": "Disciple",
+   "kind": "character",
+   "size": 0.404,
+   "poses": {
+    "idle": "cut-4-disciple3.webp"
+   }
+  },
+  "andrew_e5": {
+   "name": "Andrew",
+   "kind": "character",
+   "size": 0.509,
+   "poses": {
+    "idle": "cut-5-andrew.webp"
+   }
+  },
+  "philip_e5": {
+   "name": "Philip",
+   "kind": "character",
+   "size": 0.516,
+   "poses": {
+    "idle": "cut-5-philip.webp"
+   }
+  },
+  "family_e5": {
+   "name": "Family",
+   "kind": "character",
+   "size": 0.306,
+   "poses": {
+    "idle": "cut-5-family.webp"
+   }
+  },
+  "children_e5": {
+   "name": "Children",
+   "kind": "character",
+   "size": 0.152,
+   "poses": {
+    "idle": "cut-5-children.webp"
+   }
+  },
+  "jesus_e6": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.821,
+   "poses": {
+    "idle": "cut-7-jesus.webp"
+   }
+  },
+  "andrew_e7": {
+   "name": "Andrew",
+   "kind": "character",
+   "size": 0.456,
+   "poses": {
+    "idle": "cut-6-andrew.webp"
+   }
+  },
+  "disciple_grey_e7": {
+   "name": "Disciple grey",
+   "kind": "character",
+   "size": 0.292,
+   "poses": {
+    "idle": "cut-6-disciple-grey.webp"
+   }
+  },
+  "disciple_blue_e7": {
+   "name": "Disciple blue",
+   "kind": "character",
+   "size": 0.335,
+   "poses": {
+    "idle": "cut-6-disciple-blue.webp"
+   }
+  },
+  "disciple_green_e7": {
+   "name": "Disciple green",
+   "kind": "character",
+   "size": 0.298,
+   "poses": {
+    "idle": "cut-6-disciple-green.webp"
+   }
+  },
+  "baskets_e7": {
+   "name": "Baskets",
+   "kind": "character",
+   "size": 0.089,
+   "poses": {
+    "idle": "cut-6-baskets.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "One day Jesus went up a hill with His friends.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k1",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.878
+     ]
+    },
+    {
+     "actor": "disciple1_k1",
+     "pose": "idle",
+     "at": [
+      0.045,
+      0.696
+     ]
+    },
+    {
+     "actor": "disciple2_k1",
+     "pose": "idle",
+     "at": [
+      0.105,
+      0.691
+     ]
+    },
+    {
+     "actor": "disciple3_k1",
+     "pose": "idle",
+     "at": [
+      0.155,
+      0.693
+     ]
+    },
+    {
+     "actor": "disciple4_k1",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.659
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_k1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One day Jesus went up a hill with His friends.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s01.mp3"
+     },
+     {
+      "text": "A big crowd came to hear Him.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s02.mp3"
+     },
+     {
+      "text": "There were five thousand men, and women and children too.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "It was late in the day.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "at": [
+      0.39,
+      0.775
+     ]
+    },
+    {
+     "actor": "philip_k2",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.792
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "It was late in the day.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s04.mp3"
+     },
+     {
+      "text": "The people were hungry.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s05.mp3"
+     },
+     {
+      "text": "Jesus told them to sit down on the soft green grass.",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s06.mp3"
+     },
+     {
+      "text": "The friends said, \"Send them away to buy food.\"",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s07.mp3"
+     },
+     {
+      "text": "But Jesus said, \"You give them something to eat.\"",
+      "cues": [
+       "c2",
+       "k3"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Philip said, \"We have no food here.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "boy_k3",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.922
+     ]
+    },
+    {
+     "actor": "andrew_k3",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.899
+     ]
+    },
+    {
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "at": [
+      0.73,
+      0.794
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "boy_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "andrew_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "andrew_k3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Philip said, \"We have no food here.\"",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s09.mp3"
+     },
+     {
+      "text": "Then Andrew said, \"Here is a boy. He has five small loaves of bread and two little fish. But what is that for so many people?\"",
+      "cues": [
+       "c1",
+       "c2",
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Jesus said, \"Bring the food to Me.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k4",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.97
+     ]
+    },
+    {
+     "actor": "disciple1_k4",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.852
+     ]
+    },
+    {
+     "actor": "disciple2_k4",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.88
+     ]
+    },
+    {
+     "actor": "disciple3_k4",
+     "pose": "idle",
+     "at": [
+      0.9,
+      0.862
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "disciple1_k4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus said, \"Bring the food to Me.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s11.mp3"
+     },
+     {
+      "text": "He took the bread and the fish.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s12.mp3"
+     },
+     {
+      "text": "He looked up to heaven and thanked God.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s13.mp3"
+     },
+     {
+      "text": "Then He broke the bread and gave it to His friends.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s14.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "The friends gave the food to the people.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "andrew_k5",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.834
+     ]
+    },
+    {
+     "actor": "philip_k5",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.848
+     ]
+    },
+    {
+     "actor": "family_k5",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.833
+     ]
+    },
+    {
+     "actor": "children_k5",
+     "pose": "idle",
+     "at": [
+      0.07,
+      0.756
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "andrew_k5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The friends gave the food to the people.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s15.mp3"
+     },
+     {
+      "text": "All the people ate, and they ate all they wanted!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s16.mp3"
+     },
+     {
+      "text": "They were full.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Then the friends picked up what was left.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "andrew_k6",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.828
+     ]
+    },
+    {
+     "actor": "disciple_grey_k6",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.656
+     ]
+    },
+    {
+     "actor": "disciple_blue_k6",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.627
+     ]
+    },
+    {
+     "actor": "disciple_green_k6",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.579
+     ]
+    },
+    {
+     "actor": "baskets_k6",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.765
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "baskets_k6",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "baskets_k6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then the friends picked up what was left.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s18.mp3"
+     },
+     {
+      "text": "They filled twelve baskets with food!",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s19.mp3"
+     },
+     {
+      "text": "The people were so glad.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s20.mp3"
+     },
+     {
+      "text": "They thanked God for the food.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s21.mp3"
+     },
+     {
+      "text": "Jesus showed the people that God cares for them.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_starter_s22.mp3"
+     },
+     {
+      "text": "He can be trusted to give us what we need.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_starter_s23.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "One day Jesus and His disciples went up a hillside to rest, but a great crowd followed them.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.878
+     ]
+    },
+    {
+     "actor": "disciple1_e1",
+     "pose": "idle",
+     "at": [
+      0.045,
+      0.696
+     ]
+    },
+    {
+     "actor": "disciple2_e1",
+     "pose": "idle",
+     "at": [
+      0.105,
+      0.691
+     ]
+    },
+    {
+     "actor": "disciple3_e1",
+     "pose": "idle",
+     "at": [
+      0.155,
+      0.693
+     ]
+    },
+    {
+     "actor": "disciple4_e1",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.659
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "disciple1_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "disciple2_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "disciple3_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "disciple4_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_e1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day Jesus and His disciples went up a hillside to rest, but a great crowd followed them.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "c5",
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s01.mp3"
+     },
+     {
+      "text": "There were five thousand men, and women and children too.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s02.mp3"
+     },
+     {
+      "text": "Jesus welcomed them and taught them about God all day long.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "By evening the people were hungry.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "at": [
+      0.39,
+      0.775
+     ]
+    },
+    {
+     "actor": "philip_e2",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.792
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "philip_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "By evening the people were hungry.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s04.mp3"
+     },
+     {
+      "text": "The disciples came to Jesus and said, \"It is late. Send the people away so they can go and buy food.\"",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s05.mp3"
+     },
+     {
+      "text": "But Jesus said, \"You give them something to eat.\"",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s06.mp3"
+     },
+     {
+      "text": "Philip answered, \"Even if we had lots of money, we could not buy food for so many people!\"",
+      "cues": [
+       "c3",
+       "k3"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then Andrew came to Jesus with a boy.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "boy_e3",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.922
+     ]
+    },
+    {
+     "actor": "andrew_e3",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.899
+     ]
+    },
+    {
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "at": [
+      0.73,
+      0.794
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "boy_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "andrew_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "jesus_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "boy_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "andrew_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "andrew_e3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Andrew came to Jesus with a boy.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s08.mp3"
+     },
+     {
+      "text": "The boy had a small lunch in a basket: five little loaves of bread and two small fish.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s09.mp3"
+     },
+     {
+      "text": "\"But what is that for so many people?\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s10.mp3"
+     },
+     {
+      "text": "Andrew asked.",
+      "cues": [
+       "c5",
+       "k3"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s11.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Jesus said, \"Bring the boy's lunch to Me.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.97
+     ]
+    },
+    {
+     "actor": "disciple1_e4",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.852
+     ]
+    },
+    {
+     "actor": "disciple2_e4",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.88
+     ]
+    },
+    {
+     "actor": "disciple3_e4",
+     "pose": "idle",
+     "at": [
+      0.9,
+      0.862
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "disciple1_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "disciple2_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "disciple3_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "disciple1_e4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Jesus said, \"Bring the boy's lunch to Me.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s12.mp3"
+     },
+     {
+      "text": "He took the bread and the fish, looked up to heaven, and thanked God.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s13.mp3"
+     },
+     {
+      "text": "Then He broke the bread and gave it to His disciples, and they gave it to the people.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s14.mp3"
+     },
+     {
+      "text": "Jesus did the same with the fish.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Everyone ate as much as they wanted, and all of them were full!",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "andrew_e5",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.834
+     ]
+    },
+    {
+     "actor": "philip_e5",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.848
+     ]
+    },
+    {
+     "actor": "family_e5",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.833
+     ]
+    },
+    {
+     "actor": "children_e5",
+     "pose": "idle",
+     "at": [
+      0.07,
+      0.756
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "andrew_e5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Everyone ate as much as they wanted, and all of them were full!",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s16.mp3"
+     },
+     {
+      "text": "Then the disciples picked up what was left over, just as Jesus told them, so that nothing would be wasted.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s17.mp3"
+     },
+     {
+      "text": "They filled twelve baskets with pieces of bread and fish.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s18.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-7.webp",
+   "alt": "The disciples were amazed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e6",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.96
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "jesus_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "jesus_e6",
+     "to": [
+      0.62,
+      0.96
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The disciples were amazed.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s19.mp3"
+     },
+     {
+      "text": "They had seen a great miracle.",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s20.mp3"
+     },
+     {
+      "text": "A little boy's lunch had fed thousands of people!",
+      "cues": [],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s21.mp3"
+     },
+     {
+      "text": "Nothing is too small for God to use.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s22.mp3"
+     },
+     {
+      "text": "The people were so amazed that they wanted to make Jesus their king.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s23.mp3"
+     },
+     {
+      "text": "But Jesus went up the hill alone to pray.",
+      "cues": [
+       "c2",
+       "c3",
+       "k3"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s24.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Page 7",
+   "background": "bg-6.webp",
+   "alt": "That day Jesus showed the people that they could trust God to care for them.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "andrew_e7",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.828
+     ]
+    },
+    {
+     "actor": "disciple_grey_e7",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.656
+     ]
+    },
+    {
+     "actor": "disciple_blue_e7",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.627
+     ]
+    },
+    {
+     "actor": "disciple_green_e7",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.579
+     ]
+    },
+    {
+     "actor": "baskets_e7",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.765
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "disciple_grey_e7",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "That day Jesus showed the people that they could trust God to care for them.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s25.mp3"
+     },
+     {
+      "text": "God gives us what we need, and He gives more than enough.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f27-jesus-feeding-the-5000_middle1_s26.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "How many loaves and fish did they have?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "2 loaves, 5 fish",
+    "5 loaves, 2 fish",
+    "7 loaves, 3 fish",
+    "3 loaves, 7 fish"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "How many people ate?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "500",
+    "5000 men plus women and children",
+    "1000",
+    "2000"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "How many baskets of leftovers?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "5",
+    "7",
+    "12",
+    "10"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "How many loaves and fish did they have?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "2 loaves, 5 fish",
+    "5 loaves, 2 fish",
+    "7 loaves, 3 fish",
+    "3 loaves, 7 fish"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "How many people ate?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "500",
+    "5000 men plus women and children",
+    "1000",
+    "2000"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e5",
+   "prompt": "How many baskets of leftovers?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "5",
+    "7",
+    "12",
+    "10"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Mark 6:30–44; John 6:8–9",
+ "testament": "new"
+}

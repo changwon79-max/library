@@ -1,0 +1,1796 @@
+{
+ "id": "f11-the-walls-of-jericho",
+ "title": "The Walls of Jericho",
+ "moral": "You can read this story in the Bible: Numbers 13–14; Joshua 2–3, 5–6.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "moses_k1": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.488,
+   "poses": {
+    "idle": "cut-1-moses.webp"
+   }
+  },
+  "joshua_k1": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.428,
+   "poses": {
+    "idle": "cut-1-joshua.webp"
+   }
+  },
+  "caleb_k1": {
+   "name": "Caleb",
+   "kind": "character",
+   "size": 0.408,
+   "poses": {
+    "idle": "cut-1-caleb.webp"
+   }
+  },
+  "spy_k1": {
+   "name": "Spy",
+   "kind": "character",
+   "size": 0.342,
+   "poses": {
+    "idle": "cut-1-spy.webp"
+   }
+  },
+  "joshua_k2": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.453,
+   "poses": {
+    "idle": "cut-2-joshua.webp"
+   }
+  },
+  "donkey_k2": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.142,
+   "poses": {
+    "idle": "cut-2-donkey.webp"
+   }
+  },
+  "family_k2": {
+   "name": "Family",
+   "kind": "character",
+   "size": 0.186,
+   "poses": {
+    "idle": "cut-2-family.webp"
+   }
+  },
+  "spy1_k3": {
+   "name": "Spy",
+   "kind": "character",
+   "size": 0.216,
+   "poses": {
+    "idle": "cut-3-spy1.webp"
+   }
+  },
+  "spy2_k3": {
+   "name": "Spy",
+   "kind": "character",
+   "size": 0.225,
+   "poses": {
+    "idle": "cut-3-spy2.webp"
+   }
+  },
+  "rahab_k3": {
+   "name": "Rahab",
+   "kind": "character",
+   "size": 0.346,
+   "poses": {
+    "idle": "cut-3-rahab.webp"
+   }
+  },
+  "priest_k4": {
+   "name": "Priest",
+   "kind": "character",
+   "size": 0.209,
+   "poses": {
+    "idle": "cut-4-priest.webp"
+   }
+  },
+  "ark_k4": {
+   "name": "Ark",
+   "kind": "prop",
+   "size": 0.235,
+   "poses": {
+    "idle": "cut-4-ark.webp"
+   }
+  },
+  "joshua_k5": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.393,
+   "poses": {
+    "idle": "cut-5-joshua.webp"
+   }
+  },
+  "trumpeter_k5": {
+   "name": "Trumpeter",
+   "kind": "character",
+   "size": 0.307,
+   "poses": {
+    "idle": "cut-5-trumpeter.webp"
+   }
+  },
+  "ark_k5": {
+   "name": "Ark",
+   "kind": "prop",
+   "size": 0.18,
+   "poses": {
+    "idle": "cut-5-ark.webp"
+   }
+  },
+  "joshua_k6": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.395,
+   "poses": {
+    "idle": "cut-6-joshua.webp"
+   }
+  },
+  "trumpeter_k6": {
+   "name": "Trumpeter",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-6-trumpeter.webp"
+   }
+  },
+  "crowd_k6": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.201,
+   "poses": {
+    "idle": "cut-6-crowd.webp"
+   }
+  },
+  "moses_e1": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.488,
+   "poses": {
+    "idle": "cut-1-moses.webp"
+   }
+  },
+  "joshua_e1": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.428,
+   "poses": {
+    "idle": "cut-1-joshua.webp"
+   }
+  },
+  "caleb_e1": {
+   "name": "Caleb",
+   "kind": "character",
+   "size": 0.408,
+   "poses": {
+    "idle": "cut-1-caleb.webp"
+   }
+  },
+  "spy_e1": {
+   "name": "Spy",
+   "kind": "character",
+   "size": 0.342,
+   "poses": {
+    "idle": "cut-1-spy.webp"
+   }
+  },
+  "joshua_e2": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.453,
+   "poses": {
+    "idle": "cut-2-joshua.webp"
+   }
+  },
+  "donkey_e2": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.142,
+   "poses": {
+    "idle": "cut-2-donkey.webp"
+   }
+  },
+  "family_e2": {
+   "name": "Family",
+   "kind": "character",
+   "size": 0.186,
+   "poses": {
+    "idle": "cut-2-family.webp"
+   }
+  },
+  "spy1_e3": {
+   "name": "Spy",
+   "kind": "character",
+   "size": 0.216,
+   "poses": {
+    "idle": "cut-3-spy1.webp"
+   }
+  },
+  "spy2_e3": {
+   "name": "Spy",
+   "kind": "character",
+   "size": 0.225,
+   "poses": {
+    "idle": "cut-3-spy2.webp"
+   }
+  },
+  "rahab_e3": {
+   "name": "Rahab",
+   "kind": "character",
+   "size": 0.346,
+   "poses": {
+    "idle": "cut-3-rahab.webp"
+   }
+  },
+  "priest_e4": {
+   "name": "Priest",
+   "kind": "character",
+   "size": 0.209,
+   "poses": {
+    "idle": "cut-4-priest.webp"
+   }
+  },
+  "ark_e4": {
+   "name": "Ark",
+   "kind": "prop",
+   "size": 0.235,
+   "poses": {
+    "idle": "cut-4-ark.webp"
+   }
+  },
+  "joshua_e5": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.393,
+   "poses": {
+    "idle": "cut-5-joshua.webp"
+   }
+  },
+  "trumpeter_e5": {
+   "name": "Trumpeter",
+   "kind": "character",
+   "size": 0.307,
+   "poses": {
+    "idle": "cut-5-trumpeter.webp"
+   }
+  },
+  "ark_e5": {
+   "name": "Ark",
+   "kind": "prop",
+   "size": 0.18,
+   "poses": {
+    "idle": "cut-5-ark.webp"
+   }
+  },
+  "joshua_e6": {
+   "name": "Joshua",
+   "kind": "character",
+   "size": 0.395,
+   "poses": {
+    "idle": "cut-6-joshua.webp"
+   }
+  },
+  "trumpeter_e6": {
+   "name": "Trumpeter",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-6-trumpeter.webp"
+   }
+  },
+  "crowd_e6": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.201,
+   "poses": {
+    "idle": "cut-6-crowd.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Moses sent twelve men to see the new land.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_k1",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.744
+     ]
+    },
+    {
+     "actor": "joshua_k1",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.764
+     ]
+    },
+    {
+     "actor": "caleb_k1",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.754
+     ]
+    },
+    {
+     "actor": "spy_k1",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.721
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "spy_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "spy_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "spy_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "joshua_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "caleb_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "moses_k1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Moses sent twelve men to see the new land.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s01.mp3"
+     },
+     {
+      "text": "They were called spies.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s02.mp3"
+     },
+     {
+      "text": "Ten spies were afraid.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s03.mp3"
+     },
+     {
+      "text": "They said, \"The people there are big and strong!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s04.mp3"
+     },
+     {
+      "text": "But two spies were brave.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s05.mp3"
+     },
+     {
+      "text": "Joshua and Caleb said, \"God will help us. We can go in!\"",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "But the people were afraid.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joshua_k2",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.707
+     ]
+    },
+    {
+     "actor": "donkey_k2",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.651
+     ]
+    },
+    {
+     "actor": "family_k2",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.673
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joshua_k2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "But the people were afraid.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s07.mp3"
+     },
+     {
+      "text": "They did not trust God.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s08.mp3"
+     },
+     {
+      "text": "So God said they must wait.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s09.mp3"
+     },
+     {
+      "text": "They walked in the desert for forty years.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s10.mp3"
+     },
+     {
+      "text": "A long, long time.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s11.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "At last, a new day came.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "spy1_k3",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.808
+     ]
+    },
+    {
+     "actor": "spy2_k3",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.812
+     ]
+    },
+    {
+     "actor": "rahab_k3",
+     "pose": "idle",
+     "at": [
+      0.84,
+      0.893
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "spy1_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "spy2_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "rahab_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "spy1_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "spy2_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "spy2_k3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "At last, a new day came.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s12.mp3"
+     },
+     {
+      "text": "Joshua was the leader now.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s13.mp3"
+     },
+     {
+      "text": "He sent two spies to Jericho.",
+      "cues": [
+       "c1",
+       "c2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s14.mp3"
+     },
+     {
+      "text": "A kind woman named Rahab helped them.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s15.mp3"
+     },
+     {
+      "text": "She hid them in her house.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s16.mp3"
+     },
+     {
+      "text": "The spies said, \"Thank you. God will keep you safe.\"",
+      "cues": [
+       "c4",
+       "c5",
+       "k3"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then God's people came to the river Jordan.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "priest_k4",
+     "pose": "idle",
+     "at": [
+      0.1,
+      0.884
+     ]
+    },
+    {
+     "actor": "ark_k4",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.868
+     ]
+    },
+    {
+     "actor": "priest_k4",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.904
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "priest_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "ark_k4",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "priest_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "priest_k4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "priest_k4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then God's people came to the river Jordan.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s18.mp3"
+     },
+     {
+      "text": "The priests carried the Ark of God.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s19.mp3"
+     },
+     {
+      "text": "When their feet touched the water, the water stopped!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s20.mp3"
+     },
+     {
+      "text": "God's people walked across on dry land.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s21.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Now they stood by Jericho.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joshua_k5",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.917
+     ]
+    },
+    {
+     "actor": "trumpeter_k5",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.873
+     ]
+    },
+    {
+     "actor": "ark_k5",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.83
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "joshua_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "joshua_k5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Now they stood by Jericho.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s22.mp3"
+     },
+     {
+      "text": "Jericho had big, strong walls.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s23.mp3"
+     },
+     {
+      "text": "God said to Joshua, \"Walk around the city one time each day. Do it for six days. On the seventh day, walk around seven times. Then blow the trumpets and shout!\"",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s24.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Joshua did what God said.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joshua_k6",
+     "pose": "idle",
+     "at": [
+      0.18,
+      0.847
+     ]
+    },
+    {
+     "actor": "trumpeter_k6",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.9
+     ]
+    },
+    {
+     "actor": "crowd_k6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.881
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "joshua_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joshua_k6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Joshua did what God said.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s25.mp3"
+     },
+     {
+      "text": "On the seventh day, the trumpets blew.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s26.mp3"
+     },
+     {
+      "text": "The people shouted.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s27.mp3"
+     },
+     {
+      "text": "And the walls fell down!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s28.mp3"
+     },
+     {
+      "text": "God's people went in.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s29.mp3"
+     },
+     {
+      "text": "God kept His promise.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_starter_s30.mp3"
+     },
+     {
+      "text": "He gave them the land.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f11-the-walls-of-jericho_starter_s31.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Moses sent twelve men to look at the new land God had promised.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_e1",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.744
+     ]
+    },
+    {
+     "actor": "joshua_e1",
+     "pose": "idle",
+     "at": [
+      0.27,
+      0.764
+     ]
+    },
+    {
+     "actor": "caleb_e1",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.754
+     ]
+    },
+    {
+     "actor": "spy_e1",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.721
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "spy_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "spy_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "spy_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "joshua_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "caleb_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "moses_e1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Moses sent twelve men to look at the new land God had promised.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s01.mp3"
+     },
+     {
+      "text": "They were called spies.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s02.mp3"
+     },
+     {
+      "text": "Ten of the spies were afraid.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s03.mp3"
+     },
+     {
+      "text": "\"The people there are big and strong,\" they said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s04.mp3"
+     },
+     {
+      "text": "\"We cannot win!\"",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_middle1_s05.mp3"
+     },
+     {
+      "text": "But two spies were brave.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s06.mp3"
+     },
+     {
+      "text": "Joshua and Caleb said, \"God is with us. God will help us, and we can go in!\"",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "But the people listened to the afraid spies, and they did not trust God.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joshua_e2",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.707
+     ]
+    },
+    {
+     "actor": "donkey_e2",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.651
+     ]
+    },
+    {
+     "actor": "family_e2",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.673
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joshua_e2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "But the people listened to the afraid spies, and they did not trust God.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s08.mp3"
+     },
+     {
+      "text": "So God said they must wait.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s09.mp3"
+     },
+     {
+      "text": "For forty years they walked in the desert — a long, long time — until a new generation was ready to trust Him.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "At last the day came.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "spy1_e3",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.808
+     ]
+    },
+    {
+     "actor": "spy2_e3",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.812
+     ]
+    },
+    {
+     "actor": "rahab_e3",
+     "pose": "idle",
+     "at": [
+      0.84,
+      0.893
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "spy1_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "spy2_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "rahab_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "spy1_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "spy2_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "spy2_e3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "At last the day came.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s11.mp3"
+     },
+     {
+      "text": "Moses was gone, and Joshua was the leader now.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_middle1_s12.mp3"
+     },
+     {
+      "text": "Joshua sent two spies into Jericho, the first city in the land.",
+      "cues": [
+       "c1",
+       "c2",
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s13.mp3"
+     },
+     {
+      "text": "A kind woman named Rahab hid them in her house and helped them escape.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s14.mp3"
+     },
+     {
+      "text": "\"God will keep you safe,\" the spies told her, \"because you helped us.\"",
+      "cues": [
+       "c4",
+       "c5",
+       "k3"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then God's people came to the river Jordan.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "priest_e4",
+     "pose": "idle",
+     "at": [
+      0.1,
+      0.884
+     ]
+    },
+    {
+     "actor": "ark_e4",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.868
+     ]
+    },
+    {
+     "actor": "priest_e4",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.904
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "priest_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "ark_e4",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "priest_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "priest_e4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "priest_e4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then God's people came to the river Jordan.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s16.mp3"
+     },
+     {
+      "text": "The priests carried the Ark of God, the holy box that showed God was with them.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s17.mp3"
+     },
+     {
+      "text": "When their feet touched the water, the river stopped flowing!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s18.mp3"
+     },
+     {
+      "text": "God's people walked across on dry land, just as their parents had walked through the Red Sea.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_middle1_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Now they stood outside Jericho, with its big, strong walls.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joshua_e5",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.917
+     ]
+    },
+    {
+     "actor": "trumpeter_e5",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.873
+     ]
+    },
+    {
+     "actor": "ark_e5",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.83
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "joshua_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "joshua_e5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Now they stood outside Jericho, with its big, strong walls.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s20.mp3"
+     },
+     {
+      "text": "God said to Joshua, \"Walk around the city once each day for six days. On the seventh day, walk around seven times. Then the priests will blow the trumpets, and all the people will shout!\"",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s21.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Joshua did just what God said.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "joshua_e6",
+     "pose": "idle",
+     "at": [
+      0.18,
+      0.847
+     ]
+    },
+    {
+     "actor": "trumpeter_e6",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.9
+     ]
+    },
+    {
+     "actor": "crowd_e6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.881
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "joshua_e6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "joshua_e6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Joshua did just what God said.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s22.mp3"
+     },
+     {
+      "text": "On the seventh day, the trumpets blew loud and long.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_middle1_s23.mp3"
+     },
+     {
+      "text": "The people shouted with all their might.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_middle1_s24.mp3"
+     },
+     {
+      "text": "And the great walls of Jericho fell down flat!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s25.mp3"
+     },
+     {
+      "text": "God's people went in, because God had kept His promise and given them the land.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_middle1_s26.mp3"
+     },
+     {
+      "text": "Rahab and her family were safe, just as the spies had promised.",
+      "cues": [],
+      "audio": "f11-the-walls-of-jericho_middle1_s27.mp3"
+     },
+     {
+      "text": "God had kept His word to her too.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f11-the-walls-of-jericho_middle1_s28.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "How many days did they march once around?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Three",
+    "Six",
+    "Seven",
+    "Ten"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "What happened on the seventh day?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "They marched seven times",
+    "They rested",
+    "They fought",
+    "They prayed"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What made the walls fall down?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A earthquake",
+    "God's power when they shouted",
+    "A big wind",
+    "Fire"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "How many days did they march once around?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Three",
+    "Six",
+    "Seven",
+    "Ten"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "What happened on the seventh day?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "They marched seven times",
+    "They rested",
+    "They fought",
+    "They prayed"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What made the walls fall down?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A earthquake",
+    "God's power when they shouted",
+    "A big wind",
+    "Fire"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Numbers 13–14; Joshua 2–3, 5–6",
+ "testament": "old"
+}

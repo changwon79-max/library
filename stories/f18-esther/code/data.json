@@ -1,0 +1,1846 @@
+{
+ "id": "f18-esther",
+ "title": "Esther",
+ "moral": "You can read this story in the Bible: Esther 2, 3, 4, 5, 7, 9:20-22.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "esther_k1": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.841,
+   "poses": {
+    "idle": "cut-1-esther.webp"
+   }
+  },
+  "mordecai_k1": {
+   "name": "Mordecai",
+   "kind": "character",
+   "size": 0.903,
+   "poses": {
+    "idle": "cut-1-mordecai.webp"
+   }
+  },
+  "mordecai_k2": {
+   "name": "Mordecai",
+   "kind": "character",
+   "size": 0.711,
+   "poses": {
+    "idle": "cut-2-mordecai.webp"
+   }
+  },
+  "haman_k2": {
+   "name": "Haman",
+   "kind": "character",
+   "size": 0.892,
+   "poses": {
+    "idle": "cut-2-haman.webp"
+   }
+  },
+  "bowing_men_k2": {
+   "name": "Bowing men",
+   "kind": "character",
+   "size": 0.249,
+   "poses": {
+    "idle": "cut-2-bowing-men.webp"
+   }
+  },
+  "mordecai_k3": {
+   "name": "Mordecai",
+   "kind": "character",
+   "size": 0.592,
+   "poses": {
+    "idle": "cut-3-mordecai.webp"
+   }
+  },
+  "messenger_k3": {
+   "name": "Messenger",
+   "kind": "character",
+   "size": 0.554,
+   "poses": {
+    "idle": "cut-3-messenger.webp"
+   }
+  },
+  "esther_k3": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.548,
+   "poses": {
+    "idle": "cut-3-esther.webp"
+   }
+  },
+  "people_k4": {
+   "name": "People",
+   "kind": "character",
+   "size": 0.213,
+   "poses": {
+    "idle": "cut-4-people.webp"
+   }
+  },
+  "esther_k4": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.78,
+   "poses": {
+    "idle": "cut-4-esther.webp"
+   }
+  },
+  "king_k5": {
+   "name": "King",
+   "kind": "character",
+   "size": 0.845,
+   "poses": {
+    "idle": "cut-5-king.webp"
+   }
+  },
+  "esther_k5": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.545,
+   "poses": {
+    "idle": "cut-5-esther.webp"
+   }
+  },
+  "people_k6": {
+   "name": "People",
+   "kind": "character",
+   "size": 0.244,
+   "poses": {
+    "idle": "cut-6-people.webp"
+   }
+  },
+  "king_k6": {
+   "name": "King",
+   "kind": "character",
+   "size": 0.376,
+   "poses": {
+    "idle": "cut-6-king.webp"
+   }
+  },
+  "esther_k6": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.662,
+   "poses": {
+    "idle": "cut-6-esther.webp"
+   }
+  },
+  "haman_k6": {
+   "name": "Haman",
+   "kind": "character",
+   "size": 0.708,
+   "poses": {
+    "idle": "cut-6-haman.webp"
+   }
+  },
+  "guards_k6": {
+   "name": "Guards",
+   "kind": "character",
+   "size": 0.417,
+   "poses": {
+    "idle": "cut-6-guards.webp"
+   }
+  },
+  "esther_e1": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.841,
+   "poses": {
+    "idle": "cut-1-esther.webp"
+   }
+  },
+  "mordecai_e1": {
+   "name": "Mordecai",
+   "kind": "character",
+   "size": 0.903,
+   "poses": {
+    "idle": "cut-1-mordecai.webp"
+   }
+  },
+  "mordecai_e2": {
+   "name": "Mordecai",
+   "kind": "character",
+   "size": 0.711,
+   "poses": {
+    "idle": "cut-2-mordecai.webp"
+   }
+  },
+  "haman_e2": {
+   "name": "Haman",
+   "kind": "character",
+   "size": 0.892,
+   "poses": {
+    "idle": "cut-2-haman.webp"
+   }
+  },
+  "bowing_men_e2": {
+   "name": "Bowing men",
+   "kind": "character",
+   "size": 0.249,
+   "poses": {
+    "idle": "cut-2-bowing-men.webp"
+   }
+  },
+  "mordecai_e3": {
+   "name": "Mordecai",
+   "kind": "character",
+   "size": 0.592,
+   "poses": {
+    "idle": "cut-3-mordecai.webp"
+   }
+  },
+  "messenger_e3": {
+   "name": "Messenger",
+   "kind": "character",
+   "size": 0.554,
+   "poses": {
+    "idle": "cut-3-messenger.webp"
+   }
+  },
+  "esther_e3": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.548,
+   "poses": {
+    "idle": "cut-3-esther.webp"
+   }
+  },
+  "people_e4": {
+   "name": "People",
+   "kind": "character",
+   "size": 0.213,
+   "poses": {
+    "idle": "cut-4-people.webp"
+   }
+  },
+  "esther_e4": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.78,
+   "poses": {
+    "idle": "cut-4-esther.webp"
+   }
+  },
+  "king_e5": {
+   "name": "King",
+   "kind": "character",
+   "size": 0.845,
+   "poses": {
+    "idle": "cut-5-king.webp"
+   }
+  },
+  "esther_e5": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.545,
+   "poses": {
+    "idle": "cut-5-esther.webp"
+   }
+  },
+  "people_e6": {
+   "name": "People",
+   "kind": "character",
+   "size": 0.244,
+   "poses": {
+    "idle": "cut-6-people.webp"
+   }
+  },
+  "king_e6": {
+   "name": "King",
+   "kind": "character",
+   "size": 0.376,
+   "poses": {
+    "idle": "cut-6-king.webp"
+   }
+  },
+  "esther_e6": {
+   "name": "Esther",
+   "kind": "character",
+   "size": 0.662,
+   "poses": {
+    "idle": "cut-6-esther.webp"
+   }
+  },
+  "haman_e6": {
+   "name": "Haman",
+   "kind": "character",
+   "size": 0.708,
+   "poses": {
+    "idle": "cut-6-haman.webp"
+   }
+  },
+  "guards_e6": {
+   "name": "Guards",
+   "kind": "character",
+   "size": 0.417,
+   "poses": {
+    "idle": "cut-6-guards.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, a Jewish girl named Esther lived in Persia.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "esther_k1",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.97
+     ]
+    },
+    {
+     "actor": "mordecai_k1",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "esther_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mordecai_k1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "esther_k1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Long ago, a Jewish girl named Esther lived in Persia.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_starter_s01.mp3"
+     },
+     {
+      "text": "The king chose her to be his queen.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f18-esther_starter_s02.mp3"
+     },
+     {
+      "text": "But no one knew she was Jewish.",
+      "cues": [],
+      "audio": "f18-esther_starter_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "A bad man named Haman hated them.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mordecai_k2",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.936
+     ]
+    },
+    {
+     "actor": "haman_k2",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.97
+     ]
+    },
+    {
+     "actor": "bowing_men_k2",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.874
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "haman_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "mordecai_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "haman_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "haman_k2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "A bad man named Haman hated them.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_starter_s04.mp3"
+     },
+     {
+      "text": "He did not like Mordecai, because Mordecai would not bow down to him.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f18-esther_starter_s05.mp3"
+     },
+     {
+      "text": "Haman asked the king to kill all the Jewish people!",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f18-esther_starter_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Mordecai heard the bad news.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mordecai_k3",
+     "pose": "idle",
+     "at": [
+      0.25,
+      0.956
+     ]
+    },
+    {
+     "actor": "messenger_k3",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.827
+     ]
+    },
+    {
+     "actor": "esther_k3",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.774
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "mordecai_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "esther_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "esther_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mordecai_k3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Mordecai heard the bad news.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_starter_s07.mp3"
+     },
+     {
+      "text": "\"You must help our people!\" he told Esther.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f18-esther_starter_s08.mp3"
+     },
+     {
+      "text": "\"Go to the king. Ask him to save us.\"",
+      "cues": [],
+      "audio": "f18-esther_starter_s09.mp3"
+     },
+     {
+      "text": "But Esther was afraid.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "f18-esther_starter_s10.mp3"
+     },
+     {
+      "text": "\"No one may go to the king unless he calls.\"",
+      "cues": [],
+      "audio": "f18-esther_starter_s11.mp3"
+     },
+     {
+      "text": "\"If he does not hold out his gold scepter, I will die!\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f18-esther_starter_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Mordecai said, \"Maybe God made you queen for this very time.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "people_k4",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.756
+     ]
+    },
+    {
+     "actor": "esther_k4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "esther_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "people_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "people_k4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Mordecai said, \"Maybe God made you queen for this very time.\"",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f18-esther_starter_s13.mp3"
+     },
+     {
+      "text": "So Esther was brave.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f18-esther_starter_s14.mp3"
+     },
+     {
+      "text": "She asked the Jewish people to pray for three days.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f18-esther_starter_s15.mp3"
+     },
+     {
+      "text": "Then she put on her queen's clothes and went to him.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f18-esther_starter_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "The king was glad to see her!",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "king_k5",
+     "pose": "idle",
+     "at": [
+      0.34,
+      0.942
+     ]
+    },
+    {
+     "actor": "esther_k5",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.932
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "king_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "esther_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "esther_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "esther_k5",
+     "to": [
+      0.68,
+      0.932
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "esther_k5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "king_k5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The king was glad to see her!",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_starter_s17.mp3"
+     },
+     {
+      "text": "He held out his gold scepter.",
+      "cues": [],
+      "audio": "f18-esther_starter_s18.mp3"
+     },
+     {
+      "text": "\"What do you want, Queen Esther?\" he asked.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f18-esther_starter_s19.mp3"
+     },
+     {
+      "text": "\"I will give you anything!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f18-esther_starter_s20.mp3"
+     },
+     {
+      "text": "Esther said, \"Please come to a feast I have made for you and Haman.\"",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "f18-esther_starter_s21.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "At the feast, Esther told the truth.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "people_k6",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.502
+     ]
+    },
+    {
+     "actor": "king_k6",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.628
+     ]
+    },
+    {
+     "actor": "esther_k6",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.951
+     ]
+    },
+    {
+     "actor": "haman_k6",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.97
+     ]
+    },
+    {
+     "actor": "guards_k6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.938
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "esther_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "people_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "haman_k6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "king_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "people_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "haman_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "people_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "esther_k6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "esther_k6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "At the feast, Esther told the truth.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_starter_s22.mp3"
+     },
+     {
+      "text": "\"Haman wants to kill me and all my people!\" she said.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "f18-esther_starter_s23.mp3"
+     },
+     {
+      "text": "The king was very angry.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "f18-esther_starter_s24.mp3"
+     },
+     {
+      "text": "Haman was punished, and the Jewish people were saved!",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "f18-esther_starter_s25.mp3"
+     },
+     {
+      "text": "God used brave Esther to save His people.",
+      "cues": [
+       "c7",
+       "c8"
+      ],
+      "audio": "f18-esther_starter_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, in the great land of Persia, there lived a young Jewish girl named Esther.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "esther_e1",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.97
+     ]
+    },
+    {
+     "actor": "mordecai_e1",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "esther_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "mordecai_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "esther_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mordecai_e1",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "esther_e1",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Long ago, in the great land of Persia, there lived a young Jewish girl named Esther.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_middle1_s01.mp3"
+     },
+     {
+      "text": "Her cousin Mordecai had raised her.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f18-esther_middle1_s02.mp3"
+     },
+     {
+      "text": "Esther was beautiful, and King Xerxes chose her to be his queen.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "f18-esther_middle1_s03.mp3"
+     },
+     {
+      "text": "She lived in the palace, but no one knew she was Jewish.",
+      "cues": [],
+      "audio": "f18-esther_middle1_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "A proud and cruel man named Haman worked for the king, and everyone had to bow down to him.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mordecai_e2",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.936
+     ]
+    },
+    {
+     "actor": "haman_e2",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.97
+     ]
+    },
+    {
+     "actor": "bowing_men_e2",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.874
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "haman_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "mordecai_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "haman_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "mordecai_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "haman_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "haman_e2",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "A proud and cruel man named Haman worked for the king, and everyone had to bow down to him.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_middle1_s05.mp3"
+     },
+     {
+      "text": "But Mordecai would not bow, because he bowed only to God.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f18-esther_middle1_s06.mp3"
+     },
+     {
+      "text": "Haman was furious!",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f18-esther_middle1_s07.mp3"
+     },
+     {
+      "text": "He hated Mordecai and all the Jewish people.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "f18-esther_middle1_s08.mp3"
+     },
+     {
+      "text": "So he said to the king, \"There is a people who do not follow your laws. Let me destroy them!\"",
+      "cues": [],
+      "audio": "f18-esther_middle1_s09.mp3"
+     },
+     {
+      "text": "The king agreed, and Haman ordered all the Jewish people to be killed.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f18-esther_middle1_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "When Mordecai heard the news, he tore his clothes and wept.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "mordecai_e3",
+     "pose": "idle",
+     "at": [
+      0.25,
+      0.956
+     ]
+    },
+    {
+     "actor": "messenger_e3",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.827
+     ]
+    },
+    {
+     "actor": "esther_e3",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.774
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "mordecai_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "esther_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "esther_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mordecai_e3",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "When Mordecai heard the news, he tore his clothes and wept.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_middle1_s11.mp3"
+     },
+     {
+      "text": "He sent a message to Esther: \"You must help our people! Go to the king and beg him to save us!\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f18-esther_middle1_s12.mp3"
+     },
+     {
+      "text": "But Esther was afraid.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "f18-esther_middle1_s13.mp3"
+     },
+     {
+      "text": "\"No one may go to the king unless he calls,\" she said.",
+      "cues": [],
+      "audio": "f18-esther_middle1_s14.mp3"
+     },
+     {
+      "text": "\"If he does not hold out his gold scepter, I will die!\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f18-esther_middle1_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Mordecai answered, \"Who knows? Maybe God made you queen for such a time as this!\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "people_e4",
+     "pose": "idle",
+     "at": [
+      0.22,
+      0.756
+     ]
+    },
+    {
+     "actor": "esther_e4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "esther_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "people_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "people_e4",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Mordecai answered, \"Who knows? Maybe God made you queen for such a time as this!\"",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f18-esther_middle1_s16.mp3"
+     },
+     {
+      "text": "Esther was brave.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f18-esther_middle1_s17.mp3"
+     },
+     {
+      "text": "She asked the Jewish people to pray and fast for three days.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f18-esther_middle1_s18.mp3"
+     },
+     {
+      "text": "Then she put on her royal robes and went to the king.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f18-esther_middle1_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "The king was pleased.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "king_e5",
+     "pose": "idle",
+     "at": [
+      0.34,
+      0.942
+     ]
+    },
+    {
+     "actor": "esther_e5",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.932
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "king_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "esther_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "esther_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "esther_e5",
+     "to": [
+      0.68,
+      0.932
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "esther_e5",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "king_e5",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The king was pleased.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f18-esther_middle1_s20.mp3"
+     },
+     {
+      "text": "He held out his gold scepter.",
+      "cues": [],
+      "audio": "f18-esther_middle1_s21.mp3"
+     },
+     {
+      "text": "\"What do you want, Queen Esther?\" he asked.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f18-esther_middle1_s22.mp3"
+     },
+     {
+      "text": "\"I will give you anything you ask!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f18-esther_middle1_s23.mp3"
+     },
+     {
+      "text": "Esther said, \"Please come to a feast I have made for you and for Haman.\"",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "f18-esther_middle1_s24.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "At the feast, Esther told the king the truth.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "people_e6",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.502
+     ]
+    },
+    {
+     "actor": "king_e6",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.628
+     ]
+    },
+    {
+     "actor": "esther_e6",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.951
+     ]
+    },
+    {
+     "actor": "haman_e6",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.97
+     ]
+    },
+    {
+     "actor": "guards_e6",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.938
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "king_e6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "esther_e6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "people_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "haman_e6",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "king_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "people_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "haman_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "people_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "esther_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "king_e6",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "At the feast, Esther told the king the truth.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f18-esther_middle1_s25.mp3"
+     },
+     {
+      "text": "\"Haman wants to kill me and all my people!\" she said.",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "f18-esther_middle1_s26.mp3"
+     },
+     {
+      "text": "\"Please save us!\"",
+      "cues": [],
+      "audio": "f18-esther_middle1_s27.mp3"
+     },
+     {
+      "text": "The king was very angry.",
+      "cues": [
+       "c5",
+       "k2"
+      ],
+      "audio": "f18-esther_middle1_s28.mp3"
+     },
+     {
+      "text": "Haman was punished on the very gallows he had built for Mordecai, and the Jewish people were saved!",
+      "cues": [
+       "c6",
+       "c7"
+      ],
+      "audio": "f18-esther_middle1_s29.mp3"
+     },
+     {
+      "text": "They celebrated with a joyful feast, which they still keep today.",
+      "cues": [],
+      "audio": "f18-esther_middle1_s30.mp3"
+     },
+     {
+      "text": "God used Esther to save His people.",
+      "cues": [
+       "c8",
+       "c9"
+      ],
+      "audio": "f18-esther_middle1_s31.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What was Esther's secret?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "She was a princess",
+    "She was Jewish",
+    "She was a prophet",
+    "She was rich"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "Who wanted to hurt the Jewish people?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "The king",
+    "Haman",
+    "Mordecai",
+    "Esther"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did Esther do to save her people?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Ran away",
+    "Went to the king",
+    "Wrote a letter",
+    "Prayed only"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What was Esther's secret?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "She was a princess",
+    "She was Jewish",
+    "She was a prophet",
+    "She was rich"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "Who wanted to hurt the Jewish people?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "The king",
+    "Haman",
+    "Mordecai",
+    "Esther"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What did Esther do to save her people?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Ran away",
+    "Went to the king",
+    "Wrote a letter",
+    "Prayed only"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Esther 2, 3, 4, 5, 7, 9:20-22",
+ "testament": "old"
+}

@@ -37,7 +37,7 @@
   const TALMUD = "Talmud Stories";
   const AFRICAN = "African Folk Tales";
   const EVERYDAY = "Everyday Stories";
-  const BIBLE = "Bible Stories";
+  const BIBLE = "More Bible Stories";
   // story-book collections (stories/a.., b.., c.., d.. folders)
   const SB_SETS = {
     aesop: { cat: FABLES, emoji: "", shift: 0, blurb: "An Aesop fable in four reading levels. Lesson: " },
@@ -753,7 +753,7 @@
 
   // Each reading level has its own colour (see [data-level] in styles.css).
   function levelKey(cat) {
-    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud", "African Folk Tales": "african", "Everyday Stories": "everyday", "Bible Stories": "bible" })[cat] || "";
+    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud", "African Folk Tales": "african", "Everyday Stories": "everyday", "More Bible Stories": "bible" })[cat] || "";
   }
   function levelAttr(cat) {
     const k = levelKey(cat);
@@ -782,7 +782,7 @@
     { cat: TALMUD, n: 0, tag: "Illustrated", name: "Talmud Stories", note: "Wisdom stories · four reading levels in every book" },
     { cat: AFRICAN, n: 0, tag: "Illustrated", name: "African Folk Tales", note: "Tales from Africa · four reading levels in every book" },
     { cat: EVERYDAY, n: 0, tag: "Illustrated", name: "Everyday Stories", note: "Akello's life in Soroti · four reading levels in every book" },
-    { cat: BIBLE, n: 0, tag: "Illustrated", name: "Bible Stories", note: "Stories from the Bible · two reading levels in every book" },
+    { cat: BIBLE, n: 0, tag: "Illustrated", name: "More Bible Stories", note: "From the Bible picture app · two reading levels in every book" },
     { cat: "Reference", n: 0, tag: "Look it up", name: "Reference", note: "Dictionaries, atlases and fact books" }
   ];
   const COVER_COLORS = ["#2f6f8f", "#8a4f7d", "#3f7d4e", "#b0563a", "#41518f", "#6a4fc9", "#2f7a72", "#9a6b1f", "#b23a5b"];
@@ -1077,7 +1077,7 @@
       (talmud.length ? shelf("rowTalmud", "Talmud Stories", "Wisdom stories from the Talmud. Choose your reading level on the book page.", talmud, 'data-cat="' + esc(TALMUD) + '"') : "") +
       (african.length ? shelf("rowAfrican", "African Folk Tales", "Folk tales from across Africa. Choose your reading level on the book page.", african, 'data-cat="' + esc(AFRICAN) + '"') : "") +
       (everyday.length ? shelf("rowEveryday", "Everyday Stories", "Akello's days at home and school in Soroti. Choose your reading level on the book page.", everyday, 'data-cat="' + esc(EVERYDAY) + '"') : "") +
-      (bible.length ? shelf("rowBible", "Bible Stories", "Stories from the Bible. Choose your reading level on the book page.", bible, 'data-cat="' + esc(BIBLE) + '"') : "") +
+      (bible.length ? shelf("rowBible", "More Bible Stories", "Stories from the Bible picture app. Choose your reading level on the book page.", bible, 'data-cat="' + esc(BIBLE) + '"') : "") +
       shelf("rowRead", "More stories to read now", "E-books that open straight away — no internet needed.", ebooks, 'data-type="ebook"') +
       levelTiles() +
       shelf("rowPaper", "Borrow from our shelves", "Paper books in the school library. Tap a book to see if a copy is free.", paper, 'data-type="paper"');

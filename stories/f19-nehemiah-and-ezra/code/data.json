@@ -1,0 +1,2236 @@
+{
+ "id": "f19-nehemiah-and-ezra",
+ "title": "Nehemiah and Ezra",
+ "moral": "You can read this story in the Bible: Nehemiah 1; 2; 3; 4; 6:15-16; 8:1-3; 10:28-29; 12:27.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "nehemiah_k1": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.811,
+   "poses": {
+    "idle": "cut-1-nehemiah.webp"
+   }
+  },
+  "traveler1_k1": {
+   "name": "Traveler",
+   "kind": "character",
+   "size": 0.681,
+   "poses": {
+    "idle": "cut-1-traveler1.webp"
+   }
+  },
+  "traveler2_k1": {
+   "name": "Traveler",
+   "kind": "character",
+   "size": 0.66,
+   "poses": {
+    "idle": "cut-1-traveler2.webp"
+   }
+  },
+  "traveler3_k1": {
+   "name": "Traveler",
+   "kind": "character",
+   "size": 0.65,
+   "poses": {
+    "idle": "cut-1-traveler3.webp"
+   }
+  },
+  "nehemiah_k2": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.62,
+   "poses": {
+    "idle": "cut-2-nehemiah.webp"
+   }
+  },
+  "pot_k2": {
+   "name": "Pot",
+   "kind": "prop",
+   "size": 0.3,
+   "poses": {
+    "idle": "cut-2-pot.webp"
+   }
+  },
+  "nehemiah_k3": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.719,
+   "poses": {
+    "idle": "cut-3-nehemiah.webp"
+   }
+  },
+  "king_k3": {
+   "name": "King",
+   "kind": "character",
+   "size": 0.701,
+   "poses": {
+    "idle": "cut-3-king.webp"
+   }
+  },
+  "queen_k3": {
+   "name": "Queen",
+   "kind": "character",
+   "size": 0.6,
+   "poses": {
+    "idle": "cut-3-queen.webp"
+   }
+  },
+  "guard_k3": {
+   "name": "Guard",
+   "kind": "character",
+   "size": 0.601,
+   "poses": {
+    "idle": "cut-3-guard.webp"
+   }
+  },
+  "scrolls_k3": {
+   "name": "Scrolls",
+   "kind": "character",
+   "size": 0.22,
+   "poses": {
+    "idle": "cut-3-scrolls.webp"
+   }
+  },
+  "nehemiah_k4": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.551,
+   "poses": {
+    "idle": "cut-4-nehemiah.webp"
+   }
+  },
+  "donkey_k4": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.621,
+   "poses": {
+    "idle": "cut-4-donkey.webp"
+   }
+  },
+  "moon_k4": {
+   "name": "Moon",
+   "kind": "prop",
+   "size": 0.119,
+   "poses": {
+    "idle": "cut-4-moon.webp"
+   }
+  },
+  "nehemiah_k5": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.6,
+   "poses": {
+    "idle": "cut-5-nehemiah.webp"
+   }
+  },
+  "bricklayer_k5": {
+   "name": "Bricklayer",
+   "kind": "character",
+   "size": 0.221,
+   "poses": {
+    "idle": "cut-5-bricklayer.webp"
+   }
+  },
+  "mortarman_k5": {
+   "name": "Mortarman",
+   "kind": "character",
+   "size": 0.199,
+   "poses": {
+    "idle": "cut-5-mortarman.webp"
+   }
+  },
+  "woman_k5": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.379,
+   "poses": {
+    "idle": "cut-5-woman.webp"
+   }
+  },
+  "stoneman_k5": {
+   "name": "Stoneman",
+   "kind": "character",
+   "size": 0.3,
+   "poses": {
+    "idle": "cut-5-stoneman.webp"
+   }
+  },
+  "girlbucket_k5": {
+   "name": "Girlbucket",
+   "kind": "character",
+   "size": 0.351,
+   "poses": {
+    "idle": "cut-5-girlbucket.webp"
+   }
+  },
+  "girlstone_k5": {
+   "name": "Girlstone",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-5-girlstone.webp"
+   }
+  },
+  "guard1_k5": {
+   "name": "Guard",
+   "kind": "character",
+   "size": 0.419,
+   "poses": {
+    "idle": "cut-5-guard1.webp"
+   }
+  },
+  "guard2_k5": {
+   "name": "Guard",
+   "kind": "character",
+   "size": 0.42,
+   "poses": {
+    "idle": "cut-5-guard2.webp"
+   }
+  },
+  "enemies_k5": {
+   "name": "Enemies",
+   "kind": "character",
+   "size": 0.161,
+   "poses": {
+    "idle": "cut-5-enemies.webp"
+   }
+  },
+  "ezra_k6": {
+   "name": "Ezra",
+   "kind": "character",
+   "size": 0.65,
+   "poses": {
+    "idle": "cut-6-ezra.webp"
+   }
+  },
+  "woman_k6": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.401,
+   "poses": {
+    "idle": "cut-6-woman.webp"
+   }
+  },
+  "man_k6": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.421,
+   "poses": {
+    "idle": "cut-6-man.webp"
+   }
+  },
+  "girlyellow_k6": {
+   "name": "Girlyellow",
+   "kind": "character",
+   "size": 0.379,
+   "poses": {
+    "idle": "cut-6-girlyellow.webp"
+   }
+  },
+  "boyblue_k6": {
+   "name": "Boyblue",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-6-boyblue.webp"
+   }
+  },
+  "womanpurple_k6": {
+   "name": "Womanpurple",
+   "kind": "character",
+   "size": 0.419,
+   "poses": {
+    "idle": "cut-6-womanpurple.webp"
+   }
+  },
+  "boybrown_k6": {
+   "name": "Boybrown",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-6-boybrown.webp"
+   }
+  },
+  "girlpurple_k6": {
+   "name": "Girlpurple",
+   "kind": "character",
+   "size": 0.279,
+   "poses": {
+    "idle": "cut-6-girlpurple.webp"
+   }
+  },
+  "boyfront_k6": {
+   "name": "Boyfront",
+   "kind": "character",
+   "size": 0.32,
+   "poses": {
+    "idle": "cut-6-boyfront.webp"
+   }
+  },
+  "girlpink_k6": {
+   "name": "Girlpink",
+   "kind": "character",
+   "size": 0.4,
+   "poses": {
+    "idle": "cut-6-girlpink.webp"
+   }
+  },
+  "nehemiah_e1": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.811,
+   "poses": {
+    "idle": "cut-1-nehemiah.webp"
+   }
+  },
+  "traveler1_e1": {
+   "name": "Traveler",
+   "kind": "character",
+   "size": 0.681,
+   "poses": {
+    "idle": "cut-1-traveler1.webp"
+   }
+  },
+  "traveler2_e1": {
+   "name": "Traveler",
+   "kind": "character",
+   "size": 0.66,
+   "poses": {
+    "idle": "cut-1-traveler2.webp"
+   }
+  },
+  "traveler3_e1": {
+   "name": "Traveler",
+   "kind": "character",
+   "size": 0.65,
+   "poses": {
+    "idle": "cut-1-traveler3.webp"
+   }
+  },
+  "nehemiah_e2": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.62,
+   "poses": {
+    "idle": "cut-2-nehemiah.webp"
+   }
+  },
+  "pot_e2": {
+   "name": "Pot",
+   "kind": "prop",
+   "size": 0.3,
+   "poses": {
+    "idle": "cut-2-pot.webp"
+   }
+  },
+  "nehemiah_e3": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.719,
+   "poses": {
+    "idle": "cut-3-nehemiah.webp"
+   }
+  },
+  "king_e3": {
+   "name": "King",
+   "kind": "character",
+   "size": 0.701,
+   "poses": {
+    "idle": "cut-3-king.webp"
+   }
+  },
+  "queen_e3": {
+   "name": "Queen",
+   "kind": "character",
+   "size": 0.6,
+   "poses": {
+    "idle": "cut-3-queen.webp"
+   }
+  },
+  "guard_e3": {
+   "name": "Guard",
+   "kind": "character",
+   "size": 0.601,
+   "poses": {
+    "idle": "cut-3-guard.webp"
+   }
+  },
+  "scrolls_e3": {
+   "name": "Scrolls",
+   "kind": "character",
+   "size": 0.22,
+   "poses": {
+    "idle": "cut-3-scrolls.webp"
+   }
+  },
+  "nehemiah_e4": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.551,
+   "poses": {
+    "idle": "cut-4-nehemiah.webp"
+   }
+  },
+  "donkey_e4": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.621,
+   "poses": {
+    "idle": "cut-4-donkey.webp"
+   }
+  },
+  "moon_e4": {
+   "name": "Moon",
+   "kind": "prop",
+   "size": 0.119,
+   "poses": {
+    "idle": "cut-4-moon.webp"
+   }
+  },
+  "nehemiah_e5": {
+   "name": "Nehemiah",
+   "kind": "character",
+   "size": 0.6,
+   "poses": {
+    "idle": "cut-5-nehemiah.webp"
+   }
+  },
+  "bricklayer_e5": {
+   "name": "Bricklayer",
+   "kind": "character",
+   "size": 0.221,
+   "poses": {
+    "idle": "cut-5-bricklayer.webp"
+   }
+  },
+  "mortarman_e5": {
+   "name": "Mortarman",
+   "kind": "character",
+   "size": 0.199,
+   "poses": {
+    "idle": "cut-5-mortarman.webp"
+   }
+  },
+  "woman_e5": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.379,
+   "poses": {
+    "idle": "cut-5-woman.webp"
+   }
+  },
+  "stoneman_e5": {
+   "name": "Stoneman",
+   "kind": "character",
+   "size": 0.3,
+   "poses": {
+    "idle": "cut-5-stoneman.webp"
+   }
+  },
+  "girlbucket_e5": {
+   "name": "Girlbucket",
+   "kind": "character",
+   "size": 0.351,
+   "poses": {
+    "idle": "cut-5-girlbucket.webp"
+   }
+  },
+  "girlstone_e5": {
+   "name": "Girlstone",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-5-girlstone.webp"
+   }
+  },
+  "guard1_e5": {
+   "name": "Guard",
+   "kind": "character",
+   "size": 0.419,
+   "poses": {
+    "idle": "cut-5-guard1.webp"
+   }
+  },
+  "guard2_e5": {
+   "name": "Guard",
+   "kind": "character",
+   "size": 0.42,
+   "poses": {
+    "idle": "cut-5-guard2.webp"
+   }
+  },
+  "enemies_e5": {
+   "name": "Enemies",
+   "kind": "character",
+   "size": 0.161,
+   "poses": {
+    "idle": "cut-5-enemies.webp"
+   }
+  },
+  "ezra_e6": {
+   "name": "Ezra",
+   "kind": "character",
+   "size": 0.65,
+   "poses": {
+    "idle": "cut-6-ezra.webp"
+   }
+  },
+  "woman_e6": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.401,
+   "poses": {
+    "idle": "cut-6-woman.webp"
+   }
+  },
+  "man_e6": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.421,
+   "poses": {
+    "idle": "cut-6-man.webp"
+   }
+  },
+  "girlyellow_e6": {
+   "name": "Girlyellow",
+   "kind": "character",
+   "size": 0.379,
+   "poses": {
+    "idle": "cut-6-girlyellow.webp"
+   }
+  },
+  "boyblue_e6": {
+   "name": "Boyblue",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-6-boyblue.webp"
+   }
+  },
+  "womanpurple_e6": {
+   "name": "Womanpurple",
+   "kind": "character",
+   "size": 0.419,
+   "poses": {
+    "idle": "cut-6-womanpurple.webp"
+   }
+  },
+  "boybrown_e6": {
+   "name": "Boybrown",
+   "kind": "character",
+   "size": 0.36,
+   "poses": {
+    "idle": "cut-6-boybrown.webp"
+   }
+  },
+  "girlpurple_e6": {
+   "name": "Girlpurple",
+   "kind": "character",
+   "size": 0.279,
+   "poses": {
+    "idle": "cut-6-girlpurple.webp"
+   }
+  },
+  "boyfront_e6": {
+   "name": "Boyfront",
+   "kind": "character",
+   "size": 0.32,
+   "poses": {
+    "idle": "cut-6-boyfront.webp"
+   }
+  },
+  "girlpink_e6": {
+   "name": "Girlpink",
+   "kind": "character",
+   "size": 0.4,
+   "poses": {
+    "idle": "cut-6-girlpink.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Nehemiah lived far from home.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_k1",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.955
+     ]
+    },
+    {
+     "actor": "traveler1_k1",
+     "pose": "idle",
+     "at": [
+      0.155,
+      0.941
+     ]
+    },
+    {
+     "actor": "traveler2_k1",
+     "pose": "idle",
+     "at": [
+      0.33,
+      0.91
+     ]
+    },
+    {
+     "actor": "traveler3_k1",
+     "pose": "idle",
+     "at": [
+      0.45,
+      0.885
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "nehemiah_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "nehemiah_k1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Nehemiah lived far from home.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s01.mp3"
+     },
+     {
+      "text": "He worked in the king's palace.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s02.mp3"
+     },
+     {
+      "text": "One day, some men came from Jerusalem with sad news.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s03.mp3"
+     },
+     {
+      "text": "\"The walls of Jerusalem are broken down,\" they said.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s04.mp3"
+     },
+     {
+      "text": "\"The gates are burned. The people are in trouble.\"",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s05.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Nehemiah was very sad.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_k2",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.93
+     ]
+    },
+    {
+     "actor": "pot_k2",
+     "pose": "idle",
+     "at": [
+      0.23,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "nehemiah_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "nehemiah_k2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Nehemiah was very sad.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s06.mp3"
+     },
+     {
+      "text": "He sat down and cried.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s07.mp3"
+     },
+     {
+      "text": "He prayed, \"Lord God, please help Your people. Please help me.\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Nehemiah went to the king.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_k3",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.939
+     ]
+    },
+    {
+     "actor": "king_k3",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.85
+     ]
+    },
+    {
+     "actor": "queen_k3",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.9
+     ]
+    },
+    {
+     "actor": "guard_k3",
+     "pose": "idle",
+     "at": [
+      0.87,
+      0.731
+     ]
+    },
+    {
+     "actor": "scrolls_k3",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "nehemiah_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "king_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "king_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "nehemiah_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "king_k3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Nehemiah went to the king.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s09.mp3"
+     },
+     {
+      "text": "\"My home city is in ruins,\" he said.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s10.mp3"
+     },
+     {
+      "text": "\"Please let me go and build the walls again.\"",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s11.mp3"
+     },
+     {
+      "text": "The king was kind.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s12.mp3"
+     },
+     {
+      "text": "\"Go,\" he said.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s13.mp3"
+     },
+     {
+      "text": "\"I will help you.\"",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s14.mp3"
+     },
+     {
+      "text": "He gave Nehemiah wood and letters and soldiers.",
+      "cues": [
+       "c4",
+       "k3"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Nehemiah went to Jerusalem.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_k4",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.675
+     ]
+    },
+    {
+     "actor": "donkey_k4",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.91
+     ]
+    },
+    {
+     "actor": "moon_k4",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.16
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "nehemiah_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "donkey_k4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "nehemiah_k4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Nehemiah went to Jerusalem.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s16.mp3"
+     },
+     {
+      "text": "At night, he rode around the city and looked at the broken walls.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s17.mp3"
+     },
+     {
+      "text": "They were all in pieces!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s18.mp3"
+     },
+     {
+      "text": "Then he said to the people, \"Let us build the wall again! God will help us!\"",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "The people worked hard.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_k5",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.9
+     ]
+    },
+    {
+     "actor": "bricklayer_k5",
+     "pose": "idle",
+     "at": [
+      0.54,
+      0.391
+     ]
+    },
+    {
+     "actor": "mortarman_k5",
+     "pose": "idle",
+     "at": [
+      0.67,
+      0.37
+     ]
+    },
+    {
+     "actor": "woman_k5",
+     "pose": "idle",
+     "at": [
+      0.075,
+      0.8
+     ]
+    },
+    {
+     "actor": "stoneman_k5",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.78
+     ]
+    },
+    {
+     "actor": "girlbucket_k5",
+     "pose": "idle",
+     "at": [
+      0.54,
+      0.806
+     ]
+    },
+    {
+     "actor": "girlstone_k5",
+     "pose": "idle",
+     "at": [
+      0.64,
+      0.81
+     ]
+    },
+    {
+     "actor": "guard1_k5",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.83
+     ]
+    },
+    {
+     "actor": "guard2_k5",
+     "pose": "idle",
+     "at": [
+      0.91,
+      0.85
+     ]
+    },
+    {
+     "actor": "enemies_k5",
+     "pose": "idle",
+     "at": [
+      0.84,
+      0.25
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "guard1_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "guard2_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "enemies_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "guard1_k5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The people worked hard.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s20.mp3"
+     },
+     {
+      "text": "Some built the wall.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s21.mp3"
+     },
+     {
+      "text": "Some held spears to guard them.",
+      "cues": [
+       "c1",
+       "c2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s22.mp3"
+     },
+     {
+      "text": "Their enemies laughed at them.",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s23.mp3"
+     },
+     {
+      "text": "\"You cannot build this wall!\" they said.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s24.mp3"
+     },
+     {
+      "text": "But the people prayed and kept working.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s25.mp3"
+     },
+     {
+      "text": "In only fifty-two days, the wall was done!",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Then Ezra the priest stood up and read God's law to all the people.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ezra_k6",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.755
+     ]
+    },
+    {
+     "actor": "woman_k6",
+     "pose": "idle",
+     "at": [
+      0.06,
+      0.97
+     ]
+    },
+    {
+     "actor": "man_k6",
+     "pose": "idle",
+     "at": [
+      0.16,
+      0.97
+     ]
+    },
+    {
+     "actor": "girlyellow_k6",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.9
+     ]
+    },
+    {
+     "actor": "boyblue_k6",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.9
+     ]
+    },
+    {
+     "actor": "womanpurple_k6",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.91
+     ]
+    },
+    {
+     "actor": "boybrown_k6",
+     "pose": "idle",
+     "at": [
+      0.87,
+      0.85
+     ]
+    },
+    {
+     "actor": "girlpurple_k6",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.97
+     ]
+    },
+    {
+     "actor": "boyfront_k6",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.97
+     ]
+    },
+    {
+     "actor": "girlpink_k6",
+     "pose": "idle",
+     "at": [
+      0.94,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "ezra_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "ezra_k6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then Ezra the priest stood up and read God's law to all the people.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s27.mp3"
+     },
+     {
+      "text": "They listened.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_starter_s28.mp3"
+     },
+     {
+      "text": "They were happy.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s29.mp3"
+     },
+     {
+      "text": "They thanked God for helping them build the wall and hear His word again.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f19-nehemiah-and-ezra_starter_s30.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Nehemiah lived far from home in Persia, where he served King Artaxerxes.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_e1",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.955
+     ]
+    },
+    {
+     "actor": "traveler1_e1",
+     "pose": "idle",
+     "at": [
+      0.155,
+      0.941
+     ]
+    },
+    {
+     "actor": "traveler2_e1",
+     "pose": "idle",
+     "at": [
+      0.33,
+      0.91
+     ]
+    },
+    {
+     "actor": "traveler3_e1",
+     "pose": "idle",
+     "at": [
+      0.45,
+      0.885
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "nehemiah_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "nehemiah_e1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Nehemiah lived far from home in Persia, where he served King Artaxerxes.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s01.mp3"
+     },
+     {
+      "text": "One day, some men came from Jerusalem with sad news.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s02.mp3"
+     },
+     {
+      "text": "\"The walls of Jerusalem are broken down,\" they said.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s03.mp3"
+     },
+     {
+      "text": "\"The gates are burned. The people are in great trouble.\"",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Nehemiah was very sad.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_e2",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.93
+     ]
+    },
+    {
+     "actor": "pot_e2",
+     "pose": "idle",
+     "at": [
+      0.23,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "nehemiah_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "nehemiah_e2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Nehemiah was very sad.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s05.mp3"
+     },
+     {
+      "text": "He sat down and wept.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s06.mp3"
+     },
+     {
+      "text": "For many days he prayed, \"Lord God, please help Your people. Give me favor with the king.\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "One day, the king saw Nehemiah's sad face and asked, \"Why are you sad? What do you want?\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_e3",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.939
+     ]
+    },
+    {
+     "actor": "king_e3",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.85
+     ]
+    },
+    {
+     "actor": "queen_e3",
+     "pose": "idle",
+     "at": [
+      0.69,
+      0.9
+     ]
+    },
+    {
+     "actor": "guard_e3",
+     "pose": "idle",
+     "at": [
+      0.87,
+      0.731
+     ]
+    },
+    {
+     "actor": "scrolls_e3",
+     "pose": "idle",
+     "at": [
+      0.85,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "king_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "nehemiah_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "emphasise",
+     "actor": "king_e3",
+     "source": "strong verb"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "king_e3",
+     "to": [
+      0.56,
+      0.85
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "king_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "guard_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "nehemiah_e3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day, the king saw Nehemiah's sad face and asked, \"Why are you sad? What do you want?\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s08.mp3"
+     },
+     {
+      "text": "Nehemiah prayed in his heart, then said, \"My king, the city where my fathers are buried lies in ruins. Please let me go and rebuild its walls.\"",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s09.mp3"
+     },
+     {
+      "text": "The king was kind.",
+      "cues": [
+       "c5",
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s10.mp3"
+     },
+     {
+      "text": "\"Go,\" he said.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s11.mp3"
+     },
+     {
+      "text": "He gave him letters, wood for the gates, and soldiers to guard him.",
+      "cues": [
+       "c6",
+       "k3"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "When Nehemiah reached Jerusalem, he went out at night to look at the walls.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_e4",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.675
+     ]
+    },
+    {
+     "actor": "donkey_e4",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.91
+     ]
+    },
+    {
+     "actor": "moon_e4",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.16
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "nehemiah_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "donkey_e4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "nehemiah_e4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "When Nehemiah reached Jerusalem, he went out at night to look at the walls.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s13.mp3"
+     },
+     {
+      "text": "He rode around the city.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s14.mp3"
+     },
+     {
+      "text": "The walls were piles of stones, and the gates were burned.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s15.mp3"
+     },
+     {
+      "text": "Then he said, \"Let us rebuild the wall! God will help us!\"",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "The people worked hard.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "nehemiah_e5",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.9
+     ]
+    },
+    {
+     "actor": "bricklayer_e5",
+     "pose": "idle",
+     "at": [
+      0.54,
+      0.391
+     ]
+    },
+    {
+     "actor": "mortarman_e5",
+     "pose": "idle",
+     "at": [
+      0.67,
+      0.37
+     ]
+    },
+    {
+     "actor": "woman_e5",
+     "pose": "idle",
+     "at": [
+      0.075,
+      0.8
+     ]
+    },
+    {
+     "actor": "stoneman_e5",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.78
+     ]
+    },
+    {
+     "actor": "girlbucket_e5",
+     "pose": "idle",
+     "at": [
+      0.54,
+      0.806
+     ]
+    },
+    {
+     "actor": "girlstone_e5",
+     "pose": "idle",
+     "at": [
+      0.64,
+      0.81
+     ]
+    },
+    {
+     "actor": "guard1_e5",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.83
+     ]
+    },
+    {
+     "actor": "guard2_e5",
+     "pose": "idle",
+     "at": [
+      0.91,
+      0.85
+     ]
+    },
+    {
+     "actor": "enemies_e5",
+     "pose": "idle",
+     "at": [
+      0.84,
+      0.25
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "enemies_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "enemies_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "enemies_e5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The people worked hard.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s17.mp3"
+     },
+     {
+      "text": "Each family built the part near its own house.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s18.mp3"
+     },
+     {
+      "text": "But their enemies laughed.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s19.mp3"
+     },
+     {
+      "text": "\"You are too weak!\" they said.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s20.mp3"
+     },
+     {
+      "text": "\"You will never finish!\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s21.mp3"
+     },
+     {
+      "text": "They even planned to attack the workers.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s22.mp3"
+     },
+     {
+      "text": "So the people prayed and worked with a tool in one hand and a sword in the other.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s23.mp3"
+     },
+     {
+      "text": "In only fifty-two days, the wall was finished!",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s24.mp3"
+     },
+     {
+      "text": "Their enemies were afraid, for God had helped His people.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s25.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "When the wall was done, Ezra the priest read God's law to all the people.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ezra_e6",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.755
+     ]
+    },
+    {
+     "actor": "woman_e6",
+     "pose": "idle",
+     "at": [
+      0.06,
+      0.97
+     ]
+    },
+    {
+     "actor": "man_e6",
+     "pose": "idle",
+     "at": [
+      0.16,
+      0.97
+     ]
+    },
+    {
+     "actor": "girlyellow_e6",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.9
+     ]
+    },
+    {
+     "actor": "boyblue_e6",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.9
+     ]
+    },
+    {
+     "actor": "womanpurple_e6",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.91
+     ]
+    },
+    {
+     "actor": "boybrown_e6",
+     "pose": "idle",
+     "at": [
+      0.87,
+      0.85
+     ]
+    },
+    {
+     "actor": "girlpurple_e6",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.97
+     ]
+    },
+    {
+     "actor": "boyfront_e6",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.97
+     ]
+    },
+    {
+     "actor": "girlpink_e6",
+     "pose": "idle",
+     "at": [
+      0.94,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "ezra_e6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "ezra_e6",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "ezra_e6",
+     "to": [
+      0.44,
+      0.755
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "ezra_e6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "When the wall was done, Ezra the priest read God's law to all the people.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s26.mp3"
+     },
+     {
+      "text": "From morning until noon, they listened, and many wept.",
+      "cues": [],
+      "audio": "f19-nehemiah-and-ezra_middle1_s27.mp3"
+     },
+     {
+      "text": "But Ezra said, \"Do not be sad! This is a holy day. Go and eat good food. Share with those who have nothing. The joy of the Lord is your strength!\"",
+      "cues": [
+       "c2",
+       "c3",
+       "k2"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s28.mp3"
+     },
+     {
+      "text": "So the people celebrated with joy.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f19-nehemiah-and-ezra_middle1_s29.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What was broken in Jerusalem?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "The temple",
+    "The walls",
+    "The gates",
+    "The roads"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "How did the people work?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "With tools only",
+    "With a tool in one hand and sword in the other",
+    "At night only",
+    "With machines"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What did Ezra do after the walls were built?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Prayed",
+    "Read God's Word",
+    "Built a house",
+    "Left"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What was broken in Jerusalem?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "The temple",
+    "The walls",
+    "The gates",
+    "The roads"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e3",
+   "prompt": "How did the people work?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "With tools only",
+    "With a tool in one hand and sword in the other",
+    "At night only",
+    "With machines"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What did Ezra do after the walls were built?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Prayed",
+    "Read God's Word",
+    "Built a house",
+    "Left"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Nehemiah 1; 2; 3; 4; 6:15-16; 8:1-3; 10:28-29; 12:27",
+ "testament": "old"
+}

@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Turn the Bible stories (repo grace39237-sys/bible-stories-for-kids, stories 2-39) into reader stories.
+"""Turn the Bible stories of the Bible app (repo grace39237-sys/bible-stories-for-kids, stories 1-39) into reader stories: the F series.
+(The E series is the library's own 70 Bible stories, made from manuscript + guide; this is a different set.)
 
 Usage:  python3 stories/reader/tools/convert_bible.py <path to that repo> [story numbers ...]
 
-For every story n it writes stories/e<NN>-<slug>/ with
+For every story n it writes stories/f<NN>-<slug>/ with
   design/   the pictures that story uses (backgrounds + cut-out characters, copied as they are)
   audio/    one mp3 per sentence (the original has one mp3 per paragraph; each is cut at the pause nearest to
             where the sentence should end, see cut_audio)
   code/data.json   what stories/reader/ plays (same format as the A-D books)
-and it writes books/storybooks-e.js (the shelf entries for the library app) and books/covers/sb-eNN.webp.
+and it writes books/storybooks-f.js (the shelf entries for the library app) and books/covers/sb-fNN.webp.
 
 Two reading levels are made: KG -> "starter", Elementary -> "middle1". The two versions of a story have their own
 pages (different count, different pictures), so every page belongs to one level only (the reader skips the others).
@@ -16,7 +17,7 @@ pages (different count, different pictures), so every page belongs to one level 
 Movement is made from the story text, so it is repeatable: a character walks in (or drops in, or flies in) when the
 sentence names it, reacts when named again, walks a few steps when a sentence says it walked/ran/came, and the camera
 zooms in on the first character, pans, and pulls back out. Nothing is invented that the text does not say.
-Run again to rebuild everything; it overwrites stories/e*/ and the two generated book files.
+Run again to rebuild everything; it overwrites stories/f*/ and the two generated book files.
 """
 import json
 import os
@@ -387,7 +388,7 @@ def build_scene(sid, level, par_text, bg_file, cut_list, design_dir, img_dir, ca
 
 def convert(repo, n, st, camera_offset):
     dist = os.path.join(repo, "dist")
-    folder = "e%02d-%s" % (n, slug(st["title"]))
+    folder = "f%02d-%s" % (n, slug(st["title"]))
     out = os.path.join(STORIES, folder)
     if os.path.exists(out):
         shutil.rmtree(out)
@@ -403,7 +404,7 @@ def convert(repo, n, st, camera_offset):
             copied.add(base)
         return base
 
-    sid = "e%02d-%s" % (n, slug(st["title"]))
+    sid = "f%02d-%s" % (n, slug(st["title"]))
     scenes, actors, quiz_after = [], {}, {}
     audio_n = {}
     for lv_key, paras, bgs, cuts in (("kg", st["kg"], st["scenes"], st["cutouts"]), ("el", st["el"], st["scenesEl"], st["cutoutsEl"])):
@@ -463,7 +464,7 @@ def convert_creation(repo):
     js = ("const fs=require('fs');let s=fs.readFileSync(process.argv[1],'utf8');const i=s.indexOf('const STORY1');"
           "const j=s.indexOf('\\n};',i)+3;const o=eval('('+s.slice(s.indexOf('{',i),j-1).replace(/;\\s*$/,'')+')');process.stdout.write(JSON.stringify(o));")
     o = json.loads(subprocess.run(["node", "-e", js, os.path.join(dist, "story/story1/story1.js")], capture_output=True, check=True).stdout)
-    folder = "e01-creation-of-the-world"
+    folder = "f01-creation-of-the-world"
     out = os.path.join(STORIES, folder)
     if os.path.exists(out):
         shutil.rmtree(out)
@@ -511,7 +512,7 @@ def convert_creation(repo):
                 rows = sc["sentences"][level]
                 for r, a in zip(rows, an):
                     count[level] += 1
-                    f = "e01-creation-of-the-world_%s_s%02d.mp3" % (level, count[level])
+                    f = "f01-creation-of-the-world_%s_s%02d.mp3" % (level, count[level])
                     src = os.path.join(dist, "assets/audio/story1/sentences", a)
                     if os.path.exists(src):
                         shutil.copy(src, os.path.join(out, "audio", f))
@@ -555,7 +556,7 @@ def paint_cover(folder, data, out_path, width=520):
 
 
 def shelf_entry(folder, data, no):
-    """Entry for the library app's shelf (books/storybooks-e.js). Pages are the KG pages; the text of the
+    """Entry for the library app's shelf (books/storybooks-f.js). Pages are the KG pages; the text of the
     other levels fills in when they exist."""
     kg = [s for s in data["scenes"] if s["id"][0] == "k"]
     el = [s for s in data["scenes"] if s["id"][0] == "e"]
@@ -566,7 +567,7 @@ def shelf_entry(folder, data, no):
         bw, bh = Image.open(os.path.join(STORIES, folder, "design", sc["background"])).size
         scenes.append({"id": sc["id"], "title": sc["title"], "bg": sc["background"], "ar": "%d/%d" % (bw, bh), "alt": sc["alt"],
                        "cast": [], "cues": {}, "links": {}, "text": {"starter": k_txt, "easy": k_txt, "middle1": e_txt, "middle2": e_txt}})
-    return {"id": "sb-e%02d" % no, "folder": folder, "reader": "stories/reader/index.html#story=%s&from=app" % folder, "no": "E%02d" % no,
+    return {"id": "sb-f%02d" % no, "folder": folder, "reader": "stories/reader/index.html#story=%s&from=app" % folder, "no": "F%02d" % no,
             "collection": "bible", "levels": ["starter", "middle1"], "title": data["title"], "moral": data["moral"], "cast": [], "words": {}, "scenes": scenes}
 
 
@@ -581,20 +582,20 @@ def main():
     os.makedirs(covers, exist_ok=True)
     if not only or 1 in only:
         folder, d = convert_creation(repo)
-        paint_cover(folder, d, os.path.join(covers, "sb-e01.webp"))
+        paint_cover(folder, d, os.path.join(covers, "sb-f01.webp"))
         books.append(shelf_entry(folder, d, 1))
-        print("e01 %s: %d pages" % (d["title"], len(d["scenes"])))
+        print("f01 %s: %d pages" % (d["title"], len(d["scenes"])))
     for key in sorted(data, key=int):
         n = int(key)
         if only and n not in only:
             continue
         folder, d = convert(repo, n, data[key], n)
-        paint_cover(folder, d, os.path.join(covers, "sb-e%02d.webp" % n))
+        paint_cover(folder, d, os.path.join(covers, "sb-f%02d.webp" % n))
         books.append(shelf_entry(folder, d, n))
-        print("e%02d %s: %d pages, %d sentences" % (n, d["title"], len(d["scenes"]),
+        print("f%02d %s: %d pages, %d sentences" % (n, d["title"], len(d["scenes"]),
                                                     sum(len(r) for s in d["scenes"] for r in s["sentences"].values())))
     if not only:
-        with open(os.path.join(ROOT, "books", "storybooks-e.js"), "w", encoding="utf-8") as f:
+        with open(os.path.join(ROOT, "books", "storybooks-f.js"), "w", encoding="utf-8") as f:
             f.write("/* Generated by stories/reader/tools/convert_bible.py - do not edit by hand. */\nwindow.AMEN = window.AMEN || {};\n")
             f.write("AMEN.STORYBOOKS = (AMEN.STORYBOOKS || []).concat(")
             json.dump(books, f, ensure_ascii=False, separators=(",", ":"))

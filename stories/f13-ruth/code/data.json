@@ -1,0 +1,1693 @@
+{
+ "id": "f13-ruth",
+ "title": "Ruth",
+ "moral": "You can read this story in the Bible: Ruth 1, 2, 4:9–17.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "ruth_k1": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.493,
+   "poses": {
+    "idle": "cut-1-ruth.webp"
+   }
+  },
+  "naomi_k1": {
+   "name": "Naomi",
+   "kind": "character",
+   "size": 0.66,
+   "poses": {
+    "idle": "cut-1-naomi.webp"
+   }
+  },
+  "ruth_k2": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.73,
+   "poses": {
+    "idle": "cut-2-ruth.webp"
+   }
+  },
+  "naomi_k2": {
+   "name": "Naomi",
+   "kind": "character",
+   "size": 0.58,
+   "poses": {
+    "idle": "cut-2-naomi.webp"
+   }
+  },
+  "ruth_k3": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-3-ruth.webp"
+   }
+  },
+  "boaz_k3": {
+   "name": "Boaz",
+   "kind": "character",
+   "size": 0.711,
+   "poses": {
+    "idle": "cut-3-boaz.webp"
+   }
+  },
+  "worker_left_k3": {
+   "name": "Worker left",
+   "kind": "character",
+   "size": 0.255,
+   "poses": {
+    "idle": "cut-3-worker-left.webp"
+   }
+  },
+  "workers_right_k3": {
+   "name": "Workers right",
+   "kind": "character",
+   "size": 0.129,
+   "poses": {
+    "idle": "cut-3-workers-right.webp"
+   }
+  },
+  "ruth_k4": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.671,
+   "poses": {
+    "idle": "cut-4-ruth.webp"
+   }
+  },
+  "naomi_k4": {
+   "name": "Naomi",
+   "kind": "character",
+   "size": 0.6,
+   "poses": {
+    "idle": "cut-4-naomi.webp"
+   }
+  },
+  "ruth_k5": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.516,
+   "poses": {
+    "idle": "cut-5-ruth.webp"
+   }
+  },
+  "boaz_k5": {
+   "name": "Boaz",
+   "kind": "character",
+   "size": 0.679,
+   "poses": {
+    "idle": "cut-5-boaz.webp"
+   }
+  },
+  "naomi_baby_k5": {
+   "name": "Naomi baby",
+   "kind": "character",
+   "size": 0.8,
+   "poses": {
+    "idle": "cut-5-naomi-baby.webp"
+   }
+  },
+  "ruth_e1": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.493,
+   "poses": {
+    "idle": "cut-1-ruth.webp"
+   }
+  },
+  "naomi_e1": {
+   "name": "Naomi",
+   "kind": "character",
+   "size": 0.66,
+   "poses": {
+    "idle": "cut-1-naomi.webp"
+   }
+  },
+  "ruth_e2": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.73,
+   "poses": {
+    "idle": "cut-2-ruth.webp"
+   }
+  },
+  "naomi_e2": {
+   "name": "Naomi",
+   "kind": "character",
+   "size": 0.58,
+   "poses": {
+    "idle": "cut-2-naomi.webp"
+   }
+  },
+  "ruth_e3": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-3-ruth.webp"
+   }
+  },
+  "boaz_e3": {
+   "name": "Boaz",
+   "kind": "character",
+   "size": 0.711,
+   "poses": {
+    "idle": "cut-3-boaz.webp"
+   }
+  },
+  "worker_left_e3": {
+   "name": "Worker left",
+   "kind": "character",
+   "size": 0.255,
+   "poses": {
+    "idle": "cut-3-worker-left.webp"
+   }
+  },
+  "workers_right_e3": {
+   "name": "Workers right",
+   "kind": "character",
+   "size": 0.129,
+   "poses": {
+    "idle": "cut-3-workers-right.webp"
+   }
+  },
+  "ruth_e4": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.504,
+   "poses": {
+    "idle": "cut-3-ruth.webp"
+   }
+  },
+  "boaz_e4": {
+   "name": "Boaz",
+   "kind": "character",
+   "size": 0.711,
+   "poses": {
+    "idle": "cut-3-boaz.webp"
+   }
+  },
+  "worker_left_e4": {
+   "name": "Worker left",
+   "kind": "character",
+   "size": 0.255,
+   "poses": {
+    "idle": "cut-3-worker-left.webp"
+   }
+  },
+  "workers_right_e4": {
+   "name": "Workers right",
+   "kind": "character",
+   "size": 0.129,
+   "poses": {
+    "idle": "cut-3-workers-right.webp"
+   }
+  },
+  "ruth_e5": {
+   "name": "Ruth",
+   "kind": "character",
+   "size": 0.516,
+   "poses": {
+    "idle": "cut-5-ruth.webp"
+   }
+  },
+  "boaz_e5": {
+   "name": "Boaz",
+   "kind": "character",
+   "size": 0.679,
+   "poses": {
+    "idle": "cut-5-boaz.webp"
+   }
+  },
+  "naomi_baby_e5": {
+   "name": "Naomi baby",
+   "kind": "character",
+   "size": 0.8,
+   "poses": {
+    "idle": "cut-5-naomi-baby.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, a woman named Naomi lived far from home.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_k1",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.797
+     ]
+    },
+    {
+     "actor": "naomi_k1",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.88
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "naomi_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "ruth_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "ruth_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "ruth_k1",
+     "to": [
+      0.44,
+      0.797
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "ruth_k1",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Long ago, a woman named Naomi lived far from home.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f13-ruth_starter_s01.mp3"
+     },
+     {
+      "text": "Her sons died.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s02.mp3"
+     },
+     {
+      "text": "She was very sad.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s03.mp3"
+     },
+     {
+      "text": "She said, \"I will go back to my home.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f13-ruth_starter_s04.mp3"
+     },
+     {
+      "text": "Her son's wife was Ruth.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f13-ruth_starter_s05.mp3"
+     },
+     {
+      "text": "Ruth said, \"I will go with you. Your people will be my people. Your God will be my God.\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k3"
+      ],
+      "audio": "f13-ruth_starter_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "So Ruth went with Naomi.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_k2",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.915
+     ]
+    },
+    {
+     "actor": "naomi_k2",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.81
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "ruth_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "naomi_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "ruth_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "ruth_k2",
+     "to": [
+      0.46,
+      0.915
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "naomi_k2",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "ruth_k2",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "So Ruth went with Naomi.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f13-ruth_starter_s07.mp3"
+     },
+     {
+      "text": "They walked a long way to Bethlehem.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s08.mp3"
+     },
+     {
+      "text": "They had no food.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s09.mp3"
+     },
+     {
+      "text": "They had no money.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s10.mp3"
+     },
+     {
+      "text": "Ruth said, \"I will go to the fields. I will pick up grain.\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f13-ruth_starter_s11.mp3"
+     },
+     {
+      "text": "She worked hard all day in the hot sun.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "The field belonged to a kind man.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_k3",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.852
+     ]
+    },
+    {
+     "actor": "boaz_k3",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.835
+     ]
+    },
+    {
+     "actor": "worker_left_k3",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.487
+     ]
+    },
+    {
+     "actor": "workers_right_k3",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.435
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "boaz_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "ruth_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "boaz_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "ruth_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "boaz_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "boaz_k3",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The field belonged to a kind man.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f13-ruth_starter_s13.mp3"
+     },
+     {
+      "text": "His name was Boaz.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f13-ruth_starter_s14.mp3"
+     },
+     {
+      "text": "Boaz saw Ruth work.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "f13-ruth_starter_s15.mp3"
+     },
+     {
+      "text": "He said, \"Stay in my field. My men will take care of you. Eat and drink with us.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f13-ruth_starter_s16.mp3"
+     },
+     {
+      "text": "Ruth was glad.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f13-ruth_starter_s17.mp3"
+     },
+     {
+      "text": "Boaz gave her lots of grain.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f13-ruth_starter_s18.mp3"
+     },
+     {
+      "text": "He was kind to her.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Every day Ruth worked in the fields.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_k4",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.916
+     ]
+    },
+    {
+     "actor": "naomi_k4",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.83
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "ruth_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "naomi_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "ruth_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "naomi_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "ruth_k4",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Every day Ruth worked in the fields.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f13-ruth_starter_s20.mp3"
+     },
+     {
+      "text": "She came home with grain for Naomi.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f13-ruth_starter_s21.mp3"
+     },
+     {
+      "text": "Naomi thanked God for Ruth.",
+      "cues": [
+       "c3",
+       "c4",
+       "k3"
+      ],
+      "audio": "f13-ruth_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Boaz married Ruth.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_k5",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.838
+     ]
+    },
+    {
+     "actor": "boaz_k5",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.859
+     ]
+    },
+    {
+     "actor": "naomi_baby_k5",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.91
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "ruth_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "boaz_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "naomi_baby_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "naomi_baby_k5",
+     "source": "strong verb"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "ruth_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "boaz_k5",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Boaz married Ruth.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f13-ruth_starter_s23.mp3"
+     },
+     {
+      "text": "They were happy.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s24.mp3"
+     },
+     {
+      "text": "God gave them a baby boy.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f13-ruth_starter_s25.mp3"
+     },
+     {
+      "text": "His name was Obed.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s26.mp3"
+     },
+     {
+      "text": "Naomi held the baby.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f13-ruth_starter_s27.mp3"
+     },
+     {
+      "text": "She was glad again.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f13-ruth_starter_s28.mp3"
+     },
+     {
+      "text": "Obed grew up.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s29.mp3"
+     },
+     {
+      "text": "His son was Jesse.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s30.mp3"
+     },
+     {
+      "text": "Jesse's son was David.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s31.mp3"
+     },
+     {
+      "text": "David became the great king of Israel.",
+      "cues": [],
+      "audio": "f13-ruth_starter_s32.mp3"
+     },
+     {
+      "text": "God blessed Ruth, because she was kind and true.",
+      "cues": [
+       "c5",
+       "k3"
+      ],
+      "audio": "f13-ruth_starter_s33.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, a woman named Naomi lived far from home, in the land of Moab.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_e1",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.797
+     ]
+    },
+    {
+     "actor": "naomi_e1",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.88
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "naomi_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "naomi_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "ruth_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "ruth_e1",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Long ago, a woman named Naomi lived far from home, in the land of Moab.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f13-ruth_middle1_s01.mp3"
+     },
+     {
+      "text": "Her husband had died, and then her two sons died too.",
+      "cues": [],
+      "audio": "f13-ruth_middle1_s02.mp3"
+     },
+     {
+      "text": "Naomi was very sad.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f13-ruth_middle1_s03.mp3"
+     },
+     {
+      "text": "She said, \"I will go back to my home in Bethlehem.\"",
+      "cues": [],
+      "audio": "f13-ruth_middle1_s04.mp3"
+     },
+     {
+      "text": "Her son's wife was Ruth, and Ruth said, \"Do not ask me to leave you. Where you go, I will go. Your people will be my people, and your God will be my God.\"",
+      "cues": [
+       "c3",
+       "k3"
+      ],
+      "audio": "f13-ruth_middle1_s05.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "So Ruth went with Naomi.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_e2",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.915
+     ]
+    },
+    {
+     "actor": "naomi_e2",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.81
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "ruth_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "naomi_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "ruth_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "ruth_e2",
+     "to": [
+      0.46,
+      0.915
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "naomi_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "naomi_e2",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "ruth_e2",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "So Ruth went with Naomi.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f13-ruth_middle1_s06.mp3"
+     },
+     {
+      "text": "They walked a long way to Bethlehem.",
+      "cues": [],
+      "audio": "f13-ruth_middle1_s07.mp3"
+     },
+     {
+      "text": "They had no food and no money.",
+      "cues": [],
+      "audio": "f13-ruth_middle1_s08.mp3"
+     },
+     {
+      "text": "Ruth said, \"I will go to the fields and pick up the grain that the workers leave behind.\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f13-ruth_middle1_s09.mp3"
+     },
+     {
+      "text": "All day she worked hard in the hot sun, gathering grain so that she and Naomi could eat.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f13-ruth_middle1_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "The workers left extra grain on purpose, because Boaz had told them to be kind to her.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_e3",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.852
+     ]
+    },
+    {
+     "actor": "boaz_e3",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.835
+     ]
+    },
+    {
+     "actor": "worker_left_e3",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.487
+     ]
+    },
+    {
+     "actor": "workers_right_e3",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.435
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "boaz_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "worker_left_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "workers_right_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "ruth_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "boaz_e3",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The workers left extra grain on purpose, because Boaz had told them to be kind to her.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f13-ruth_middle1_s11.mp3"
+     },
+     {
+      "text": "At the end of the day, Ruth had gathered a whole basket of grain.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "f13-ruth_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-3.webp",
+   "alt": "The field belonged to a kind and rich man named Boaz.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_e4",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.852
+     ]
+    },
+    {
+     "actor": "boaz_e4",
+     "pose": "idle",
+     "at": [
+      0.68,
+      0.835
+     ]
+    },
+    {
+     "actor": "worker_left_e4",
+     "pose": "idle",
+     "at": [
+      0.17,
+      0.487
+     ]
+    },
+    {
+     "actor": "workers_right_e4",
+     "pose": "idle",
+     "at": [
+      0.88,
+      0.435
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "boaz_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "ruth_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "worker_left_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "workers_right_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "ruth_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "boaz_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "ruth_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "boaz_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "worker_left_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "boaz_e4",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The field belonged to a kind and rich man named Boaz.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f13-ruth_middle1_s13.mp3"
+     },
+     {
+      "text": "He saw Ruth working, and he asked about her.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f13-ruth_middle1_s14.mp3"
+     },
+     {
+      "text": "\"Stay in my field,\" he said.",
+      "cues": [],
+      "audio": "f13-ruth_middle1_s15.mp3"
+     },
+     {
+      "text": "\"My workers will take care of you. Eat and drink with us.\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f13-ruth_middle1_s16.mp3"
+     },
+     {
+      "text": "Ruth was so glad.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f13-ruth_middle1_s17.mp3"
+     },
+     {
+      "text": "Boaz gave her lots of grain, and he was kind to her and to Naomi.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "f13-ruth_middle1_s18.mp3"
+     },
+     {
+      "text": "Boaz said, \"May God bless you, Ruth. You left your home to take care of Naomi. God will reward you for your kindness.\"",
+      "cues": [
+       "c7",
+       "c8",
+       "c9",
+       "k3"
+      ],
+      "audio": "f13-ruth_middle1_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "In time, Boaz married Ruth, and they were very happy.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "ruth_e5",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.838
+     ]
+    },
+    {
+     "actor": "boaz_e5",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.859
+     ]
+    },
+    {
+     "actor": "naomi_baby_e5",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.91
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "ruth_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "boaz_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "naomi_baby_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "naomi_baby_e5",
+     "source": "strong verb"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "ruth_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "boaz_e5",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "In time, Boaz married Ruth, and they were very happy.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f13-ruth_middle1_s20.mp3"
+     },
+     {
+      "text": "God gave them a baby boy, and they named him Obed.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f13-ruth_middle1_s21.mp3"
+     },
+     {
+      "text": "Naomi held the baby in her arms, and she was glad again.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f13-ruth_middle1_s22.mp3"
+     },
+     {
+      "text": "Obed grew up, and his son was Jesse.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f13-ruth_middle1_s23.mp3"
+     },
+     {
+      "text": "Jesse's son was David, who became the greatest king of Israel.",
+      "cues": [],
+      "audio": "f13-ruth_middle1_s24.mp3"
+     },
+     {
+      "text": "God blessed Ruth, because she was kind, loyal, and true.",
+      "cues": [
+       "c5",
+       "k3"
+      ],
+      "audio": "f13-ruth_middle1_s25.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k1",
+   "prompt": "What did Ruth say to Naomi?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Goodbye",
+    "Where you go, I will go",
+    "I'm staying here",
+    "Come with me"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Who did Ruth marry?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Boaz",
+    "David",
+    "Samuel",
+    "Eli"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "Who was their baby's famous grandson?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Solomon",
+    "King David",
+    "Moses",
+    "Abraham"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e1",
+   "prompt": "What did Ruth say to Naomi?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Goodbye",
+    "Where you go, I will go",
+    "I'm staying here",
+    "Come with me"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "Who did Ruth marry?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Boaz",
+    "David",
+    "Samuel",
+    "Eli"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "Who was their baby's famous grandson?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Solomon",
+    "King David",
+    "Moses",
+    "Abraham"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Ruth 1, 2, 4:9–17",
+ "testament": "old"
+}

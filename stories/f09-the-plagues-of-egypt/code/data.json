@@ -1,0 +1,2331 @@
+{
+ "id": "f09-the-plagues-of-egypt",
+ "title": "The Plagues of Egypt",
+ "moral": "You can read this story in the Bible: Exodus 7:14–25; Exodus 8; Exodus 9; Exodus 10; Exodus 11; Exodus 12:1–32.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "moses_k1": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.561,
+   "poses": {
+    "idle": "cut-1-moses.webp"
+   }
+  },
+  "aaron_k1": {
+   "name": "Aaron",
+   "kind": "character",
+   "size": 0.624,
+   "poses": {
+    "idle": "cut-1-aaron.webp"
+   }
+  },
+  "pharaoh_k1": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.675,
+   "poses": {
+    "idle": "cut-1-pharaoh.webp"
+   }
+  },
+  "man_k2": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.291,
+   "poses": {
+    "idle": "cut-2-man.webp"
+   }
+  },
+  "woman_k2": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.32,
+   "poses": {
+    "idle": "cut-2-woman.webp"
+   }
+  },
+  "fish_k2": {
+   "name": "Fish",
+   "kind": "character",
+   "size": 0.051,
+   "poses": {
+    "idle": "cut-2-fish.webp"
+   }
+  },
+  "aaron_k3": {
+   "name": "Aaron",
+   "kind": "character",
+   "size": 0.617,
+   "poses": {
+    "idle": "cut-3-aaron.webp"
+   }
+  },
+  "moses_k3": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.601,
+   "poses": {
+    "idle": "cut-3-moses.webp"
+   }
+  },
+  "wiseman_k3": {
+   "name": "Wiseman",
+   "kind": "character",
+   "size": 0.435,
+   "poses": {
+    "idle": "cut-3-wiseman.webp"
+   }
+  },
+  "wiseman2_k3": {
+   "name": "Wiseman",
+   "kind": "character",
+   "size": 0.459,
+   "poses": {
+    "idle": "cut-3-wiseman2.webp"
+   }
+  },
+  "pharaoh_k3": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.834,
+   "poses": {
+    "idle": "cut-3-pharaoh.webp"
+   }
+  },
+  "snake_k3": {
+   "name": "Snake",
+   "kind": "character",
+   "size": 0.634,
+   "poses": {
+    "idle": "cut-3-snake.webp"
+   }
+  },
+  "woman_k4": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.505,
+   "poses": {
+    "idle": "cut-4-woman.webp"
+   }
+  },
+  "frog_k4": {
+   "name": "Frog",
+   "kind": "character",
+   "size": 0.119,
+   "poses": {
+    "idle": "cut-4-frog.webp"
+   }
+  },
+  "frog2_k4": {
+   "name": "Frog",
+   "kind": "character",
+   "size": 0.093,
+   "poses": {
+    "idle": "cut-4-frog2.webp"
+   }
+  },
+  "cow_k5": {
+   "name": "Cow",
+   "kind": "character",
+   "size": 0.162,
+   "poses": {
+    "idle": "cut-5-cow.webp"
+   }
+  },
+  "locusts_k5": {
+   "name": "Locusts",
+   "kind": "character",
+   "size": 0.166,
+   "poses": {
+    "idle": "cut-5-locusts.webp"
+   }
+  },
+  "father_k6": {
+   "name": "Father",
+   "kind": "character",
+   "size": 0.379,
+   "poses": {
+    "idle": "cut-6-father.webp"
+   }
+  },
+  "mother_k6": {
+   "name": "Mother",
+   "kind": "character",
+   "size": 0.277,
+   "poses": {
+    "idle": "cut-6-mother.webp"
+   }
+  },
+  "boy_k6": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.26,
+   "poses": {
+    "idle": "cut-6-boy.webp"
+   }
+  },
+  "girl_k6": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.255,
+   "poses": {
+    "idle": "cut-6-girl.webp"
+   }
+  },
+  "goat_k6": {
+   "name": "Goat",
+   "kind": "character",
+   "size": 0.16,
+   "poses": {
+    "idle": "cut-6-goat.webp"
+   }
+  },
+  "moses_k7": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.524,
+   "poses": {
+    "idle": "cut-7-moses.webp"
+   }
+  },
+  "woman_k7": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.275,
+   "poses": {
+    "idle": "cut-7-woman.webp"
+   }
+  },
+  "child_k7": {
+   "name": "Child",
+   "kind": "character",
+   "size": 0.16,
+   "poses": {
+    "idle": "cut-7-child.webp"
+   }
+  },
+  "donkey_k7": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.145,
+   "poses": {
+    "idle": "cut-7-donkey.webp"
+   }
+  },
+  "moses_e1": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.561,
+   "poses": {
+    "idle": "cut-1-moses.webp"
+   }
+  },
+  "aaron_e1": {
+   "name": "Aaron",
+   "kind": "character",
+   "size": 0.624,
+   "poses": {
+    "idle": "cut-1-aaron.webp"
+   }
+  },
+  "pharaoh_e1": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.675,
+   "poses": {
+    "idle": "cut-1-pharaoh.webp"
+   }
+  },
+  "man_e2": {
+   "name": "Man",
+   "kind": "character",
+   "size": 0.291,
+   "poses": {
+    "idle": "cut-2-man.webp"
+   }
+  },
+  "woman_e2": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.32,
+   "poses": {
+    "idle": "cut-2-woman.webp"
+   }
+  },
+  "fish_e2": {
+   "name": "Fish",
+   "kind": "character",
+   "size": 0.051,
+   "poses": {
+    "idle": "cut-2-fish.webp"
+   }
+  },
+  "aaron_e3": {
+   "name": "Aaron",
+   "kind": "character",
+   "size": 0.617,
+   "poses": {
+    "idle": "cut-3-aaron.webp"
+   }
+  },
+  "moses_e3": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.601,
+   "poses": {
+    "idle": "cut-3-moses.webp"
+   }
+  },
+  "wiseman_e3": {
+   "name": "Wiseman",
+   "kind": "character",
+   "size": 0.435,
+   "poses": {
+    "idle": "cut-3-wiseman.webp"
+   }
+  },
+  "wiseman2_e3": {
+   "name": "Wiseman",
+   "kind": "character",
+   "size": 0.459,
+   "poses": {
+    "idle": "cut-3-wiseman2.webp"
+   }
+  },
+  "pharaoh_e3": {
+   "name": "Pharaoh",
+   "kind": "character",
+   "size": 0.834,
+   "poses": {
+    "idle": "cut-3-pharaoh.webp"
+   }
+  },
+  "snake_e3": {
+   "name": "Snake",
+   "kind": "character",
+   "size": 0.634,
+   "poses": {
+    "idle": "cut-3-snake.webp"
+   }
+  },
+  "woman_e4": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.505,
+   "poses": {
+    "idle": "cut-4-woman.webp"
+   }
+  },
+  "frog_e4": {
+   "name": "Frog",
+   "kind": "character",
+   "size": 0.119,
+   "poses": {
+    "idle": "cut-4-frog.webp"
+   }
+  },
+  "frog2_e4": {
+   "name": "Frog",
+   "kind": "character",
+   "size": 0.093,
+   "poses": {
+    "idle": "cut-4-frog2.webp"
+   }
+  },
+  "cow_e5": {
+   "name": "Cow",
+   "kind": "character",
+   "size": 0.162,
+   "poses": {
+    "idle": "cut-5-cow.webp"
+   }
+  },
+  "locusts_e5": {
+   "name": "Locusts",
+   "kind": "character",
+   "size": 0.166,
+   "poses": {
+    "idle": "cut-5-locusts.webp"
+   }
+  },
+  "father_e6": {
+   "name": "Father",
+   "kind": "character",
+   "size": 0.379,
+   "poses": {
+    "idle": "cut-6-father.webp"
+   }
+  },
+  "mother_e6": {
+   "name": "Mother",
+   "kind": "character",
+   "size": 0.277,
+   "poses": {
+    "idle": "cut-6-mother.webp"
+   }
+  },
+  "boy_e6": {
+   "name": "Boy",
+   "kind": "character",
+   "size": 0.26,
+   "poses": {
+    "idle": "cut-6-boy.webp"
+   }
+  },
+  "girl_e6": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.255,
+   "poses": {
+    "idle": "cut-6-girl.webp"
+   }
+  },
+  "goat_e6": {
+   "name": "Goat",
+   "kind": "character",
+   "size": 0.16,
+   "poses": {
+    "idle": "cut-6-goat.webp"
+   }
+  },
+  "moses_e7": {
+   "name": "Moses",
+   "kind": "character",
+   "size": 0.524,
+   "poses": {
+    "idle": "cut-7-moses.webp"
+   }
+  },
+  "woman_e7": {
+   "name": "Woman",
+   "kind": "character",
+   "size": 0.275,
+   "poses": {
+    "idle": "cut-7-woman.webp"
+   }
+  },
+  "child_e7": {
+   "name": "Child",
+   "kind": "character",
+   "size": 0.16,
+   "poses": {
+    "idle": "cut-7-child.webp"
+   }
+  },
+  "donkey_e7": {
+   "name": "Donkey",
+   "kind": "character",
+   "size": 0.145,
+   "poses": {
+    "idle": "cut-7-donkey.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "God sent Moses to Pharaoh.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_k1",
+     "pose": "idle",
+     "at": [
+      0.28,
+      0.811
+     ]
+    },
+    {
+     "actor": "aaron_k1",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.862
+     ]
+    },
+    {
+     "actor": "pharaoh_k1",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.917
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "pharaoh_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "moses_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "moses_k1",
+     "to": [
+      0.28,
+      0.811
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "pharaoh_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "aaron_k1",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "God sent Moses to Pharaoh.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s01.mp3"
+     },
+     {
+      "text": "Moses said, \"Let God's people go!\"",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s02.mp3"
+     },
+     {
+      "text": "But Pharaoh said no.",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s03.mp3"
+     },
+     {
+      "text": "He would not let them go.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s04.mp3"
+     },
+     {
+      "text": "So God sent bad things to Egypt.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s05.mp3"
+     },
+     {
+      "text": "They are called plagues.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "First, the river turned to blood.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "man_k2",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.766
+     ]
+    },
+    {
+     "actor": "woman_k2",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.81
+     ]
+    },
+    {
+     "actor": "fish_k2",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.645
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "fish_k2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "man_k2",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "fish_k2",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "First, the river turned to blood.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s07.mp3"
+     },
+     {
+      "text": "The fish died.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s08.mp3"
+     },
+     {
+      "text": "The water was red.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s09.mp3"
+     },
+     {
+      "text": "But Pharaoh still said no.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Moses and Aaron went to Pharaoh again.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "aaron_k3",
+     "pose": "idle",
+     "at": [
+      0.14,
+      0.868
+     ]
+    },
+    {
+     "actor": "moses_k3",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.78
+     ]
+    },
+    {
+     "actor": "wiseman_k3",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.537
+     ]
+    },
+    {
+     "actor": "wiseman2_k3",
+     "pose": "idle",
+     "at": [
+      0.9,
+      0.63
+     ]
+    },
+    {
+     "actor": "pharaoh_k3",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.967
+     ]
+    },
+    {
+     "actor": "snake_k3",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "aaron_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "moses_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "pharaoh_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "aaron_k3",
+     "source": "strong verb"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "snake_k3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "aaron_k3",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Moses and Aaron went to Pharaoh again.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s11.mp3"
+     },
+     {
+      "text": "Aaron threw down his staff.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s12.mp3"
+     },
+     {
+      "text": "It became a snake!",
+      "cues": [
+       "c5",
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s13.mp3"
+     },
+     {
+      "text": "But Pharaoh's heart was hard.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s14.mp3"
+     },
+     {
+      "text": "He still said no.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then frogs came.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "woman_k4",
+     "pose": "idle",
+     "at": [
+      0.26,
+      0.752
+     ]
+    },
+    {
+     "actor": "frog_k4",
+     "pose": "idle",
+     "at": [
+      0.08,
+      0.652
+     ]
+    },
+    {
+     "actor": "frog2_k4",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.606
+     ]
+    },
+    {
+     "actor": "frog_k4",
+     "pose": "idle",
+     "at": [
+      0.64,
+      0.86
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "frog_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "frog2_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "frog_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "frog_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "frog2_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "frog_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "frog_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "frog2_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "frog_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "react",
+     "actor": "frog_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c11": {
+     "do": "react",
+     "actor": "frog2_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c12": {
+     "do": "react",
+     "actor": "frog_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "frog_k4",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then frogs came.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s16.mp3"
+     },
+     {
+      "text": "Frogs were in the houses.",
+      "cues": [
+       "c4",
+       "c5",
+       "c6"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s17.mp3"
+     },
+     {
+      "text": "Frogs were in the beds.",
+      "cues": [
+       "c7",
+       "c8",
+       "c9",
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s18.mp3"
+     },
+     {
+      "text": "Frogs were all over!",
+      "cues": [
+       "c10",
+       "c11",
+       "c12"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s19.mp3"
+     },
+     {
+      "text": "But Pharaoh still said no.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s20.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Then God sent more plagues.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "cow_k5",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.761
+     ]
+    },
+    {
+     "actor": "locusts_k5",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.433
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "cow_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "locusts_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "locusts_k5",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then God sent more plagues.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s21.mp3"
+     },
+     {
+      "text": "Little bugs bit the people.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s22.mp3"
+     },
+     {
+      "text": "The cows got sick.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s23.mp3"
+     },
+     {
+      "text": "Boils came on the skin.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s24.mp3"
+     },
+     {
+      "text": "Big hail fell from the sky.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s25.mp3"
+     },
+     {
+      "text": "Locusts ate all the green plants.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s26.mp3"
+     },
+     {
+      "text": "Then it was dark for three days.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s27.mp3"
+     },
+     {
+      "text": "No one could see.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s28.mp3"
+     },
+     {
+      "text": "But Pharaoh still said no.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s29.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "God's people were safe in their homes.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "father_k6",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.75
+     ]
+    },
+    {
+     "actor": "mother_k6",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.698
+     ]
+    },
+    {
+     "actor": "boy_k6",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.83
+     ]
+    },
+    {
+     "actor": "girl_k6",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.827
+     ]
+    },
+    {
+     "actor": "goat_k6",
+     "pose": "idle",
+     "at": [
+      0.89,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mother_k6",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "father_k6",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "God's people were safe in their homes.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s30.mp3"
+     },
+     {
+      "text": "God kept them safe from the plagues.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s31.mp3"
+     },
+     {
+      "text": "They trusted God.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s32.mp3"
+     },
+     {
+      "text": "They waited for the day to go free.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s33.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "At last, God sent one more plague.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_k7",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.882
+     ]
+    },
+    {
+     "actor": "woman_k7",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.817
+     ]
+    },
+    {
+     "actor": "child_k7",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.88
+     ]
+    },
+    {
+     "actor": "donkey_k7",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.853
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "moses_k7",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "At last, God sent one more plague.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s34.mp3"
+     },
+     {
+      "text": "It was very sad.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s35.mp3"
+     },
+     {
+      "text": "Then Pharaoh said, \"Go! Go now!\"",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s36.mp3"
+     },
+     {
+      "text": "So God's people left Egypt.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_starter_s37.mp3"
+     },
+     {
+      "text": "God saved His people.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s38.mp3"
+     },
+     {
+      "text": "He was strong, and He took care of them.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_starter_s39.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "God sent Moses and his brother Aaron to Pharaoh.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_e1",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.811
+     ]
+    },
+    {
+     "actor": "aaron_e1",
+     "pose": "idle",
+     "at": [
+      0.44,
+      0.862
+     ]
+    },
+    {
+     "actor": "pharaoh_e1",
+     "pose": "idle",
+     "at": [
+      0.78,
+      0.917
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "aaron_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "pharaoh_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "moses_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "pharaoh_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "aaron_e1",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "God sent Moses and his brother Aaron to Pharaoh.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s01.mp3"
+     },
+     {
+      "text": "\"Let God's people go!\"",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s02.mp3"
+     },
+     {
+      "text": "Moses said.",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s03.mp3"
+     },
+     {
+      "text": "But Pharaoh said no.",
+      "cues": [
+       "c5",
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s04.mp3"
+     },
+     {
+      "text": "He would not let the Israelites go free.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s05.mp3"
+     },
+     {
+      "text": "So God sent terrible troubles to Egypt.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s06.mp3"
+     },
+     {
+      "text": "They are called the plagues.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s07.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "First, the great river Nile turned to blood.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "man_e2",
+     "pose": "idle",
+     "at": [
+      0.19,
+      0.766
+     ]
+    },
+    {
+     "actor": "woman_e2",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.81
+     ]
+    },
+    {
+     "actor": "fish_e2",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.645
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "fish_e2",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "man_e2",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "fish_e2",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "First, the great river Nile turned to blood.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s08.mp3"
+     },
+     {
+      "text": "The fish died, and the water was red and smelled bad.",
+      "cues": [
+       "c1",
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s09.mp3"
+     },
+     {
+      "text": "But Pharaoh's heart was hard, and he still said no.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Moses and Aaron went to Pharaoh again.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "aaron_e3",
+     "pose": "idle",
+     "at": [
+      0.14,
+      0.868
+     ]
+    },
+    {
+     "actor": "moses_e3",
+     "pose": "idle",
+     "at": [
+      0.35,
+      0.78
+     ]
+    },
+    {
+     "actor": "wiseman_e3",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.537
+     ]
+    },
+    {
+     "actor": "wiseman2_e3",
+     "pose": "idle",
+     "at": [
+      0.9,
+      0.63
+     ]
+    },
+    {
+     "actor": "pharaoh_e3",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.967
+     ]
+    },
+    {
+     "actor": "snake_e3",
+     "pose": "idle",
+     "at": [
+      0.48,
+      0.97
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "aaron_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "moses_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "pharaoh_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "emphasise",
+     "actor": "aaron_e3",
+     "source": "strong verb"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "snake_e3",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "aaron_e3",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Moses and Aaron went to Pharaoh again.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s11.mp3"
+     },
+     {
+      "text": "Aaron threw down his staff, and it became a snake!",
+      "cues": [
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s12.mp3"
+     },
+     {
+      "text": "But Pharaoh's wise men did the same thing with their magic, and Pharaoh's heart stayed hard.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s13.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then frogs came up out of the river.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "woman_e4",
+     "pose": "idle",
+     "at": [
+      0.26,
+      0.752
+     ]
+    },
+    {
+     "actor": "frog_e4",
+     "pose": "idle",
+     "at": [
+      0.08,
+      0.652
+     ]
+    },
+    {
+     "actor": "frog2_e4",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.606
+     ]
+    },
+    {
+     "actor": "frog_e4",
+     "pose": "idle",
+     "at": [
+      0.64,
+      0.86
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "frog_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "frog2_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "frog_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "frog_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "frog2_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "frog_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "frog_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "frog2_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "react",
+     "actor": "frog_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c10": {
+     "do": "react",
+     "actor": "frog_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c11": {
+     "do": "react",
+     "actor": "frog2_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c12": {
+     "do": "react",
+     "actor": "frog_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "frog_e4",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then frogs came up out of the river.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s14.mp3"
+     },
+     {
+      "text": "Frogs were in the houses, in the beds, and in the ovens.",
+      "cues": [
+       "c4",
+       "c5",
+       "c6"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s15.mp3"
+     },
+     {
+      "text": "Frogs were everywhere!",
+      "cues": [
+       "c7",
+       "c8",
+       "c9",
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s16.mp3"
+     },
+     {
+      "text": "Pharaoh asked Moses to take the frogs away, but when they were gone, he still said no.",
+      "cues": [
+       "c10",
+       "c11",
+       "c12",
+       "k3"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Then God sent more plagues.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "cow_e5",
+     "pose": "idle",
+     "at": [
+      0.24,
+      0.761
+     ]
+    },
+    {
+     "actor": "locusts_e5",
+     "pose": "idle",
+     "at": [
+      0.55,
+      0.433
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "cow_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "locusts_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "locusts_e5",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then God sent more plagues.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s18.mp3"
+     },
+     {
+      "text": "Clouds of tiny gnats bit the people.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s19.mp3"
+     },
+     {
+      "text": "The cows and horses got sick and died.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s20.mp3"
+     },
+     {
+      "text": "Painful boils came on the skin of the Egyptians.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s21.mp3"
+     },
+     {
+      "text": "Great hail fell from the sky and broke the trees.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s22.mp3"
+     },
+     {
+      "text": "Hungry locusts ate every green plant that was left.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s23.mp3"
+     },
+     {
+      "text": "Then darkness covered Egypt for three days, so dark that no one could see.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s24.mp3"
+     },
+     {
+      "text": "But Pharaoh still said no.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s25.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Through it all, God's people were safe in their homes in Goshen.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "father_e6",
+     "pose": "idle",
+     "at": [
+      0.58,
+      0.75
+     ]
+    },
+    {
+     "actor": "mother_e6",
+     "pose": "idle",
+     "at": [
+      0.72,
+      0.698
+     ]
+    },
+    {
+     "actor": "boy_e6",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.83
+     ]
+    },
+    {
+     "actor": "girl_e6",
+     "pose": "idle",
+     "at": [
+      0.75,
+      0.827
+     ]
+    },
+    {
+     "actor": "goat_e6",
+     "pose": "idle",
+     "at": [
+      0.89,
+      0.75
+     ]
+    }
+   ],
+   "cues": {
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "mother_e6",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "father_e6",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Through it all, God's people were safe in their homes in Goshen.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s26.mp3"
+     },
+     {
+      "text": "The plagues did not hurt them, because God kept them safe.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s27.mp3"
+     },
+     {
+      "text": "They trusted God, and they waited for the day He would set them free.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s28.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "At last, God sent one more plague, and it was very sad.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "moses_e7",
+     "pose": "idle",
+     "at": [
+      0.13,
+      0.882
+     ]
+    },
+    {
+     "actor": "woman_e7",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.817
+     ]
+    },
+    {
+     "actor": "child_e7",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.88
+     ]
+    },
+    {
+     "actor": "donkey_e7",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.853
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "moses_e7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "moses_e7",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "At last, God sent one more plague, and it was very sad.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s29.mp3"
+     },
+     {
+      "text": "That night Pharaoh called Moses and said, \"Go! Go now, all of you!\"",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s30.mp3"
+     },
+     {
+      "text": "So God's people left Egypt at last.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f09-the-plagues-of-egypt_middle1_s31.mp3"
+     },
+     {
+      "text": "God had saved His people with His great power, and He took care of them.",
+      "cues": [],
+      "audio": "f09-the-plagues-of-egypt_middle1_s32.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Who was the leader of Egypt?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Pharaoh",
+    "King",
+    "Emperor",
+    "Caesar"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "How many plagues did God send?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Five",
+    "Ten",
+    "Seven",
+    "Twelve"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k5",
+   "prompt": "What was the last plague?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Darkness",
+    "Locusts",
+    "Firstborn sons died",
+    "Hail"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "Who was the leader of Egypt?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Pharaoh",
+    "King",
+    "Emperor",
+    "Caesar"
+   ],
+   "answer": 0,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "How many plagues did God send?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Five",
+    "Ten",
+    "Seven",
+    "Twelve"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e5",
+   "prompt": "What was the last plague?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Darkness",
+    "Locusts",
+    "Firstborn sons died",
+    "Hail"
+   ],
+   "answer": 2,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Exodus 7:14–25; Exodus 8; Exodus 9; Exodus 10; Exodus 11; Exodus 12:1–32",
+ "testament": "old"
+}

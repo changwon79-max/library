@@ -1,0 +1,2154 @@
+{
+ "id": "f31-jesus-on-the-cross",
+ "title": "Jesus on the Cross",
+ "moral": "You can read this story in the Bible: Matthew 26:31–75; John 18:1–8.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "table_k1": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.407,
+   "poses": {
+    "idle": "cut-1-table.webp"
+   }
+  },
+  "disciple_green_k1": {
+   "name": "Disciple green",
+   "kind": "character",
+   "size": 0.354,
+   "poses": {
+    "idle": "cut-1-disciple-green.webp"
+   }
+  },
+  "jesus_k1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.474,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "peter_k1": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.761,
+   "poses": {
+    "idle": "cut-1-peter.webp"
+   }
+  },
+  "disciple_blue_k1": {
+   "name": "Disciple blue",
+   "kind": "character",
+   "size": 0.476,
+   "poses": {
+    "idle": "cut-1-disciple-blue.webp"
+   }
+  },
+  "disciple_brown_k1": {
+   "name": "Disciple brown",
+   "kind": "character",
+   "size": 0.484,
+   "poses": {
+    "idle": "cut-1-disciple-brown.webp"
+   }
+  },
+  "rooster_k2": {
+   "name": "Rooster",
+   "kind": "character",
+   "size": 0.255,
+   "poses": {
+    "idle": "cut-2-rooster.webp"
+   }
+  },
+  "lantern_k2": {
+   "name": "Lantern",
+   "kind": "character",
+   "size": 0.197,
+   "poses": {
+    "idle": "cut-2-lantern.webp"
+   }
+  },
+  "jesus_k2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.714,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "peter_k2": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.644,
+   "poses": {
+    "idle": "cut-2-peter.webp"
+   }
+  },
+  "sleepers_left_k3": {
+   "name": "Sleepers left",
+   "kind": "character",
+   "size": 0.331,
+   "poses": {
+    "idle": "cut-3-sleepers-left.webp"
+   }
+  },
+  "sleeper_right_k3": {
+   "name": "Sleeper right",
+   "kind": "character",
+   "size": 0.151,
+   "poses": {
+    "idle": "cut-3-sleeper-right.webp"
+   }
+  },
+  "jesus_k3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.584,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "guards_left_k4": {
+   "name": "Guards left",
+   "kind": "character",
+   "size": 0.307,
+   "poses": {
+    "idle": "cut-4-guards-left.webp"
+   }
+  },
+  "guards_right_k4": {
+   "name": "Guards right",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-4-guards-right.webp"
+   }
+  },
+  "judas_jesus_k4": {
+   "name": "Judas jesus",
+   "kind": "character",
+   "size": 0.479,
+   "poses": {
+    "idle": "cut-4-judas-jesus.webp"
+   }
+  },
+  "fire_k5": {
+   "name": "Fire",
+   "kind": "prop",
+   "size": 0.174,
+   "poses": {
+    "idle": "cut-5-fire.webp"
+   }
+  },
+  "watchers_k5": {
+   "name": "Watchers",
+   "kind": "character",
+   "size": 0.258,
+   "poses": {
+    "idle": "cut-5-watchers.webp"
+   }
+  },
+  "girl_k5": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.604,
+   "poses": {
+    "idle": "cut-5-girl.webp"
+   }
+  },
+  "peter_k5": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.653,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "rooster_k6": {
+   "name": "Rooster",
+   "kind": "character",
+   "size": 0.266,
+   "poses": {
+    "idle": "cut-6-rooster.webp"
+   }
+  },
+  "peter_k6": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.771,
+   "poses": {
+    "idle": "cut-6-peter.webp"
+   }
+  },
+  "guards_k7": {
+   "name": "Guards",
+   "kind": "character",
+   "size": 0.253,
+   "poses": {
+    "idle": "cut-7-guards.webp"
+   }
+  },
+  "jesus_k7": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.566,
+   "poses": {
+    "idle": "cut-7-jesus.webp"
+   }
+  },
+  "table_e1": {
+   "name": "Table",
+   "kind": "prop",
+   "size": 0.407,
+   "poses": {
+    "idle": "cut-1-table.webp"
+   }
+  },
+  "disciple_green_e1": {
+   "name": "Disciple green",
+   "kind": "character",
+   "size": 0.354,
+   "poses": {
+    "idle": "cut-1-disciple-green.webp"
+   }
+  },
+  "jesus_e1": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.474,
+   "poses": {
+    "idle": "cut-1-jesus.webp"
+   }
+  },
+  "peter_e1": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.761,
+   "poses": {
+    "idle": "cut-1-peter.webp"
+   }
+  },
+  "disciple_blue_e1": {
+   "name": "Disciple blue",
+   "kind": "character",
+   "size": 0.476,
+   "poses": {
+    "idle": "cut-1-disciple-blue.webp"
+   }
+  },
+  "disciple_brown_e1": {
+   "name": "Disciple brown",
+   "kind": "character",
+   "size": 0.484,
+   "poses": {
+    "idle": "cut-1-disciple-brown.webp"
+   }
+  },
+  "rooster_e2": {
+   "name": "Rooster",
+   "kind": "character",
+   "size": 0.255,
+   "poses": {
+    "idle": "cut-2-rooster.webp"
+   }
+  },
+  "lantern_e2": {
+   "name": "Lantern",
+   "kind": "character",
+   "size": 0.197,
+   "poses": {
+    "idle": "cut-2-lantern.webp"
+   }
+  },
+  "jesus_e2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.714,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "peter_e2": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.644,
+   "poses": {
+    "idle": "cut-2-peter.webp"
+   }
+  },
+  "sleepers_left_e3": {
+   "name": "Sleepers left",
+   "kind": "character",
+   "size": 0.331,
+   "poses": {
+    "idle": "cut-3-sleepers-left.webp"
+   }
+  },
+  "sleeper_right_e3": {
+   "name": "Sleeper right",
+   "kind": "character",
+   "size": 0.151,
+   "poses": {
+    "idle": "cut-3-sleeper-right.webp"
+   }
+  },
+  "jesus_e3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.584,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "guards_left_e4": {
+   "name": "Guards left",
+   "kind": "character",
+   "size": 0.307,
+   "poses": {
+    "idle": "cut-4-guards-left.webp"
+   }
+  },
+  "guards_right_e4": {
+   "name": "Guards right",
+   "kind": "character",
+   "size": 0.387,
+   "poses": {
+    "idle": "cut-4-guards-right.webp"
+   }
+  },
+  "judas_jesus_e4": {
+   "name": "Judas jesus",
+   "kind": "character",
+   "size": 0.479,
+   "poses": {
+    "idle": "cut-4-judas-jesus.webp"
+   }
+  },
+  "fire_e5": {
+   "name": "Fire",
+   "kind": "prop",
+   "size": 0.174,
+   "poses": {
+    "idle": "cut-5-fire.webp"
+   }
+  },
+  "watchers_e5": {
+   "name": "Watchers",
+   "kind": "character",
+   "size": 0.258,
+   "poses": {
+    "idle": "cut-5-watchers.webp"
+   }
+  },
+  "girl_e5": {
+   "name": "Girl",
+   "kind": "character",
+   "size": 0.604,
+   "poses": {
+    "idle": "cut-5-girl.webp"
+   }
+  },
+  "peter_e5": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.653,
+   "poses": {
+    "idle": "cut-5-peter.webp"
+   }
+  },
+  "rooster_e6": {
+   "name": "Rooster",
+   "kind": "character",
+   "size": 0.266,
+   "poses": {
+    "idle": "cut-6-rooster.webp"
+   }
+  },
+  "peter_e6": {
+   "name": "Peter",
+   "kind": "character",
+   "size": 0.771,
+   "poses": {
+    "idle": "cut-6-peter.webp"
+   }
+  },
+  "guards_e7": {
+   "name": "Guards",
+   "kind": "character",
+   "size": 0.253,
+   "poses": {
+    "idle": "cut-7-guards.webp"
+   }
+  },
+  "jesus_e7": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.566,
+   "poses": {
+    "idle": "cut-7-jesus.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "It was night.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "table_k1",
+     "pose": "idle",
+     "at": [
+      0.45,
+      0.97
+     ]
+    },
+    {
+     "actor": "disciple_green_k1",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.777
+     ]
+    },
+    {
+     "actor": "jesus_k1",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.817
+     ]
+    },
+    {
+     "actor": "peter_k1",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.9
+     ]
+    },
+    {
+     "actor": "disciple_blue_k1",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.838
+     ]
+    },
+    {
+     "actor": "disciple_brown_k1",
+     "pose": "idle",
+     "at": [
+      0.91,
+      0.862
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "peter_k1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_k1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "It was night.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s01.mp3"
+     },
+     {
+      "text": "Jesus sat with His friends.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s02.mp3"
+     },
+     {
+      "text": "He said, \"Tonight you will all leave Me. You will run away.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s03.mp3"
+     },
+     {
+      "text": "Peter said, \"No! I will never leave You. I will stay with You.\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s04.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Jesus said, \"Peter, before the rooster crows, you will say three times that you do not know Me.\"",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "rooster_k2",
+     "pose": "idle",
+     "at": [
+      0.45,
+      0.97
+     ]
+    },
+    {
+     "actor": "lantern_k2",
+     "pose": "idle",
+     "at": [
+      0.92,
+      0.679
+     ]
+    },
+    {
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.857
+     ]
+    },
+    {
+     "actor": "peter_k2",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.842
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "rooster_k2",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_k2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "peter_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "peter_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus said, \"Peter, before the rooster crows, you will say three times that you do not know Me.\"",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s05.mp3"
+     },
+     {
+      "text": "Peter did not believe it.",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then Jesus went to a garden to pray.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "sleepers_left_k3",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.865
+     ]
+    },
+    {
+     "actor": "sleeper_right_k3",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.705
+     ]
+    },
+    {
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.912
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "jesus_k3",
+     "source": "strong verb"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "sleepers_left_k3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then Jesus went to a garden to pray.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s07.mp3"
+     },
+     {
+      "text": "His friends went with Him.",
+      "cues": [],
+      "audio": "f31-jesus-on-the-cross_starter_s08.mp3"
+     },
+     {
+      "text": "They were so tired that they fell asleep.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s09.mp3"
+     },
+     {
+      "text": "Jesus prayed to His Father in heaven.",
+      "cues": [
+       "c2",
+       "k3"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s10.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then Judas came.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "guards_left_k4",
+     "pose": "idle",
+     "at": [
+      0.18,
+      0.654
+     ]
+    },
+    {
+     "actor": "guards_right_k4",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.713
+     ]
+    },
+    {
+     "actor": "judas_jesus_k4",
+     "pose": "idle",
+     "at": [
+      0.47,
+      0.86
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "judas_jesus_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "judas_jesus_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "guards_left_k4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "guards_right_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "judas_jesus_k4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "guards_left_k4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "judas_jesus_k4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then Judas came.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s11.mp3"
+     },
+     {
+      "text": "A crowd came with him.",
+      "cues": [],
+      "audio": "f31-jesus-on-the-cross_starter_s12.mp3"
+     },
+     {
+      "text": "They had swords and sticks.",
+      "cues": [],
+      "audio": "f31-jesus-on-the-cross_starter_s13.mp3"
+     },
+     {
+      "text": "Judas kissed Jesus.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s14.mp3"
+     },
+     {
+      "text": "That was the sign.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s15.mp3"
+     },
+     {
+      "text": "The guards took Jesus away.",
+      "cues": [
+       "c3",
+       "c4",
+       "c5"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s16.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Peter followed them to a yard.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "fire_k5",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.767
+     ]
+    },
+    {
+     "actor": "watchers_k5",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.629
+     ]
+    },
+    {
+     "actor": "girl_k5",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.902
+     ]
+    },
+    {
+     "actor": "peter_k5",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.886
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_k5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "fire_k5",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "girl_k5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "peter_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "peter_k5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "peter_k5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Peter followed them to a yard.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s17.mp3"
+     },
+     {
+      "text": "He sat by a fire.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s18.mp3"
+     },
+     {
+      "text": "A girl said, \"You were with Jesus!\"",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s19.mp3"
+     },
+     {
+      "text": "Peter said, \"No, I was not.\"",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s20.mp3"
+     },
+     {
+      "text": "Then two more people asked him.",
+      "cues": [],
+      "audio": "f31-jesus-on-the-cross_starter_s21.mp3"
+     },
+     {
+      "text": "Three times Peter said, \"I do not know Him.\"",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Then the rooster crowed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "rooster_k6",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.553
+     ]
+    },
+    {
+     "actor": "peter_k6",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.966
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "rooster_k6",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "peter_k6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "rooster_k6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Then the rooster crowed.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s23.mp3"
+     },
+     {
+      "text": "Peter remembered what Jesus had said.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s24.mp3"
+     },
+     {
+      "text": "He went out and cried and cried.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s25.mp3"
+     },
+     {
+      "text": "He was so sorry.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s26.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "The guards took Jesus away.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "guards_k7",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.796
+     ]
+    },
+    {
+     "actor": "jesus_k7",
+     "pose": "idle",
+     "at": [
+      0.38,
+      0.953
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "guards_k7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_k7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_k7",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "jesus_k7",
+     "to": [
+      0.38,
+      0.953
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_k7",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The guards took Jesus away.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s27.mp3"
+     },
+     {
+      "text": "Jesus would die on the cross.",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s28.mp3"
+     },
+     {
+      "text": "He would die for us, because He loves us so much.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f31-jesus-on-the-cross_starter_s29.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "It was night, and Jesus sat with His disciples for the last time.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "table_e1",
+     "pose": "idle",
+     "at": [
+      0.45,
+      0.97
+     ]
+    },
+    {
+     "actor": "disciple_green_e1",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.777
+     ]
+    },
+    {
+     "actor": "jesus_e1",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.817
+     ]
+    },
+    {
+     "actor": "peter_e1",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.9
+     ]
+    },
+    {
+     "actor": "disciple_blue_e1",
+     "pose": "idle",
+     "at": [
+      0.77,
+      0.838
+     ]
+    },
+    {
+     "actor": "disciple_brown_e1",
+     "pose": "idle",
+     "at": [
+      0.91,
+      0.862
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "disciple_green_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "disciple_blue_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "disciple_brown_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "emphasise",
+     "actor": "jesus_e1",
+     "source": "strong verb"
+    },
+    "c6": {
+     "do": "enter",
+     "actor": "peter_e1",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "disciple_green_e1",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "It was night, and Jesus sat with His disciples for the last time.",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "c4",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s01.mp3"
+     },
+     {
+      "text": "He said to them, \"Tonight you will all leave Me and run away.\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s02.mp3"
+     },
+     {
+      "text": "But Peter stood up and said, \"Lord, even if everyone else leaves You, I will never leave You. I will stay with You to the very end.\"",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s03.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "Jesus looked at Peter with love and said, \"Peter, I tell you the truth. Before the rooster crows in the morning, you will say three times th",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "rooster_e2",
+     "pose": "idle",
+     "at": [
+      0.45,
+      0.97
+     ]
+    },
+    {
+     "actor": "lantern_e2",
+     "pose": "idle",
+     "at": [
+      0.92,
+      0.679
+     ]
+    },
+    {
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "at": [
+      0.31,
+      0.857
+     ]
+    },
+    {
+     "actor": "peter_e2",
+     "pose": "idle",
+     "at": [
+      0.71,
+      0.842
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "rooster_e2",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "peter_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "peter_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e2",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Jesus looked at Peter with love and said, \"Peter, I tell you the truth. Before the rooster crows in the morning, you will say three times that you do not know Me.\"",
+      "cues": [
+       "c1",
+       "c2",
+       "c3",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s04.mp3"
+     },
+     {
+      "text": "Peter said, \"I would never do that!\"",
+      "cues": [
+       "c4",
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s05.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "Then Jesus went with His disciples to a garden called Gethsemane to pray.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "sleepers_left_e3",
+     "pose": "idle",
+     "at": [
+      0.21,
+      0.865
+     ]
+    },
+    {
+     "actor": "sleeper_right_e3",
+     "pose": "idle",
+     "at": [
+      0.81,
+      0.705
+     ]
+    },
+    {
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "at": [
+      0.59,
+      0.912
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "emphasise",
+     "actor": "jesus_e3",
+     "source": "strong verb"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "sleepers_left_e3",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Jesus went with His disciples to a garden called Gethsemane to pray.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s06.mp3"
+     },
+     {
+      "text": "He asked Peter, James, and John to stay awake and pray with Him, but they were so tired that they fell asleep.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s07.mp3"
+     },
+     {
+      "text": "Alone in the dark garden, Jesus prayed to His Father in heaven.",
+      "cues": [
+       "c2",
+       "k3"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "Then Judas came, leading a crowd with swords, sticks, and torches.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "guards_left_e4",
+     "pose": "idle",
+     "at": [
+      0.18,
+      0.654
+     ]
+    },
+    {
+     "actor": "guards_right_e4",
+     "pose": "idle",
+     "at": [
+      0.82,
+      0.713
+     ]
+    },
+    {
+     "actor": "judas_jesus_e4",
+     "pose": "idle",
+     "at": [
+      0.56,
+      0.86
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "judas_jesus_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "judas_jesus_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "judas_jesus_e4",
+     "to": [
+      0.56,
+      0.86
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "guards_left_e4",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c5": {
+     "do": "enter",
+     "actor": "guards_right_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "judas_jesus_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "guards_left_e4",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "judas_jesus_e4",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Then Judas came, leading a crowd with swords, sticks, and torches.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s09.mp3"
+     },
+     {
+      "text": "Judas went up to Jesus and kissed Him.",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s10.mp3"
+     },
+     {
+      "text": "That kiss was the sign, and at once the guards seized Jesus and took Him away.",
+      "cues": [
+       "c4",
+       "c5",
+       "c6",
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s11.mp3"
+     },
+     {
+      "text": "The disciples were afraid, and they all ran away.",
+      "cues": [],
+      "audio": "f31-jesus-on-the-cross_middle1_s12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "Peter followed at a distance to the courtyard of the high priest's house.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "fire_e5",
+     "pose": "idle",
+     "at": [
+      0.2,
+      0.767
+     ]
+    },
+    {
+     "actor": "watchers_e5",
+     "pose": "idle",
+     "at": [
+      0.11,
+      0.629
+     ]
+    },
+    {
+     "actor": "girl_e5",
+     "pose": "idle",
+     "at": [
+      0.4,
+      0.902
+     ]
+    },
+    {
+     "actor": "peter_e5",
+     "pose": "idle",
+     "at": [
+      0.76,
+      0.886
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "peter_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "fire_e5",
+     "from": "pop",
+     "pose": "idle",
+     "source": "pops in: first named"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "girl_e5",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "peter_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "peter_e5",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "peter_e5",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Peter followed at a distance to the courtyard of the high priest's house.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s13.mp3"
+     },
+     {
+      "text": "He sat by a fire to keep warm.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s14.mp3"
+     },
+     {
+      "text": "A servant girl said, \"You were with Jesus!\"",
+      "cues": [
+       "c3",
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s15.mp3"
+     },
+     {
+      "text": "Peter said, \"No, I was not. I do not know the man.\"",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s16.mp3"
+     },
+     {
+      "text": "Then two more people asked him, and each time Peter said, \"I do not know Him.\"",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s17.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e6",
+   "title": "Page 6",
+   "background": "bg-6.webp",
+   "alt": "Just then the rooster crowed.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "rooster_e6",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.553
+     ]
+    },
+    {
+     "actor": "peter_e6",
+     "pose": "idle",
+     "at": [
+      0.36,
+      0.966
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "rooster_e6",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "peter_e6",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "rooster_e6",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Just then the rooster crowed.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s18.mp3"
+     },
+     {
+      "text": "Peter remembered what Jesus had said, and he went outside and wept bitterly.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s19.mp3"
+     },
+     {
+      "text": "He was so sorry.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s20.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e7",
+   "title": "Page 7",
+   "background": "bg-7.webp",
+   "alt": "The guards led Jesus away.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "guards_e7",
+     "pose": "idle",
+     "at": [
+      0.46,
+      0.796
+     ]
+    },
+    {
+     "actor": "jesus_e7",
+     "pose": "idle",
+     "at": [
+      0.29,
+      0.953
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "guards_e7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e7",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e7",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The guards led Jesus away.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s21.mp3"
+     },
+     {
+      "text": "He was going to die on the cross for us, because He loves us more than we can ever know.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f31-jesus-on-the-cross_middle1_s22.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "What did Jesus pray on the cross?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Help Me",
+    "Father, forgive them",
+    "Why Me",
+    "Save Me"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k4",
+   "prompt": "What happened at noon?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "It got bright",
+    "The sky turned dark",
+    "It rained",
+    "An earthquake"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k5",
+   "prompt": "Why did Jesus die?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "He was sick",
+    "To take punishment for our sins",
+    "He was old",
+    "It was an accident"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "What did Jesus pray on the cross?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Help Me",
+    "Father, forgive them",
+    "Why Me",
+    "Save Me"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What happened at noon?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "It got bright",
+    "The sky turned dark",
+    "It rained",
+    "An earthquake"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e5",
+   "prompt": "Why did Jesus die?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "He was sick",
+    "To take punishment for our sins",
+    "He was old",
+    "It was an accident"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Matthew 26:31–75; John 18:1–8",
+ "testament": "new"
+}

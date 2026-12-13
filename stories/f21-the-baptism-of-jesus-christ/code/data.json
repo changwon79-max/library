@@ -1,0 +1,1546 @@
+{
+ "id": "f21-the-baptism-of-jesus-christ",
+ "title": "The Baptism of Jesus Christ",
+ "moral": "You can read this story in the Bible: Matthew 3:1-3, 3:13-17; Luke 3:15-16; John 1:29; Malachi 3:1.",
+ "interactionLevel": 2,
+ "targetWords": {
+  "starter": [],
+  "middle1": []
+ },
+ "actors": {
+  "john_k1": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.7,
+   "poses": {
+    "idle": "cut-1-john.webp"
+   }
+  },
+  "person_k1": {
+   "name": "Person",
+   "kind": "character",
+   "size": 0.301,
+   "poses": {
+    "idle": "cut-1-person.webp"
+   }
+  },
+  "crowd_k1": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.29,
+   "poses": {
+    "idle": "cut-1-crowd.webp"
+   }
+  },
+  "john_k2": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.691,
+   "poses": {
+    "idle": "cut-3-john.webp"
+   }
+  },
+  "jesus_k2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.564,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "jesus_k3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.709,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "john_k3": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.417,
+   "poses": {
+    "idle": "cut-4-john.webp"
+   }
+  },
+  "dove_k3": {
+   "name": "Dove",
+   "kind": "character",
+   "size": 0.188,
+   "poses": {
+    "idle": "cut-4-dove.webp"
+   }
+  },
+  "jesus_k4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.5,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "john_k4": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.687,
+   "poses": {
+    "idle": "cut-5-john.webp"
+   }
+  },
+  "dove_k4": {
+   "name": "Dove",
+   "kind": "character",
+   "size": 0.212,
+   "poses": {
+    "idle": "cut-5-dove.webp"
+   }
+  },
+  "crowd_k4": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.24,
+   "poses": {
+    "idle": "cut-5-crowd.webp"
+   }
+  },
+  "john_e1": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.7,
+   "poses": {
+    "idle": "cut-1-john.webp"
+   }
+  },
+  "person_e1": {
+   "name": "Person",
+   "kind": "character",
+   "size": 0.301,
+   "poses": {
+    "idle": "cut-1-person.webp"
+   }
+  },
+  "crowd_e1": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.29,
+   "poses": {
+    "idle": "cut-1-crowd.webp"
+   }
+  },
+  "john_e2": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.721,
+   "poses": {
+    "idle": "cut-2-john.webp"
+   }
+  },
+  "jesus_e2": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.809,
+   "poses": {
+    "idle": "cut-2-jesus.webp"
+   }
+  },
+  "crowd_e2": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.329,
+   "poses": {
+    "idle": "cut-2-crowd.webp"
+   }
+  },
+  "john_e3": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.691,
+   "poses": {
+    "idle": "cut-3-john.webp"
+   }
+  },
+  "jesus_e3": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.564,
+   "poses": {
+    "idle": "cut-3-jesus.webp"
+   }
+  },
+  "jesus_e4": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.709,
+   "poses": {
+    "idle": "cut-4-jesus.webp"
+   }
+  },
+  "john_e4": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.417,
+   "poses": {
+    "idle": "cut-4-john.webp"
+   }
+  },
+  "dove_e4": {
+   "name": "Dove",
+   "kind": "character",
+   "size": 0.188,
+   "poses": {
+    "idle": "cut-4-dove.webp"
+   }
+  },
+  "jesus_e5": {
+   "name": "Jesus",
+   "kind": "character",
+   "size": 0.5,
+   "poses": {
+    "idle": "cut-5-jesus.webp"
+   }
+  },
+  "john_e5": {
+   "name": "John",
+   "kind": "character",
+   "size": 0.687,
+   "poses": {
+    "idle": "cut-5-john.webp"
+   }
+  },
+  "dove_e5": {
+   "name": "Dove",
+   "kind": "character",
+   "size": 0.212,
+   "poses": {
+    "idle": "cut-5-dove.webp"
+   }
+  },
+  "crowd_e5": {
+   "name": "Crowd",
+   "kind": "character",
+   "size": 0.24,
+   "poses": {
+    "idle": "cut-5-crowd.webp"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "k1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "John lived in the desert.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_k1",
+     "pose": "idle",
+     "at": [
+      0.51,
+      0.9
+     ]
+    },
+    {
+     "actor": "person_k1",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.85
+     ]
+    },
+    {
+     "actor": "crowd_k1",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.545
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_k1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "john_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "john_k1",
+     "to": [
+      0.42,
+      0.9
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "john_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "move",
+     "actor": "john_k1",
+     "to": [
+      0.51,
+      0.9
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "john_k1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "person_k1",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "John lived in the desert.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s01.mp3"
+     },
+     {
+      "text": "He wore clothes made of camel hair.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s02.mp3"
+     },
+     {
+      "text": "He ate honey and locusts.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s03.mp3"
+     },
+     {
+      "text": "John told the people, \"Turn away from your sins! Get ready. God's Son is coming!\"",
+      "cues": [
+       "c2",
+       "c3"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s04.mp3"
+     },
+     {
+      "text": "Many people came to John.",
+      "cues": [
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s05.mp3"
+     },
+     {
+      "text": "They went down into the Jordan River.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s06.mp3"
+     },
+     {
+      "text": "John baptized them in the water.",
+      "cues": [
+       "c6"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s07.mp3"
+     },
+     {
+      "text": "The people were sorry for their sins.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s08.mp3"
+     },
+     {
+      "text": "They wanted to live God's way.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s09.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k2",
+   "title": "Page 2",
+   "background": "bg-3.webp",
+   "alt": "One day, Jesus came to John.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_k2",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.775
+     ]
+    },
+    {
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.922
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_k2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_k2",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "john_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "john_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c7": {
+     "do": "react",
+     "actor": "john_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c8": {
+     "do": "react",
+     "actor": "jesus_k2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c9": {
+     "do": "emphasise",
+     "actor": "john_k2",
+     "source": "strong verb"
+    },
+    "c10": {
+     "do": "emphasise",
+     "actor": "jesus_k2",
+     "source": "strong verb"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_k2",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "john_k2",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "One day, Jesus came to John.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s10.mp3"
+     },
+     {
+      "text": "Jesus wanted John to baptize Him.",
+      "cues": [
+       "c3",
+       "c4"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s11.mp3"
+     },
+     {
+      "text": "John said, \"You should baptize me! I am not good enough to baptize You.\"",
+      "cues": [
+       "c5"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s12.mp3"
+     },
+     {
+      "text": "But Jesus said, \"Please do it. It is the right thing to do.\"",
+      "cues": [
+       "c6"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s13.mp3"
+     },
+     {
+      "text": "So John baptized Jesus.",
+      "cues": [
+       "c7",
+       "c8",
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s14.mp3"
+     },
+     {
+      "text": "John put Jesus down into the water and lifted Him up again.",
+      "cues": [
+       "c9",
+       "c10"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s15.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k3",
+   "title": "Page 3",
+   "background": "bg-4.webp",
+   "alt": "Jesus went down into the water.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.935
+     ]
+    },
+    {
+     "actor": "john_k3",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.808
+     ]
+    },
+    {
+     "actor": "dove_k3",
+     "pose": "idle",
+     "at": [
+      0.685,
+      0.549
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_k3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "dove_k3",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "jesus_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "jesus_k3",
+     "to": [
+      0.49,
+      0.935
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "dove_k3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "jesus_k3",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "Jesus went down into the water.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s16.mp3"
+     },
+     {
+      "text": "Then He came up out of the water.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s17.mp3"
+     },
+     {
+      "text": "At that moment, the sky opened!",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s18.mp3"
+     },
+     {
+      "text": "God's Spirit came down like a dove.",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s19.mp3"
+     },
+     {
+      "text": "The dove came down and rested on Jesus.",
+      "cues": [
+       "c3",
+       "c4",
+       "c5",
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s20.mp3"
+     },
+     {
+      "text": "Then a voice came from heaven.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s21.mp3"
+     },
+     {
+      "text": "\"This is My Son,\" the voice said.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s22.mp3"
+     },
+     {
+      "text": "\"I love Him. I am very pleased with Him.\"",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s23.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k4",
+   "title": "Page 4",
+   "background": "bg-5.webp",
+   "alt": "The people heard the voice.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_k4",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.9
+     ]
+    },
+    {
+     "actor": "john_k4",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.903
+     ]
+    },
+    {
+     "actor": "dove_k4",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.306
+     ]
+    },
+    {
+     "actor": "crowd_k4",
+     "pose": "idle",
+     "at": [
+      0.165,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "dove_k4",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_k4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "dove_k4",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "starter": [
+     {
+      "text": "The people heard the voice.",
+      "cues": [
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s24.mp3"
+     },
+     {
+      "text": "They saw the dove.",
+      "cues": [
+       "c1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s25.mp3"
+     },
+     {
+      "text": "Now they knew.",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s26.mp3"
+     },
+     {
+      "text": "Jesus is God's own Son, and God loves Him very much!",
+      "cues": [
+       "c2",
+       "k3"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_starter_s27.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e1",
+   "title": "Page 1",
+   "background": "bg-1.webp",
+   "alt": "Long ago, a man named John lived in the desert near the Jordan River.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_e1",
+     "pose": "idle",
+     "at": [
+      0.42,
+      0.9
+     ]
+    },
+    {
+     "actor": "person_e1",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.85
+     ]
+    },
+    {
+     "actor": "crowd_e1",
+     "pose": "idle",
+     "at": [
+      0.79,
+      0.545
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_e1",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "john_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "john_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "move",
+     "actor": "john_e1",
+     "to": [
+      0.42,
+      0.9
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "john_e1",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "person_e1",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "Long ago, a man named John lived in the desert near the Jordan River.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s01.mp3"
+     },
+     {
+      "text": "He wore clothes made of camel hair, and he ate honey and locusts.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s02.mp3"
+     },
+     {
+      "text": "John was the one God had promised long ago, the voice crying in the desert, \"Get the way ready for the Lord!\"",
+      "cues": [
+       "c2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s03.mp3"
+     },
+     {
+      "text": "John told the people, \"Turn away from your sins! Get ready, because God's Son is coming!\"",
+      "cues": [
+       "c3",
+       "c4",
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s04.mp3"
+     },
+     {
+      "text": "Many people came from all around to hear him.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s05.mp3"
+     },
+     {
+      "text": "They confessed their sins, and John baptized them in the Jordan River.",
+      "cues": [
+       "c5",
+       "k3"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s06.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e2",
+   "title": "Page 2",
+   "background": "bg-2.webp",
+   "alt": "John also said, \"I baptize you with water. But there is One coming who is far greater than I am. I am not even good enough to untie His shoe",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_e2",
+     "pose": "idle",
+     "at": [
+      0.32,
+      0.941
+     ]
+    },
+    {
+     "actor": "jesus_e2",
+     "pose": "idle",
+     "at": [
+      0.62,
+      0.959
+     ]
+    },
+    {
+     "actor": "crowd_e2",
+     "pose": "idle",
+     "at": [
+      0.84,
+      0.694
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_e2",
+     "from": "left",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "john_e2",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "enter",
+     "actor": "jesus_e2",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e2",
+     "from": 1.0,
+     "to": 1.25,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "john_e2",
+     "from": 1.25,
+     "to": 1.4,
+     "ms": 2000,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "John also said, \"I baptize you with water. But there is One coming who is far greater than I am. I am not even good enough to untie His shoes. He will baptize you with the Holy Spirit.\"",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s07.mp3"
+     },
+     {
+      "text": "John pointed to Jesus and said, \"Look! Here is the Lamb of God!\"",
+      "cues": [
+       "c2",
+       "c3",
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s08.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e3",
+   "title": "Page 3",
+   "background": "bg-3.webp",
+   "alt": "One day, Jesus came from Galilee to the Jordan River, and He asked John to baptize Him.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "john_e3",
+     "pose": "idle",
+     "at": [
+      0.63,
+      0.775
+     ]
+    },
+    {
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "at": [
+      0.53,
+      0.922
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "john_e3",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e3",
+     "from": "fade",
+     "pose": "idle",
+     "source": "appears: first named"
+    },
+    "c3": {
+     "do": "react",
+     "actor": "john_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c4": {
+     "do": "react",
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c5": {
+     "do": "react",
+     "actor": "john_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c6": {
+     "do": "react",
+     "actor": "jesus_e3",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "k1": {
+     "camera": "zoom-out",
+     "focus": "john_e3",
+     "from": 1.35,
+     "to": 1.0,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.1,
+     "ms": 2600,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "One day, Jesus came from Galilee to the Jordan River, and He asked John to baptize Him.",
+      "cues": [
+       "c1",
+       "c2",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s09.mp3"
+     },
+     {
+      "text": "John was surprised.",
+      "cues": [
+       "c3"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s10.mp3"
+     },
+     {
+      "text": "\"You should baptize me!\" he said.",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s11.mp3"
+     },
+     {
+      "text": "\"Why do You come to me?\"",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s12.mp3"
+     },
+     {
+      "text": "But Jesus answered, \"Please do it now. It is the right thing to do.\"",
+      "cues": [
+       "c4"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s13.mp3"
+     },
+     {
+      "text": "So John agreed, and he baptized Jesus in the river.",
+      "cues": [
+       "c5",
+       "c6"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s14.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e4",
+   "title": "Page 4",
+   "background": "bg-4.webp",
+   "alt": "As soon as Jesus came up out of the water, something wonderful happened.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "at": [
+      0.49,
+      0.935
+     ]
+    },
+    {
+     "actor": "john_e4",
+     "pose": "idle",
+     "at": [
+      0.3,
+      0.808
+     ]
+    },
+    {
+     "actor": "dove_e4",
+     "pose": "idle",
+     "at": [
+      0.685,
+      0.549
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "jesus_e4",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "c2": {
+     "do": "react",
+     "actor": "jesus_e4",
+     "pose": "idle",
+     "source": "named again"
+    },
+    "c3": {
+     "do": "move",
+     "actor": "jesus_e4",
+     "to": [
+      0.49,
+      0.935
+     ],
+     "pose": "idle",
+     "source": "takes steps"
+    },
+    "c4": {
+     "do": "enter",
+     "actor": "dove_e4",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "k1": {
+     "camera": "zoom-in",
+     "focus": "jesus_e4",
+     "from": 1.0,
+     "to": 1.3,
+     "ms": 2400,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.12,
+     "ms": 2600,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "zoom-out",
+     "from": 1.3,
+     "to": 1.0,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "As soon as Jesus came up out of the water, something wonderful happened.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s15.mp3"
+     },
+     {
+      "text": "The heavens opened above Him!",
+      "cues": [],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s16.mp3"
+     },
+     {
+      "text": "The sky opened!",
+      "cues": [
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s17.mp3"
+     },
+     {
+      "text": "God's Spirit came down from heaven like a dove and rested on Jesus.",
+      "cues": [
+       "c2",
+       "c3",
+       "c4"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s18.mp3"
+     },
+     {
+      "text": "And a voice came from heaven, saying, \"This is My Son, whom I love. I am very pleased with Him.\"",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s19.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5",
+   "title": "Page 5",
+   "background": "bg-5.webp",
+   "alt": "The people who were there heard the voice and saw the dove.",
+   "camera": {
+    "scale": 1.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "cast": [
+    {
+     "actor": "jesus_e5",
+     "pose": "idle",
+     "at": [
+      0.5,
+      0.9
+     ]
+    },
+    {
+     "actor": "john_e5",
+     "pose": "idle",
+     "at": [
+      0.83,
+      0.903
+     ]
+    },
+    {
+     "actor": "dove_e5",
+     "pose": "idle",
+     "at": [
+      0.52,
+      0.306
+     ]
+    },
+    {
+     "actor": "crowd_e5",
+     "pose": "idle",
+     "at": [
+      0.165,
+      0.7
+     ]
+    }
+   ],
+   "cues": {
+    "c1": {
+     "do": "enter",
+     "actor": "dove_e5",
+     "from": "top",
+     "pose": "idle",
+     "source": "comes down: first named"
+    },
+    "c2": {
+     "do": "enter",
+     "actor": "jesus_e5",
+     "from": "right",
+     "pose": "idle",
+     "source": "walks in: first named"
+    },
+    "k1": {
+     "camera": "pan",
+     "dir": "left",
+     "amount": 0.14,
+     "ms": 3000,
+     "source": "camera plan"
+    },
+    "k2": {
+     "camera": "zoom-in",
+     "focus": "jesus_e5",
+     "from": 1.0,
+     "to": 1.35,
+     "ms": 2200,
+     "source": "camera plan"
+    },
+    "k3": {
+     "camera": "pan",
+     "dir": "right",
+     "amount": 0.1,
+     "ms": 2200,
+     "source": "camera plan"
+    }
+   },
+   "sentences": {
+    "middle1": [
+     {
+      "text": "The people who were there heard the voice and saw the dove.",
+      "cues": [
+       "c1",
+       "k1"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s20.mp3"
+     },
+     {
+      "text": "Now they knew for sure: Jesus is God's Son, the Lamb of God who takes away the sin of the world.",
+      "cues": [
+       "c2",
+       "k2"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s21.mp3"
+     },
+     {
+      "text": "God the Father loves Him, and He was pleased with Him.",
+      "cues": [
+       "k3"
+      ],
+      "audio": "f21-the-baptism-of-jesus-christ_middle1_s22.mp3"
+     }
+    ]
+   }
+  }
+ ],
+ "interactions": [
+  {
+   "id": "q1k",
+   "type": "quiz",
+   "afterScene": "k1",
+   "prompt": "Where was Jesus baptized?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "In a pool",
+    "In the Jordan River",
+    "In the Sea of Galilee",
+    "In a lake"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2k",
+   "type": "quiz",
+   "afterScene": "k2",
+   "prompt": "Who baptized Jesus?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Peter",
+    "John",
+    "James",
+    "Andrew"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3k",
+   "type": "quiz",
+   "afterScene": "k3",
+   "prompt": "What came down like a dove?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A bird",
+    "The Holy Spirit",
+    "A cloud",
+    "An angel"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q1e",
+   "type": "quiz",
+   "afterScene": "e1",
+   "prompt": "Where was Jesus baptized?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "In a pool",
+    "In the Jordan River",
+    "In the Sea of Galilee",
+    "In a lake"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q2e",
+   "type": "quiz",
+   "afterScene": "e2",
+   "prompt": "Who baptized Jesus?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "Peter",
+    "John",
+    "James",
+    "Andrew"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  },
+  {
+   "id": "q3e",
+   "type": "quiz",
+   "afterScene": "e4",
+   "prompt": "What came down like a dove?",
+   "source": "Bible app quiz",
+   "level": 2,
+   "options": [
+    "A bird",
+    "The Holy Spirit",
+    "A cloud",
+    "An angel"
+   ],
+   "answer": 1,
+   "hint": "Think about what happened in the story."
+  }
+ ],
+ "reference": "Matthew 3:1-3, 3:13-17; Luke 3:15-16; John 1:29; Malachi 3:1",
+ "testament": "new"
+}
