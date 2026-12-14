@@ -770,3 +770,4 @@
 - 2026-12-13 — Claude — G01–G26 — 원고 26편 완료 (manuscript.json·README.md·teacher.md, 4수준·7장면, 후렴·Cheer 포함). 검증기 `reader/tools/verify_alpha.py` 추가, ALL PASS. 목록 확정 반영(G_SERIES_LIST.md). 다음: 연출 가이드(MU).
 - 2026-12-13 — Claude — G01–G26 — 연출 가이드 26편 완료(guide.md, Won 지시). 후렴 고정 연출+글자 배지 fx, 그 글자 사물 강조, s6 찾기·s7 Cheer 공통 틀, 인터랙션 4개. convert.py 변환 시험 26/26 통과, 이미지 15~23장. 다음: 디자인.
 - 2026-12-14 — Claude — G 시리즈 v1.5.27: 21편(G01–G06, G12–G26) 책으로 연결(data.json·번들·storybooks-g.js·표지·ABC Stories 서가). G07–G11은 그림 대기로 보류(Won 지시).
+- 2026-12-14 — Claude — G 시리즈 v1.5.28: G07–G11 연결, ABC Stories 26편 모두 서가에 올림.

@@ -1,7 +1,7 @@
 /* Amen Christian School Library — service worker
    Caches only the app shell. It never opens, clears or upgrades
    IndexedDB, so saved library data survives every update. */
-const CACHE = "amen-library-shell-v1.5.27";
+const CACHE = "amen-library-shell-v1.5.28";
 // Story pictures live in their own cache so an app update does not throw them away.
 const MEDIA = "amen-library-media-v1";
 const ASSETS = [
@@ -292,6 +292,11 @@ const ASSETS = [
   "./books/covers/sb-g04.webp",
   "./books/covers/sb-g05.webp",
   "./books/covers/sb-g06.webp",
+  "./books/covers/sb-g07.webp",
+  "./books/covers/sb-g08.webp",
+  "./books/covers/sb-g09.webp",
+  "./books/covers/sb-g10.webp",
+  "./books/covers/sb-g11.webp",
   "./books/covers/sb-g12.webp",
   "./books/covers/sb-g13.webp",
   "./books/covers/sb-g14.webp",

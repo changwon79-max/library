@@ -7,7 +7,7 @@
 - [x] 1단계 원고 — Claude (manuscript.json 완성, 수준별 단어 수·문장 길이·후렴·글자 밀도 검증 통과, 2026-12-13)
 - [x] 2단계 연출 가이드 — Claude (guide.md 완성, convert.py 변환 시험 통과·이미지 24장 이하, 2026-12-13)
 - [x] 테마 + 이미지 — MU (펠트 공예, 규격 검증 통과, 2026-12-14)
-- [ ] 코드 구현 — 코드담당자 (code/data.json)
+- [x] 코드 구현 — Claude (code/data.json, 리더 번들·ABC Stories 서가 연결, v1.5.28, 2026-12-14)
 - [x] 오디오 — MU (Libby 목소리, 문장별 MP3, ffprobe 전수 검증, 2026-12-14)
 - [ ] Won 승인 → 배포
 
@@ -29,5 +29,5 @@
 | `teacher.md` | Claude | 완성 |
 | `guide.md` | Claude | 완성 (변환 시험 통과) |
 | `design/design.md` (+ 이미지) | MU | 완성 (펠트 공예, 검증 통과) |
-| `code/` | 코드담당자 | 대기 |
+| `code/` | Claude | 완성 (v1.5.28) |
 | `audio/` | MU | 완성 (Libby, 검증 통과) |
