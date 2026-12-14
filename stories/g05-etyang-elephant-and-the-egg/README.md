@@ -6,7 +6,7 @@
 
 - [x] 1단계 원고 — Claude (manuscript.json 완성, 수준별 단어 수·문장 길이·후렴·글자 밀도 검증 통과, 2026-12-13)
 - [x] 2단계 연출 가이드 — Claude (guide.md 완성, convert.py 변환 시험 통과·이미지 24장 이하, 2026-12-13)
-- [ ] 테마 + 이미지 — 디자인담당자
+- [x] 테마 + 이미지 — MU (펠트 공예, 규격 검증 통과, 2026-12-14)
 - [ ] 코드 구현 — 코드담당자 (code/data.json)
 - [ ] 오디오 — 문장별 MP3
 - [ ] Won 승인 → 배포
@@ -28,6 +28,6 @@
 | `manuscript.json` | Claude | 완성 (검증 통과) |
 | `teacher.md` | Claude | 완성 |
 | `guide.md` | Claude | 완성 (변환 시험 통과) |
-| `design/design.md` (+ 이미지) | 디자인담당자 | 대기 |
+| `design/design.md` (+ 이미지) | MU | 완성 (펠트 공예, 검증 통과) |
 | `code/` | 코드담당자 | 대기 |
 | `audio/` | 오디오담당자 | 대기 |
