@@ -39,6 +39,7 @@
   const EVERYDAY = "Everyday Stories";
   const GOSPEL = "Bible Stories";
   const BIBLE = "More Bible Stories";
+  const ALPHABET = "ABC Stories";
   // story-book collections (stories/a.., b.., c.., d.. folders)
   const SB_SETS = {
     aesop: { cat: FABLES, emoji: "", shift: 0, blurb: "An Aesop fable in four reading levels. Lesson: " },
@@ -46,9 +47,10 @@
     african: { cat: AFRICAN, emoji: "🥁", shift: 2, blurb: "An African folk tale in four reading levels. Lesson: " },
     everyday: { cat: EVERYDAY, emoji: "🏡", shift: 6, blurb: "A story from Akello's everyday life, in four reading levels. Lesson: " },
     gospel: { cat: GOSPEL, emoji: "✝️", shift: 3, blurb: "A Bible story in four reading levels. " },
-    bible: { cat: BIBLE, emoji: "✝️", shift: 1, blurb: "A Bible story in two reading levels. " }
+    bible: { cat: BIBLE, emoji: "✝️", shift: 1, blurb: "A Bible story in two reading levels. " },
+    alphabet: { cat: ALPHABET, emoji: "🔤", shift: 5, blurb: "A story for one letter of the alphabet, in four reading levels. Lesson: " }
   };
-  const SB_CATS = [FABLES, TALMUD, AFRICAN, EVERYDAY, GOSPEL, BIBLE];
+  const SB_CATS = [ALPHABET, FABLES, TALMUD, AFRICAN, EVERYDAY, GOSPEL, BIBLE];
   const SB_LEVELS = [
     { key: "starter", label: "Starter", hint: "Very short sentences" },
     { key: "easy", label: "Easy", hint: "Short sentences" },
@@ -99,7 +101,7 @@
         sc.arNum = Number(m[0]) / Number(m[1]);
       });
       const cast = (sb.cast || []).slice(0, 2);
-      const set = SB_SETS[sb.collection] || SB_SETS[({ A: "aesop", B: "talmud", C: "african", D: "everyday", E: "gospel" })[sb.no.charAt(0)]] || SB_SETS.aesop;
+      const set = SB_SETS[sb.collection] || SB_SETS[({ A: "aesop", B: "talmud", C: "african", D: "everyday", E: "gospel", G: "alphabet" })[sb.no.charAt(0)]] || SB_SETS.aesop;
       const book = {
         id: sb.id, folder: sb.folder, title: sb.title, author: set.cat + " · " + sb.no,
         level: set.cat, emoji: set.emoji || SB_EMOJI[n] || "📖", color: SB_COLORS[(n + set.shift) % SB_COLORS.length],
@@ -755,7 +757,7 @@
 
   // Each reading level has its own colour (see [data-level] in styles.css).
   function levelKey(cat) {
-    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud", "African Folk Tales": "african", "Everyday Stories": "everyday", "More Bible Stories": "bible" })[cat] || "";
+    return ({ "KG–P2": "kg", "P3–P5": "mid", "P6–P7": "up", "Reference": "ref", "Aesop's Fables": "fable", "Talmud Stories": "talmud", "African Folk Tales": "african", "Everyday Stories": "everyday", "More Bible Stories": "bible", "ABC Stories": "alphabet" })[cat] || "";
   }
   function levelAttr(cat) {
     const k = levelKey(cat);
@@ -780,6 +782,7 @@
     { cat: "KG–P2", n: 1, name: "First Readers", note: "KG – P2 · short sentences, big pictures" },
     { cat: "P3–P5", n: 2, name: "Growing Readers", note: "P3 – P5 · longer stories, new words" },
     { cat: "P6–P7", n: 3, name: "Confident Readers", note: "P6 – P7 · chapters and big ideas" },
+    { cat: ALPHABET, n: 0, tag: "Illustrated", name: "ABC Stories", note: "One story for every letter, A to Z · four reading levels in every book" },
     { cat: FABLES, n: 0, tag: "Illustrated", name: "Aesop's Fables", note: "Picture stories · four reading levels in every book" },
     { cat: TALMUD, n: 0, tag: "Illustrated", name: "Talmud Stories", note: "Wisdom stories · four reading levels in every book" },
     { cat: AFRICAN, n: 0, tag: "Illustrated", name: "African Folk Tales", note: "Tales from Africa · four reading levels in every book" },
@@ -1061,6 +1064,7 @@
 
   function viewKidsHome() {
     const st = currentStudent();
+    const abc = S.books.filter(function (b) { return b.category === ALPHABET; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const fables = S.books.filter(function (b) { return b.category === FABLES; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const talmud = S.books.filter(function (b) { return b.category === TALMUD; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
     const african = S.books.filter(function (b) { return b.category === AFRICAN; }).sort(function (a, b) { return String(a.id).localeCompare(String(b.id)); });
@@ -1077,6 +1081,7 @@
       (st ? meStrip(st) : "") +
       pickFlowSection() +
       (forYou.length ? shelf("rowYou", "Picked for " + esc(st.grade || "your class"), "Books at " + levelBand(cat) + ", the right level for you.", forYou, 'data-cat="' + esc(cat) + '"') : "") +
+      (abc.length ? shelf("rowAbc", "ABC Stories", "One story for every letter, from Abi Ant to Zawadi Zebra. Listen for the first sound!", abc, 'data-cat="' + esc(ALPHABET) + '"') : "") +
       shelf("rowFables", "Aesop's Fables", "Picture stories with a lesson. Choose your reading level on the book page.", fables, 'data-cat="' + esc(FABLES) + '"') +
       (talmud.length ? shelf("rowTalmud", "Talmud Stories", "Wisdom stories from the Talmud. Choose your reading level on the book page.", talmud, 'data-cat="' + esc(TALMUD) + '"') : "") +
       (african.length ? shelf("rowAfrican", "African Folk Tales", "Folk tales from across Africa. Choose your reading level on the book page.", african, 'data-cat="' + esc(AFRICAN) + '"') : "") +

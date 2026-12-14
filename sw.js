@@ -1,7 +1,7 @@
 /* Amen Christian School Library — service worker
    Caches only the app shell. It never opens, clears or upgrades
    IndexedDB, so saved library data survives every update. */
-const CACHE = "amen-library-shell-v1.5.26";
+const CACHE = "amen-library-shell-v1.5.27";
 // Story pictures live in their own cache so an app update does not throw them away.
 const MEDIA = "amen-library-media-v1";
 const ASSETS = [
@@ -15,6 +15,7 @@ const ASSETS = [
   "./books/storybooks.js",
   "./books/storybooks-f.js",
   "./books/storybooks-e.js",
+  "./books/storybooks-g.js",
   "./books/covers/sb-a01.webp",
   "./books/covers/sb-a02.webp",
   "./books/covers/sb-a03.webp",
@@ -285,6 +286,27 @@ const ASSETS = [
   "./books/covers/sb-e68.webp",
   "./books/covers/sb-e69.webp",
   "./books/covers/sb-e70.webp",
+  "./books/covers/sb-g01.webp",
+  "./books/covers/sb-g02.webp",
+  "./books/covers/sb-g03.webp",
+  "./books/covers/sb-g04.webp",
+  "./books/covers/sb-g05.webp",
+  "./books/covers/sb-g06.webp",
+  "./books/covers/sb-g12.webp",
+  "./books/covers/sb-g13.webp",
+  "./books/covers/sb-g14.webp",
+  "./books/covers/sb-g15.webp",
+  "./books/covers/sb-g16.webp",
+  "./books/covers/sb-g17.webp",
+  "./books/covers/sb-g18.webp",
+  "./books/covers/sb-g19.webp",
+  "./books/covers/sb-g20.webp",
+  "./books/covers/sb-g21.webp",
+  "./books/covers/sb-g22.webp",
+  "./books/covers/sb-g23.webp",
+  "./books/covers/sb-g24.webp",
+  "./books/covers/sb-g25.webp",
+  "./books/covers/sb-g26.webp",
   "./books/covers/sb-f01.webp",
   "./books/covers/sb-f02.webp",
   "./books/covers/sb-f03.webp",

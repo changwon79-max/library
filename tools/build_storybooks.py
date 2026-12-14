@@ -18,8 +18,9 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STORIES = os.path.join(ROOT, "stories")
-ONLY_E = len(sys.argv) == 2 and sys.argv[1] == "e"   # python3 tools/build_storybooks.py e  -> only the E series, into books/storybooks-e.js
-OUT_JS = os.path.join(ROOT, "books", "storybooks-e.js" if ONLY_E else "books/storybooks.js")
+SERIES = sys.argv[1] if len(sys.argv) == 2 and sys.argv[1] in ("e", "g") else ""   # python3 tools/build_storybooks.py e|g -> only that series, into books/storybooks-<e|g>.js
+ONLY_E = bool(SERIES)
+OUT_JS = os.path.join(ROOT, "books", "storybooks-%s.js" % SERIES if SERIES else "books/storybooks.js")
 COVERS = os.path.join(ROOT, "books", "covers")
 LEVELS = ["starter", "easy", "middle1", "middle2"]
 MAX_W, MAX_H = 0.28, 0.40          # an actor fits inside this share of the background (width, height)
@@ -36,7 +37,7 @@ def design_done(folder):
 def folders(span=None):
     out = []
     for d in sorted(os.listdir(STORIES)):
-        m = re.match(r"([e])(\d\d)-" if ONLY_E else r"([abcd])(\d\d)-", d)   # a = Aesop's Fables, b = Talmud, c = African folk tales, d = Everyday (Akello)
+        m = re.match(r"([%s])(\d\d)-" % SERIES if ONLY_E else r"([abcd])(\d\d)-", d)   # a = Aesop's Fables, b = Talmud, c = African folk tales, d = Everyday (Akello)
         if not m:
             continue
         n = int(m.group(2))
@@ -80,12 +81,12 @@ def split_cue_target(text, names):
 def parse_cue(text, names):
     """One '연출' line of the guide -> a cue dict, or None for something we cannot play (reported by the caller)."""
     text = text.strip()
-    m = re.match(r"enter (.+?) from (left|right|top|bottom|fade|pop), pose (\S+)$", text)
+    m = re.match(r"enter (.+?) from (left|right|top|bottom|fade|pop)(?:, pose (\S+))?$", text)
+    if m:   # no pose given: the actor keeps the pose it has in the scene's cast
+        return {"t": "enter", "a": m.group(1), "from": m.group(2), "pose": m.group(3) or ""}
+    m = re.match(r"move (.+?) to \[([\d.]+), ?([\d.]+)\](?:, pose (\S+))?$", text)
     if m:
-        return {"t": "enter", "a": m.group(1), "from": m.group(2), "pose": m.group(3)}
-    m = re.match(r"move (.+?) to \[([\d.]+), ?([\d.]+)\], pose (\S+)$", text)
-    if m:
-        return {"t": "move", "a": m.group(1), "x": float(m.group(2)), "y": float(m.group(3)), "pose": m.group(4)}
+        return {"t": "move", "a": m.group(1), "x": float(m.group(2)), "y": float(m.group(3)), "pose": m.group(4) or ""}
     m = re.match(r"exit (.+?) to (left|right|top|bottom|fade)$", text)
     if m:
         return {"t": "exit", "a": m.group(1), "to": m.group(2)}
@@ -228,14 +229,15 @@ def main():
                            "cast": cast, "cues": cues, "links": links,
                            "text": {lv: sc["sentences"].get(lv, []) for lv in LEVELS}, "_skipped": skipped,
                            "actors": [{"name": c["id"], "pose": c["pose"], "x": c["x"], "y": c["y"]} for c in cast]})
-        mm = re.match(r"([abcde])(\d\d)", d)
+        mm = re.match(r"([abcdeg])(\d\d)", d)
         letter, num = mm.group(1), mm.group(2)
         sid = "sb-" + letter + num
         # the cover is the scene with the most characters in it (the earliest one if several tie)
-        best = max(scenes, key=lambda sc: (len(sc["actors"]), -scenes.index(sc)))
+        pool = scenes[:5] if letter == "g" else scenes   # G: s6 (find) and s7 (Cheer) are full of floating props, so take a story scene
+        best = max(pool, key=lambda sc: (len(sc["actors"]), -scenes.index(sc)))
         cover = paint(design, guide[best["id"]], COVER_W)
         cover.save(os.path.join(COVERS, sid + ".webp"), "WEBP", quality=72, method=6)
-        books.append({"id": sid, "folder": d, "reader": "stories/reader/index.html#story=" + d + "&from=app", "no": letter.upper() + num, "collection": {"a": "aesop", "b": "talmud", "c": "african", "d": "everyday", "e": "gospel"}[letter], "title": story["title"], "moral": story["moral"], "cast": story.get("actors", []),
+        books.append({"id": sid, "folder": d, "reader": "stories/reader/index.html#story=" + d + "&from=app", "no": letter.upper() + num, "collection": {"a": "aesop", "b": "talmud", "c": "african", "d": "everyday", "e": "gospel", "g": "alphabet"}[letter], "title": story["title"], "moral": story["moral"], "cast": story.get("actors", []),
                       "words": story.get("targetWords", {}), "scenes": scenes})
     skipped = sum(sc.pop("_skipped", 0) for b in books for sc in b["scenes"])
     for b in books:
