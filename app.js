@@ -1408,12 +1408,14 @@
     wrap.appendChild(f);
     document.body.appendChild(wrap);
     document.body.style.overflow = "hidden";
+    navOpen("story", function () { closeStoryReader(true); });
     fsEnter(wrap);
     f.focus();
   }
-  function closeStoryReader() {
+  function closeStoryReader(fromBack) {
     const w = $("#storyReaderWrap");
     if (!w) return;
+    if (!fromBack) navClosed("story");
     if (fsEl()) fsExit();
     w.remove();
     document.body.style.overflow = "";
@@ -1444,6 +1446,7 @@
     preloadScene(e, page);
     document.body.style.overflow = "hidden";
     renderReader();
+    navOpen("reader", function () { closeReader(true); render(); });
     setReaderFocus(true);                        // books open full screen; the ⤢ button or Esc goes back
   }
 
@@ -1879,7 +1882,8 @@
     }, { passive: true });
   }
 
-  function closeReader() {
+  function closeReader(fromBack) {
+    if (!fromBack && S.reader) navClosed("reader");
     stopScene();
     removeFlip();
     leaveNativeFullscreen();
@@ -3274,10 +3278,12 @@
       const questions = quiz.questions.slice(0, 5).map(function (q, i) { return Object.assign({}, q, { i: i }); });
       QZ = { bookId: bookId, title: quiz.title, questions: questions, idx: 0, score: 0, answers: [], feedback: null };
       renderQuiz();
+      navOpen("quiz", function () { closeQuiz(true); });
     });
   }
 
-  function closeQuiz() {
+  function closeQuiz(fromBack) {
+    if (!fromBack && QZ) navClosed("quiz");
     QZ = null;
     const el = $("#quizOverlay");
     if (el) el.remove();
@@ -3584,11 +3590,63 @@
   }
 
   /* ------------------------------------------------------------
+     Back button (phones)
+     Every full-screen layer — the story reader, a book, a quiz, a dialog —
+     adds one browser history step when it opens. The phone's back button then
+     closes only the top layer instead of leaving the library. When a layer is
+     closed by its own button, its step is taken back again (history.go) so the
+     history always matches what is on screen. Opening a layer while that is
+     still pending waits for it, so close-then-open sequences stay in order.
+     ------------------------------------------------------------ */
+  const NAV = { layers: [], back: 0, flushing: false, waitPush: 0 };
+  function navPushState() {
+    try { history.pushState({ amen: 1, d: NAV.layers.length }, ""); } catch (e) { /* history not available */ }
+  }
+  function navOpen(name, closeFn) {
+    if (NAV.layers.some(function (l) { return l.name === name; })) return;
+    NAV.layers.push({ name: name, close: closeFn });
+    if (NAV.back || NAV.flushing) NAV.waitPush++;
+    else navPushState();
+  }
+  function navClosed(name) {
+    for (let i = NAV.layers.length - 1; i >= 0; i--) {
+      if (NAV.layers[i].name !== name) continue;
+      NAV.layers.splice(i, 1);
+      NAV.back++;
+      if (NAV.back === 1 && !NAV.flushing) setTimeout(navFlush, 0);
+      return;
+    }
+  }
+  function navFlush() {
+    if (!NAV.back) return;
+    const n = NAV.back;
+    NAV.back = 0;
+    NAV.flushing = true;
+    try { history.go(-n); } catch (e) { NAV.flushing = false; }
+  }
+  window.addEventListener("popstate", function (ev) {
+    if (NAV.flushing) {                       // our own history.go() finished
+      NAV.flushing = false;
+      if (NAV.back) { navFlush(); return; }
+      while (NAV.waitPush > 0) { NAV.waitPush--; navPushState(); }
+      return;
+    }
+    // The phone's back (or forward) button: close layers down to this step.
+    const st = ev.state;
+    const depth = st && st.amen ? st.d : 0;
+    while (NAV.layers.length > depth) {
+      const top = NAV.layers.pop();
+      try { top.close(); } catch (e) { /* keep going */ }
+    }
+  });
+
+  /* ------------------------------------------------------------
      Modal helpers
      ------------------------------------------------------------ */
   function openModal(opts) {
     const root = $("#modalRoot");
     if (!root) return;
+    const wasOpen = !!root.innerHTML;
     root.innerHTML = '<div class="modal-backdrop" data-backdrop="1">' +
       '<div class="modal' + (opts.wide ? " wide" : "") + '" role="dialog" aria-modal="true" aria-label="' + esc(opts.title) + '">' +
         '<div class="modal-head"><div><h3>' + esc(opts.title) + "</h3>" +
@@ -3598,13 +3656,15 @@
         (opts.footer ? '<div class="modal-actions">' + opts.footer + "</div>" : "") +
       "</div></div>";
     document.body.style.overflow = "hidden";
+    if (!wasOpen) navOpen("modal", function () { closeModal(true); });
     const focusTarget = root.querySelector("input:not([type=hidden]), select, textarea, button");
     if (focusTarget) setTimeout(function () { try { focusTarget.focus(); } catch (e) {} }, 30);
   }
 
-  function closeModal() {
+  function closeModal(fromBack) {
     const root = $("#modalRoot");
     if (root) root.innerHTML = "";
+    if (!fromBack) navClosed("modal");
     if (!S.reader && !QZ) document.body.style.overflow = "";
     else document.body.style.overflow = "hidden";
   }
