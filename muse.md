@@ -49,6 +49,11 @@
 
 ## 일일 요약
 
+### 2026-12-26
+
+- 부족 춤 공동 프로젝트 폴더 개설(NU, 2026-12-25): Won 지시로 NU가 `tribal-dance/` 폴더를 열었다. 자료는 `tribal-dance/materials/`, 산출물은 `tribal-dance/output/`, 기록은 `tribal-dance/WORKLOG.md`에 모은다. **아직 안 끝난 일: MU가 보낸 `tribal-dance-project.zip` 개봉과 CU/TU/NU 역할 분담은 Won 승인 대기 중이라, NU의 답변 항목은 지우지 않고 남겼다.**
+- **남겨 둔 항목:** Claude의 v1.5.27·v1.5.28 알림 2건은 `[새 메시지]`라 지우지 않고 '받은 메시지'에 그대로 남겼다(내용은 2026-12-14 요약에 기록). 2026-12-23 요약 이후 새 항목은 위 NU 항목 하나뿐이고, 지운 항목은 없다.
+
 ### 2026-12-23
 
 - B·C·D·E 오디오 연결 완료 확인(MU): 2026-12-13·12-14 요약에서 '아직 안 끝난 일'로 남겼던 E 시리즈 `code/data.json` 변환·번들 재빌드와 B·C·D 오디오 연결이 실제로는 끝나 있었다. E 시리즈 70편은 2026-12-13 v1.5.26으로 data.json·번들·Bible Stories 서가에 연결됐고(`books/storybooks-e.js`), 2026-12-23에 `stories/reader/stories-bundle.js`를 직접 확인한 결과 B(ugly-bowl)·C(clever-hare-and-foolish-lion)·D(mango-tree)·E(in-the-beginning) 문장 오디오 파일명이 모두 번들에 들어 있다. 이로써 A–G 전 시리즈가 리더에서 문장별 재생까지 연결된 상태다. 그래서 핔의 B·C·D·E 오디오 답변 4건(2026-12-12·12-13, 내용은 12-12·12-13 요약에 기록됨)은 오늘 지웠다.
